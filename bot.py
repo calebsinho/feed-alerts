@@ -1004,6 +1004,22 @@ def maybe_summary(st):
         st["today"] = []
 
 
+# ------------------------------------------------------------ repetidos
+
+def dup_keys(post, body, item):
+    """Huellas de una oferta para reconocerla si otro canal la vuelve a subir:
+    el link del producto y el texto (título + precio, sin links ni símbolos)."""
+    keys = []
+    if item:
+        keys.append(f"item:{item[0]}:{item[1]}")
+    title = re.sub(r"[^a-z0-9一-鿿]+", " ", norm(post.get("title", ""))).strip()
+    price = re.sub(r"[^0-9a-z$¥€.,]+", "", norm(price_text(body)))[:60]
+    if len(title) < 8:  # título genérico ("article", "items"): sumo un pedazo del texto
+        title += " " + re.sub(r"[^a-z0-9]+", " ", norm(URL_ANY_RE.sub(" ", body)))[:120]
+    keys.append(f"txt:{title}|{price}")
+    return keys
+
+
 # ------------------------------------------------------------ main
 
 def load_seen():
@@ -1030,7 +1046,10 @@ def main():
 
     posts = sorted(fetch_telegram(), key=lambda p: p.get("created_utc", 0))
     sent = 0
-    sent_keys = set()  # misma oferta publicada en varios subreddits
+    # Ofertas ya avisadas hace poco (aunque haya sido en otra corrida), para no
+    # repetir la misma publicación que otro canal sube unos minutos después.
+    window = config.DEDUP_MINUTES * 60
+    recent = {k: t for k, t in st.get("recent", {}).items() if now - t < window}
     for p in posts:
         pid = p.get("id")
         if not pid or pid in seen_set:
@@ -1048,10 +1067,11 @@ def main():
         if not info:
             continue
         item = find_item(unquote(unquote(p.get("selftext", "") + " " + p.get("url", ""))))
-        key = f"{item[0]}:{item[1]}" if item else norm(p.get("title", ""))[:80]
-        if key in sent_keys:
-            continue
-        sent_keys.add(key)
+        keys = dup_keys(p, body, item)
+        if any(k in recent for k in keys):
+            continue  # ya te avisé de esta misma oferta desde otro canal
+        for k in keys:
+            recent[k] = now
 
         usd = lowest_usd(info)
         if max_usd and usd is not None and usd > max_usd:
@@ -1081,6 +1101,7 @@ def main():
         send_telegram(format_message(p, info), buttons(p, info), post_image(p))
         sent += 1
 
+    st["recent"] = recent
     maybe_summary(st)
     save_seen(seen)
     save_state(st)

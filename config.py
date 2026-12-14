@@ -52,6 +52,10 @@ SUBREDDITS = [
 # Cuántas horas atrás mirar como máximo (evita avisos de posts viejos).
 MAX_AGE_HOURS = 6
 
+# Si otro canal sube la misma oferta (mismo producto, o mismo título y precio)
+# dentro de estos minutos, no te la vuelvo a mandar.
+DEDUP_MINUTES = 60
+
 # ------------------------------------------------------------- categorías
 # Cada categoría: emoji, palabras "fuertes" (cuentan solas) y "débiles"
 # (solo cuentan si además hay un precio detectado o un link de tienda).
