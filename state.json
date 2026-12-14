@@ -3925,16 +3925,62 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Swarovski collar",
+   "link": "https://t.me/hacooeu/28923",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.39,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "CK/Under Armour/Burberry/Supreme/KENZO etc. underwear",
+   "link": "https://t.me/haulvault/1479432",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike socks（Ten-pack）",
+   "link": "https://t.me/dress_and_more/457332",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "CK Mens Underwear（Three-pack）",
+   "link": "https://t.me/dress_and_more/457340",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Apple AirPods 3 auriculares",
+   "link": "https://t.me/hacooeu/28934",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.02,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "item:weidian:7428848615": 1797285622.7506783,
-  "txt:best spreadshee|price$7.28": 1797285622.7506783,
-  "item:weidian:7632706431": 1797285622.7506783,
-  "txt:article  article article nike air force 1 af1 31 models price 9 usd weidian link cnfans link kakobuy link oopbuy link mulebuy li|price9usd": 1797285622.7506783,
   "item:weidian:7477234630": 1797286214.6905644,
   "txt:denim tears syna world suit 19 style top|price$9.90": 1797286214.6905644,
   "item:weidian:7632680735": 1797286214.6905644,
@@ -3973,6 +4019,14 @@
   "item:weidian:7767357021": 1797289180.5800323,
   "txt:dior set|price16usd": 1797289180.5800323,
   "item:weidian:7840746143": 1797289180.5800323,
-  "txt:article  article article airpods pro airpods max jbl razer beats price 5 usd kakobuy link lovegobuy link 500 20 off 5cash litbuy|price5usd": 1797289180.5800323
+  "txt:article  article article airpods pro airpods max jbl razer beats price 5 usd kakobuy link lovegobuy link 500 20 off 5cash litbuy|price5usd": 1797289180.5800323,
+  "txt:swarovski collar|swarovskicollardesde5€4estilos": 1797289813.6343148,
+  "item:weidian:7593329022": 1797289813.6343148,
+  "txt:ck under armour burberry supreme kenzo etc underwear|price8$": 1797289813.6343148,
+  "item:weidian:7632621249": 1797289813.6343148,
+  "txt:nike socks ten pack|price6usd": 1797289813.6343148,
+  "item:weidian:7632647077": 1797289813.6343148,
+  "txt:ck mens underwear three pack|price3usd": 1797289813.6343148,
+  "txt:apple airpods 3 auriculares|appleairpods3auriculares13€": 1797289813.6343148
  }
 }
