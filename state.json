@@ -3825,24 +3825,72 @@
    "usd": 10.68,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473803",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.47,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473807",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.66,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473811",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.92,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473813",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.17,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "air Lacoste Shorts (40 styles)",
+   "link": "https://t.me/cnbuyvip/699195",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.1,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Jordan shorts sweatpants（Many styles)",
+   "link": "https://t.me/cnbuysheets/822533",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.72,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "item:weidian:7819012287": 1797284425.99899,
-  "txt:dior christian dior paris sunglasses|price$15.66": 1797284425.99899,
-  "item:weidian:7497934568": 1797284425.99899,
-  "txt:football jersey x stussy|price$9.50": 1797284425.99899,
-  "item:weidian:7430364187": 1797284425.99899,
-  "txt:best spreadshee|price$12.63": 1797284425.99899,
-  "item:weidian:7818990213": 1797284425.99899,
-  "txt:bape miami camo shorts|price$7.39": 1797284425.99899,
-  "item:weidian:7712728999": 1797284425.99899,
-  "txt:best spreadshee|price$15.60": 1797284425.99899,
-  "item:weidian:7632140535": 1797284425.99899,
-  "txt:dior jeans|price13usd": 1797284425.99899,
   "item:weidian:7428848615": 1797285622.7506783,
   "txt:best spreadshee|price$7.28": 1797285622.7506783,
   "item:weidian:7632706431": 1797285622.7506783,
@@ -3869,6 +3917,14 @@
   "txt:bullfinds|price18€": 1797288015.990239,
   "txt:bullfinds|price21.97€": 1797288015.990239,
   "txt:deepfinds|price9.69€": 1797288015.990239,
-  "txt:deepfinds|price9.9€": 1797288015.990239
+  "txt:deepfinds|price9.9€": 1797288015.990239,
+  "txt:bullfinds|price10.63€": 1797288613.6001573,
+  "txt:bullfinds|price8.03€": 1797288613.6001573,
+  "txt:bullfinds|price11.05€": 1797288613.6001573,
+  "txt:bullfinds|price14.06€": 1797288613.6001573,
+  "item:weidian:7496171385": 1797288613.6001573,
+  "txt:air lacoste shorts 40 styles|price$8.10": 1797288613.6001573,
+  "item:weidian:7475327125": 1797288613.6001573,
+  "txt:jordan shorts sweatpants many styles|price$15.72": 1797288613.6001573
  }
 }
