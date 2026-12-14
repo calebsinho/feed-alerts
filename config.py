@@ -81,7 +81,7 @@ CATEGORIES = {
             "under $30", "under $50", "under $100", "under $150",
             "under ¥10", "under ¥20", "under ¥50", "under ¥100", "under ¥150",
             "under 100", "under 150", "below $", "less than $", "sub $",
-            "<$", "<¥", "1 yuan", "1 dollar", "1 usd", "1$",
+            "<$", "<¥", "1 yuan", "1 dollar", "1 usd",
         ],
         "weak": [],
     },
