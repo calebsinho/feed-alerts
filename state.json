@@ -116,6 +116,44 @@
    "discount": 0,
    "usd": 9.0,
    "wish": false
+  },
+  {
+   "title": "Corteiz T-shirt (40 CP)",
+   "link": "https://t.me/cnbuysheets/821992",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.71,
+   "wish": false
+  },
+  {
+   "title": "Nude Project Calculator camiseta manga corta",
+   "link": "https://t.me/hacooeu/28911",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.71,
+   "wish": false
+  },
+  {
+   "title": "Calvin Klein Underwear",
+   "link": "https://t.me/usfansfindofficial/346141",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.35,
+   "wish": false
+  },
+  {
+   "title": "LV Gloves",
+   "link": "https://t.me/dress_and_more/456310",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false
   }
- ]
+ ],
+ "cmds_version": 11,
+ "tg_offset": 830892994
 }
