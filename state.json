@@ -3745,24 +3745,52 @@
    "usd": 7.44,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "APPLE \"Air Pods 4\" —-> 9€",
+   "link": "https://t.me/hacooesp/47299",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.71,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cartier sunglasses",
+   "link": "https://t.me/dress_and_more/457273",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1302277",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.77,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "NIKE x STUSSY SHORTS",
+   "link": "https://t.me/cnbuyvip/699179",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.37,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "item:weidian:7865509871": 1797283218.6879482,
-  "txt:universal top find|price22$": 1797283218.6879482,
-  "item:weidian:7629765445": 1797283218.6879482,
-  "txt:best spreadshee|price$6.24": 1797283218.6879482,
-  "item:weidian:7636070404": 1797283816.5781949,
-  "txt:ralph lauren polo stand collar half zip sweatshirt sweater 40 styles|price$16.15": 1797283816.5781949,
-  "item:weidian:7660307411": 1797283816.5781949,
-  "txt:arc teryx jacket sweater|price$13.28": 1797283816.5781949,
-  "item:weidian:7627901037": 1797283816.5781949,
-  "txt:best spreadshee|price$14.71": 1797283816.5781949,
-  "item:weidian:7821988162": 1797283816.5781949,
-  "txt:minecraft pixel art sticker rolls|price$4.73": 1797283816.5781949,
   "item:weidian:7819012287": 1797284425.99899,
   "txt:dior christian dior paris sunglasses|price$15.66": 1797284425.99899,
   "item:weidian:7497934568": 1797284425.99899,
@@ -3790,6 +3818,13 @@
   "item:weidian:7632627191": 1797286813.7954004,
   "txt:gucci caps|price9usd": 1797286813.7954004,
   "item:weidian:7496219615": 1797286813.7954004,
-  "txt:lacoste bag|price$7.44": 1797286813.7954004
+  "txt:lacoste bag|price$7.44": 1797286813.7954004,
+  "txt:apple air pods 4 9|appleairpods49€": 1797287418.2321277,
+  "item:weidian:7770421880": 1797287418.2321277,
+  "txt:cartier sunglasses|price8usd": 1797287418.2321277,
+  "item:weidian:7411581059": 1797287418.2321277,
+  "txt:best spreadshee|price$8.77": 1797287418.2321277,
+  "item:weidian:7498042826": 1797287418.2321277,
+  "txt:nike x stussy shorts|price$9.37": 1797287418.2321277
  }
 }
