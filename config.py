@@ -2,8 +2,19 @@
 """Configuración del bot: subreddits, palabras clave y emojis.
 Editá este archivo para sumar o sacar palabras sin tocar bot.py."""
 
-# ---------------------------------------------------------------- subreddits
+# ---------------------------------------------------------------- fuentes
+# Canales PÚBLICOS de Telegram que publican finds y ofertas de reps.
+# Se leen desde su vista web (t.me/s/<canal>), sin cuenta ni token extra.
+# Para sumar uno: el nombre que va después de t.me/ (sin la @).
 # Si alguno no existe o es privado, el bot lo saltea solo.
+TELEGRAM_CHANNELS = [
+    "kakobuyfinds", "kakobuyfinds0", "bymasefinds", "cnbuyvip", "cnfansbuyfinds",
+    "cnfanspreadsheet", "replandfinds", "cnbuysheets", "hoobuyfinds5", "repcn",
+    "mulebuyfind",
+]
+
+# Reddit dejó de permitir bots sin aprobación en 2026, así que ya no se usa.
+# La lista queda por si algún día se consiguen credenciales.
 SUBREDDITS = [
     "FashionReps", "fashionreps2", "fashionrepsv2", "DesignerReps", "Flexicas",
     "RepDesignersQC", "CoutureReps", "RepLadiesDesigner", "RepLadiesWorld",
@@ -276,7 +287,12 @@ FALLBACK_RATES = {
 }
 
 # ------------------------------------------------------------- confianza
-# Subreddits grandes y moderados (suman confianza).
+# Canales con muchos suscriptores (suman confianza).
+TRUSTED_CHANNELS = ["kakobuyfinds", "mulebuyfind", "replandfinds", "repcn"]
+# Vistas a partir de las cuales un post suma confianza.
+VIEWS_TRUSTED = 1000
+
+# (Reddit, sin uso por ahora) Subreddits grandes y moderados.
 TRUSTED_SUBS = [
     "FashionReps", "Repsneakers", "DesignerReps", "RepBudgetSneakers",
     "RepsneakersDogs", "weidianwarriors", "1688Reps", "RepTime", "fashionreps2",
@@ -301,6 +317,8 @@ SAFE_DOMAINS = [
     "sugargoo.com", "superbuy.com", "hoobuy.com", "cnfans.com", "mulebuy.com",
     "allchinabuy.com", "acbuy.com", "oopbuy.com", "litbuy.com", "hipobuy.com",
     "joyabuy.com", "basetao.com", "jadeship.com", "dhgate.com", "aliexpress.com",
+    "t.me", "telegram.me", "docs.google.com", "geidian.com", "orientdig.com",
+    "usfans.com", "loongbuy.com", "joyagoo.com",
 ]
 
 # Confianza mínima para avisarte (0 = te avisa de todo).
@@ -343,3 +361,14 @@ EMOJI_MEANING = {
     "😀": "confianza media (60-69%)",
     "🙂": "confianza baja (menos de 60%)",
 }
+
+# ------------------------------------------------------------- texto de relleno
+# Líneas publicitarias que los canales repiten en TODOS los posts
+# (cupones, spreadsheets, "sign up"...). Se ignoran al buscar ofertas,
+# para que no parezca que cada post es una oferta.
+BOILERPLATE = [
+    "sign up", "signup", "coupon", "use code", "promo code", "spreadsheet",
+    "discount", "shipping", "get 20%", "how to buy", "discord", "collab",
+    "join", "giveaway", "for informational purposes", "don't buy", "dont buy",
+    "linktr.ee", "remove warning", "other services", "contact @",
+]
