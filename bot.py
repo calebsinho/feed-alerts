@@ -618,13 +618,105 @@ def lowest_usd(info):
 PRICE_REF = [(name, usd, _compile(terms)) for name, usd, terms in config.PRICE_REF]
 
 
-def ref_price(text):
-    """Tipo de prenda y su precio normal en reps (US$). None si no se reconoce."""
+def _category(text):
     t = norm(text)
     for name, usd, terms in PRICE_REF:
         if _hits(terms, t):
             return name, usd
     return None
+
+
+STOP = {"o", "y", "de", "con", "sin", "la", "el", "los", "las", "par", "pack", "similar",
+        "modelo", "colaboracion", "blanca", "negra", "low", "high", "air"}
+
+
+# Otros nombres con los que los canales escriben algunas marcas.
+BRAND_ALIASES = {"louis vuitton": ["lv"], "saint laurent": ["ysl"], "off-white": ["off white", "offwhite"],
+                 "fear of god": ["fog"], "chrome hearts": ["chromehearts"], "stone island": ["stoney"],
+                 "c.p. company": ["cp company", "c.p company"], "the north face": ["tnf", "north face"],
+                 "maison margiela": ["margiela"], "comme des garcons play": ["cdg"]}
+
+
+def _brand_terms(brand):
+    """'Essentials (Fear of God)' -> ['essentials', 'fear of god']. Colaboraciones
+    ('Nike x Corteiz') piden todas las marcas."""
+    b = norm(brand)
+    parts = [p.strip() for p in re.split(r"[()]", b) if p.strip()]
+    parts += [a for p in list(parts) for a in BRAND_ALIASES.get(p, [])]
+    return [[_term_re(x.strip()) for x in p.split(" x ")] for p in parts]
+
+
+def _model_terms(product):
+    """Palabras que identifican el modelo: 'Air Jordan 4 (Bred' -> jordan 4, bred."""
+    words = re.findall(r"[a-z0-9][a-z0-9\-']*", norm(product))
+    cat_words = {norm(t) for _, _, terms in config.PRICE_REF for t in terms}
+    out = []
+    for i, w in enumerate(words):
+        if w.isdigit() and i:  # "jordan 4", "boost 350"
+            out.append(f"{words[i - 1]} {w}")
+        elif len(w) >= 3 and w not in STOP and w not in cat_words:
+            out.append(w)
+    return [_term_re(w) for w in dict.fromkeys(out)]
+
+
+TABLE = []
+for row in config.PRICE_TABLE:
+    if row["marca"].lower().startswith("varias"):
+        continue
+    cat = "zapatillas" if row["seccion"] == "Zapatillas" else (_category(row["producto"]) or ("",))[0]
+    TABLE.append({
+        "brand": _brand_terms(row["marca"]), "model": _model_terms(row["producto"]),
+        "cat": cat, "media": float(row["media_usd"]), "oferta": float(row["oferta_usd"]),
+        "name": f"{row['marca']} {row['producto']}".replace('"', ""),
+        "conf": row["confianza"],
+    })
+
+
+def ref_price(text):
+    """Precio normal en reps del producto del post.
+    Devuelve (nombre, precio normal US$, oferta hasta US$, confianza) o None."""
+    t = norm(text)
+    cat = _category(text)
+    best, best_score = None, 0
+    for row in TABLE:
+        if not any(all(rx.search(t) for rx in alias) for alias in row["brand"]):
+            continue
+        model_hits = sum(1 for rx in row["model"] if rx.search(t))
+        same_cat = bool(cat and row["cat"] == cat[0])
+        if not (model_hits or same_cat):
+            continue
+        score = model_hits * 4 + same_cat * 3  # el modelo pesa más que el tipo de prenda
+        if score > best_score:
+            best, best_score = row, score
+    if best:
+        return best["name"], best["media"], best["oferta"], best["conf"]
+    if cat:  # sin marca conocida: precio general del tipo de prenda
+        return cat[0], cat[1], round(cat[1] * config.DEAL_RATIO, 2), "general"
+    return None
+
+
+def table_deal(title, body):
+    """Post sin palabras de oferta ni precio chico, pero de una marca y modelo de la
+    tabla y bastante más barato que lo normal (ej. Moncler Maya a $31)."""
+    text = f"{title}\n{body}"
+    if _hits(EXCLUDE, norm(title)):
+        return None
+    ref = ref_price(text)
+    if not ref or ref[3] == "general":
+        return None
+    found = _prices_with_pos(text)
+    usd = []
+    for s, e, cur, val in found:
+        code = CUR_CODE.get(cur)
+        if code and rates().get(code) and val > 0:
+            usd.append((val / rates()[code], text[s:e].strip()))
+    if not usd:
+        return None
+    low, raw = min(usd)
+    if low > ref[2]:
+        return None
+    return {"emojis": CATS["price_threshold"]["emoji"], "keywords": [raw], "prices": [raw],
+            "compare": None, "real": True}
 
 
 # ------------------------------------------------------------ telegram
@@ -663,8 +755,14 @@ def format_message(post, info):
         shown = ", ".join(price_label(p) for p in info["prices"])
         lines.append(f"💰 {html.escape(shown)}")
     if info.get("ref"):
-        name, ref = info["ref"]
-        lines.append(f"📊 Normal en reps: ~US${ref} ({html.escape(name)})")
+        name, ref, deal, conf = info["ref"]
+        usd = info.get("usd")
+        vs = ""
+        if usd is not None and ref:
+            diff = round((1 - usd / ref) * 100)
+            vs = (f" → <b>{diff}% menos</b>" if diff > 0 else
+                  f" → {-diff}% más caro" if diff < 0 else " → igual al normal")
+        lines.append(f"📊 Normal en reps: ~US${_num(ref)} ({html.escape(name)}){vs}")
     t_emoji, t_pct, t_why = info.get("trust") or trust(post)
     t_name = config.EMOJI_MEANING.get(t_emoji, "").split(" (")[0].replace("confianza ", "")
     lines.append(f"{t_emoji} Confianza {t_pct}% ({t_name})")
@@ -929,7 +1027,8 @@ def main():
             continue
         tg_post = bool(p.get("source"))
         body = strip_boilerplate(p.get("selftext", "")) if tg_post else p.get("selftext", "")
-        info = analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
+        info = (analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
+                or table_deal(p.get("title", ""), body))
         if not info:
             continue
         item = find_item(unquote(unquote(p.get("selftext", "") + " " + p.get("url", ""))))
@@ -941,10 +1040,10 @@ def main():
         usd = lowest_usd(info)
         if max_usd and usd is not None and usd > max_usd:
             continue
-        info["ref"] = ref_price(p.get("title", "")) or ref_price(body)
-        if (not info["real"] and usd is not None and info["ref"]
-                and usd <= info["ref"][1] * config.DEAL_RATIO):
-            info["real"] = True  # cuesta la mitad o menos de lo normal
+        info["usd"] = usd
+        info["ref"] = ref_price(f"{p.get('title', '')}\n{body}")
+        if not info["real"] and usd is not None and info["ref"] and usd <= info["ref"][2]:
+            info["real"] = True  # bastante más barato de lo normal
         info["trust"] = trust(p)
         if info["trust"][1] < min_trust:
             continue

@@ -381,11 +381,12 @@ BOILERPLATE = [
 # El orden importa: se usa el primer tipo que aparezca en el texto.
 DEAL_RATIO = 0.5
 PRICE_REF = [
-    ("camperón/puffer", 60, ["puffer", "down jacket", "doudoune", "piumino", "moncler", "羽绒"]),
+    ("camperón/puffer", 60, ["puffer", "down jacket", "doudoune", "piumino", "moncler", "羽绒", "parka", "chaleco", "gilet", "vest"]),
     ("zapatillas", 45, ["sneakers", "shoes", "trainers", "boots", "loafers", "lv skate", "dunk",
                          "jordan", "air force", "yeezy", "samba", "new balance", "zapatillas",
                          "zapatos", "tenis", "baskets", "chaussures", "scarpe", "buty", "schuhe",
-                         "adidasi", "skor", "sapatos", "鞋"]),
+                         "adidasi", "skor", "sapatos", "鞋", "slides", "ojotas", "zueco",
+                         "borcego", "mocasin", "sandalia", "sandals", "clog", "zapatilla"]),
     ("reloj", 40, ["watch", "g-shock", "ga-2100", "reloj", "montre", "orologio", "zegarek", "uhr"]),
     ("bolso/mochila", 40, ["bag", "backpack", "bolso", "cartera", "mochila", "sac", "borsa",
                            "zaino", "torba", "plecak", "tasche", "rucksack", "包"]),
@@ -401,14 +402,21 @@ PRICE_REF = [
     ("pantalón", 20, ["pants", "trousers", "cargo", "cargos", "joggers", "sweatpants", "trackpants",
                        "pantalon", "pantalones", "pantaloni", "spodnie", "hose", "byxor", "calca", "裤"]),
     ("perfume", 20, ["perfume", "cologne", "fragrance"]),
-    ("anteojos", 12, ["sunglasses", "glasses"]),
+    ("anteojos", 12, ["sunglasses", "glasses", "anteojos", "lentes"]),
     ("remera", 12, ["t-shirt", "tshirt", "tee", "tees", "shirt", "polo", "tank top", "longsleeve",
                      "long sleeve", "remera", "remeras", "camiseta", "playera", "tricou", "koszulka",
                      "maglietta", "hemd", "camisa", "短袖", "t恤"]),
     ("short", 12, ["shorts", "swim shorts", "short", "bermuda", "pantaloncini", "spodenki", "短裤"]),
-    ("cinturón/billetera", 15, ["belt", "wallet"]),
+    ("cinturón/billetera", 15, ["belt", "wallet", "cinturon", "billetera", "bufanda", "scarf"]),
     ("gorra", 10, ["cap", "hat", "beanie", "gorra", "casquette", "cappello", "czapka", "kappe",
-                    "sapca", "keps", "bone", "帽"]),
+                    "sapca", "keps", "bone", "帽", "gorro", "bucket", "pasamontanas", "balaclava"]),
     ("joyas", 10, ["jewelry", "necklace", "bracelet", "ring"]),
-    ("medias", 5, ["socks"]),
+    ("medias", 5, ["socks", "medias"]),
 ]
+
+# Tabla de precios por marca y modelo (precios_reps.csv). Si el post nombra
+# una marca de la tabla, se usa ese precio en vez del general de arriba, y
+# es oferta si cuesta igual o menos que "oferta_usd" (60% del precio medio).
+import csv as _csv
+_tabla = _Path(__file__).with_name("precios_reps.csv")
+PRICE_TABLE = list(_csv.DictReader(_tabla.open(encoding="utf-8"))) if _tabla.exists() else []
