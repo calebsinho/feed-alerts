@@ -549,7 +549,9 @@ ITEM_PATTERNS = [
     ("weidian", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=weidian", re.I)),
     ("taobao", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=taobao", re.I)),
     ("1688", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=(?:ali_)?1688", re.I)),
+    ("1688", re.compile(r"1688\.com/[^\s\"']*?offerid=(\d+)", re.I)),
 ]
+WEIDIAN_JSON_RE = re.compile(r"\"itemid\"\s*:\s*\"?(\d{6,})", re.I)
 
 
 def find_item(text):
@@ -560,6 +562,49 @@ def find_item(text):
             start = text.rfind("http", 0, m.start() + 1)
             raw = re.split(r"[\s)\]]", text[start:])[0] if start != -1 else m.group(0)
             return shop, m.group(1), raw
+    return None
+
+
+# Sitios que no esconden un producto de Weidian/Taobao/1688 (no vale la pena abrirlos).
+NO_RESOLVE = ("t.me", "telegram.me", "docs.google.com", "discord", "linktr.ee", "instagram.com",
+              "tiktok.com", "youtube.com", "youtu.be", "x.com", "twitter.com")
+_RESOLVED = {}
+_RESOLVE_BUDGET = [40]  # máximo de links a abrir por corrida, para no tardar de más
+
+
+def resolve_item(text):
+    """Busca el producto original. Primero en el texto; si no está, abre los links
+    raros (acortadores, agentes poco conocidos) y sigue las redirecciones buscando
+    un link de Weidian, Taobao o 1688 en la dirección final o en la página."""
+    item = find_item(unquote(unquote(text)))
+    if item:
+        return item
+    for url in URL_ANY_RE.findall(text)[:4]:
+        url = url.rstrip(").,]")
+        if not url.lower().startswith("http") or any(d in url.lower() for d in NO_RESOLVE):
+            continue
+        if url in _RESOLVED:
+            found = _RESOLVED[url]
+        elif _RESOLVE_BUDGET[0] <= 0:
+            break
+        else:
+            _RESOLVE_BUDGET[0] -= 1
+            found = None
+            try:
+                r = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=8,
+                                 allow_redirects=True)
+                chain = " ".join([h.headers.get("location", "") for h in r.history]
+                                 + [h.url for h in r.history] + [r.url])
+                page = unquote(unquote(r.text[:400_000]))
+                found = find_item(unquote(unquote(chain))) or find_item(page)
+                if not found and "weidian" in (r.url + page[:50_000]).lower():
+                    m = WEIDIAN_JSON_RE.search(page)  # página de Weidian con el id adentro
+                    found = ("weidian", m.group(1), r.url) if m else None
+            except requests.RequestException as e:
+                print(f"[link] no pude abrir {url[:60]}: {e.__class__.__name__}", file=sys.stderr)
+            _RESOLVED[url] = found
+        if found:
+            return found
     return None
 
 
@@ -791,8 +836,10 @@ def format_message(post, info):
 
 def buttons(post, info):
     rows = []
-    text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
-    item = find_item(unquote(unquote(text)))
+    item = info.get("item")
+    if item is None:
+        text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
+        item = find_item(unquote(unquote(text)))
     if item:
         links = agent_links(item)
         rows.append([{"text": t, "url": u} for t, u in links])
@@ -1066,7 +1113,8 @@ def main():
                 or table_deal(p.get("title", ""), body))
         if not info:
             continue
-        item = find_item(unquote(unquote(p.get("selftext", "") + " " + p.get("url", ""))))
+        item = resolve_item(p.get("selftext", "") + " " + p.get("url", ""))
+        info["item"] = item
         keys = dup_keys(p, body, item)
         if any(k in recent for k in keys):
             continue  # ya te avisé de esta misma oferta desde otro canal
