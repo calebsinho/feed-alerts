@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Bot de ofertas de reps: lee posts nuevos de Reddit y avisa por Telegram.
+"""Bot de ofertas de reps: lee canales públicos de Telegram y te avisa por Telegram.
 
 Variables de entorno:
   TELEGRAM_TOKEN      token del bot (de @BotFather)        [obligatoria]
@@ -15,7 +15,9 @@ import re
 import sys
 import time
 import unicodedata
+from datetime import datetime
 from pathlib import Path
+from urllib.parse import unquote
 
 import requests
 
@@ -188,8 +190,19 @@ def _hits(compiled, text):
     return [t for t, rx in compiled if rx.search(text)]
 
 
-def analyze(title, body="", url=""):
-    """Devuelve None si no hay que avisar, o un dict con emojis y datos."""
+BOILER = [norm(b) for b in config.BOILERPLATE]
+
+
+def strip_boilerplate(body):
+    """Saca las líneas publicitarias que el canal repite en todos los posts."""
+    keep = [ln for ln in body.splitlines() if not any(b in norm(ln) for b in BOILER)]
+    return "\n".join(keep)
+
+
+def analyze(title, body="", url="", strict=False):
+    """Devuelve None si no hay que avisar, o un dict con emojis y datos.
+    strict=True (canales de Telegram): las palabras débiles solo cuentan si hay
+    un precio, porque casi todos los posts traen link de tienda."""
     title_l = norm(title)
     text = norm(f"{title}\n{body}\n{url}")
 
@@ -204,7 +217,7 @@ def analyze(title, body="", url=""):
     matched = []
     for name, c in CATS.items():
         hit = _hits(c["strong"], text)
-        if not hit and (prices or store_link):
+        if not hit and (prices or (store_link and not strict)):
             hit = _hits(c["weak"], text)
         if hit:
             matched.append((name, c["emoji"], hit))
@@ -289,9 +302,95 @@ def fetch_posts():
     return posts
 
 
+# ------------------------------------------------------------ canales de Telegram
+
+BROWSER_UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+              "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+
+
+def _views(txt):
+    """'1.2K' -> 1200"""
+    txt = (txt or "").strip().upper().replace(",", ".")
+    mult = 1000 if txt.endswith("K") else 1_000_000 if txt.endswith("M") else 1
+    try:
+        return int(float(txt.rstrip("KM")) * mult)
+    except ValueError:
+        return 0
+
+
+def fetch_telegram():
+    """Lee los últimos posts de cada canal público (t.me/s/<canal>)."""
+    from bs4 import BeautifulSoup
+    posts = []
+    for ch in config.TELEGRAM_CHANNELS:
+        try:
+            r = requests.get(f"https://t.me/s/{ch}", headers={"User-Agent": BROWSER_UA},
+                             timeout=20)
+        except requests.RequestException as e:
+            print(f"[skip] {ch}: {e}", file=sys.stderr)
+            continue
+        if r.status_code != 200:
+            print(f"[skip] {ch}: HTTP {r.status_code}", file=sys.stderr)
+            continue
+        soup = BeautifulSoup(r.text, "html.parser")
+        msgs = soup.select("div.tgme_widget_message[data-post]")
+        if not msgs:
+            print(f"[skip] {ch}: sin posts públicos", file=sys.stderr)
+            continue
+        for m in msgs:
+            pid = m["data-post"]
+            tdiv = m.select_one(".tgme_widget_message_text")
+            text = tdiv.get_text("\n", strip=True) if tdiv else ""
+            links = [a["href"] for a in (tdiv.select("a[href]") if tdiv else [])]
+            prev = m.select_one("a.tgme_widget_message_link_preview")
+            if prev and prev.get("href"):
+                links.append(prev["href"])
+            image = None
+            ph = m.select_one(".tgme_widget_message_photo_wrap")
+            if ph:
+                mm = re.search(r"url\(['\"]?([^'\")]+)", ph.get("style", ""))
+                image = mm.group(1) if mm else None
+            v = m.select_one(".tgme_widget_message_views")
+            ts = time.time()
+            t = m.select_one("time[datetime]")
+            if t:
+                try:
+                    ts = datetime.fromisoformat(t["datetime"]).timestamp()
+                except ValueError:
+                    pass
+            # Título: la primera línea con letras (los canales suelen empezar con emojis)
+            lines = [ln.strip() for ln in text.splitlines() if re.search(r"[^\W\d_]", ln)]
+            ext = next((u for u in links if "t.me/" not in u), "")
+            posts.append({
+                "id": pid,
+                "title": (lines[0] if lines else "(post sin texto)")[:150],
+                "selftext": text + "\n" + "\n".join(links),
+                "url": ext,
+                "url_overridden_by_dest": ext,
+                "source": ch,
+                "link": f"https://t.me/{pid}",
+                "image": image,
+                "views": _views(v.get_text() if v else ""),
+                "created_utc": ts,
+            })
+        time.sleep(1)
+    return posts
+
+
+def post_link(post):
+    return post.get("link") or "https://www.reddit.com" + post.get("permalink", "")
+
+
+def post_source(post):
+    if post.get("source"):
+        return f"📢 t.me/{post['source']}"
+    return f"r/{post.get('subreddit', '')}"
+
+
 # ------------------------------------------------------------ confianza
 
 TRUSTED = {x.lower() for x in config.TRUSTED_SUBS}
+TRUSTED_CH = {x.lower() for x in config.TRUSTED_CHANNELS}
 SCAM = _compile(config.SCAM_SIGNS)
 URL_RE = re.compile(r"https?://([^/\s)\]]+)", re.IGNORECASE)
 
@@ -317,14 +416,23 @@ def author_info(name):
 def trust(post):
     """Devuelve (emoji, porcentaje de confianza, motivos)."""
     score, why = 0, []
-    sub = post.get("subreddit", "").lower()
-    if sub in TRUSTED:
-        score += 2; why.append("sub grande")
-    if any(m in sub for m in config.BST_MARKERS):
-        score -= 1; why.append("sub de compra-venta")
+    is_tg = bool(post.get("source"))
+    if is_tg:
+        if post["source"].lower() in TRUSTED_CH:
+            score += 2; why.append("canal grande")
+        if post.get("views", 0) >= config.VIEWS_TRUSTED:
+            score += 1; why.append(f"{post['views']} vistas")
+    else:
+        sub = post.get("subreddit", "").lower()
+        if sub in TRUSTED:
+            score += 2; why.append("sub grande")
+        if any(m in sub for m in config.BST_MARKERS):
+            score -= 1; why.append("sub de compra-venta")
 
-    text = norm(f"{post.get('title', '')}\n{post.get('selftext', '')}")
+    text = norm(f"{post.get('title', '')}\n{strip_boilerplate(post.get('selftext', ''))}")
     scam = _hits(SCAM, text)
+    if is_tg:  # en un canal de Telegram, que diga "telegram" es normal
+        scam = [w for w in scam if w != "telegram"]
     if scam:
         score -= 3; why.append("⚠️ " + ", ".join(scam[:2]))
 
@@ -340,7 +448,7 @@ def trust(post):
     if post.get("score", 0) >= 10:
         score += 1; why.append(f"{post['score']} upvotes")
 
-    info = author_info(post.get("author"))
+    info = None if is_tg else author_info(post.get("author"))
     if info:
         age, karma = info
         if age < 30:
@@ -398,6 +506,9 @@ ITEM_PATTERNS = [
     ("taobao", re.compile(r"(?:taobao|tmall)\.com/[^\s)\]]*?[?&]id=(\d+)", re.I)),
     ("1688", re.compile(r"1688\.com/offer/(\d+)", re.I)),
     ("cssbuy", re.compile(r"cssbuy\.com/item-(?:micro-|1688-)?(\d+)", re.I)),
+    ("weidian", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=weidian", re.I)),
+    ("taobao", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=taobao", re.I)),
+    ("1688", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=(?:ali_)?1688", re.I)),
 ]
 
 
@@ -439,6 +550,8 @@ def agent_links(item):
 
 def post_image(post):
     """URL de la imagen del post (foto, galería o vista previa)."""
+    if post.get("image"):
+        return post["image"]
     url = post.get("url_overridden_by_dest") or post.get("url") or ""
     if re.search(r"\.(jpe?g|png|webp)(\?|$)", url, re.I) or "i.redd.it" in url:
         return url
@@ -486,7 +599,7 @@ def legend(emojis):
 
 def format_message(post, info):
     title = html.escape(post.get("title", ""))
-    sub = html.escape(post.get("subreddit", ""))
+    sub = html.escape(post_source(post))
     lines = []
     if info.get("wish"):
         lines.append(f"🎯 <b>LISTA DE DESEOS</b> · {html.escape(', '.join(info['wish']))}")
@@ -494,7 +607,7 @@ def format_message(post, info):
     lg = legend(info["emojis"])
     if lg:
         lines.append(f"<i>{lg}</i>")
-    lines.append(f"r/{sub}")
+    lines.append(sub)
     cmp_ = info.get("compare")
     if cmp_:
         before, now, cur = cmp_
@@ -517,12 +630,12 @@ def format_message(post, info):
 def buttons(post, info):
     rows = []
     text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
-    item = find_item(text)
+    item = find_item(unquote(unquote(text)))
     if item:
         links = agent_links(item)
         rows.append([{"text": t, "url": u} for t, u in links])
-    rows.append([{"text": "🔗 Ver post en Reddit",
-                  "url": "https://www.reddit.com" + post.get("permalink", "")}])
+    label = "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit"
+    rows.append([{"text": label, "url": post_link(post)}])
     return {"inline_keyboard": rows}
 
 
@@ -726,7 +839,7 @@ def main():
     max_usd = setting(st, "max_usd", config.MAX_PRICE_USD)
     min_trust = setting(st, "min_trust", config.MIN_TRUST_PCT)
 
-    posts = sorted(fetch_posts(), key=lambda p: p.get("created_utc", 0))
+    posts = sorted(fetch_telegram(), key=lambda p: p.get("created_utc", 0))
     sent = 0
     sent_keys = set()  # misma oferta publicada en varios subreddits
     for p in posts:
@@ -739,11 +852,13 @@ def main():
             continue  # la primera vez solo memoriza, para no llenarte de avisos viejos
         if now - p.get("created_utc", now) > config.MAX_AGE_HOURS * 3600:
             continue
-        info = analyze(p.get("title", ""), p.get("selftext", ""), p.get("url", ""))
+        tg_post = bool(p.get("source"))
+        body = strip_boilerplate(p.get("selftext", "")) if tg_post else p.get("selftext", "")
+        info = analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
         if not info:
             continue
-        ext = (p.get("url_overridden_by_dest") or "").split("?")[0]
-        key = ext if ext and "reddit.com" not in ext else norm(p.get("title", ""))[:80]
+        item = find_item(unquote(unquote(p.get("selftext", "") + " " + p.get("url", ""))))
+        key = f"{item[0]}:{item[1]}" if item else norm(p.get("title", ""))[:80]
         if key in sent_keys:
             continue
         sent_keys.add(key)
@@ -762,7 +877,7 @@ def main():
             b, n, _ = info["compare"]
             discount = round((1 - n / b) * 100)
         st.setdefault("today", []).append({
-            "title": p.get("title", ""), "link": "https://www.reddit.com" + p.get("permalink", ""),
+            "title": p.get("title", ""), "link": post_link(p),
             "trust": info["trust"][1], "trust_emoji": info["trust"][0],
             "discount": discount, "usd": usd, "wish": bool(info["wish"]),
         })
