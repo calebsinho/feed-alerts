@@ -1,6 +1,8 @@
 # Bot de ofertas de reps 🔥
 
-Revisa cada ~10 minutos los posts nuevos de 161 subreddits de reps y te avisa por Telegram cuando encuentra ofertas.
+Revisa cada ~10 minutos los posts nuevos de canales públicos de Telegram de finds y reps, y te avisa por Telegram cuando encuentra ofertas.
+
+> Antes leía Reddit, pero en 2026 Reddit bloqueó a los bots sin aprobación y dejó de aceptar pedidos de acceso a su API. Por eso ahora lee canales públicos de Telegram (`t.me/s/<canal>`), que no necesitan cuenta ni token extra.
 
 | Emoji | Qué significa |
 |---|---|
@@ -29,13 +31,13 @@ Cada aviso trae un porcentaje de confianza con los motivos:
 | 🙂 | menos de 60% |
 
 Arranca en 50% y cada señal suma o resta 10%. Se calcula según:
-- **El subreddit:** grande y moderado suma; compra-venta directa (BST) resta.
-- **El autor:** una cuenta de menos de 30 días o con poco karma resta; una cuenta veterana suma.
+- **El canal:** los canales grandes (`TRUSTED_CHANNELS`) suman.
+- **Las vistas:** 1000 o más (`VIEWS_TRUSTED`) suman.
 - **Los links:** tiendas conocidas (Weidian, 1688, agentes) suman; dominios raros restan.
 - **Señales de estafa:** "DM me", WhatsApp, PayPal F&F, cripto, etc. restan mucho.
-- **Upvotes:** 10 o más suman.
 
-Si la misma oferta aparece en varios subreddits, te avisa una sola vez.
+Si el mismo producto aparece en varios canales, te avisa una sola vez.
+Las líneas publicitarias que los canales repiten en todos los posts (cupones, "spreadsheet", "sign up"…) se ignoran al buscar ofertas (`BOILERPLATE` en `config.py`).
 Para no recibir las de baja confianza, subí `MIN_TRUST_PCT` en `config.py` (por ejemplo, `60` para recibir solo ⭐️, 😁 y 😀).
 
 ### Cómo se ve un aviso
@@ -44,18 +46,18 @@ Para no recibir las de baja confianza, subí `MIN_TRUST_PCT` en `config.py` (por
 🎯 LISTA DE DESEOS · lv skate
 🌊💸 Flood LV Skate was ¥99 now ¥6.8
 🌊 inundado o con fallas · 💸 precio bajo
-r/FashionReps
+📢 t.me/kakobuyfinds
 💰 Antes: ¥99 (~US$13.94) → Ahora: ¥6.8 (~US$0.96) (-93%)
 ⭐️ Confianza 90% (muy alta)
-   ↳ sub grande · link de tienda conocida · 25 upvotes
+   ↳ canal grande · 15000 vistas · link de tienda conocida
 [🛒 CSSBuy] [🛒 KakoBuy] [🏪 Weidian]
-[🔗 Ver post en Reddit]
+[🔗 Ver en Telegram]
 ```
 Cada aviso explica sus emojis en la línea de abajo, en cursiva.
 
 ### Funciones
 - **🎯 Lista de deseos:** si la oferta menciona algo de `WISHLIST` (en `config.py`) o lo que sumes con `/buscar`, llega marcada como prioridad.
-- **🛒 Botones a tus agentes:** si el post tiene link de Weidian, Taobao, 1688 o CSSBuy, aparecen botones para abrirlo directo en CSSBuy y KakoBuy (`AGENTS` en `config.py`).
+- **🛒 Botones a tus agentes:** si el post tiene link de Weidian, Taobao, 1688, CSSBuy o de otro agente que apunte a ellos, aparecen botones para abrirlo directo en CSSBuy y KakoBuy (`AGENTS` en `config.py`).
 - **🖼️ Foto:** si el post tiene imagen, el aviso llega con la foto.
 - **💵 Precio máximo:** `MAX_PRICE_USD` en `config.py` o `/max 20` desde Telegram. Las ofertas sin precio llegan igual.
 - **📋 Resumen diario:** a partir de las 22 h (Argentina) te llega un resumen con las mejores ofertas del día, ordenadas por confianza y descuento.
@@ -80,21 +82,11 @@ Cada aviso explica sus emojis en la línea de abajo, en cursiva.
 4. Abrí en el navegador: `https://api.telegram.org/bot<TOKEN>/getUpdates`
    y copiá el número de `"chat":{"id": ...}` → ese es tu **chat id**.
 
-## 2. Crear la app de Reddit (recomendado)
-Reddit suele bloquear a GitHub Actions si no tenés credenciales.
-1. Entrá a https://www.reddit.com/prefs/apps → **create app** → tipo **script**.
-2. Redirect uri: `http://localhost:8080`.
-3. Copiá el **client id** (debajo del nombre) y el **secret**.
-
-> Si Reddit te pide aprobación para usar la API, el bot igual intenta sin credenciales, pero puede fallar con error 403/429.
-
-## 3. Subirlo a GitHub
+## 2. Subirlo a GitHub
 1. Creá un repo nuevo **público** (en privado, cada 10 minutos te pasás de los minutos gratis de Actions; si lo querés privado, cambiá el cron a `*/30 * * * *`) y subí todos estos archivos, incluida la carpeta `.github`.
 2. En el repo: **Settings → Secrets and variables → Actions → New repository secret** y cargá:
    - `TELEGRAM_TOKEN`
    - `TELEGRAM_CHAT_ID`
-   - `REDDIT_CLIENT_ID`
-   - `REDDIT_SECRET`
 3. **Settings → Actions → General → Workflow permissions** → marcá **Read and write**.
 4. Pestaña **Actions** → *Bot de ofertas de reps* → **Run workflow** para probarlo.
 
@@ -102,14 +94,14 @@ La **primera corrida solo memoriza** los posts existentes (para no mandarte cien
 
 ## Personalizar
 Todo está en `config.py`:
-- `SUBREDDITS`: agregá o sacá subreddits.
+- `TELEGRAM_CHANNELS`: agregá o sacá canales (el nombre que va después de `t.me/`).
 - `CATEGORIES`: palabras **fuertes** (cuentan solas) y **débiles** (solo cuentan si hay un precio o un link de tienda).
 - `STORES` / `PRODUCTS`: el post tiene que mencionar al menos una tienda, un producto o un link de tienda.
 - `EXCLUDE`: si el **título** tiene alguna de estas, no avisa (W2C, help, etc.).
 
 ## Probar en tu compu
 ```bash
-pip install requests
+pip install requests beautifulsoup4
 DRY_RUN=1 python bot.py
 ```
 Con `DRY_RUN=1` imprime los avisos en vez de mandarlos.
