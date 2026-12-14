@@ -358,8 +358,7 @@ def fetch_telegram():
                     ts = datetime.fromisoformat(t["datetime"]).timestamp()
                 except ValueError:
                     pass
-            # Título: la primera línea con letras (los canales suelen empezar con emojis)
-            lines = [ln.strip() for ln in text.splitlines() if re.search(r"[^\W\d_]", ln)]
+            lines = title_lines(text)
             ext = next((u for u in links if "t.me/" not in u), "")
             posts.append({
                 "id": pid,
@@ -375,6 +374,27 @@ def fetch_telegram():
             })
         time.sleep(1)
     return posts
+
+
+LABEL_RE = re.compile(r"^(?:article|find|product|item|name|title|art[ií]culo|producto|nombre)"
+                      r"\s*[:：-]\s*", re.I)
+PRICE_LINE_RE = re.compile(r"^(?:price|precio|prix|prezzo|cena|preis|pre[cç]o)\b", re.I)
+
+
+def title_lines(text):
+    """Líneas candidatas a título: con letras, sin links, sin publicidad del canal
+    ni etiquetas tipo "Article:" o "Price:"."""
+    out = []
+    for ln in text.splitlines():
+        ln = re.sub(r"^[^\w(]+", "", ln.strip())  # saca emojis y símbolos del principio
+        if not re.search(r"[^\W\d_]", ln) or re.match(r"(?:https?://|www\.)", ln, re.I):
+            continue
+        if any(b in norm(ln) for b in BOILER) or PRICE_LINE_RE.match(norm(ln)):
+            continue
+        ln = LABEL_RE.sub("", ln).strip()
+        if re.search(r"[^\W\d_]", ln):
+            out.append(ln)
+    return out
 
 
 def post_link(post):
@@ -639,8 +659,13 @@ def buttons(post, info):
     return {"inline_keyboard": rows}
 
 
+def env(name):
+    """Lee un secret sacándole espacios y saltos de línea que se cuelan al copiar."""
+    return os.environ.get(name, "").strip().strip('"').strip("'").strip()
+
+
 def tg(method, **data):
-    token = os.environ["TELEGRAM_TOKEN"]
+    token = env("TELEGRAM_TOKEN")
     r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data, timeout=20)
     if r.status_code != 200:
         print(f"[telegram] {method} {r.status_code}: {r.text[:200]}", file=sys.stderr)
@@ -654,7 +679,7 @@ def send_telegram(text, markup=None, photo=None):
             for row in markup["inline_keyboard"]:
                 print("  [" + "] [".join(b["text"] for b in row) + "]")
         return
-    chat = os.environ["TELEGRAM_CHAT_ID"]
+    chat = env("TELEGRAM_CHAT_ID")
     extra = {"reply_markup": json.dumps(markup)} if markup else {}
     sent = False
     if photo and len(text) <= 1024:
@@ -703,8 +728,8 @@ def handle_commands(st):
     """Lee los mensajes nuevos que le mandaste al bot y los ejecuta."""
     if os.getenv("DRY_RUN"):
         return
-    token = os.environ["TELEGRAM_TOKEN"]
-    chat = str(os.environ["TELEGRAM_CHAT_ID"])
+    token = env("TELEGRAM_TOKEN")
+    chat = env("TELEGRAM_CHAT_ID")
     if st.get("cmds_version") != len(COMMANDS):  # registra el menú de "/" una vez
         r = tg("setMyCommands", commands=json.dumps(
             [{"command": c, "description": d} for c, d in COMMANDS]))
