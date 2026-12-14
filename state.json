@@ -1,1 +1,31 @@
-{}
+{
+ "today": [
+  {
+   "title": "Official Spreadsheet",
+   "link": "https://t.me/CNfans_Hoobuy_Find/724748",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false
+  },
+  {
+   "title": "Article :",
+   "link": "https://t.me/ModernLuxury1/342641",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.8,
+   "wish": false
+  },
+  {
+   "title": "Best Spreadsheet",
+   "link": "https://t.me/globalfind/609741",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false
+  }
+ ]
+}
