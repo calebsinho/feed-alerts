@@ -3705,6 +3705,46 @@
    "usd": 4.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "NIKE  socks",
+   "link": "https://t.me/cnbuyvip/699164",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.07,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Comme Des Garçons Tee",
+   "link": "https://t.me/cnbuysheets/822509",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.6,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gucci Caps",
+   "link": "https://t.me/dress_and_more/457260",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Lacoste bag",
+   "link": "https://t.me/cnbuyvip/699171",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.44,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3742,6 +3782,14 @@
   "item:weidian:7477234630": 1797286214.6905644,
   "txt:denim tears syna world suit 19 style top|price$9.90": 1797286214.6905644,
   "item:weidian:7632680735": 1797286214.6905644,
-  "txt:ck underwear|price4usd": 1797286214.6905644
+  "txt:ck underwear|price4usd": 1797286214.6905644,
+  "item:weidian:7496118673": 1797286813.7954004,
+  "txt:nike socks|price$1.07": 1797286813.7954004,
+  "item:weidian:7477254186": 1797286813.7954004,
+  "txt:comme des garcons tee|price$8.60": 1797286813.7954004,
+  "item:weidian:7632627191": 1797286813.7954004,
+  "txt:gucci caps|price9usd": 1797286813.7954004,
+  "item:weidian:7496219615": 1797286813.7954004,
+  "txt:lacoste bag|price$7.44": 1797286813.7954004
  }
 }
