@@ -4285,24 +4285,92 @@
    "usd": 7.28,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/170765",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/170770",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/170777",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior T-shirt",
+   "link": "https://t.me/cnbuysheets/822586",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci Bifold Wallet Kingsnake Print [40 styles]",
+   "link": "https://t.me/cnbuyfinds/1302408",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.22,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry Beanie",
+   "link": "https://t.me/dress_and_more/457389",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "AMIRI T-shirt tee (20+)",
+   "link": "https://t.me/cnbuysheets/822590",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.46,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Supreme Underwear",
+   "link": "https://t.me/dress_and_more/457397",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price18€": 1797288015.990239,
-  "txt:bullfinds|price21.97€": 1797288015.990239,
-  "txt:deepfinds|price9.69€": 1797288015.990239,
-  "txt:deepfinds|price9.9€": 1797288015.990239,
-  "txt:bullfinds|price10.63€": 1797288613.6001573,
-  "txt:bullfinds|price8.03€": 1797288613.6001573,
-  "txt:bullfinds|price11.05€": 1797288613.6001573,
-  "txt:bullfinds|price14.06€": 1797288613.6001573,
-  "item:weidian:7496171385": 1797288613.6001573,
-  "txt:air lacoste shorts 40 styles|price$8.10": 1797288613.6001573,
-  "item:weidian:7475327125": 1797288613.6001573,
-  "txt:jordan shorts sweatpants many styles|price$15.72": 1797288613.6001573,
   "item:weidian:7840985684": 1797289180.5800323,
   "txt:repshub  repshub official store product lv coach gucci supreme goyard lacoste dior bag fnny pack offer price 11 usfans link kako|repshubofficialstoreproductlvcoachguccisupremegoyardlacosted": 1797289180.5800323,
   "item:weidian:7635609160": 1797289180.5800323,
@@ -4372,6 +4440,22 @@
   "item:weidian:7475294987": 1797291614.2093554,
   "txt:burberry hat|price$9.46": 1797291614.2093554,
   "item:weidian:7494479022": 1797291614.2093554,
-  "txt:best spreadshee|price$7.28": 1797291614.2093554
+  "txt:best spreadshee|price$7.28": 1797291614.2093554,
+  "item:weidian:7847543954": 1797292213.8690884,
+  "txt:repshub  repshub official store product stone lsland lv cb corteiz sweater offer price 10 usfans link kakobuy link oopbuy link a|repshubofficialstoreproductstonelslandlvcbcorteizsweateroffe": 1797292213.8690884,
+  "item:weidian:7894409864": 1797292213.8690884,
+  "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo yoga pants trousers sweatpants jo|repshubofficialstoreproductrlralphlaurennikemoncleressessent": 1797292213.8690884,
+  "item:weidian:7851610401": 1797292213.8690884,
+  "txt:repshub  repshub official store product saint laurent dior louis vuitton cole buxton burberry off white moncler prada burberry s|repshubofficialstoreproductsaintlaurentdiorlouisvuittoncoleb": 1797292213.8690884,
+  "item:weidian:7477238262": 1797292213.8690884,
+  "txt:dior t shirt|price$12.95": 1797292213.8690884,
+  "item:weidian:7632926530": 1797292213.8690884,
+  "txt:gucci bifold wallet kingsnake print 40 styles|price¥55$8.22": 1797292213.8690884,
+  "item:weidian:7635583252": 1797292213.8690884,
+  "txt:burberry beanie|price6usd": 1797292213.8690884,
+  "item:weidian:7477187068": 1797292213.8690884,
+  "txt:amiri t shirt tee 20|price$9.46": 1797292213.8690884,
+  "item:weidian:7632744235": 1797292213.8690884,
+  "txt:supreme underwear|price3usd": 1797292213.8690884
  }
 }
