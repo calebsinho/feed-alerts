@@ -1,0 +1,783 @@
+# -*- coding: utf-8 -*-
+"""Bot de ofertas de reps: lee posts nuevos de Reddit y avisa por Telegram.
+
+Variables de entorno:
+  TELEGRAM_TOKEN      token del bot (de @BotFather)        [obligatoria]
+  TELEGRAM_CHAT_ID    tu chat id                           [obligatoria]
+  REDDIT_CLIENT_ID    app de Reddit tipo "script"          [opcional, recomendada]
+  REDDIT_SECRET       secreto de esa app                   [opcional, recomendada]
+  DRY_RUN=1           imprime los avisos en vez de mandarlos
+"""
+import html
+import json
+import os
+import re
+import sys
+import time
+import unicodedata
+from pathlib import Path
+
+import requests
+
+import config
+
+SEEN_FILE = Path(__file__).with_name("seen.json")
+STATE_FILE = Path(__file__).with_name("state.json")
+MAX_SEEN = 3000
+USER_AGENT = "linux:bot-ofertas-reps:v1.0 (personal deal alerts)"
+
+# ------------------------------------------------------------ matching
+
+PRICE_RE = re.compile(
+    r"(?:[¥￥]\s?\d{1,2}(?:[.,]\d{1,2})?(?!\d))"                    # ¥6.8  ¥45
+    r"|(?:(?<![\d.])\d{1,2}(?:[.,]\d{1,2})?\s?(?:元|yuan|rmb|cny)\b)"  # 45 yuan / 6.8元
+    r"|(?:\$\s?\d(?:[.,]\d{1,2})?(?!\d))"                           # $1  $3.50
+    r"|(?:(?<![\d.])\d(?:[.,]\d{1,2})?\s?(?:usd|dollars?)\b)"       # 1 usd / 2 dollars
+    r"|(?:€\s?\d(?:[.,]\d{1,2})?(?!\d))"                            # €5
+    r"|(?:(?<![\d.])\d(?:[.,]\d{1,2})?\s?(?:€|eur|euro)(?![a-z0-9]))"         # 5€ / 5 eur
+    r"|(?:(?<![\d.])\d{1,2}(?:[.,]\d{1,2})?\s?(?:zl|zł|pln|lei|ron|kr|sek)(?![a-z0-9]))"  # 19 zł / 20 lei / 50 kr
+    r"|(?:(?:r\$|rs\.?|₹)\s?\d{1,3}(?!\d))",                        # R$20 / ₹299
+    re.IGNORECASE,
+)
+STORE_LINK_RE = re.compile(
+    r"(weidian\.com|1688\.com|taobao\.com|tmall\.com|yupoo\.com|cssbuy\.com|cssb\.uy|"
+    r"kakobuy\.com|ikako\.vip|sugargoo\.com|superbuy\.com|hoobuy\.com)",
+    re.IGNORECASE,
+)
+
+
+# Cualquier precio (sin límite de cifras) para comparar antes/ahora.
+ANY_PRICE_RE = re.compile(
+    r"(?P<cur1>[¥￥$])\s?(?P<v1>\d{1,5}(?:[.,]\d{1,2})?)"
+    r"|(?P<cur3>€|r\$|rs\.?|₹)\s?(?P<v3>\d{1,5}(?:[.,]\d{1,2})?)"
+    r"|(?P<v2>\d{1,5}(?:[.,]\d{1,2})?)\s?(?P<cur2>元|yuan|rmb|cny|usd|dollars?|\$|¥|€|eur|euros?|zl|zł|pln|lei|ron|kr|sek)(?![a-z0-9])",
+    re.IGNORECASE,
+)
+BEFORE_WORDS = (r"(?:was|from|originally|orig|og|retail|normally|usually|regular|before|"
+                r"antes|era|precio original|avant|prix normal|prima|prezzo pieno|"
+                r"przed|bylo|cena regularna|vorher|statt|uvp|inainte|tidigare|"
+                r"de|original|原价)")
+AFTER_WORDS = (r"(?:now|for|only|just|today|ahora|por|solo|maintenant|seulement|ora|"
+               r"solo|teraz|tylko|jetzt|nur|acum|doar|nu|bara|agora|so|apenas|现价|到手)")
+
+
+def _cur(sym):
+    s = sym.lower().rstrip(".")
+    for out, names in (("$", ("$", "usd", "dollar", "dollars")),
+                       ("€", ("€", "eur", "euro", "euros")),
+                       ("zł ", ("zl", "zł", "pln")), ("lei ", ("lei", "ron")),
+                       ("kr ", ("kr", "sek")), ("R$", ("r$",)), ("₹", ("rs", "₹"))):
+        if s in names:
+            return out
+    return "¥"
+
+
+def _prices_with_pos(text):
+    out = []
+    for m in ANY_PRICE_RE.finditer(text):
+        cur = _cur(m.group("cur1") or m.group("cur3") or m.group("cur2"))
+        val = float((m.group("v1") or m.group("v3") or m.group("v2")).replace(",", "."))
+        out.append((m.start(), m.end(), cur, val))
+    return out
+
+
+def price_compare(text):
+    """Busca 'antes → ahora' en el texto. Devuelve (antes, ahora, moneda) o None."""
+    prices = _prices_with_pos(text)
+    if len(prices) < 2:
+        return None
+    # 1) Precio tachado en markdown: ~~¥99~~ ¥6.8
+    for s, e, cur, val in prices:
+        before = text[max(0, s - 3):s]
+        after = text[e:e + 3]
+        if "~~" in before and "~~" in after:
+            later = [p for p in prices if p[0] > e and p[2] == cur and p[3] < val]
+            if later:
+                return val, later[0][3], cur
+    # 2) Palabras: "was ¥99 now ¥6.8", "retail $120 → $15", "¥99 -> ¥6.8"
+    for i, (s, e, cur, val) in enumerate(prices[:-1]):
+        s2, e2, cur2, val2 = prices[i + 1]
+        if cur != cur2 or val2 >= val:
+            continue
+        gap = text[e:s2]
+        if len(gap) > 40:
+            continue
+        lead = text[max(0, s - 20):s]
+        if (re.search(BEFORE_WORDS, lead, re.I) or re.search(AFTER_WORDS, gap, re.I)
+                or re.search(r"->|→|=>|➡|>", gap)):
+            return val, val2, cur
+    return None
+
+
+# ------------------------------------------------------------ conversión a USD
+
+CUR_CODE = {"¥": "CNY", "€": "EUR", "zł ": "PLN", "lei ": "RON", "kr ": "SEK",
+            "R$": "BRL", "₹": "INR", "$": "USD"}
+_RATES = None
+
+
+def rates():
+    """Tasas (unidades por 1 USD). Se piden una vez por corrida."""
+    global _RATES
+    if _RATES is None:
+        _RATES = dict(config.FALLBACK_RATES)
+        try:
+            r = requests.get("https://open.er-api.com/v6/latest/USD", timeout=15)
+            data = r.json()
+            if data.get("result") == "success":
+                _RATES.update(data["rates"])
+        except (requests.RequestException, ValueError) as e:
+            print(f"[tasas] uso las de respaldo: {e}", file=sys.stderr)
+    return _RATES
+
+
+def _num(v):
+    return int(v) if v == int(v) else round(v, 2)
+
+
+def _fmt(cur, v, usd=True):
+    """'¥99 (~US$13.9)'. Si ya es USD, no agrega nada."""
+    txt = f"{cur}{_num(v)}" if not cur.endswith(" ") else f"{_num(v)} {cur.strip()}"
+    code = CUR_CODE.get(cur)
+    if usd and code and code != "USD" and rates().get(code):
+        txt += f" (~US${round(v / rates()[code], 2)})"
+    return txt
+
+
+def price_label(raw):
+    """Convierte un precio detectado ('19 zł', '¥6.8') al formato con USD."""
+    found = _prices_with_pos(raw)
+    if not found:
+        return raw
+    _, _, cur, val = found[0]
+    return _fmt(cur, val)
+
+
+def norm(text):
+    """Minúsculas y sin acentos (liquidación -> liquidacion). El chino no cambia."""
+    text = unicodedata.normalize("NFKD", text.lower())
+    return "".join(c for c in text if not unicodedata.combining(c))
+
+
+def _term_re(term):
+    """Palabras normales: límite de palabra. Con símbolos o chino: subcadena."""
+    t = norm(term)
+    if re.fullmatch(r"[a-z0-9][a-z0-9 \-]*", t):
+        return re.compile(r"(?<![a-z0-9])" + re.escape(t) + r"(?![a-z0-9])")
+    return re.compile(re.escape(t))
+
+
+def _compile(terms):
+    return [(t, _term_re(t)) for t in terms]
+
+
+CATS = {
+    name: {
+        "emoji": c["emoji"],
+        "strong": _compile(c["strong"]),
+        "weak": _compile(c["weak"]),
+    }
+    for name, c in config.CATEGORIES.items()
+}
+STORES = _compile(config.STORES)
+PRODUCTS = _compile(config.PRODUCTS)
+EXCLUDE = _compile(config.EXCLUDE)
+
+
+def _hits(compiled, text):
+    return [t for t, rx in compiled if rx.search(text)]
+
+
+def analyze(title, body="", url=""):
+    """Devuelve None si no hay que avisar, o un dict con emojis y datos."""
+    title_l = norm(title)
+    text = norm(f"{title}\n{body}\n{url}")
+
+    if _hits(EXCLUDE, title_l):
+        return None
+
+    prices = [m.group(0).strip() for m in PRICE_RE.finditer(text)]
+    store_link = bool(STORE_LINK_RE.search(text))
+    stores = _hits(STORES, text)
+    products = _hits(PRODUCTS, text)
+
+    matched = []
+    for name, c in CATS.items():
+        hit = _hits(c["strong"], text)
+        if not hit and (prices or store_link):
+            hit = _hits(c["weak"], text)
+        if hit:
+            matched.append((name, c["emoji"], hit))
+
+    compare = price_compare(f"{title}\n{body}")
+    big_drop = compare and compare[1] <= compare[0] * 0.5  # rebaja de 50% o más
+
+    # Un precio bajo o una gran rebaja cuentan como 💸 aunque no diga "under".
+    if (prices or big_drop) and not any(m[0] == "price_threshold" for m in matched):
+        label = prices[:1] or [f"-{round((1 - compare[1] / compare[0]) * 100)}%"]
+        matched.append(("price_threshold", CATS["price_threshold"]["emoji"], label))
+
+    if not matched:
+        return None
+    if not (stores or products or store_link):
+        return None
+
+    order = list(CATS)
+    matched.sort(key=lambda m: order.index(m[0]))
+    return {
+        "emojis": "".join(m[1] for m in matched),
+        "keywords": sorted({k for m in matched for k in m[2]})[:6],
+        "prices": list(dict.fromkeys(prices))[:3],
+        "compare": compare,
+    }
+
+
+# ------------------------------------------------------------ reddit
+
+def _reddit_session():
+    s = requests.Session()
+    s.headers["User-Agent"] = USER_AGENT
+    cid, secret = os.getenv("REDDIT_CLIENT_ID"), os.getenv("REDDIT_SECRET")
+    if cid and secret:
+        r = s.post(
+            "https://www.reddit.com/api/v1/access_token",
+            auth=(cid, secret),
+            data={"grant_type": "client_credentials"},
+            timeout=20,
+        )
+        r.raise_for_status()
+        s.headers["Authorization"] = "bearer " + r.json()["access_token"]
+        return s, "https://oauth.reddit.com"
+    return s, "https://www.reddit.com"
+
+
+def _get_listing(s, url, label):
+    try:
+        r = s.get(url, params={"limit": 100, "raw_json": 1}, timeout=20)
+        if r.status_code != 200:
+            print(f"[skip] {label}: HTTP {r.status_code}", file=sys.stderr)
+            return None
+        return [c["data"] for c in r.json().get("data", {}).get("children", [])]
+    except (requests.RequestException, ValueError) as e:
+        print(f"[skip] {label}: {e}", file=sys.stderr)
+        return None
+
+
+_REDDIT = {}
+
+
+def fetch_posts():
+    s, base = _reddit_session()
+    _REDDIT.update(session=s, base=base)
+    oauth = "oauth" in base
+    suffix = "" if oauth else ".json"
+    # Con credenciales Reddit deja ~100 pedidos/min; sin ellas, ~10.
+    pause = 1 if oauth else 6
+    posts = []
+    subs = config.SUBREDDITS
+    # Se piden de a 10 subreddits juntos para hacer pocos pedidos.
+    for i in range(0, len(subs), 10):
+        group = subs[i:i + 10]
+        got = _get_listing(s, f"{base}/r/{'+'.join(group)}/new{suffix}", "+".join(group))
+        if got is None:  # si el grupo falla (ej. uno no existe), se prueba de a uno
+            for sub in group:
+                time.sleep(pause)
+                posts += _get_listing(s, f"{base}/r/{sub}/new{suffix}", f"r/{sub}") or []
+        else:
+            posts += got
+        time.sleep(pause)
+    return posts
+
+
+# ------------------------------------------------------------ confianza
+
+TRUSTED = {x.lower() for x in config.TRUSTED_SUBS}
+SCAM = _compile(config.SCAM_SIGNS)
+URL_RE = re.compile(r"https?://([^/\s)\]]+)", re.IGNORECASE)
+
+
+def author_info(name):
+    """Edad de la cuenta (días) y karma total. None si no se puede saber."""
+    if not name or name == "[deleted]" or not _REDDIT:
+        return None
+    s, base = _REDDIT["session"], _REDDIT["base"]
+    url = f"{base}/user/{name}/about" + ("" if "oauth" in base else ".json")
+    try:
+        r = s.get(url, timeout=15)
+        if r.status_code != 200:
+            return None
+        d = r.json().get("data", {})
+        age = (time.time() - d.get("created_utc", time.time())) / 86400
+        karma = d.get("total_karma") or (d.get("link_karma", 0) + d.get("comment_karma", 0))
+        return age, karma
+    except (requests.RequestException, ValueError):
+        return None
+
+
+def trust(post):
+    """Devuelve (emoji, porcentaje de confianza, motivos)."""
+    score, why = 0, []
+    sub = post.get("subreddit", "").lower()
+    if sub in TRUSTED:
+        score += 2; why.append("sub grande")
+    if any(m in sub for m in config.BST_MARKERS):
+        score -= 1; why.append("sub de compra-venta")
+
+    text = norm(f"{post.get('title', '')}\n{post.get('selftext', '')}")
+    scam = _hits(SCAM, text)
+    if scam:
+        score -= 3; why.append("⚠️ " + ", ".join(scam[:2]))
+
+    urls = URL_RE.findall(f"{post.get('selftext', '')} {post.get('url', '')}")
+    domains = {u.lower().removeprefix("www.") for u in urls}
+    safe = [d for d in domains if any(d == x or d.endswith("." + x) for x in config.SAFE_DOMAINS)]
+    unknown = [d for d in domains if d not in safe]
+    if safe:
+        score += 1; why.append("link de tienda conocida")
+    if unknown:
+        score -= 1; why.append("link raro: " + ", ".join(sorted(unknown)[:2]))
+
+    if post.get("score", 0) >= 10:
+        score += 1; why.append(f"{post['score']} upvotes")
+
+    info = author_info(post.get("author"))
+    if info:
+        age, karma = info
+        if age < 30:
+            score -= 2; why.append(f"cuenta de {int(age)} días")
+        elif age < 180:
+            score -= 1; why.append(f"cuenta de {int(age)} días")
+        if karma < 100:
+            score -= 1; why.append(f"karma {karma}")
+        elif karma > 5000 and age > 365:
+            score += 1; why.append("cuenta veterana")
+
+    # Puntaje -> porcentaje: 0 puntos = 50%, cada punto suma o resta 10%.
+    pct = max(0, min(100, 50 + score * 10))
+    if pct >= 80:
+        emoji = "⭐️"
+    elif pct >= 70:
+        emoji = "😁"
+    elif pct >= 60:
+        emoji = "😀"
+    else:
+        emoji = "🙂"
+    return emoji, pct, why
+
+
+# ------------------------------------------------------------ estado
+# state.json guarda: pausa, lista de deseos agregada desde Telegram,
+# precio máximo, confianza mínima, último comando leído y ofertas del día.
+
+def load_state():
+    if STATE_FILE.exists():
+        try:
+            return json.loads(STATE_FILE.read_text(encoding="utf-8"))
+        except ValueError:
+            pass
+    return {}
+
+
+def save_state(st):
+    STATE_FILE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
+
+
+def setting(st, key, default):
+    return st.get(key, default)
+
+
+def wishlist(st):
+    words = [w for w in config.WISHLIST if w not in st.get("wish_removed", [])]
+    return words + [w for w in st.get("wish_added", []) if w not in words]
+
+
+# ------------------------------------------------------------ links a agentes
+
+ITEM_PATTERNS = [
+    ("weidian", re.compile(r"weidian\.com/[^\s)\]]*?itemid=(\d+)", re.I)),
+    ("taobao", re.compile(r"(?:taobao|tmall)\.com/[^\s)\]]*?[?&]id=(\d+)", re.I)),
+    ("1688", re.compile(r"1688\.com/offer/(\d+)", re.I)),
+    ("cssbuy", re.compile(r"cssbuy\.com/item-(?:micro-|1688-)?(\d+)", re.I)),
+]
+
+
+def find_item(text):
+    """Busca el primer link de producto. Devuelve (tienda, id, link original) o None."""
+    for shop, rx in ITEM_PATTERNS:
+        m = rx.search(text)
+        if m:
+            start = text.rfind("http", 0, m.start() + 1)
+            raw = re.split(r"[\s)\]]", text[start:])[0] if start != -1 else m.group(0)
+            return shop, m.group(1), raw
+    return None
+
+
+def agent_links(item):
+    """Botones para abrir el producto en tus agentes."""
+    shop, iid, raw = item
+    orig = {
+        "weidian": f"https://weidian.com/item.html?itemID={iid}",
+        "taobao": f"https://item.taobao.com/item.htm?id={iid}",
+        "1688": f"https://detail.1688.com/offer/{iid}.html",
+    }
+    if shop == "cssbuy":  # link de CSSBuy: asumimos que es de Weidian
+        shop = "weidian"
+    out = []
+    for agent in config.AGENTS:
+        if agent == "cssbuy":
+            path = {"weidian": f"item-micro-{iid}", "taobao": f"item-{iid}",
+                    "1688": f"item-1688-{iid}"}[shop]
+            out.append(("🛒 CSSBuy", f"https://www.cssbuy.com/{path}.html"))
+        elif agent == "kakobuy":
+            out.append(("🛒 KakoBuy", "https://www.kakobuy.com/item/details?url="
+                        + requests.utils.quote(orig[shop], safe="")))
+    out.append((f"🏪 {shop.capitalize()}", orig[shop]))
+    return out
+
+
+# ------------------------------------------------------------ foto
+
+def post_image(post):
+    """URL de la imagen del post (foto, galería o vista previa)."""
+    url = post.get("url_overridden_by_dest") or post.get("url") or ""
+    if re.search(r"\.(jpe?g|png|webp)(\?|$)", url, re.I) or "i.redd.it" in url:
+        return url
+    meta = post.get("media_metadata") or {}
+    for item in meta.values():
+        src = (item.get("s") or {}).get("u")
+        if src:
+            return src
+    try:
+        return post["preview"]["images"][0]["source"]["url"]
+    except (KeyError, IndexError, TypeError):
+        return None
+
+
+# ------------------------------------------------------------ precio en USD
+
+def lowest_usd(info):
+    """Precio más bajo detectado, en dólares. None si no hay precio."""
+    vals = []
+    if info.get("compare"):
+        _, now, cur = info["compare"]
+        vals.append((cur, now))
+    for p in info.get("prices", []):
+        found = _prices_with_pos(p)
+        if found:
+            vals.append((found[0][2], found[0][3]))
+    usd = []
+    for cur, v in vals:
+        code = CUR_CODE.get(cur)
+        if code and rates().get(code):
+            usd.append(v / rates()[code])
+    return round(min(usd), 2) if usd else None
+
+
+# ------------------------------------------------------------ telegram
+
+def legend(emojis):
+    """'🌊 inundado o con fallas · 💸 precio bajo'"""
+    parts = []
+    for e, meaning in config.EMOJI_MEANING.items():
+        if e in emojis and not e in ("⭐️", "😁", "😀", "🙂"):
+            parts.append(f"{e} {meaning}")
+    return " · ".join(parts)
+
+
+def format_message(post, info):
+    title = html.escape(post.get("title", ""))
+    sub = html.escape(post.get("subreddit", ""))
+    lines = []
+    if info.get("wish"):
+        lines.append(f"🎯 <b>LISTA DE DESEOS</b> · {html.escape(', '.join(info['wish']))}")
+    lines.append(f"{info['emojis']} <b>{title}</b>")
+    lg = legend(info["emojis"])
+    if lg:
+        lines.append(f"<i>{lg}</i>")
+    lines.append(f"r/{sub}")
+    cmp_ = info.get("compare")
+    if cmp_:
+        before, now, cur = cmp_
+        pct = round((1 - now / before) * 100)
+        lines.append(f"💰 Antes: <s>{html.escape(_fmt(cur, before))}</s> → "
+                     f"Ahora: <b>{html.escape(_fmt(cur, now))}</b> (-{pct}%)")
+    elif info["prices"]:
+        shown = ", ".join(price_label(p) for p in info["prices"])
+        lines.append(f"💰 {html.escape(shown)}")
+    t_emoji, t_pct, t_why = info.get("trust") or trust(post)
+    t_name = config.EMOJI_MEANING.get(t_emoji, "").split(" (")[0].replace("confianza ", "")
+    lines.append(f"{t_emoji} Confianza {t_pct}% ({t_name})")
+    if t_why:
+        lines.append("   ↳ " + html.escape(" · ".join(t_why)))
+    if info["keywords"]:
+        lines.append("🔎 " + html.escape(", ".join(info["keywords"])))
+    return "\n".join(lines)
+
+
+def buttons(post, info):
+    rows = []
+    text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
+    item = find_item(text)
+    if item:
+        links = agent_links(item)
+        rows.append([{"text": t, "url": u} for t, u in links])
+    rows.append([{"text": "🔗 Ver post en Reddit",
+                  "url": "https://www.reddit.com" + post.get("permalink", "")}])
+    return {"inline_keyboard": rows}
+
+
+def tg(method, **data):
+    token = os.environ["TELEGRAM_TOKEN"]
+    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data, timeout=20)
+    if r.status_code != 200:
+        print(f"[telegram] {method} {r.status_code}: {r.text[:200]}", file=sys.stderr)
+    return r
+
+
+def send_telegram(text, markup=None, photo=None):
+    if os.getenv("DRY_RUN"):
+        print("----" + (f"\n[foto] {photo}" if photo else "") + "\n" + text)
+        if markup:
+            for row in markup["inline_keyboard"]:
+                print("  [" + "] [".join(b["text"] for b in row) + "]")
+        return
+    chat = os.environ["TELEGRAM_CHAT_ID"]
+    extra = {"reply_markup": json.dumps(markup)} if markup else {}
+    sent = False
+    if photo and len(text) <= 1024:
+        r = tg("sendPhoto", chat_id=chat, photo=photo, caption=text, parse_mode="HTML", **extra)
+        sent = r.status_code == 200
+    if not sent:
+        tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML",
+           disable_web_page_preview="true", **extra)
+    time.sleep(1)
+
+
+# ------------------------------------------------------------ comandos
+
+HELP = (
+    "<b>Comandos</b>\n"
+    "/pausa · dejo de mandarte ofertas\n"
+    "/seguir · vuelvo a mandarte ofertas\n"
+    "/buscar palabra · la sumo a tu lista de deseos 🎯\n"
+    "/borrar palabra · la saco de la lista\n"
+    "/lista · te muestro la lista de deseos\n"
+    "/max 20 · solo ofertas de hasta US$20 (/max 0 = sin límite)\n"
+    "/confianza 60 · solo ofertas con 60% o más\n"
+    "/resumen · te mando el resumen del día ahora\n"
+    "/estado · cómo está configurado el bot\n"
+    "/emojis · qué significa cada emoji\n\n"
+    "⏳ Respondo en la próxima vuelta (hasta ~10 minutos)."
+)
+
+
+def emoji_help():
+    return "<b>Qué significa cada emoji</b>\n" + "\n".join(
+        f"{e} {m}" for e, m in config.EMOJI_MEANING.items())
+
+
+COMMANDS = [
+    ("ayuda", "Ver todos los comandos"), ("emojis", "Qué significa cada emoji"),
+    ("pausa", "Dejar de recibir ofertas"), ("seguir", "Volver a recibir ofertas"),
+    ("buscar", "Sumar a la lista de deseos"), ("borrar", "Sacar de la lista de deseos"),
+    ("lista", "Ver la lista de deseos"), ("max", "Precio máximo en USD"),
+    ("confianza", "Confianza mínima en %"), ("resumen", "Resumen del día ahora"),
+    ("estado", "Ver la configuración"),
+]
+
+
+def handle_commands(st):
+    """Lee los mensajes nuevos que le mandaste al bot y los ejecuta."""
+    if os.getenv("DRY_RUN"):
+        return
+    token = os.environ["TELEGRAM_TOKEN"]
+    chat = str(os.environ["TELEGRAM_CHAT_ID"])
+    if st.get("cmds_version") != len(COMMANDS):  # registra el menú de "/" una vez
+        r = tg("setMyCommands", commands=json.dumps(
+            [{"command": c, "description": d} for c, d in COMMANDS]))
+        if r.status_code == 200:
+            st["cmds_version"] = len(COMMANDS)
+    try:
+        r = requests.get(f"https://api.telegram.org/bot{token}/getUpdates",
+                         params={"offset": st.get("tg_offset", 0), "timeout": 0}, timeout=20)
+        updates = r.json().get("result", [])
+    except (requests.RequestException, ValueError) as e:
+        print(f"[comandos] {e}", file=sys.stderr)
+        return
+    for u in updates:
+        st["tg_offset"] = u["update_id"] + 1
+        msg = u.get("message") or {}
+        if str(msg.get("chat", {}).get("id")) != chat:
+            continue  # solo te hago caso a vos
+        text = (msg.get("text") or "").strip()
+        if not text.startswith("/"):
+            continue
+        cmd, _, arg = text.partition(" ")
+        cmd = cmd.split("@")[0].lower()
+        arg = norm(arg.strip())
+        reply = None
+        if cmd in ("/start", "/ayuda", "/help"):
+            reply = HELP
+        elif cmd == "/emojis":
+            reply = emoji_help()
+        elif cmd == "/pausa":
+            st["paused"] = True
+            reply = "⏸️ Pausado. Mandá /seguir para reanudar."
+        elif cmd == "/seguir":
+            st["paused"] = False
+            reply = "▶️ Listo, vuelvo a mandarte ofertas."
+        elif cmd == "/buscar" and arg:
+            st.setdefault("wish_added", [])
+            if arg not in st["wish_added"]:
+                st["wish_added"].append(arg)
+            if arg in st.get("wish_removed", []):
+                st["wish_removed"].remove(arg)
+            reply = f"🎯 Agregado: {arg}"
+        elif cmd == "/borrar" and arg:
+            if arg in st.get("wish_added", []):
+                st["wish_added"].remove(arg)
+            elif arg in [norm(w) for w in config.WISHLIST]:
+                st.setdefault("wish_removed", []).append(arg)
+            reply = f"🗑️ Borrado: {arg}"
+        elif cmd == "/lista":
+            reply = "🎯 <b>Lista de deseos</b>\n" + "\n".join(f"• {w}" for w in wishlist(st))
+        elif cmd == "/max":
+            try:
+                v = float(arg.replace(",", "."))
+                st["max_usd"] = v if v > 0 else None
+                reply = f"💵 Precio máximo: US${v:g}" if v > 0 else "💵 Sin precio máximo."
+            except ValueError:
+                reply = "Usá /max 20 (o /max 0 para quitarlo)."
+        elif cmd == "/confianza":
+            try:
+                st["min_trust"] = max(0, min(100, int(arg)))
+                reply = f"⭐️ Confianza mínima: {st['min_trust']}%"
+            except ValueError:
+                reply = "Usá /confianza 60"
+        elif cmd == "/resumen":
+            st["force_summary"] = True
+        elif cmd == "/estado":
+            mx = setting(st, "max_usd", config.MAX_PRICE_USD)
+            reply = (f"<b>Estado</b>\n{'⏸️ Pausado' if st.get('paused') else '▶️ Activo'}\n"
+                     f"💵 Máximo: {'US$' + format(mx, 'g') if mx else 'sin límite'}\n"
+                     f"⭐️ Confianza mínima: {setting(st, 'min_trust', config.MIN_TRUST_PCT)}%\n"
+                     f"🎯 Deseos: {len(wishlist(st))} palabras\n"
+                     f"📋 Ofertas guardadas hoy: {len(st.get('today', []))}")
+        else:
+            reply = "No entendí. Mandá /ayuda para ver los comandos."
+        if reply:
+            send_telegram(reply)
+
+
+# ------------------------------------------------------------ resumen diario
+
+def local_now():
+    return time.gmtime(time.time() + config.TZ_OFFSET * 3600)
+
+
+def maybe_summary(st):
+    now = local_now()
+    today = time.strftime("%Y-%m-%d", now)
+    due = now.tm_hour >= config.SUMMARY_HOUR and st.get("last_summary") != today
+    if not (due or st.pop("force_summary", False)):
+        return
+    items = st.get("today", [])
+    if not items:
+        send_telegram("📋 <b>Resumen del día</b>\nHoy no encontré ofertas.")
+    else:
+        items.sort(key=lambda x: (x.get("trust", 0), x.get("discount", 0)), reverse=True)
+        lines = [f"📋 <b>Resumen del día</b> · {len(items)} ofertas\n"]
+        for i, it in enumerate(items[:config.SUMMARY_TOP], 1):
+            extra = []
+            if it.get("discount"):
+                extra.append(f"-{it['discount']}%")
+            if it.get("usd") is not None:
+                extra.append(f"~US${it['usd']}")
+            lines.append(f"{i}. {it['trust_emoji']}{' 🎯' if it.get('wish') else ''} "
+                         f"<a href=\"{it['link']}\">{html.escape(it['title'][:70])}</a>"
+                         + (f" · {' · '.join(extra)}" if extra else ""))
+        send_telegram("\n".join(lines))
+    if due:
+        st["last_summary"] = today
+        st["today"] = []
+
+
+# ------------------------------------------------------------ main
+
+def load_seen():
+    if SEEN_FILE.exists():
+        return json.loads(SEEN_FILE.read_text(encoding="utf-8"))
+    return []
+
+
+def save_seen(seen):
+    SEEN_FILE.write_text(json.dumps(seen[-MAX_SEEN:]), encoding="utf-8")
+
+
+def main():
+    st = load_state()
+    handle_commands(st)
+
+    seen = load_seen()
+    first_run = not seen
+    seen_set = set(seen)
+    now = time.time()
+    wish = [(w, _term_re(w)) for w in wishlist(st)]
+    max_usd = setting(st, "max_usd", config.MAX_PRICE_USD)
+    min_trust = setting(st, "min_trust", config.MIN_TRUST_PCT)
+
+    posts = sorted(fetch_posts(), key=lambda p: p.get("created_utc", 0))
+    sent = 0
+    sent_keys = set()  # misma oferta publicada en varios subreddits
+    for p in posts:
+        pid = p.get("id")
+        if not pid or pid in seen_set:
+            continue
+        seen.append(pid)
+        seen_set.add(pid)
+        if first_run:
+            continue  # la primera vez solo memoriza, para no llenarte de avisos viejos
+        if now - p.get("created_utc", now) > config.MAX_AGE_HOURS * 3600:
+            continue
+        info = analyze(p.get("title", ""), p.get("selftext", ""), p.get("url", ""))
+        if not info:
+            continue
+        ext = (p.get("url_overridden_by_dest") or "").split("?")[0]
+        key = ext if ext and "reddit.com" not in ext else norm(p.get("title", ""))[:80]
+        if key in sent_keys:
+            continue
+        sent_keys.add(key)
+
+        usd = lowest_usd(info)
+        if max_usd and usd is not None and usd > max_usd:
+            continue
+        info["trust"] = trust(p)
+        if info["trust"][1] < min_trust:
+            continue
+        text = norm(f"{p.get('title', '')}\n{p.get('selftext', '')}")
+        info["wish"] = [w for w, rx in wish if rx.search(text)]
+
+        discount = 0
+        if info.get("compare"):
+            b, n, _ = info["compare"]
+            discount = round((1 - n / b) * 100)
+        st.setdefault("today", []).append({
+            "title": p.get("title", ""), "link": "https://www.reddit.com" + p.get("permalink", ""),
+            "trust": info["trust"][1], "trust_emoji": info["trust"][0],
+            "discount": discount, "usd": usd, "wish": bool(info["wish"]),
+        })
+        if st.get("paused"):
+            continue
+        send_telegram(format_message(p, info), buttons(p, info), post_image(p))
+        sent += 1
+
+    maybe_summary(st)
+    save_seen(seen)
+    save_state(st)
+    print(f"posts leídos: {len(posts)} · avisos enviados: {sent}"
+          + (" · primera corrida: solo memoricé" if first_run else "")
+          + (" · en pausa" if st.get("paused") else ""))
+
+
+if __name__ == "__main__":
+    main()
