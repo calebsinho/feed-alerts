@@ -681,6 +681,8 @@ def ref_price(text):
     for row in TABLE:
         if not any(all(rx.search(t) for rx in alias) for alias in row["brand"]):
             continue
+        if cat and row["cat"] and row["cat"] != cat[0]:
+            continue  # otro tipo de prenda (ej. remera de Moncler no es campera)
         model_hits = sum(1 for rx in row["model"] if rx.search(t))
         same_cat = bool(cat and row["cat"] == cat[0])
         if not (model_hits or same_cat):

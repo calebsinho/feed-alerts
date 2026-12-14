@@ -381,7 +381,7 @@ BOILERPLATE = [
 # El orden importa: se usa el primer tipo que aparezca en el texto.
 DEAL_RATIO = 0.5
 PRICE_REF = [
-    ("camperón/puffer", 60, ["puffer", "down jacket", "doudoune", "piumino", "moncler", "羽绒", "parka", "chaleco", "gilet", "vest"]),
+    ("camperón/puffer", 60, ["puffer", "down jacket", "doudoune", "piumino", "羽绒", "parka", "chaleco", "gilet", "vest"]),
     ("zapatillas", 45, ["sneakers", "shoes", "trainers", "boots", "loafers", "lv skate", "dunk",
                          "jordan", "air force", "yeezy", "samba", "new balance", "zapatillas",
                          "zapatos", "tenis", "baskets", "chaussures", "scarpe", "buty", "schuhe",
