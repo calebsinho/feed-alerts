@@ -216,8 +216,11 @@ def analyze(title, body="", url="", strict=False):
     products = _hits(PRODUCTS, text)
 
     matched = []
+    strong_deal = False  # palabra fuerte de oferta (flood, price error, clearance...)
     for name, c in CATS.items():
         hit = _hits(c["strong"], text)
+        if hit and name != "price_threshold":
+            strong_deal = True
         if not hit and (prices or (store_link and not strict)):
             hit = _hits(c["weak"], text)
         if hit:
@@ -243,6 +246,9 @@ def analyze(title, body="", url="", strict=False):
         "keywords": sorted({k for m in matched for k in m[2]})[:6],
         "prices": list(dict.fromkeys(prices))[:3],
         "compare": compare,
+        # Oferta real: precio antes/ahora o palabra fuerte de oferta.
+        # Si no, solo es un precio bajo que puede ser el precio normal.
+        "real": bool(compare) or strong_deal,
     }
 
 
@@ -624,6 +630,10 @@ def format_message(post, info):
     lines = []
     if info.get("wish"):
         lines.append(f"🎯 <b>LISTA DE DESEOS</b> · {html.escape(', '.join(info['wish']))}")
+    if info.get("real"):
+        lines.append("✅ <b>OFERTA REAL</b>")
+    else:
+        lines.append("🤔 <b>Posible precio normal</b> (barato, pero no dice que esté rebajado)")
     lines.append(f"{info['emojis']} <b>{title}</b>")
     lg = legend(info["emojis"])
     if lg:
@@ -665,12 +675,25 @@ def env(name):
     return os.environ.get(name, "").strip().strip('"').strip("'").strip()
 
 
-def tg(method, **data):
+def tg(method, files=None, **data):
     token = env("TELEGRAM_TOKEN")
-    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data, timeout=20)
+    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data,
+                      files=files, timeout=30)
     if r.status_code != 200:
         print(f"[telegram] {method} {r.status_code}: {r.text[:200]}", file=sys.stderr)
     return r
+
+
+def download_image(url):
+    """Baja la foto del post. None si falla o pesa más de 10 MB."""
+    try:
+        r = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=20)
+        if r.status_code == 200 and r.content and len(r.content) < 10_000_000:
+            return r.content
+        print(f"[foto] HTTP {r.status_code}: {url[:80]}", file=sys.stderr)
+    except requests.RequestException as e:
+        print(f"[foto] {e}", file=sys.stderr)
+    return None
 
 
 def send_telegram(text, markup=None, photo=None):
@@ -684,7 +707,14 @@ def send_telegram(text, markup=None, photo=None):
     extra = {"reply_markup": json.dumps(markup)} if markup else {}
     sent = False
     if photo and len(text) <= 1024:
-        r = tg("sendPhoto", chat_id=chat, photo=photo, caption=text, parse_mode="HTML", **extra)
+        # Telegram no puede bajar solo las fotos de telesco.pe: las bajo yo y las subo.
+        img = download_image(photo)
+        if img:
+            r = tg("sendPhoto", files={"photo": ("foto.jpg", img)}, chat_id=chat,
+                   caption=text, parse_mode="HTML", **extra)
+        else:
+            r = tg("sendPhoto", chat_id=chat, photo=photo, caption=text,
+                   parse_mode="HTML", **extra)
         sent = r.status_code == 200
     if not sent:
         tg("sendMessage", chat_id=chat, text=text, parse_mode="HTML",
@@ -824,7 +854,8 @@ def maybe_summary(st):
     if not items:
         send_telegram("📋 <b>Resumen del día</b>\nHoy no encontré ofertas.")
     else:
-        items.sort(key=lambda x: (x.get("trust", 0), x.get("discount", 0)), reverse=True)
+        items.sort(key=lambda x: (bool(x.get("real")), x.get("trust", 0), x.get("discount", 0)),
+                   reverse=True)
         lines = [f"📋 <b>Resumen del día</b> · {len(items)} ofertas\n"]
         for i, it in enumerate(items[:config.SUMMARY_TOP], 1):
             extra = []
@@ -832,7 +863,8 @@ def maybe_summary(st):
                 extra.append(f"-{it['discount']}%")
             if it.get("usd") is not None:
                 extra.append(f"~US${it['usd']}")
-            lines.append(f"{i}. {it['trust_emoji']}{' 🎯' if it.get('wish') else ''} "
+            lines.append(f"{i}. {'✅' if it.get('real') else '🤔'}{it['trust_emoji']}"
+                         f"{' 🎯' if it.get('wish') else ''} "
                          f"<a href=\"{it['link']}\">{html.escape(it['title'][:70])}</a>"
                          + (f" · {' · '.join(extra)}" if extra else ""))
         send_telegram("\n".join(lines))
@@ -906,6 +938,7 @@ def main():
             "title": p.get("title", ""), "link": post_link(p),
             "trust": info["trust"][1], "trust_emoji": info["trust"][0],
             "discount": discount, "usd": usd, "wish": bool(info["wish"]),
+            "real": info["real"],
         })
         if st.get("paused"):
             continue
