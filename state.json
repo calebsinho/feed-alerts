@@ -3785,6 +3785,46 @@
    "usd": 9.37,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473756",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.42,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473764",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249578",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.45,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249589",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.68,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3825,6 +3865,10 @@
   "item:weidian:7411581059": 1797287418.2321277,
   "txt:best spreadshee|price$8.77": 1797287418.2321277,
   "item:weidian:7498042826": 1797287418.2321277,
-  "txt:nike x stussy shorts|price$9.37": 1797287418.2321277
+  "txt:nike x stussy shorts|price$9.37": 1797287418.2321277,
+  "txt:bullfinds|price18€": 1797288015.990239,
+  "txt:bullfinds|price21.97€": 1797288015.990239,
+  "txt:deepfinds|price9.69€": 1797288015.990239,
+  "txt:deepfinds|price9.9€": 1797288015.990239
  }
 }
