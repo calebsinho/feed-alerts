@@ -3565,6 +3565,46 @@
    "usd": 6.24,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Polo Stand Collar Half Zip Sweatshirt/Sweater (40+ Styles)",
+   "link": "https://t.me/cnfans_CSGG/96956",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Arc'teryx jacket sweater",
+   "link": "https://t.me/cnfans_CSGG/96970",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1302167",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.71,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Minecraft Pixel Art Sticker Rolls",
+   "link": "https://t.me/yupoochinabuy/874808",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.73,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3622,6 +3662,14 @@
   "item:weidian:7865509871": 1797283218.6879482,
   "txt:universal top find|price22$": 1797283218.6879482,
   "item:weidian:7629765445": 1797283218.6879482,
-  "txt:best spreadshee|price$6.24": 1797283218.6879482
+  "txt:best spreadshee|price$6.24": 1797283218.6879482,
+  "item:weidian:7636070404": 1797283816.5781949,
+  "txt:ralph lauren polo stand collar half zip sweatshirt sweater 40 styles|price$16.15": 1797283816.5781949,
+  "item:weidian:7660307411": 1797283816.5781949,
+  "txt:arc teryx jacket sweater|price$13.28": 1797283816.5781949,
+  "item:weidian:7627901037": 1797283816.5781949,
+  "txt:best spreadshee|price$14.71": 1797283816.5781949,
+  "item:weidian:7821988162": 1797283816.5781949,
+  "txt:minecraft pixel art sticker rolls|price$4.73": 1797283816.5781949
  }
 }
