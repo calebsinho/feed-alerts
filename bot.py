@@ -200,6 +200,19 @@ def strip_boilerplate(body):
     return "\n".join(keep)
 
 
+URL_ANY_RE = re.compile(r"(?:https?://|www\.)\S+", re.I)
+PRICE_LABEL_RE = re.compile(r"^[^\w(]*(?:price|precio|prix|prezzo|cena|preis|pre[cç]o|价格|价钱)\s*[:：-]?",
+                            re.I)
+
+
+def price_text(text):
+    """Texto donde buscar precios: sin links (los links traen números sueltos) y, si
+    hay una línea "Price:", solo esa línea, que es la del precio de verdad."""
+    text = URL_ANY_RE.sub(" ", text)
+    labeled = [ln for ln in text.splitlines() if PRICE_LABEL_RE.match(ln.strip())]
+    return "\n".join(labeled) if labeled else text
+
+
 def analyze(title, body="", url="", strict=False):
     """Devuelve None si no hay que avisar, o un dict con emojis y datos.
     strict=True (canales de Telegram): las palabras débiles solo cuentan si hay
@@ -210,7 +223,7 @@ def analyze(title, body="", url="", strict=False):
     if _hits(EXCLUDE, title_l):
         return None
 
-    prices = [m.group(0).strip() for m in PRICE_RE.finditer(text)]
+    prices = [m.group(0).strip() for m in PRICE_RE.finditer(norm(price_text(f"{title}\n{body}")))]
     store_link = bool(STORE_LINK_RE.search(text))
     stores = _hits(STORES, text)
     products = _hits(PRODUCTS, text)
@@ -226,7 +239,7 @@ def analyze(title, body="", url="", strict=False):
         if hit:
             matched.append((name, c["emoji"], hit))
 
-    compare = price_compare(f"{title}\n{body}")
+    compare = price_compare(URL_ANY_RE.sub(" ", f"{title}\n{body}"))
     big_drop = compare and compare[1] <= compare[0] * 0.5  # rebaja de 50% o más
 
     # Un precio bajo o una gran rebaja cuentan como 💸 aunque no diga "under".
@@ -706,12 +719,13 @@ def table_deal(title, body):
     ref = ref_price(text)
     if not ref or ref[3] == "general":
         return None
-    found = _prices_with_pos(text)
+    pt = price_text(text)
+    found = _prices_with_pos(pt)
     usd = []
     for s, e, cur, val in found:
         code = CUR_CODE.get(cur)
         if code and rates().get(code) and val > 0:
-            usd.append((val / rates()[code], text[s:e].strip()))
+            usd.append((val / rates()[code], pt[s:e].strip()))
     if not usd:
         return None
     low, raw = min(usd)
