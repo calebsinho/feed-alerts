@@ -2135,6 +2135,26 @@
    "usd": 7.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Syna World Tracksuit",
+   "link": "https://t.me/usfansfindofficial/346163",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.94,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AJ4 AF1 / ASICS GEL-NYC / Dior B22  B30 B25 / LV Trainer / Prada / OFF-WHITE / Nike x Nocta Hot Step 2 Shoes",
+   "link": "https://t.me/HappycnfansABC/1810610",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.2,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2308,6 +2328,10 @@
   "txt:ralph lauren sweaters moncler long sleeved sweaters dior sweaters stone lsand sweatshirts celine sweatshirts burberry sweatshirts|price11.53$": 1797269417.0076923,
   "txt:chanel cc runner shoes hermes bouncing gucci sneakers rick owens shoes|price19.53$": 1797269417.0076923,
   "item:weidian:7767193323": 1797269417.0076923,
-  "txt:name real madrid tracksuit football jersey|price7usd": 1797269417.0076923
+  "txt:name real madrid tracksuit football jersey|price7usd": 1797269417.0076923,
+  "item:weidian:7499701348": 1797270014.1775591,
+  "txt:syna world tracksuit|price$19.94": 1797270014.1775591,
+  "item:weidian:7467900509": 1797270014.1775591,
+  "txt:nike aj4 af1 asics gel nyc dior b22 b30 b25 lv trainer prada off white nike x nocta hot step 2 shoes|price15.2$": 1797270014.1775591
  }
 }
