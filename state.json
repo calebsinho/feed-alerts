@@ -152,8 +152,72 @@
    "discount": 0,
    "usd": 6.0,
    "wish": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1301174",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.79,
+   "wish": false
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/191429",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false
+  },
+  {
+   "title": "Dior Saddle bag",
+   "link": "https://t.me/hoobuyofficial/246715",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false
+  },
+  {
+   "title": "gucci wallet",
+   "link": "https://t.me/Cnfansofficial/199994",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false
+  },
+  {
+   "title": "Lacoste Polo/T-shirt（16 STYLE TOP",
+   "link": "https://t.me/cnbuysheets/822007",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.99,
+   "wish": false
+  },
+  {
+   "title": "name:Supreme Bag",
+   "link": "https://t.me/dress_and_more/456326",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false
+  },
+  {
+   "title": "Gucci Wallet",
+   "link": "https://t.me/hipobuyfindsesp/110487",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.1,
+   "wish": false
   }
  ],
  "cmds_version": 11,
- "tg_offset": 830892994
+ "tg_offset": 830892995,
+ "paused": false
 }
