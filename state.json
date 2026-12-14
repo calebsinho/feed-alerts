@@ -3285,6 +3285,56 @@
    "usd": 7.58,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chrome Hearts Cross Thermal Beanie Knit hat",
+   "link": "https://t.me/BestUSFansFIND/14370",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Hoodie (35+)",
+   "link": "https://t.me/dress_and_more/457082",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Under Armour quick-drying jacket running suit",
+   "link": "https://t.me/hipobuyfindsesp/110592",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike socks High version 【high quality】",
+   "link": "https://t.me/daubuyfinds/137416",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.05,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Jordan Jumpman Basketball Shorts",
+   "link": "https://t.me/yupoochinabuy/874754",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.39,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3398,6 +3448,14 @@
   "item:weidian:7476295551": 1797279616.8414466,
   "txt:dior suit 36 cp|price$19.94": 1797279616.8414466,
   "item:weidian:7712407890": 1797279616.8414466,
-  "txt:best spreadshee|price$7.58": 1797279616.8414466
+  "txt:best spreadshee|price$7.58": 1797279616.8414466,
+  "item:weidian:7918257244": 1797280217.7381153,
+  "txt:chrome hearts cross thermal beanie knit hat|price$9.32": 1797280217.7381153,
+  "item:weidian:7635114510": 1797280217.7381153,
+  "txt:ralph lauren hoodie 35|price10usd": 1797280217.7381153,
+  "txt:nike under armour quick drying jacket running suit|price10.01€": 1797280217.7381153,
+  "txt:nike socks high version high quality|price1.90€": 1797280217.7381153,
+  "item:weidian:7822061784": 1797280217.7381153,
+  "txt:jordan jumpman basketball shorts|price$20.39": 1797280217.7381153
  }
 }
