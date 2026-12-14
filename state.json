@@ -2205,6 +2205,66 @@
    "usd": 8.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67768",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67769",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler beanie",
+   "link": "https://t.me/dress_and_more/456841",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Jordan Shorts  （30+style ）",
+   "link": "https://t.me/cnbuyvip/698956",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.09,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Bonnet Louis Vuitton LV hat（40 styles ）",
+   "link": "https://t.me/lovegobuyf/547604",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.51,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Hoodies",
+   "link": "https://t.me/dress_and_more/456849",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2351,6 +2411,18 @@
   "txt:gucci ophidia print dior oblique rider lv louis vuitton discovery rush high rise mini bumbag avenue backpack shoulder card wallets leather single shou|gucciophidiaprintdiorobliqueriderlvlouisvuittondiscoveryrush": 1797270619.158741,
   "txt:rolex carteir casio g shock pp patek philippe nautilus rm richard mille omega watch wristwatch mechanical watch quartz watch automatic watc|rolexcarteircasiogshockpppatekphilippenautilusrmrichardmille": 1797270619.158741,
   "item:weidian:7635060502": 1797270619.158741,
-  "txt:saint laurent sweater|price8usd": 1797270619.158741
+  "txt:saint laurent sweater|price8usd": 1797270619.158741,
+  "item:weidian:7933084406": 1797271240.8694792,
+  "txt:  item gucci hat price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp s|price8.8$": 1797271240.8694792,
+  "item:weidian:7930062159": 1797271240.8694792,
+  "txt:  item dior chanel hermes fendi towels and bath towels price 6 9 weidian link usfans link lovegobuy link hipobuy link kak|price6.9$": 1797271240.8694792,
+  "item:weidian:7635024830": 1797271240.8694792,
+  "txt:moncler beanie|price6usd": 1797271240.8694792,
+  "item:weidian:7497312386": 1797271240.8694792,
+  "txt:jordan shorts 30 style|price$9.09": 1797271240.8694792,
+  "item:weidian:7920993049": 1797271240.8694792,
+  "txt:bonnet louis vuitton lv hat 40 styles|bonnetlouisvuittonlvhat40styles5.11€linklovegobuyinscription": 1797271240.8694792,
+  "item:weidian:7632088855": 1797271240.8694792,
+  "txt:ralph lauren hoodies|price10usd": 1797271240.8694792
  }
 }
