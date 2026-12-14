@@ -3,15 +3,15 @@
 Editá este archivo para sumar o sacar palabras sin tocar bot.py."""
 
 # ---------------------------------------------------------------- fuentes
-# Canales PÚBLICOS de Telegram que publican finds y ofertas de reps.
-# Se leen desde su vista web (t.me/s/<canal>), sin cuenta ni token extra.
-# Para sumar uno: el nombre que va después de t.me/ (sin la @).
-# Si alguno no existe o es privado, el bot lo saltea solo.
-TELEGRAM_CHANNELS = [
-    "kakobuyfinds", "kakobuyfinds0", "bymasefinds", "cnbuyvip", "cnfansbuyfinds",
-    "cnfanspreadsheet", "replandfinds", "cnbuysheets", "hoobuyfinds5", "repcn",
-    "mulebuyfind",
-]
+# Los canales de Telegram que lee el bot están en canales.txt (uno por línea).
+# Para sumar uno, agregalo ahí: no hace falta tocar este archivo.
+from pathlib import Path as _Path
+
+_canales = _Path(__file__).with_name("canales.txt")
+TELEGRAM_CHANNELS = list(dict.fromkeys(
+    ln.strip().lstrip("@") for ln in _canales.read_text(encoding="utf-8").splitlines()
+    if ln.strip() and not ln.strip().startswith("#")
+)) if _canales.exists() else []
 
 # Reddit dejó de permitir bots sin aprobación en 2026, así que ya no se usa.
 # La lista queda por si algún día se consiguen credenciales.
@@ -127,7 +127,7 @@ CATEGORIES = {
 STORES = [
     "weidian", "1688", "taobao", "yupoo", "cssbuy", "kakobuy", "cssb.uy",
     "ikako", "sugargoo", "superbuy", "hoobuy", "allchinabuy", "acbuy", "mulebuy",
-    "link",
+    "hacoo", "saramart", "aliexpress", "dhgate", "link", "enlace",
 ]
 PRODUCTS = [
     # Calzado
@@ -318,7 +318,8 @@ SAFE_DOMAINS = [
     "allchinabuy.com", "acbuy.com", "oopbuy.com", "litbuy.com", "hipobuy.com",
     "joyabuy.com", "basetao.com", "jadeship.com", "dhgate.com", "aliexpress.com",
     "t.me", "telegram.me", "docs.google.com", "geidian.com", "orientdig.com",
-    "usfans.com", "loongbuy.com", "joyagoo.com",
+    "usfans.com", "loongbuy.com", "joyagoo.com", "hacoo.com", "hacoo.app",
+    "saramart.com", "s.click.aliexpress.com",
 ]
 
 # Confianza mínima para avisarte (0 = te avisa de todo).

@@ -1,0 +1,75 @@
+# Canales PÚBLICOS de Telegram que lee el bot: uno por línea, sin la @.
+# Las líneas que empiezan con # se ignoran. Si un canal no existe, es privado
+# o no muestra sus posts en la web, el bot lo saltea solo.
+
+# --- Finds y agentes
+kakobuyfinds
+kakobuyfinds0
+bymasefinds
+cnbuyvip
+cnfansbuyfinds
+cnfanspreadsheet
+replandfinds
+cnbuysheets
+hoobuyfinds5
+repcn
+mulebuyfind
+daubarfinds
+ItaliaUniversal
+daubuyfinds
+linksabra
+ulsumcnfansfinds
+obraz_gentleman
+cnfansssfinds
+cnfansfindglobal
+tiagoxfinds
+pelefinds
+haulvault
+
+# --- Finds y agentes (sin confirmar)
+cnbuyfinds
+lavishreps
+findpandabuy
+joyagoobuy
+cnfansfindsss
+
+# --- Hacoo y Saramart (sin confirmar)
+compartiendolinkshacoo
+hacoolinksropa
+enlacessaramart
+enlacessaramarthombre
+hacoolink
+hacoopeques
+hacoolinks
+hacooesp
+oficialhacoo
+hacoolinkbonplan
+losvecinosdelcassdealladoorigin
+enlacesropasaramart
+mensinspo
+hacoocrew
+linkshacoodemarina
+lienrojii
+linkedbygranolaaa
+hacoolinkfinds
+saramartlinkhacoo
+HacooSaramartEspana
+hacooenlace
+gungorcu
+iammmchannel
+ganguillas
+hacoouk
+hacooisaramart
+natagarrr
+HacooCLOTHES
+SaramartHacooLinks
+SARAMART_GERMANY
+ventedevetements24
+
+# --- Links ocultos y lujo (sin confirmar)
+aliexpresslinkshidden
+allimstore
+fakeluxuryreplica
+designer_outlet_uk_stock
+guccistorep
+luxurybrandgang
