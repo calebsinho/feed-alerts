@@ -373,3 +373,42 @@ BOILERPLATE = [
     "join", "giveaway", "for informational purposes", "don't buy", "dont buy",
     "linktr.ee", "remove warning", "other services", "contact @",
 ]
+
+# ------------------------------------------------------------- 📊 precio normal
+# Precio típico (en US$) de cada tipo de prenda en reps. Si una publicación
+# cuesta la mitad o menos (DEAL_RATIO), cuenta como ✅ oferta real aunque no
+# diga "rebaja". Son estimaciones: cambialas si ves que no cuadran.
+# El orden importa: se usa el primer tipo que aparezca en el texto.
+DEAL_RATIO = 0.5
+PRICE_REF = [
+    ("camperón/puffer", 60, ["puffer", "down jacket", "doudoune", "piumino", "moncler", "羽绒"]),
+    ("zapatillas", 45, ["sneakers", "shoes", "trainers", "boots", "loafers", "lv skate", "dunk",
+                         "jordan", "air force", "yeezy", "samba", "new balance", "zapatillas",
+                         "zapatos", "tenis", "baskets", "chaussures", "scarpe", "buty", "schuhe",
+                         "adidasi", "skor", "sapatos", "鞋"]),
+    ("reloj", 40, ["watch", "g-shock", "ga-2100", "reloj", "montre", "orologio", "zegarek", "uhr"]),
+    ("bolso/mochila", 40, ["bag", "backpack", "bolso", "cartera", "mochila", "sac", "borsa",
+                           "zaino", "torba", "plecak", "tasche", "rucksack", "包"]),
+    ("campera", 40, ["jacket", "coat", "windbreaker", "campera", "chaqueta", "abrigo", "veste",
+                      "manteau", "giacca", "giubbotto", "kurtka", "jacke", "geaca", "jacka",
+                      "jaqueta", "外套", "夹克"]),
+    ("camiseta de fútbol", 15, ["jersey", "retro jersey", "kit", "maillot", "maglia", "camiseta de futbol"]),
+    ("conjunto", 25, ["tracksuit", "suit", "suits", "set", "conjunto"]),
+    ("buzo", 25, ["hoodie", "hoodies", "sweater", "sweatshirt", "crewneck", "zip up", "zip-up",
+                   "fleece", "cardigan", "knit", "buzo", "sudadera", "sweat", "felpa", "bluza",
+                   "pullover", "hanorac", "trojor", "moletom", "卫衣"]),
+    ("jean", 25, ["jeans", "denim", "vaqueros", "jean", "牛仔裤"]),
+    ("pantalón", 20, ["pants", "trousers", "cargo", "cargos", "joggers", "sweatpants", "trackpants",
+                       "pantalon", "pantalones", "pantaloni", "spodnie", "hose", "byxor", "calca", "裤"]),
+    ("perfume", 20, ["perfume", "cologne", "fragrance"]),
+    ("anteojos", 12, ["sunglasses", "glasses"]),
+    ("remera", 12, ["t-shirt", "tshirt", "tee", "tees", "shirt", "polo", "tank top", "longsleeve",
+                     "long sleeve", "remera", "remeras", "camiseta", "playera", "tricou", "koszulka",
+                     "maglietta", "hemd", "camisa", "短袖", "t恤"]),
+    ("short", 12, ["shorts", "swim shorts", "short", "bermuda", "pantaloncini", "spodenki", "短裤"]),
+    ("cinturón/billetera", 15, ["belt", "wallet"]),
+    ("gorra", 10, ["cap", "hat", "beanie", "gorra", "casquette", "cappello", "czapka", "kappe",
+                    "sapca", "keps", "bone", "帽"]),
+    ("joyas", 10, ["jewelry", "necklace", "bracelet", "ring"]),
+    ("medias", 5, ["socks"]),
+]

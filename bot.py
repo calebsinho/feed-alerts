@@ -613,6 +613,20 @@ def lowest_usd(info):
     return round(min(usd), 2) if usd else None
 
 
+# ------------------------------------------------------------ precio normal
+
+PRICE_REF = [(name, usd, _compile(terms)) for name, usd, terms in config.PRICE_REF]
+
+
+def ref_price(text):
+    """Tipo de prenda y su precio normal en reps (US$). None si no se reconoce."""
+    t = norm(text)
+    for name, usd, terms in PRICE_REF:
+        if _hits(terms, t):
+            return name, usd
+    return None
+
+
 # ------------------------------------------------------------ telegram
 
 def legend(emojis):
@@ -648,6 +662,9 @@ def format_message(post, info):
     elif info["prices"]:
         shown = ", ".join(price_label(p) for p in info["prices"])
         lines.append(f"💰 {html.escape(shown)}")
+    if info.get("ref"):
+        name, ref = info["ref"]
+        lines.append(f"📊 Normal en reps: ~US${ref} ({html.escape(name)})")
     t_emoji, t_pct, t_why = info.get("trust") or trust(post)
     t_name = config.EMOJI_MEANING.get(t_emoji, "").split(" (")[0].replace("confianza ", "")
     lines.append(f"{t_emoji} Confianza {t_pct}% ({t_name})")
@@ -924,6 +941,10 @@ def main():
         usd = lowest_usd(info)
         if max_usd and usd is not None and usd > max_usd:
             continue
+        info["ref"] = ref_price(p.get("title", "")) or ref_price(body)
+        if (not info["real"] and usd is not None and info["ref"]
+                and usd <= info["ref"][1] * config.DEAL_RATIO):
+            info["real"] = True  # cuesta la mitad o menos de lo normal
         info["trust"] = trust(p)
         if info["trust"][1] < min_trust:
             continue
