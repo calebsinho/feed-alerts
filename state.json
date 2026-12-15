@@ -619,28 +619,52 @@
    "usd": 8.57,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1302818",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.84,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike x Nocta Tech Fleece Hoodie suits set",
+   "link": "https://t.me/hoobuyfindsw/819768",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hermes Louis Vuitton Gucci AMIRI Diesel",
+   "link": "https://t.me/hoobuyfindsw/819770",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Rimowa Phone Case\\Goyard\\Coach\\Stone Island Phone Case",
+   "link": "https://t.me/ItaliaUniversal/532361",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7865509871": 1797301828.1427453,
-  "txt:universal top find|price22$": 1797301828.1427453,
-  "item:weidian:7477285624": 1797301828.1427453,
-  "txt:adidas samba|price$12.95": 1797301828.1427453,
-  "item:weidian:7498781655": 1797301828.1427453,
-  "txt:lv dior shorts swimshort and short sleeve t shirt|price$14.46": 1797301828.1427453,
-  "item:weidian:7477230312": 1797301828.1427453,
-  "txt:amiparis t shirt|price$9.90": 1797301828.1427453,
-  "item:weidian:7500665688": 1797302415.7502532,
-  "txt:lacoste polo t shirt tee 30|price$8.13": 1797302415.7502532,
-  "item:weidian:7498867157": 1797302415.7502532,
-  "txt:nba lakers nike shorts 30|price$9.50": 1797302415.7502532,
-  "item:weidian:7498387129": 1797302415.7502532,
-  "txt:nba nike shorts 35|price$9.50": 1797302415.7502532,
-  "item:weidian:7820104047": 1797302415.7502532,
-  "txt:truck style cap with embroidered stars and oval logo|price$3.99": 1797302415.7502532,
   "item:weidian:7500763084": 1797303016.1496987,
   "txt:nike shorts|price$6.89": 1797303016.1496987,
   "item:weidian:7820123971": 1797303016.1496987,
@@ -674,7 +698,15 @@
   "item:weidian:7476550328": 1797305418.5619166,
   "txt:ethika underwear 18 cp|price$9.32": 1797305418.5619166,
   "item:weidian:7819689465": 1797305418.5619166,
-  "txt:under armour short sleeve t shirts|price$8.57": 1797305418.5619166
+  "txt:under armour short sleeve t shirts|price$8.57": 1797305418.5619166,
+  "item:weidian:7711810099": 1797306022.7660656,
+  "txt:best spreadshee|price$6.84": 1797306022.7660656,
+  "item:weidian:7668542070": 1797306022.7660656,
+  "txt:nike x nocta tech fleece hoodie suits set|price$13": 1797306022.7660656,
+  "item:weidian:7870115256": 1797306022.7660656,
+  "txt:hermes louis vuitton gucci amiri diesel|price$9": 1797306022.7660656,
+  "item:weidian:7809292395": 1797306022.7660656,
+  "txt:rimowa phone case goyard coach stone island phone case|price3$": 1797306022.7660656
  },
  "last_summary": "2026-12-14"
 }
