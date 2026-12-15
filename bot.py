@@ -24,6 +24,8 @@ import requests
 import config
 import yupoo
 
+config.EMOJI_MEANING.setdefault(yupoo.EMOJI, "viene de Yupoo")
+
 SEEN_FILE = Path(__file__).with_name("seen.json")
 STATE_FILE = Path(__file__).with_name("state.json")
 MAX_SEEN = 3000
@@ -425,7 +427,7 @@ def post_link(post):
 def post_source(post):
     if post.get("yupoo"):
         sec = f" · sección {post['sale_cat']}" if post.get("sale_cat") else ""
-        return f"🗂 Yupoo: {post['yupoo']}{sec}"
+        return f"{yupoo.EMOJI} Yupoo: {post['yupoo']}{sec}"
     if post.get("source"):
         return f"📢 t.me/{post['source']}"
     return f"r/{post.get('subreddit', '')}"
@@ -847,7 +849,7 @@ def buttons(post, info):
     if item:
         links = agent_links(item)
         rows.append([{"text": t, "url": u} for t, u in links])
-    label = ("🗂 Ver álbum en Yupoo" if post.get("yupoo") else
+    label = (f"{yupoo.EMOJI} Ver álbum en Yupoo" if post.get("yupoo") else
              "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit")
     rows.append([{"text": label, "url": post_link(post)}])
     return {"inline_keyboard": rows}
@@ -1075,15 +1077,18 @@ def yupoo_info(post, wish):
     si cuesta mucho menos de lo normal, o si es algo de tu lista de deseos."""
     title, body = post.get("title", ""), post.get("selftext", "")
     prices = [m.group(0).strip() for m in ANY_PRICE_RE.finditer(price_text(title))][:2]
-    if post.get("sale_cat"):
-        return {"emojis": CATS["clearance"]["emoji"], "keywords": [post["sale_cat"]],
+    tag = yupoo.EMOJI
+    if post.get("sale_cat") or post.get("sale_word"):
+        return {"emojis": tag + CATS["clearance"]["emoji"],
+                "keywords": [post.get("sale_cat") or post["sale_word"]],
                 "prices": prices, "compare": None, "real": True}
     deal = table_deal(title, title)
     if deal:
+        deal["emojis"] = tag + deal["emojis"]
         return deal
     text = norm(f"{title}\n{body}")
     if any(rx.search(text) for _, rx in wish):
-        return {"emojis": "", "keywords": [], "prices": prices, "compare": None, "real": False}
+        return {"emojis": tag, "keywords": [], "prices": prices, "compare": None, "real": False}
     return None
 
 

@@ -11,6 +11,7 @@ el catálogo de golpe.
 import re
 import sys
 import time
+import unicodedata
 from concurrent.futures import ThreadPoolExecutor
 from html import unescape
 from pathlib import Path
@@ -23,13 +24,70 @@ LIST_FILE = Path(__file__).with_name("yupoo.txt")
 KEEP_SEEN = 300          # álbumes recordados por tienda
 CATS_REFRESH = 24 * 3600  # cada cuánto se vuelven a buscar las categorías de oferta
 
-# Nombres de categoría que indican ofertas.
+EMOJI = "🈯️"  # marca los avisos que vienen de Yupoo
+
+# Palabras que indican ofertas (en nombres de categoría y títulos de álbum).
+# Se comparan sin tildes y en minúscula.
+SALE_WORDS_LATIN = [
+    # inglés
+    "sale", "sales", "on sale", "clearance", "discount", "discounted", "special price",
+    "special offer", "offer", "offers", "outlet", "promo", "promotion", "deal", "deals",
+    "bargain", "markdown", "closeout", "flash sale", "last stock", "final sale", "cheap",
+    "price drop", "price cut", "reduced", "b grade", "defect", "flaw", "seconds",
+    # español
+    "oferta", "ofertas", "rebaja", "rebajas", "rebajado", "liquidacion", "descuento",
+    "descuentos", "remate", "saldo", "saldos", "promocion", "ganga", "ultimas unidades",
+    # portugués
+    "promocao", "liquidacao", "desconto", "queima de estoque", "pechincha",
+    # francés
+    "soldes", "solde", "reduction", "destockage", "liquidation", "bonne affaire", "braderie",
+    # italiano
+    "saldi", "sconto", "sconti", "offerta", "svendita", "liquidazione", "occasione",
+    # alemán
+    "angebot", "angebote", "rabatt", "ausverkauf", "reduziert", "schnappchen", "restposten",
+    # polaco
+    "wyprzedaz", "promocja", "okazja", "przecena",
+    # rumano
+    "reduceri", "reducere", "lichidare",
+    # neerlandés
+    "uitverkoop", "korting", "aanbieding",
+    # turco
+    "indirim", "kampanya",
+    # sueco
+    "rea", "utforsaljning", "fynd",
+]
+SALE_WORDS_OTHER = [
+    # chino
+    "特价", "清仓", "折扣", "打折", "福利", "捡漏", "秒杀", "甩卖", "亏本", "瑕疵", "尾货", "优惠",
+    "促销", "特惠", "低价", "断码", "特卖", "清货", "半价", "限时", "处理", "回馈", "让利",
+    # japonés
+    "セール", "特価", "割引", "在庫処分", "アウトレット", "値下げ",
+    # coreano
+    "세일", "할인", "특가", "땡처리",
+    # ruso
+    "распродажа", "скидка", "скидки", "акция",
+    # árabe y tailandés
+    "تخفيض", "تخفيضات", "عرض", "ลดราคา", "โปรโมชั่น",
+]
 SALE_RE = re.compile(
-    r"sale|clearance|discount|special\s*price|special\s*offer|outlet|promo|deal|"
-    r"liquida|oferta|rebaja|soldes|saldi|"
-    r"特价|清仓|折扣|福利|捡漏|处理|秒杀|甩卖|亏本|瑕疵|尾货",
+    r"(?<![a-z0-9])(?:" + "|".join(re.escape(w) for w in sorted(SALE_WORDS_LATIN, key=len, reverse=True))
+    + r")(?![a-z0-9])|" + "|".join(re.escape(w) for w in SALE_WORDS_OTHER) + r"|\d\s?折|\d+\s?%\s?off",
     re.I,
 )
+
+
+def _norm(text):
+    text = unicodedata.normalize("NFKD", text.lower())
+    text = "".join(c for c in text if not unicodedata.combining(c))
+    return unicodedata.normalize("NFC", text)  # vuelve a armar el coreano (할인)
+
+
+def sale_word(text):
+    """La palabra de oferta que aparece en el texto, o None."""
+    m = SALE_RE.search(_norm(text))
+    return m.group(0) if m else None
+
+
 ALBUM_RE = re.compile(r'<a\b[^>]*href="(/albums/(\d+)[^"]*)"[^>]*>', re.I)
 CATEGORY_RE = re.compile(r'<a\b[^>]*href="(/categories/(\d+)[^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
 TITLE_ATTR_RE = re.compile(r'title="([^"]*)"', re.I)
@@ -88,7 +146,7 @@ def _sale_categories(html):
         t = TITLE_ATTR_RE.search(m.group(0))
         name = unescape(t.group(1) if t else TAG_RE.sub(" ", m.group(3))).strip()
         name = re.sub(r"\s+", " ", name)
-        if name and SALE_RE.search(name):
+        if name and sale_word(name):
             out[cid] = name
     return list(out.items())
 
@@ -153,6 +211,7 @@ def fetch_yupoo(st):
                 "url_overridden_by_dest": url,
                 "yupoo": store,
                 "sale_cat": sale_cat,
+                "sale_word": None if sale_cat else sale_word(title),
                 "link": url,
                 "image": None,
                 "views": 0,
