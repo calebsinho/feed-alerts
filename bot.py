@@ -341,61 +341,69 @@ def _views(txt):
         return 0
 
 
-def fetch_telegram():
-    """Lee los últimos posts de cada canal público (t.me/s/<canal>)."""
+def _fetch_channel(ch):
+    """Posts de un canal público (t.me/s/<canal>)."""
     from bs4 import BeautifulSoup
     posts = []
-    for ch in config.TELEGRAM_CHANNELS:
-        try:
-            r = requests.get(f"https://t.me/s/{ch}", headers={"User-Agent": BROWSER_UA},
-                             timeout=20)
-        except requests.RequestException as e:
-            print(f"[skip] {ch}: {e}", file=sys.stderr)
-            continue
-        if r.status_code != 200:
-            print(f"[skip] {ch}: HTTP {r.status_code}", file=sys.stderr)
-            continue
-        soup = BeautifulSoup(r.text, "html.parser")
-        msgs = soup.select("div.tgme_widget_message[data-post]")
-        if not msgs:
-            print(f"[skip] {ch}: sin posts públicos", file=sys.stderr)
-            continue
-        for m in msgs:
-            pid = m["data-post"]
-            tdiv = m.select_one(".tgme_widget_message_text")
-            text = tdiv.get_text("\n", strip=True) if tdiv else ""
-            links = [a["href"] for a in (tdiv.select("a[href]") if tdiv else [])]
-            prev = m.select_one("a.tgme_widget_message_link_preview")
-            if prev and prev.get("href"):
-                links.append(prev["href"])
-            image = None
-            ph = m.select_one(".tgme_widget_message_photo_wrap")
-            if ph:
-                mm = re.search(r"url\(['\"]?([^'\")]+)", ph.get("style", ""))
-                image = mm.group(1) if mm else None
-            v = m.select_one(".tgme_widget_message_views")
-            ts = time.time()
-            t = m.select_one("time[datetime]")
-            if t:
-                try:
-                    ts = datetime.fromisoformat(t["datetime"]).timestamp()
-                except ValueError:
-                    pass
-            lines = title_lines(text)
-            ext = next((u for u in links if "t.me/" not in u), "")
-            posts.append({
-                "id": pid,
-                "title": (lines[0] if lines else "(post sin texto)")[:150],
-                "selftext": text + "\n" + "\n".join(links),
-                "url": ext,
-                "url_overridden_by_dest": ext,
-                "source": ch,
-                "link": f"https://t.me/{pid}",
-                "image": image,
-                "views": _views(v.get_text() if v else ""),
-                "created_utc": ts,
-            })
-        time.sleep(1)
+    try:
+        r = requests.get(f"https://t.me/s/{ch}", headers={"User-Agent": BROWSER_UA},
+                         timeout=20)
+    except requests.RequestException as e:
+        print(f"[skip] {ch}: {e}", file=sys.stderr)
+        return posts
+    if r.status_code != 200:
+        print(f"[skip] {ch}: HTTP {r.status_code}", file=sys.stderr)
+        return posts
+    soup = BeautifulSoup(r.text, "html.parser")
+    msgs = soup.select("div.tgme_widget_message[data-post]")
+    if not msgs:
+        print(f"[skip] {ch}: sin posts públicos", file=sys.stderr)
+        return posts
+    for m in msgs:
+        pid = m["data-post"]
+        tdiv = m.select_one(".tgme_widget_message_text")
+        text = tdiv.get_text("\n", strip=True) if tdiv else ""
+        links = [a["href"] for a in (tdiv.select("a[href]") if tdiv else [])]
+        prev = m.select_one("a.tgme_widget_message_link_preview")
+        if prev and prev.get("href"):
+            links.append(prev["href"])
+        image = None
+        ph = m.select_one(".tgme_widget_message_photo_wrap")
+        if ph:
+            mm = re.search(r"url\(['\"]?([^'\")]+)", ph.get("style", ""))
+            image = mm.group(1) if mm else None
+        v = m.select_one(".tgme_widget_message_views")
+        ts = time.time()
+        t = m.select_one("time[datetime]")
+        if t:
+            try:
+                ts = datetime.fromisoformat(t["datetime"]).timestamp()
+            except ValueError:
+                pass
+        lines = title_lines(text)
+        ext = next((u for u in links if "t.me/" not in u), "")
+        posts.append({
+            "id": pid,
+            "title": (lines[0] if lines else "(post sin texto)")[:150],
+            "selftext": text + "\n" + "\n".join(links),
+            "url": ext,
+            "url_overridden_by_dest": ext,
+            "source": ch,
+            "link": f"https://t.me/{pid}",
+            "image": image,
+            "views": _views(v.get_text() if v else ""),
+            "created_utc": ts,
+        })
+    return posts
+
+
+def fetch_telegram():
+    """Lee los últimos posts de todos los canales, varios a la vez para tardar menos."""
+    from concurrent.futures import ThreadPoolExecutor
+    posts = []
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        for got in pool.map(_fetch_channel, config.TELEGRAM_CHANNELS):
+            posts += got
     return posts
 
 
@@ -575,7 +583,7 @@ def find_item(text):
 NO_RESOLVE = ("t.me", "telegram.me", "docs.google.com", "discord", "linktr.ee", "instagram.com",
               "tiktok.com", "youtube.com", "youtu.be", "x.com", "twitter.com")
 _RESOLVED = {}
-_RESOLVE_BUDGET = [40]  # máximo de links a abrir por corrida, para no tardar de más
+_RESOLVE_BUDGET = [15]  # máximo de links a abrir por corrida, para no tardar de más
 
 
 def resolve_item(text):
@@ -597,7 +605,7 @@ def resolve_item(text):
             _RESOLVE_BUDGET[0] -= 1
             found = None
             try:
-                r = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=8,
+                r = requests.get(url, headers={"User-Agent": BROWSER_UA}, timeout=6,
                                  allow_redirects=True)
                 chain = " ".join([h.headers.get("location", "") for h in r.history]
                                  + [h.url for h in r.history] + [r.url])
@@ -862,8 +870,12 @@ def env(name):
 
 def tg(method, files=None, **data):
     token = env("TELEGRAM_TOKEN")
-    r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data,
-                      files=files, timeout=30)
+    try:
+        r = requests.post(f"https://api.telegram.org/bot{token}/{method}", data=data,
+                          files=files, timeout=30)
+    except requests.RequestException as e:
+        print(f"[telegram] {method}: {e.__class__.__name__}", file=sys.stderr)
+        return requests.Response()  # status_code None: cuenta como que falló
     if r.status_code != 200:
         print(f"[telegram] {method} {r.status_code}: {r.text[:200]}", file=sys.stderr)
     return r
@@ -1120,7 +1132,11 @@ def save_seen(seen):
     SEEN_FILE.write_text(json.dumps(seen[-MAX_SEEN:]), encoding="utf-8")
 
 
+TIME_LIMIT = 7 * 60  # GitHub corta la corrida a los 10 min: a los 7 guardo y termino
+
+
 def main():
+    started = time.time()
     st = load_state()
     handle_commands(st)
 
@@ -1134,7 +1150,10 @@ def main():
 
     posts = sorted(fetch_telegram(), key=lambda p: p.get("created_utc", 0))
     try:
-        posts += yupoo.fetch_yupoo(st)
+        if time.time() - started < TIME_LIMIT - 120:
+            posts += yupoo.fetch_yupoo(st)
+        else:
+            print("[yupoo] sin tiempo en esta corrida, sigo en la próxima", file=sys.stderr)
     except Exception as e:  # si Yupoo falla, el resto del bot sigue andando
         print(f"[yupoo] error: {e}", file=sys.stderr)
     sent = 0
@@ -1146,6 +1165,9 @@ def main():
         pid = p.get("id")
         if not pid or pid in seen_set:
             continue
+        if time.time() - started > TIME_LIMIT:
+            print("[tiempo] corto acá; el resto queda para la próxima corrida", file=sys.stderr)
+            break
         seen.append(pid)
         seen_set.add(pid)
         if first_run:
@@ -1154,11 +1176,15 @@ def main():
             continue
         tg_post = bool(p.get("source"))
         body = strip_boilerplate(p.get("selftext", "")) if tg_post else p.get("selftext", "")
-        if p.get("yupoo"):
-            info = yupoo_info(p, wish)
-        else:
-            info = (analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
-                    or table_deal(p.get("title", ""), body))
+        try:
+            if p.get("yupoo"):
+                info = yupoo_info(p, wish)
+            else:
+                info = (analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
+                        or table_deal(p.get("title", ""), body))
+        except Exception as e:  # un post raro no frena a los demás
+            print(f"[post] {pid}: {e!r}", file=sys.stderr)
+            continue
         if not info:
             continue
         item = resolve_item(p.get("selftext", "") + " " + p.get("url", ""))

@@ -108,7 +108,7 @@ def stores():
 def _get(url):
     try:
         r = requests.get(url, headers={"User-Agent": UA, "Referer": "https://yupoo.com/"},
-                         timeout=15)
+                         timeout=10)
         if r.status_code != 200:
             return None, f"HTTP {r.status_code}"
         if "/password" in r.url or "请输入密码" in r.text[:20000]:
@@ -161,7 +161,7 @@ def _read_store(store, cats_cache):
     cats = cats_cache
     if cats is None:
         cats = _sale_categories(html)
-    for cid, cname in cats[:3]:
+    for cid, cname in cats[:2]:
         chtml, _ = _get(f"{base}/categories/{cid}")
         if chtml:
             albums = [(aid, title, cname) for aid, title in _albums(chtml)] + albums
@@ -178,7 +178,7 @@ def fetch_yupoo(st):
         fresh = info.get("cats_at", 0) > now - CATS_REFRESH
         jobs.append((store, info.get("cats") if fresh else None))
 
-    with ThreadPoolExecutor(max_workers=8) as pool:
+    with ThreadPoolExecutor(max_workers=12) as pool:
         results = list(pool.map(lambda j: _read_store(*j), jobs))
 
     posts, ok, fail = [], 0, 0
