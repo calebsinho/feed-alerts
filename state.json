@@ -809,6 +809,26 @@
    "usd": 8.13,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior Set",
+   "link": "https://t.me/cnbuysheets/822837",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.89,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior Suits（40 STYLE TOP）",
+   "link": "https://t.me/cnbuyvip/699514",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.98,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -846,7 +866,11 @@
   "txt:bullfinds|price11.05€": 1797309022.1035507,
   "txt:bullfinds|price14.06€": 1797309022.1035507,
   "item:weidian:7501160284": 1797309022.1035507,
-  "txt:gucci dior chanel ysl card holder with packaging box|price$8.13": 1797309022.1035507
+  "txt:gucci dior chanel ysl card holder with packaging box|price$8.13": 1797309022.1035507,
+  "item:weidian:7476533018": 1797309614.130351,
+  "txt:dior set|price$16.89": 1797309614.130351,
+  "item:weidian:7501164302": 1797309614.130351,
+  "txt:dior suits 40 style top|price$15.98": 1797309614.130351
  },
  "last_summary": "2026-12-14"
 }
