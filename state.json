@@ -1189,6 +1189,26 @@
    "usd": 20.69,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/170787",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DSQUARED2 Jeans/AMIRI Jeans/Corteiz shorts  Jeans",
+   "link": "https://t.me/lovegobuyf/547986",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.11,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1220,7 +1240,11 @@
   "item:weidian:7820515349": 1797316815.225705,
   "txt:supreme keychain|price$5.32": 1797316815.225705,
   "item:weidian:7820568919": 1797316815.225705,
-  "txt:louis vuitton alma bb bag|price$20.69": 1797316815.225705
+  "txt:louis vuitton alma bb bag|price$20.69": 1797316815.225705,
+  "item:weidian:7845264577": 1797317416.3183882,
+  "txt:repshub  repshub official store product dior lacoste kenzo tommy hilfiger supreme ck calvin klein burberry versace psd underwear|repshubofficialstoreproductdiorlacostekenzotommyhilfigersupr": 1797317416.3183882,
+  "item:weidian:7920993049": 1797317416.3183882,
+  "txt:dsquared2 jeans amiri jeans corteiz shorts jeans|dsquared2jeansamirijeanscorteizshortsjeansburberrynikeset10.": 1797317416.3183882
  },
  "last_summary": "2026-12-14"
 }
