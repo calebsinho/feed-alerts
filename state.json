@@ -1039,16 +1039,32 @@
    "usd": 4.43,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LV  Burberry belt（34style）",
+   "link": "https://t.me/cnbuyvip/699557",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Prada Knit Beanie Hats",
+   "link": "https://t.me/yupoochinabuy/875282",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.24,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7476533018": 1797309614.130351,
-  "txt:dior set|price$16.89": 1797309614.130351,
-  "item:weidian:7501164302": 1797309614.130351,
-  "txt:dior suits 40 style top|price$15.98": 1797309614.130351,
   "item:weidian:7501221206": 1797310212.8509877,
   "txt:essentials gallery dept palm angels t shirt 39 style top|price$7.99": 1797310212.8509877,
   "item:weidian:7636676924": 1797310212.8509877,
@@ -1089,7 +1105,11 @@
   "item:weidian:7476501062": 1797312626.2634351,
   "txt:nike air jordan|price$14.99": 1797312626.2634351,
   "item:weidian:7823547492": 1797312626.2634351,
-  "txt:fuzzy shoelaces|price$4.43": 1797312626.2634351
+  "txt:fuzzy shoelaces|price$4.43": 1797312626.2634351,
+  "item:weidian:7500763117": 1797313214.9569314,
+  "txt:lv burberry belt 34style|price$8.68": 1797313214.9569314,
+  "item:weidian:7823615830": 1797313214.9569314,
+  "txt:prada knit beanie hats|price$7.24": 1797313214.9569314
  },
  "last_summary": "2026-12-14"
 }
