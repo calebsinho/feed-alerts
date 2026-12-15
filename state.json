@@ -409,26 +409,52 @@
    "usd": 9.9,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Lacoste POLO T-shirt tee (30+)",
+   "link": "https://t.me/cnbuyvip/699402",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "NBA Lakers Nike shorts (30+)",
+   "link": "https://t.me/cnbuyvip/699406",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "NBA Nike shorts (35+)",
+   "link": "https://t.me/cnbuyvip/699410",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Truck Style Cap with Embroidered Stars and Oval Logo",
+   "link": "https://t.me/yupoochinabuy/875105",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.99,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "txt:nike under armour quick drying jacket running suit|price10.01€": 1797298815.331222,
-  "txt:nike socks high version high quality|price1.90€": 1797298815.331222,
-  "item:weidian:7920993049": 1797298815.331222,
-  "txt:nike jordan brazil cbf windbreaker itau vivo track football jacket coat and hoodie|nikejordanbrazilcbfwindbreakeritauvivotrackfootballjacketcoa": 1797298815.331222,
-  "item:weidian:7474733833": 1797298815.331222,
-  "txt:adidas yeezy boost 350 v2 og high quality|price$14.41": 1797298815.331222,
-  "item:weidian:7636710440": 1797298815.331222,
-  "txt:lv beanie knitted hat louis vuitton scarf set ralph lauren cap ralph lauren scarf|price6usd": 1797298815.331222,
-  "item:weidian:7712260498": 1797298815.331222,
-  "txt:best spreadshee|price$16.05": 1797298815.331222,
-  "item:weidian:7498700115": 1797298815.331222,
-  "txt:casablanca suit|price$9.37": 1797298815.331222,
-  "item:weidian:7636648816": 1797298815.331222,
-  "txt:apple airpods earphone all|price4usd": 1797298815.331222,
   "item:weidian:7872924559": 1797299421.3409588,
   "txt:best spread sheet|price9$": 1797299421.3409588,
   "item:weidian:7467900509": 1797299421.3409588,
@@ -476,7 +502,15 @@
   "item:weidian:7498781655": 1797301828.1427453,
   "txt:lv dior shorts swimshort and short sleeve t shirt|price$14.46": 1797301828.1427453,
   "item:weidian:7477230312": 1797301828.1427453,
-  "txt:amiparis t shirt|price$9.90": 1797301828.1427453
+  "txt:amiparis t shirt|price$9.90": 1797301828.1427453,
+  "item:weidian:7500665688": 1797302415.7502532,
+  "txt:lacoste polo t shirt tee 30|price$8.13": 1797302415.7502532,
+  "item:weidian:7498867157": 1797302415.7502532,
+  "txt:nba lakers nike shorts 30|price$9.50": 1797302415.7502532,
+  "item:weidian:7498387129": 1797302415.7502532,
+  "txt:nba nike shorts 35|price$9.50": 1797302415.7502532,
+  "item:weidian:7820104047": 1797302415.7502532,
+  "txt:truck style cap with embroidered stars and oval logo|price$3.99": 1797302415.7502532
  },
  "last_summary": "2026-12-14"
 }
