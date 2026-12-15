@@ -719,6 +719,56 @@
    "usd": 12.26,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473803",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.43,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249589",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.65,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren shorts（17style ）",
+   "link": "https://t.me/cnbuyvip/699493",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Summer sports suit",
+   "link": "https://t.me/cnbuyvip/699497",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior Wallet",
+   "link": "https://t.me/dress_and_more/457813",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -753,7 +803,15 @@
   "item:weidian:7716732688": 1797307816.1993835,
   "txt:syna world track set graffiti print blue 34 styles|price¥131$19.52": 1797307816.1993835,
   "item:weidian:7499258253": 1797307816.1993835,
-  "txt:burberry t shirt|price$12.26": 1797307816.1993835
+  "txt:burberry t shirt|price$12.26": 1797307816.1993835,
+  "txt:bullfinds|price10.63€": 1797308414.2041173,
+  "txt:deepfinds|price9.9€": 1797308414.2041173,
+  "item:weidian:7499205077": 1797308414.2041173,
+  "txt:ralph lauren shorts 17style|price$8.13": 1797308414.2041173,
+  "item:weidian:7501091158": 1797308414.2041173,
+  "txt:summer sports suit|price$6.75": 1797308414.2041173,
+  "item:weidian:7633683063": 1797308414.2041173,
+  "txt:dior wallet|price5usd": 1797308414.2041173
  },
  "last_summary": "2026-12-14"
 }
