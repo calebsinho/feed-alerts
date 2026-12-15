@@ -769,22 +769,52 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473807",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.64,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473811",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/473813",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.12,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci/Dior/Chanel/YSL card holder（With packaging box）",
+   "link": "https://t.me/cnbuyvip/699504",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.13,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7712511237": 1797304816.6905203,
-  "txt:dior t shirt|pricecny¥120.00$17.80price17.22": 1797304816.6905203,
-  "item:weidian:7322152883": 1797304816.6905203,
-  "txt:best spreadshee|price$8.77": 1797304816.6905203,
-  "item:weidian:7476491460": 1797305418.5619166,
-  "txt:corteiz suit 40 cp|price$12.95": 1797305418.5619166,
-  "item:weidian:7476550328": 1797305418.5619166,
-  "txt:ethika underwear 18 cp|price$9.32": 1797305418.5619166,
-  "item:weidian:7819689465": 1797305418.5619166,
-  "txt:under armour short sleeve t shirts|price$8.57": 1797305418.5619166,
   "item:weidian:7711810099": 1797306022.7660656,
   "txt:best spreadshee|price$6.84": 1797306022.7660656,
   "item:weidian:7668542070": 1797306022.7660656,
@@ -811,7 +841,12 @@
   "item:weidian:7501091158": 1797308414.2041173,
   "txt:summer sports suit|price$6.75": 1797308414.2041173,
   "item:weidian:7633683063": 1797308414.2041173,
-  "txt:dior wallet|price5usd": 1797308414.2041173
+  "txt:dior wallet|price5usd": 1797308414.2041173,
+  "txt:bullfinds|price8.03€": 1797309022.1035507,
+  "txt:bullfinds|price11.05€": 1797309022.1035507,
+  "txt:bullfinds|price14.06€": 1797309022.1035507,
+  "item:weidian:7501160284": 1797309022.1035507,
+  "txt:gucci dior chanel ysl card holder with packaging box|price$8.13": 1797309022.1035507
  },
  "last_summary": "2026-12-14"
 }
