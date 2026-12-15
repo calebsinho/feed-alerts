@@ -1,21 +1,40 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "Nike socks",
+   "link": "https://t.me/cnbuyvip/699332",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.64,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Fear of God Essentials  shorts (5+)",
+   "link": "https://t.me/cnbuyvip/699340",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike Tracksuit",
+   "link": "https://t.me/dress_and_more/457541",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "item:weidian:7477238292": 1797292823.1059003,
-  "txt:dior t shirt tee shorts suit set 30|price$16.59": 1797292823.1059003,
-  "item:weidian:7496463099": 1797292823.1059003,
-  "txt:lv wallet 12 colors|price$8.13": 1797292823.1059003,
-  "item:weidian:7497132093": 1797293412.2561905,
-  "txt:new era hats|price$6.75": 1797293412.2561905,
-  "txt:camiseta fresca stone island|camisetafrescastoneislandcamisetaalgodon,stoneisland,veranoc": 1797294013.6301138,
-  "txt:chica blanca camiseta|chicablancacamisetacamisetablanca,minigatos,ropaninos,verano": 1797294013.6301138,
-  "item:weidian:7497134007": 1797294013.6301138,
-  "txt:football tracksuit 39 styles|price$8.26": 1797294013.6301138,
-  "item:weidian:7497102451": 1797294013.6301138,
-  "txt:moncler t shirt 15|price$9.50": 1797294013.6301138,
   "item:weidian:7475281547": 1797294615.0898342,
   "txt:vlone t shirt|price$10.63": 1797294615.0898342,
   "item:weidian:7843756182": 1797294615.0898342,
@@ -76,7 +95,13 @@
   "item:weidian:7500433406": 1797296417.5393248,
   "txt:supreme bag|price$9.50": 1797296417.5393248,
   "item:weidian:7633654431": 1797296417.5393248,
-  "txt:louis vuitton beanie scarf 20|price7usd": 1797296417.5393248
+  "txt:louis vuitton beanie scarf 20|price7usd": 1797296417.5393248,
+  "item:weidian:7500521800": 1797297620.9725802,
+  "txt:nike socks|price$1.64": 1797297620.9725802,
+  "item:weidian:7498588567": 1797297620.9725802,
+  "txt:fear of god essentials shorts 5|price$9.50": 1797297620.9725802,
+  "item:weidian:7633724319": 1797297620.9725802,
+  "txt:nike tracksuit|price5usd": 1797297620.9725802
  },
  "last_summary": "2026-12-14"
 }
