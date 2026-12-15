@@ -449,6 +449,46 @@
    "usd": 3.99,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike shorts",
+   "link": "https://t.me/cnbuyvip/699414",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.89,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Calvin Klein Underwear Boxer Briefs",
+   "link": "https://t.me/yupoochinabuy/875109",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.95,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1302734",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.74,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "( AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/dress_and_more/457681",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -510,7 +550,15 @@
   "item:weidian:7498387129": 1797302415.7502532,
   "txt:nba nike shorts 35|price$9.50": 1797302415.7502532,
   "item:weidian:7820104047": 1797302415.7502532,
-  "txt:truck style cap with embroidered stars and oval logo|price$3.99": 1797302415.7502532
+  "txt:truck style cap with embroidered stars and oval logo|price$3.99": 1797302415.7502532,
+  "item:weidian:7500763084": 1797303016.1496987,
+  "txt:nike shorts|price$6.89": 1797303016.1496987,
+  "item:weidian:7820123971": 1797303016.1496987,
+  "txt:calvin klein underwear boxer briefs|price$6.95": 1797303016.1496987,
+  "item:weidian:7710041701": 1797303016.1496987,
+  "txt:best spreadshee|price$11.74": 1797303016.1496987,
+  "item:weidian:7636700780": 1797303016.1496987,
+  "txt:af1 air force 1 shoes sneakers|price10usd": 1797303016.1496987
  },
  "last_summary": "2026-12-14"
 }
