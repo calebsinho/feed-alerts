@@ -369,22 +369,52 @@
    "usd": 5.79,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/747880",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 22.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas samba",
+   "link": "https://t.me/cnbuysheets/822720",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV /DIor  shorts / Swimshort and Short sleeve/t-shirt",
+   "link": "https://t.me/cnbuyvip/699399",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.46,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIPARIS T-shirt",
+   "link": "https://t.me/cnbuysheets/822724",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7931803660": 1797298218.7157934,
-  "txt:chrome hearts hellstar kenzo nike moncler stone island dior cd prada acne studios 1996 corteiz forget raven c p company bape burberry ralph lauren cr|price10$": 1797298218.7157934,
-  "item:weidian:7928731767": 1797298218.7157934,
-  "txt:polo ralph lauren rl nike nk the north face canada goose moncler prada dior stussy trapstar parajumpers c p running puffer vest hooded down gilet brea|price16$": 1797298218.7157934,
-  "item:weidian:7823108074": 1797298218.7157934,
-  "txt:fendi beanie hat|price$6.21": 1797298218.7157934,
-  "item:weidian:7633758197": 1797298218.7157934,
-  "txt:hat 40 style top|price7usd": 1797298218.7157934,
-  "item:weidian:7820127921": 1797298218.7157934,
-  "txt:jordan jumpman logo white socks|price$11.97": 1797298218.7157934,
   "txt:nike under armour quick drying jacket running suit|price10.01€": 1797298815.331222,
   "txt:nike socks high version high quality|price1.90€": 1797298815.331222,
   "item:weidian:7920993049": 1797298815.331222,
@@ -438,7 +468,15 @@
   "item:weidian:7500637716": 1797301234.934798,
   "txt:burberry t shirts polo shirts short sleeve shorts|price$12.26": 1797301234.934798,
   "item:weidian:7484840648": 1797301234.934798,
-  "txt:best spreadshee|price$5.79": 1797301234.934798
+  "txt:best spreadshee|price$5.79": 1797301234.934798,
+  "item:weidian:7865509871": 1797301828.1427453,
+  "txt:universal top find|price22$": 1797301828.1427453,
+  "item:weidian:7477285624": 1797301828.1427453,
+  "txt:adidas samba|price$12.95": 1797301828.1427453,
+  "item:weidian:7498781655": 1797301828.1427453,
+  "txt:lv dior shorts swimshort and short sleeve t shirt|price$14.46": 1797301828.1427453,
+  "item:weidian:7477230312": 1797301828.1427453,
+  "txt:amiparis t shirt|price$9.90": 1797301828.1427453
  },
  "last_summary": "2026-12-14"
 }
