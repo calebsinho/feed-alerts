@@ -659,6 +659,16 @@
    "usd": 3.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Jordan Red Tracksuit Set",
+   "link": "https://t.me/yupoochinabuy/875168",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.25,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -706,7 +716,9 @@
   "item:weidian:7870115256": 1797306022.7660656,
   "txt:hermes louis vuitton gucci amiri diesel|price$9": 1797306022.7660656,
   "item:weidian:7809292395": 1797306022.7660656,
-  "txt:rimowa phone case goyard coach stone island phone case|price3$": 1797306022.7660656
+  "txt:rimowa phone case goyard coach stone island phone case|price3$": 1797306022.7660656,
+  "item:weidian:7820125921": 1797306339.3521333,
+  "txt:jordan red tracksuit set|price$20.25": 1797306339.3521333
  },
  "last_summary": "2026-12-14"
 }
