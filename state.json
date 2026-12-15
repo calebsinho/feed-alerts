@@ -569,6 +569,26 @@
    "usd": 4.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior T-shirt",
+   "link": "https://t.me/Fashionrepsfind/629045",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1302797",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.77,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -622,7 +642,11 @@
   "item:weidian:7840728451": 1797303629.5893605,
   "txt:article  article article lv beanie knitted hat louis vuitton scarf set 28 styles ralph lauren cap ralph lauren scarf price 7 usd|price7usd": 1797303629.5893605,
   "item:weidian:7633684895": 1797303629.5893605,
-  "txt:calvin klein underwear|price4usd": 1797303629.5893605
+  "txt:calvin klein underwear|price4usd": 1797303629.5893605,
+  "item:weidian:7712511237": 1797304816.6905203,
+  "txt:dior t shirt|pricecny¥120.00$17.80price17.22": 1797304816.6905203,
+  "item:weidian:7322152883": 1797304816.6905203,
+  "txt:best spreadshee|price$8.77": 1797304816.6905203
  },
  "last_summary": "2026-12-14"
 }
