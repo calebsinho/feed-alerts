@@ -1129,6 +1129,16 @@
    "usd": 3.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1303100",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.26,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1162,7 +1172,9 @@
   "item:weidian:7631697845": 1797315014.4964166,
   "txt:best spreadshee|price$24.96": 1797315014.4964166,
   "item:weidian:7932964660": 1797315014.4964166,
-  "txt:rimowa chrome hearts goyard dior st stone island iphone 13 14 15 16 17 18 pro max phone case mobile phone cover luxury designer case protective hard s|price3.90$": 1797315014.4964166
+  "txt:rimowa chrome hearts goyard dior st stone island iphone 13 14 15 16 17 18 pro max phone case mobile phone cover luxury designer case protective hard s|price3.90$": 1797315014.4964166,
+  "item:weidian:7436495589": 1797315615.35986,
+  "txt:best spreadshee|price$9.26": 1797315615.35986
  },
  "last_summary": "2026-12-14"
 }
