@@ -4365,20 +4365,32 @@
    "usd": 3.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior t-shirt tee shorts suit set (30+)",
+   "link": "https://t.me/cnbuysheets/822598",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.59,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "lv wallet  ( 12 colors )",
+   "link": "https://t.me/cnbuyvip/699263",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.13,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "item:weidian:7840985684": 1797289180.5800323,
-  "txt:repshub  repshub official store product lv coach gucci supreme goyard lacoste dior bag fnny pack offer price 11 usfans link kako|repshubofficialstoreproductlvcoachguccisupremegoyardlacosted": 1797289180.5800323,
-  "item:weidian:7635609160": 1797289180.5800323,
-  "txt:burberry scarf 8colors|price9usd": 1797289180.5800323,
-  "item:weidian:7767357021": 1797289180.5800323,
-  "txt:dior set|price16usd": 1797289180.5800323,
-  "item:weidian:7840746143": 1797289180.5800323,
-  "txt:article  article article airpods pro airpods max jbl razer beats price 5 usd kakobuy link lovegobuy link 500 20 off 5cash litbuy|price5usd": 1797289180.5800323,
   "txt:swarovski collar|swarovskicollardesde5€4estilos": 1797289813.6343148,
   "item:weidian:7593329022": 1797289813.6343148,
   "txt:ck under armour burberry supreme kenzo etc underwear|price8$": 1797289813.6343148,
@@ -4456,6 +4468,10 @@
   "item:weidian:7477187068": 1797292213.8690884,
   "txt:amiri t shirt tee 20|price$9.46": 1797292213.8690884,
   "item:weidian:7632744235": 1797292213.8690884,
-  "txt:supreme underwear|price3usd": 1797292213.8690884
+  "txt:supreme underwear|price3usd": 1797292213.8690884,
+  "item:weidian:7477238292": 1797292823.1059003,
+  "txt:dior t shirt tee shorts suit set 30|price$16.59": 1797292823.1059003,
+  "item:weidian:7496463099": 1797292823.1059003,
+  "txt:lv wallet 12 colors|price$8.13": 1797292823.1059003
  }
 }
