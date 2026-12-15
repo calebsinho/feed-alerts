@@ -4385,6 +4385,16 @@
    "usd": 8.13,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "New Era Hats",
+   "link": "https://t.me/cnbuyvip/699273",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -4472,6 +4482,8 @@
   "item:weidian:7477238292": 1797292823.1059003,
   "txt:dior t shirt tee shorts suit set 30|price$16.59": 1797292823.1059003,
   "item:weidian:7496463099": 1797292823.1059003,
-  "txt:lv wallet 12 colors|price$8.13": 1797292823.1059003
+  "txt:lv wallet 12 colors|price$8.13": 1797292823.1059003,
+  "item:weidian:7497132093": 1797293412.2561905,
+  "txt:new era hats|price$6.75": 1797293412.2561905
  }
 }
