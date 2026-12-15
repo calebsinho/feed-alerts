@@ -669,20 +669,32 @@
    "usd": 20.25,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gallery Dept Tee（30+style ）",
+   "link": "https://t.me/cnbuyvip/699476",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren socks【high quality",
+   "link": "https://t.me/cnbuysheets/822801",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.3,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7500763084": 1797303016.1496987,
-  "txt:nike shorts|price$6.89": 1797303016.1496987,
-  "item:weidian:7820123971": 1797303016.1496987,
-  "txt:calvin klein underwear boxer briefs|price$6.95": 1797303016.1496987,
-  "item:weidian:7710041701": 1797303016.1496987,
-  "txt:best spreadshee|price$11.74": 1797303016.1496987,
-  "item:weidian:7636700780": 1797303016.1496987,
-  "txt:af1 air force 1 shoes sneakers|price10usd": 1797303016.1496987,
   "item:weidian:7500848010": 1797303629.5893605,
   "txt:air jordan 1 low og|price$18.60": 1797303629.5893605,
   "item:weidian:7711093793": 1797303629.5893605,
@@ -718,7 +730,11 @@
   "item:weidian:7809292395": 1797306022.7660656,
   "txt:rimowa phone case goyard coach stone island phone case|price3$": 1797306022.7660656,
   "item:weidian:7820125921": 1797306339.3521333,
-  "txt:jordan red tracksuit set|price$20.25": 1797306339.3521333
+  "txt:jordan red tracksuit set|price$20.25": 1797306339.3521333,
+  "item:weidian:7499307707": 1797307221.1014333,
+  "txt:gallery dept tee 30 style|price$8.26": 1797307221.1014333,
+  "item:weidian:7474654725": 1797307221.1014333,
+  "txt:ralph lauren socks high quality|price$8.30": 1797307221.1014333
  },
  "last_summary": "2026-12-14"
 }
