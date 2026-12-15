@@ -1169,24 +1169,32 @@
    "usd": 2.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Supreme Keychain",
+   "link": "https://t.me/yupoochinabuy/875336",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.32,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton Alma BB Bag",
+   "link": "https://t.me/yupoochinabuy/875338",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.69,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7921457038": 1797312626.2634351,
-  "txt:darticle chrome hearts sweatshirt long sleeves top quality|price9.62€": 1797312626.2634351,
-  "item:weidian:7631349977": 1797312626.2634351,
-  "txt:best spreadshee|price$14.56": 1797312626.2634351,
-  "item:weidian:7476501062": 1797312626.2634351,
-  "txt:nike air jordan|price$14.99": 1797312626.2634351,
-  "item:weidian:7823547492": 1797312626.2634351,
-  "txt:fuzzy shoelaces|price$4.43": 1797312626.2634351,
-  "item:weidian:7500763117": 1797313214.9569314,
-  "txt:lv burberry belt 34style|price$8.68": 1797313214.9569314,
-  "item:weidian:7823615830": 1797313214.9569314,
-  "txt:prada knit beanie hats|price$7.24": 1797313214.9569314,
   "item:weidian:7633738861": 1797314419.8498752,
   "txt:bearbrick keychain collection unique character designs 39 styles|price2usd": 1797314419.8498752,
   "item:weidian:7823649628": 1797314419.8498752,
@@ -1208,7 +1216,11 @@
   "item:weidian:7476489270": 1797316218.4032824,
   "txt:ralph lauren bear t shirt|price$9.90": 1797316218.4032824,
   "item:weidian:7823475478": 1797316218.4032824,
-  "txt:heinrich gold diamond ring set|price$2.81": 1797316218.4032824
+  "txt:heinrich gold diamond ring set|price$2.81": 1797316218.4032824,
+  "item:weidian:7820515349": 1797316815.225705,
+  "txt:supreme keychain|price$5.32": 1797316815.225705,
+  "item:weidian:7820568919": 1797316815.225705,
+  "txt:louis vuitton alma bb bag|price$20.69": 1797316815.225705
  },
  "last_summary": "2026-12-14"
 }
