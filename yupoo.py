@@ -1,0 +1,165 @@
+# -*- coding: utf-8 -*-
+"""Lectura de tiendas de Yupoo para el bot de ofertas.
+
+Por cada tienda de yupoo.txt:
+  - lee la primera página de álbumes (los más nuevos);
+  - busca las categorías de oferta (sale, clearance, 特价, 清仓...) y lee sus álbumes.
+Devuelve los álbumes nuevos como "posts" con el mismo formato que los de Telegram.
+La primera vez que ve una tienda solo memoriza sus álbumes, para no mandarte todo
+el catálogo de golpe.
+"""
+import re
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor
+from html import unescape
+from pathlib import Path
+
+import requests
+
+UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
+      "(KHTML, like Gecko) Chrome/124.0 Safari/537.36")
+LIST_FILE = Path(__file__).with_name("yupoo.txt")
+KEEP_SEEN = 300          # álbumes recordados por tienda
+CATS_REFRESH = 24 * 3600  # cada cuánto se vuelven a buscar las categorías de oferta
+
+# Nombres de categoría que indican ofertas.
+SALE_RE = re.compile(
+    r"sale|clearance|discount|special\s*price|special\s*offer|outlet|promo|deal|"
+    r"liquida|oferta|rebaja|soldes|saldi|"
+    r"特价|清仓|折扣|福利|捡漏|处理|秒杀|甩卖|亏本|瑕疵|尾货",
+    re.I,
+)
+ALBUM_RE = re.compile(r'<a\b[^>]*href="(/albums/(\d+)[^"]*)"[^>]*>', re.I)
+CATEGORY_RE = re.compile(r'<a\b[^>]*href="(/categories/(\d+)[^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
+TITLE_ATTR_RE = re.compile(r'title="([^"]*)"', re.I)
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def stores():
+    if not LIST_FILE.exists():
+        return []
+    out = []
+    for ln in LIST_FILE.read_text(encoding="utf-8").splitlines():
+        ln = ln.strip()
+        if ln and not ln.startswith("#"):
+            out.append(ln.lower().replace("https://", "").split(".x.yupoo.com")[0].strip("/"))
+    return list(dict.fromkeys(out))
+
+
+def _get(url):
+    try:
+        r = requests.get(url, headers={"User-Agent": UA, "Referer": "https://yupoo.com/"},
+                         timeout=15)
+        if r.status_code != 200:
+            return None, f"HTTP {r.status_code}"
+        if "/password" in r.url or "请输入密码" in r.text[:20000]:
+            return None, "con clave"
+        return r.text, None
+    except requests.RequestException as e:
+        return None, e.__class__.__name__
+
+
+def _albums(html):
+    """[(id, título)] de una página de lista de álbumes, en orden."""
+    out, seen = [], set()
+    for m in ALBUM_RE.finditer(html):
+        aid = m.group(2)
+        if aid in seen:
+            continue
+        tag = m.group(0)
+        t = TITLE_ATTR_RE.search(tag)
+        title = unescape(t.group(1)).strip() if t else ""
+        if not title:  # si el <a> no tiene title, uso el texto que le sigue
+            after = html[m.end():m.end() + 600]
+            title = unescape(TAG_RE.sub(" ", after.split("</a>")[0])).strip()
+        title = re.sub(r"\s+", " ", title)
+        if title:
+            seen.add(aid)
+            out.append((aid, title))
+    return out
+
+
+def _sale_categories(html):
+    """[(id, nombre)] de las categorías de oferta de la tienda."""
+    out = {}
+    for m in CATEGORY_RE.finditer(html):
+        cid = m.group(2)
+        t = TITLE_ATTR_RE.search(m.group(0))
+        name = unescape(t.group(1) if t else TAG_RE.sub(" ", m.group(3))).strip()
+        name = re.sub(r"\s+", " ", name)
+        if name and SALE_RE.search(name):
+            out[cid] = name
+    return list(out.items())
+
+
+def _read_store(store, cats_cache):
+    """Devuelve (store, [álbumes], [categorías de oferta], error)."""
+    base = f"https://{store}.x.yupoo.com"
+    html, err = _get(f"{base}/albums")
+    if html is None:
+        return store, [], cats_cache, err
+    albums = [(aid, title, None) for aid, title in _albums(html)]
+    cats = cats_cache
+    if cats is None:
+        cats = _sale_categories(html)
+    for cid, cname in cats[:3]:
+        chtml, _ = _get(f"{base}/categories/{cid}")
+        if chtml:
+            albums = [(aid, title, cname) for aid, title in _albums(chtml)] + albums
+    return store, albums, cats, None
+
+
+def fetch_yupoo(st):
+    """Álbumes nuevos de todas las tiendas. Usa y actualiza st['yupoo']."""
+    data = st.setdefault("yupoo", {})
+    now = time.time()
+    jobs = []
+    for store in stores():
+        info = data.get(store, {})
+        fresh = info.get("cats_at", 0) > now - CATS_REFRESH
+        jobs.append((store, info.get("cats") if fresh else None))
+
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        results = list(pool.map(lambda j: _read_store(*j), jobs))
+
+    posts, ok, fail = [], 0, 0
+    for store, albums, cats, err in results:
+        info = data.setdefault(store, {})
+        if err:
+            fail += 1
+            print(f"[yupoo] {store}: {err}", file=sys.stderr)
+            continue
+        ok += 1
+        if cats is not None and info.get("cats") != cats:
+            info["cats"] = cats
+        if "cats_at" not in info or info["cats_at"] <= now - CATS_REFRESH:
+            info["cats_at"] = now
+        seen = set(info.get("seen", []))
+        first = not info.get("init")
+        new_ids = []
+        for aid, title, sale_cat in albums:
+            if aid in seen or aid in new_ids:
+                continue
+            new_ids.append(aid)
+            if first:
+                continue  # primera vez: solo memorizo
+            url = f"https://{store}.x.yupoo.com/albums/{aid}?uid=1"
+            posts.append({
+                "id": f"yupoo:{store}:{aid}",
+                "title": title[:150],
+                "selftext": f"{title}\n{sale_cat or ''}\n{url}",
+                "url": url,
+                "url_overridden_by_dest": url,
+                "yupoo": store,
+                "sale_cat": sale_cat,
+                "link": url,
+                "image": None,
+                "views": 0,
+                "created_utc": now,
+            })
+        info["seen"] = (new_ids + info.get("seen", []))[:KEEP_SEEN]
+        info["init"] = True
+    print(f"[yupoo] tiendas leídas: {ok} · con error: {fail} · álbumes nuevos: {len(posts)}",
+          file=sys.stderr)
+    return posts

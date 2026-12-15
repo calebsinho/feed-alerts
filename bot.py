@@ -22,6 +22,7 @@ from urllib.parse import unquote
 import requests
 
 import config
+import yupoo
 
 SEEN_FILE = Path(__file__).with_name("seen.json")
 STATE_FILE = Path(__file__).with_name("state.json")
@@ -422,6 +423,9 @@ def post_link(post):
 
 
 def post_source(post):
+    if post.get("yupoo"):
+        sec = f" · sección {post['sale_cat']}" if post.get("sale_cat") else ""
+        return f"🗂 Yupoo: {post['yupoo']}{sec}"
     if post.get("source"):
         return f"📢 t.me/{post['source']}"
     return f"r/{post.get('subreddit', '')}"
@@ -843,7 +847,8 @@ def buttons(post, info):
     if item:
         links = agent_links(item)
         rows.append([{"text": t, "url": u} for t, u in links])
-    label = "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit"
+    label = ("🗂 Ver álbum en Yupoo" if post.get("yupoo") else
+             "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit")
     rows.append([{"text": label, "url": post_link(post)}])
     return {"inline_keyboard": rows}
 
@@ -1063,6 +1068,25 @@ def maybe_summary(st):
         st["today"] = []
 
 
+# ------------------------------------------------------------ yupoo
+
+def yupoo_info(post, wish):
+    """Yupoo es un catálogo: aviso solo si el álbum está en una sección de ofertas,
+    si cuesta mucho menos de lo normal, o si es algo de tu lista de deseos."""
+    title, body = post.get("title", ""), post.get("selftext", "")
+    prices = [m.group(0).strip() for m in ANY_PRICE_RE.finditer(price_text(title))][:2]
+    if post.get("sale_cat"):
+        return {"emojis": CATS["clearance"]["emoji"], "keywords": [post["sale_cat"]],
+                "prices": prices, "compare": None, "real": True}
+    deal = table_deal(title, title)
+    if deal:
+        return deal
+    text = norm(f"{title}\n{body}")
+    if any(rx.search(text) for _, rx in wish):
+        return {"emojis": "", "keywords": [], "prices": prices, "compare": None, "real": False}
+    return None
+
+
 # ------------------------------------------------------------ repetidos
 
 def dup_keys(post, body, item):
@@ -1104,6 +1128,10 @@ def main():
     min_trust = setting(st, "min_trust", config.MIN_TRUST_PCT)
 
     posts = sorted(fetch_telegram(), key=lambda p: p.get("created_utc", 0))
+    try:
+        posts += yupoo.fetch_yupoo(st)
+    except Exception as e:  # si Yupoo falla, el resto del bot sigue andando
+        print(f"[yupoo] error: {e}", file=sys.stderr)
     sent = 0
     # Ofertas ya avisadas hace poco (aunque haya sido en otra corrida), para no
     # repetir la misma publicación que otro canal sube unos minutos después.
@@ -1121,8 +1149,11 @@ def main():
             continue
         tg_post = bool(p.get("source"))
         body = strip_boilerplate(p.get("selftext", "")) if tg_post else p.get("selftext", "")
-        info = (analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
-                or table_deal(p.get("title", ""), body))
+        if p.get("yupoo"):
+            info = yupoo_info(p, wish)
+        else:
+            info = (analyze(p.get("title", ""), body, p.get("url", ""), strict=tg_post)
+                    or table_deal(p.get("title", ""), body))
         if not info:
             continue
         item = resolve_item(p.get("selftext", "") + " " + p.get("url", ""))
