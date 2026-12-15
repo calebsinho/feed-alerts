@@ -689,28 +689,42 @@
    "usd": 8.3,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "APPLE \"Air Pods 4\" —-> 9€",
+   "link": "https://t.me/hacooesp/47299",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna World Track Set Graffiti Print Blue [34 styles]",
+   "link": "https://t.me/cnbuyfinds/1302867",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.52,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BURBERRY T-shirt",
+   "link": "https://t.me/cnbuyvip/699487",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.26,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7500848010": 1797303629.5893605,
-  "txt:air jordan 1 low og|price$18.60": 1797303629.5893605,
-  "item:weidian:7711093793": 1797303629.5893605,
-  "txt:best spreadshee|price$8.38": 1797303629.5893605,
-  "item:weidian:7385673341": 1797303629.5893605,
-  "txt:best spreadshee|price$14.71": 1797303629.5893605,
-  "item:weidian:7475397785": 1797303629.5893605,
-  "txt:prada glasses|price$8.59": 1797303629.5893605,
-  "item:weidian:7498347469": 1797303629.5893605,
-  "txt:ralph lauren caps|price$6.20": 1797303629.5893605,
-  "item:weidian:7633702913": 1797303629.5893605,
-  "txt:max  article max airpods sou headphone sou price 9 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchi|price9usd": 1797303629.5893605,
-  "item:weidian:7840728451": 1797303629.5893605,
-  "txt:article  article article lv beanie knitted hat louis vuitton scarf set 28 styles ralph lauren cap ralph lauren scarf price 7 usd|price7usd": 1797303629.5893605,
-  "item:weidian:7633684895": 1797303629.5893605,
-  "txt:calvin klein underwear|price4usd": 1797303629.5893605,
   "item:weidian:7712511237": 1797304816.6905203,
   "txt:dior t shirt|pricecny¥120.00$17.80price17.22": 1797304816.6905203,
   "item:weidian:7322152883": 1797304816.6905203,
@@ -734,7 +748,12 @@
   "item:weidian:7499307707": 1797307221.1014333,
   "txt:gallery dept tee 30 style|price$8.26": 1797307221.1014333,
   "item:weidian:7474654725": 1797307221.1014333,
-  "txt:ralph lauren socks high quality|price$8.30": 1797307221.1014333
+  "txt:ralph lauren socks high quality|price$8.30": 1797307221.1014333,
+  "txt:apple air pods 4 9|appleairpods49€": 1797307816.1993835,
+  "item:weidian:7716732688": 1797307816.1993835,
+  "txt:syna world track set graffiti print blue 34 styles|price¥131$19.52": 1797307816.1993835,
+  "item:weidian:7499258253": 1797307816.1993835,
+  "txt:burberry t shirt|price$12.26": 1797307816.1993835
  },
  "last_summary": "2026-12-14"
 }
