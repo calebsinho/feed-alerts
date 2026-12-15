@@ -589,20 +589,42 @@
    "usd": 8.77,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Corteiz suit (40 CP)",
+   "link": "https://t.me/cnbuysheets/822768",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ethika underwear (18 CP)",
+   "link": "https://t.me/cnbuysheets/822776",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Under Armour Short Sleeve T-Shirts",
+   "link": "https://t.me/yupoochinabuy/875156",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.57,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7476519484": 1797301234.934798,
-  "txt:off white t shirts|price$7.13": 1797301234.934798,
-  "item:weidian:7500551202": 1797301234.934798,
-  "txt:lv burberry gucci belt|price$8.68": 1797301234.934798,
-  "item:weidian:7500637716": 1797301234.934798,
-  "txt:burberry t shirts polo shirts short sleeve shorts|price$12.26": 1797301234.934798,
-  "item:weidian:7484840648": 1797301234.934798,
-  "txt:best spreadshee|price$5.79": 1797301234.934798,
   "item:weidian:7865509871": 1797301828.1427453,
   "txt:universal top find|price22$": 1797301828.1427453,
   "item:weidian:7477285624": 1797301828.1427453,
@@ -646,7 +668,13 @@
   "item:weidian:7712511237": 1797304816.6905203,
   "txt:dior t shirt|pricecny¥120.00$17.80price17.22": 1797304816.6905203,
   "item:weidian:7322152883": 1797304816.6905203,
-  "txt:best spreadshee|price$8.77": 1797304816.6905203
+  "txt:best spreadshee|price$8.77": 1797304816.6905203,
+  "item:weidian:7476491460": 1797305418.5619166,
+  "txt:corteiz suit 40 cp|price$12.95": 1797305418.5619166,
+  "item:weidian:7476550328": 1797305418.5619166,
+  "txt:ethika underwear 18 cp|price$9.32": 1797305418.5619166,
+  "item:weidian:7819689465": 1797305418.5619166,
+  "txt:under armour short sleeve t shirts|price$8.57": 1797305418.5619166
  },
  "last_summary": "2026-12-14"
 }
