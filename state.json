@@ -329,18 +329,52 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Off white T-shirts",
+   "link": "https://t.me/cnbuysheets/822703",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LV /BURBERRY/Gucci Belt",
+   "link": "https://t.me/cnbuyvip/699383",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry T-shirts POLO shirts Short sleeve shorts",
+   "link": "https://t.me/cnbuyvip/699389",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1302680",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.79,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
- "tg_offset": 830892996,
+ "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7500521800": 1797297620.9725802,
-  "txt:nike socks|price$1.64": 1797297620.9725802,
-  "item:weidian:7498588567": 1797297620.9725802,
-  "txt:fear of god essentials shorts 5|price$9.50": 1797297620.9725802,
-  "item:weidian:7633724319": 1797297620.9725802,
-  "txt:nike tracksuit|price5usd": 1797297620.9725802,
   "item:weidian:7931803660": 1797298218.7157934,
   "txt:chrome hearts hellstar kenzo nike moncler stone island dior cd prada acne studios 1996 corteiz forget raven c p company bape burberry ralph lauren cr|price10$": 1797298218.7157934,
   "item:weidian:7928731767": 1797298218.7157934,
@@ -396,7 +430,15 @@
   "item:weidian:7498661049": 1797300024.3118334,
   "txt:gucci fendi burberry quality slippers shoes|price$9.50": 1797300024.3118334,
   "item:weidian:7633777695": 1797300024.3118334,
-  "txt:gallery dept sweater|price12usd": 1797300024.3118334
+  "txt:gallery dept sweater|price12usd": 1797300024.3118334,
+  "item:weidian:7476519484": 1797301234.934798,
+  "txt:off white t shirts|price$7.13": 1797301234.934798,
+  "item:weidian:7500551202": 1797301234.934798,
+  "txt:lv burberry gucci belt|price$8.68": 1797301234.934798,
+  "item:weidian:7500637716": 1797301234.934798,
+  "txt:burberry t shirts polo shirts short sleeve shorts|price$12.26": 1797301234.934798,
+  "item:weidian:7484840648": 1797301234.934798,
+  "txt:best spreadshee|price$5.79": 1797301234.934798
  },
  "last_summary": "2026-12-14"
 }
