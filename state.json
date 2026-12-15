@@ -1139,14 +1139,42 @@
    "usd": 9.26,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "dior shorts （5+）",
+   "link": "https://t.me/cnbuyvip/699601",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.53,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Bear T-shirt",
+   "link": "https://t.me/cnbuysheets/822925",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Heinrich Gold Diamond Ring Set",
+   "link": "https://t.me/yupoochinabuy/875328",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.81,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7884482438": 1797312019.7343476,
-  "txt:burberry lv gucci dior scarf|price8$": 1797312019.7343476,
   "item:weidian:7921457038": 1797312626.2634351,
   "txt:darticle chrome hearts sweatshirt long sleeves top quality|price9.62€": 1797312626.2634351,
   "item:weidian:7631349977": 1797312626.2634351,
@@ -1174,7 +1202,13 @@
   "item:weidian:7932964660": 1797315014.4964166,
   "txt:rimowa chrome hearts goyard dior st stone island iphone 13 14 15 16 17 18 pro max phone case mobile phone cover luxury designer case protective hard s|price3.90$": 1797315014.4964166,
   "item:weidian:7436495589": 1797315615.35986,
-  "txt:best spreadshee|price$9.26": 1797315615.35986
+  "txt:best spreadshee|price$9.26": 1797315615.35986,
+  "item:weidian:7500775031": 1797316218.4032824,
+  "txt:dior shorts 5|price$16.53": 1797316218.4032824,
+  "item:weidian:7476489270": 1797316218.4032824,
+  "txt:ralph lauren bear t shirt|price$9.90": 1797316218.4032824,
+  "item:weidian:7823475478": 1797316218.4032824,
+  "txt:heinrich gold diamond ring set|price$2.81": 1797316218.4032824
  },
  "last_summary": "2026-12-14"
 }
