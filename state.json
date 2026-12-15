@@ -849,16 +849,42 @@
    "usd": 6.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple AirPods 3 auriculares",
+   "link": "https://t.me/hacooeu/28934",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.98,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Lacoste T-shirt",
+   "link": "https://t.me/cnbuyvip/699525",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.99,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Amiri T-shirt TEE ( 40 + styles)",
+   "link": "https://t.me/cnbuyvip/699532",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "item:weidian:7499307707": 1797307221.1014333,
-  "txt:gallery dept tee 30 style|price$8.26": 1797307221.1014333,
-  "item:weidian:7474654725": 1797307221.1014333,
-  "txt:ralph lauren socks high quality|price$8.30": 1797307221.1014333,
   "txt:apple air pods 4 9|appleairpods49€": 1797307816.1993835,
   "item:weidian:7716732688": 1797307816.1993835,
   "txt:syna world track set graffiti print blue 34 styles|price¥131$19.52": 1797307816.1993835,
@@ -884,7 +910,12 @@
   "item:weidian:7501221206": 1797310212.8509877,
   "txt:essentials gallery dept palm angels t shirt 39 style top|price$7.99": 1797310212.8509877,
   "item:weidian:7636676924": 1797310212.8509877,
-  "txt:scarf  article scarf burberry sou scarf sou price 6 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchin|price6usd": 1797310212.8509877
+  "txt:scarf  article scarf burberry sou scarf sou price 6 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchin|price6usd": 1797310212.8509877,
+  "txt:apple airpods 3 auriculares|appleairpods3auriculares13€": 1797310835.4910793,
+  "item:weidian:7501304172": 1797310835.4910793,
+  "txt:lacoste t shirt|price$7.99": 1797310835.4910793,
+  "item:weidian:7499352857": 1797310835.4910793,
+  "txt:amiri t shirt tee 40 styles|price$8.26": 1797310835.4910793
  },
  "last_summary": "2026-12-14"
 }
