@@ -933,6 +933,14 @@ COMMANDS = [
 ]
 
 
+# Otras formas de escribir los comandos (sin tilde, en inglés, etc.).
+ALIASES = {"/agregar": "/buscar", "/anadir": "/buscar", "/sumar": "/buscar", "/deseo": "/buscar",
+           "/add": "/buscar", "/quitar": "/borrar", "/sacar": "/borrar", "/eliminar": "/borrar",
+           "/deseos": "/lista", "/wishlist": "/lista", "/pausar": "/pausa", "/parar": "/pausa",
+           "/continuar": "/seguir", "/reanudar": "/seguir", "/help": "/ayuda", "/comandos": "/ayuda",
+           "/precio": "/max", "/maximo": "/max"}
+
+
 def handle_commands(st):
     """Lee los mensajes nuevos que le mandaste al bot y los ejecuta."""
     if os.getenv("DRY_RUN"):
@@ -960,8 +968,9 @@ def handle_commands(st):
         if not text.startswith("/"):
             continue
         cmd, _, arg = text.partition(" ")
-        cmd = cmd.split("@")[0].lower()
+        cmd = norm(cmd.split("@")[0])
         arg = norm(arg.strip())
+        cmd = ALIASES.get(cmd, cmd)
         reply = None
         if cmd in ("/start", "/ayuda", "/help"):
             reply = HELP
@@ -973,6 +982,9 @@ def handle_commands(st):
         elif cmd == "/seguir":
             st["paused"] = False
             reply = "▶️ Listo, vuelvo a mandarte ofertas."
+        elif cmd in ("/buscar", "/borrar") and not arg:
+            reply = (f"Escribí la palabra después del comando, en el mismo mensaje.\n"
+                     f"Ejemplo: <code>{cmd} jordan 4</code>")
         elif cmd == "/buscar" and arg:
             st.setdefault("wish_added", [])
             if arg not in st["wish_added"]:
