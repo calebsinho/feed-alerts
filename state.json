@@ -4395,20 +4395,52 @@
    "usd": 6.75,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Camiseta Fresca Stone Island",
+   "link": "https://t.me/canfansoopbuy/7354",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chica Blanca Camiseta",
+   "link": "https://t.me/canfansoopbuy/7358",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.53,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Football Tracksuit（39+styles）",
+   "link": "https://t.me/cnbuyvip/699277",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "moncler t-shirt （15+）",
+   "link": "https://t.me/cnbuyvip/699285",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830892996,
  "paused": false,
  "recent": {
-  "txt:swarovski collar|swarovskicollardesde5€4estilos": 1797289813.6343148,
-  "item:weidian:7593329022": 1797289813.6343148,
-  "txt:ck under armour burberry supreme kenzo etc underwear|price8$": 1797289813.6343148,
-  "item:weidian:7632621249": 1797289813.6343148,
-  "txt:nike socks ten pack|price6usd": 1797289813.6343148,
-  "item:weidian:7632647077": 1797289813.6343148,
-  "txt:ck mens underwear three pack|price3usd": 1797289813.6343148,
-  "txt:apple airpods 3 auriculares|appleairpods3auriculares13€": 1797289813.6343148,
   "item:weidian:7492511195": 1797290414.885082,
   "txt:best spreadshee|price$8.38": 1797290414.885082,
   "item:weidian:7653907677": 1797290414.885082,
@@ -4484,6 +4516,12 @@
   "item:weidian:7496463099": 1797292823.1059003,
   "txt:lv wallet 12 colors|price$8.13": 1797292823.1059003,
   "item:weidian:7497132093": 1797293412.2561905,
-  "txt:new era hats|price$6.75": 1797293412.2561905
+  "txt:new era hats|price$6.75": 1797293412.2561905,
+  "txt:camiseta fresca stone island|camisetafrescastoneislandcamisetaalgodon,stoneisland,veranoc": 1797294013.6301138,
+  "txt:chica blanca camiseta|chicablancacamisetacamisetablanca,minigatos,ropaninos,verano": 1797294013.6301138,
+  "item:weidian:7497134007": 1797294013.6301138,
+  "txt:football tracksuit 39 styles|price$8.26": 1797294013.6301138,
+  "item:weidian:7497102451": 1797294013.6301138,
+  "txt:moncler t shirt 15|price$9.50": 1797294013.6301138
  }
 }
