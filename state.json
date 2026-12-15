@@ -989,25 +989,22 @@
    "usd": 3.84,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Burberry LV Gucci Dior scarf",
+   "link": "https://t.me/ItaliaUniversal/532343",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893001,
  "paused": false,
  "recent": {
-  "txt:apple air pods 4 9|appleairpods49€": 1797307816.1993835,
-  "item:weidian:7716732688": 1797307816.1993835,
-  "txt:syna world track set graffiti print blue 34 styles|price¥131$19.52": 1797307816.1993835,
-  "item:weidian:7499258253": 1797307816.1993835,
-  "txt:burberry t shirt|price$12.26": 1797307816.1993835,
-  "txt:bullfinds|price10.63€": 1797308414.2041173,
-  "txt:deepfinds|price9.9€": 1797308414.2041173,
-  "item:weidian:7499205077": 1797308414.2041173,
-  "txt:ralph lauren shorts 17style|price$8.13": 1797308414.2041173,
-  "item:weidian:7501091158": 1797308414.2041173,
-  "txt:summer sports suit|price$6.75": 1797308414.2041173,
-  "item:weidian:7633683063": 1797308414.2041173,
-  "txt:dior wallet|price5usd": 1797308414.2041173,
   "txt:bullfinds|price8.03€": 1797309022.1035507,
   "txt:bullfinds|price11.05€": 1797309022.1035507,
   "txt:bullfinds|price14.06€": 1797309022.1035507,
@@ -1047,7 +1044,9 @@
   "item:weidian:7633744745": 1797311414.1287298,
   "txt:amiri striped athletic socks 6 styles|price9usd": 1797311414.1287298,
   "item:weidian:7823519552": 1797311414.1287298,
-  "txt:under armour charged bandit socks|price$3.84": 1797311414.1287298
+  "txt:under armour charged bandit socks|price$3.84": 1797311414.1287298,
+  "item:weidian:7884482438": 1797312019.7343476,
+  "txt:burberry lv gucci dior scarf|price8$": 1797312019.7343476
  },
  "last_summary": "2026-12-14"
 }
