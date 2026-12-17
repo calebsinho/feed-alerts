@@ -40249,14 +40249,72 @@
    "usd": 19.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171256",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171261",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hermes Bouncing Jump Prada Americas Cup CHANEL Resort Collection ASICS Trainers Sneakers shoes",
+   "link": "https://t.me/Universalfind/825570",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gymshark RL Ralph LaurenLacosteNikeESS ESSENTIALSBurberryPURPLELV Louis VuittonCorteiz pantsjeanstrousersslacksbottomsdenimsweatpants  joggerswide‑leg",
+   "link": "https://t.me/Universalfind/825571",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.58,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler Hoodie Sweatshirt (20+)",
+   "link": "https://t.me/dress_and_more/463988",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Fendi & Dior Swimsuit",
+   "link": "https://t.me/cnbuyvip/703050",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.9,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:the north face 6|thenorthface6€": 1797546488.5366938,
-  "txt:the north face pack 3 6|thenorthfacepack36€": 1797546488.5366938,
   "item:weidian:7467903713": 1797547215.214571,
   "txt:dior shorts|price$20.11": 1797547215.214571,
   "item:weidian:7830848083": 1797547215.214571,
@@ -40312,7 +40370,19 @@
   "item:weidian:7812955091": 1797549630.4228256,
   "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1797549630.4228256,
   "item:weidian:7812955093": 1797549630.4228256,
-  "txt:nike air max 90 sneakers shoes|price19$": 1797549630.4228256
+  "txt:nike air max 90 sneakers shoes|price19$": 1797549630.4228256,
+  "item:weidian:7845369013": 1797550217.1640053,
+  "txt:repshub  repshub official store product nike under armour cp arc teryx the north face stone island waterproof jackets hiking clo|repshubofficialstoreproductnikeunderarmourcparcteryxthenorth": 1797550217.1640053,
+  "item:weidian:7851740857": 1797550217.1640053,
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods offer price 2 usfans link kakobuy li|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797550217.1640053,
+  "item:weidian:7889905681": 1797550217.1640053,
+  "txt:hermes bouncing jump prada americas cup chanel resort collection asics trainers sneakers shoes|price18$": 1797550217.1640053,
+  "item:weidian:7860307716": 1797550217.1640053,
+  "txt:gymshark rl ralph laurenlacostenikeess essentialsburberrypurplelv louis vuittoncorteiz pantsjeanstrousersslacksbottomsdenimsweatpants joggerswide leg|price9.58$": 1797550217.1640053,
+  "item:weidian:7634785640": 1797550217.1640053,
+  "txt:moncler hoodie sweatshirt 20|price9usd": 1797550217.1640053,
+  "item:weidian:7469398234": 1797550217.1640053,
+  "txt:fendi dior swimsuit|price$21.90": 1797550217.1640053
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73773,7 +73843,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 42,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
