@@ -39799,6 +39799,16 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Syna World Tracksuit",
+   "link": "https://t.me/dress_and_more/463846",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -39870,7 +39880,9 @@
   "item:weidian:7459819023": 1797544242.4546819,
   "txt:lacoste polo t shirt 16 style top|price$6.99": 1797544242.4546819,
   "item:weidian:7764949320": 1797544242.4546819,
-  "txt:name  article name cartier sunglasses price 8 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy |price8usd": 1797544242.4546819
+  "txt:name  article name cartier sunglasses price 8 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy |price8usd": 1797544242.4546819,
+  "item:weidian:7634635100": 1797544519.0767057,
+  "txt:syna world tracksuit|price13usd": 1797544519.0767057
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73331,6 +73343,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 10,
  "tandas": {}
 }
