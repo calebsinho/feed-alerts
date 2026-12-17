@@ -1179,24 +1179,28 @@ def tanda_key(post):
 def tanda_skip(st, post, now):
     """True si el post sigue una tanda dentro de la hora desde el primero: mismo texto y
     (a) el mismo primer número del código (422 3540E249 → 422 3541A100) o
-    (b) el código pegado (+1) a uno ya visto (652506 → 652507).
+    (b) el código pegado (+1) a uno ya visto (652506 → 652507), o
+    (c) en Yupoo, la misma tienda y sección aunque el código salte (0403B55 → 0427F79).
     Si no, lo anota como comienzo de una tanda nueva y devuelve False (se publica)."""
     key = tanda_key(post)
     if not key:
         return False
     base, first, num = key
+    # (c) en Yupoo: misma tienda y misma sección, aunque el código no siga un patrón
+    src = f"{post['yupoo']}|{post.get('sale_cat') or ''}" if post.get("yupoo") else None
     runs = st.setdefault("tandas", {}).setdefault(base, [])
     for r in runs:
         if now - r["start"] >= TANDA_SECONDS:
             continue
         same_first = r.get("first") == first
         next_num = num is not None and r.get("lo") is not None and r["lo"] - 1 <= num <= r["hi"] + 1
-        if same_first or next_num:
+        same_src = src is not None and r.get("src") == src
+        if same_first or next_num or same_src:
             if num is not None and r.get("lo") is not None:
                 r["lo"], r["hi"] = min(r["lo"], num), max(r["hi"], num)
             r["first"] = first
             return True
-    runs.append({"start": now, "first": first, "lo": num, "hi": num})
+    runs.append({"start": now, "first": first, "lo": num, "hi": num, "src": src})
     return False
 
 
