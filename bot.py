@@ -42,7 +42,7 @@ PRICE_RE = re.compile(
     r"|(?:€\s?\d(?:[.,]\d{1,2})?(?!\d))"                            # €5
     r"|(?:(?<![\d.])\d(?:[.,]\d{1,2})?\s?(?:€|eur|euro)(?![a-z0-9]))"         # 5€ / 5 eur
     r"|(?:(?<![\d.])\d{1,2}(?:[.,]\d{1,2})?\s?(?:zl|zł|pln|lei|ron|kr|sek)(?![a-z0-9]))"  # 19 zł / 20 lei / 50 kr
-    r"|(?:(?:r\$|rs\.?|₹)\s?\d{1,3}(?!\d))",                        # R$20 / ₹299
+    r"|(?:(?:r\$|(?<![a-z])rs\.?|₹)\s?\d{1,3}(?!\d))",                        # R$20 / ₹299
     re.IGNORECASE,
 )
 STORE_LINK_RE = re.compile(
@@ -55,7 +55,7 @@ STORE_LINK_RE = re.compile(
 # Cualquier precio (sin límite de cifras) para comparar antes/ahora.
 ANY_PRICE_RE = re.compile(
     r"(?P<cur1>[¥￥$])\s?(?P<v1>\d{1,5}(?:[.,]\d{1,2})?)"
-    r"|(?P<cur3>€|r\$|rs\.?|₹)\s?(?P<v3>\d{1,5}(?:[.,]\d{1,2})?)"
+    r"|(?P<cur3>€|r\$|(?<![a-z])rs\.?|₹)\s?(?P<v3>\d{1,5}(?:[.,]\d{1,2})?)"
     r"|(?P<v2>\d{1,5}(?:[.,]\d{1,2})?)\s?(?P<cur2>元|yuan|rmb|cny|usd|dollars?|\$|¥|€|eur|euros?|zl|zł|pln|lei|ron|kr|sek)(?![a-z0-9])",
     re.IGNORECASE,
 )
@@ -893,9 +893,31 @@ def download_image(url):
     return None
 
 
-def send_telegram(text, markup=None, photo=None):
+def yupoo_photo(post):
+    """Foto del producto de Yupoo, ya bajada (bytes), o None.
+    Sirve para los álbumes que lee el bot y para posts de Telegram con link a un álbum."""
+    store, cover = post.get("yupoo"), post.get("yupoo_cover")
+    url = post.get("url") if store else None
+    if not store:
+        text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
+        m = yupoo.ALBUM_URL_RE.search(text)
+        if not m:
+            return None
+        url, store = m.group(0), m.group(1).lower()
+    for src in (cover, None):
+        if src is None and url:
+            src = yupoo.album_photo(url)
+        if src:
+            img = yupoo.download_photo(src, store)
+            if img:
+                return img
+    return None
+
+
+def send_telegram(text, markup=None, photo=None, photo_bytes=None):
     if os.getenv("DRY_RUN"):
-        print("----" + (f"\n[foto] {photo}" if photo else "") + "\n" + text)
+        print("----" + (f"\n[foto] {photo}" if photo else "")
+              + (f"\n[foto yupoo] {len(photo_bytes)} bytes" if photo_bytes else "") + "\n" + text)
         if markup:
             for row in markup["inline_keyboard"]:
                 print("  [" + "] [".join(b["text"] for b in row) + "]")
@@ -903,7 +925,11 @@ def send_telegram(text, markup=None, photo=None):
     chat = env("TELEGRAM_CHAT_ID")
     extra = {"reply_markup": json.dumps(markup)} if markup else {}
     sent = False
-    if photo and len(text) <= 1024:
+    if photo_bytes and len(text) <= 1024:
+        r = tg("sendPhoto", files={"photo": ("foto.jpg", photo_bytes)}, chat_id=chat,
+               caption=text, parse_mode="HTML", **extra)
+        sent = r.status_code == 200
+    if not sent and photo and len(text) <= 1024:
         # Telegram no puede bajar solo las fotos de telesco.pe: las bajo yo y las subo.
         img = download_image(photo)
         if img:
@@ -1120,6 +1146,69 @@ def dup_keys(post, body, item):
     return keys
 
 
+# ------------------------------------------------------------ tandas
+
+TANDA_SECONDS = 3600  # cuánto dura la pausa de una tanda
+CODE_RE = re.compile(r"\d{4,}")
+# Código al final del título: "652506", "422 3540E249", "A123-45"...
+TAIL_CODE_RE = re.compile(r"(?:\s+[A-Za-z]{0,3}\d[\w-]*)+\s*$")
+
+
+def tanda_key(post):
+    """(texto sin el código, primer número del código, código numérico o None) de un
+    post tipo "¥~60 S⭐P⭐E⭐E T-SHIRT 652506" o "... T-SHIRT 422 3540E249".
+    None si el título no tiene código."""
+    title = post.get("title", "").strip()
+    m = TAIL_CODE_RE.search(" " + title)
+    if m and m.start() > 0:
+        rest, code = (" " + title)[:m.start()], m.group(0).strip()
+    else:
+        codes = list(CODE_RE.finditer(title))
+        if not codes:
+            return None
+        c = codes[-1]
+        rest, code = title[:c.start()] + " " + title[c.end():], c.group(0)
+    base = re.sub(r"\s+", " ", norm(rest)).strip()
+    if len(base) < 3:
+        return None
+    first = re.search(r"\d+", code).group(0)
+    num = int(code) if code.isdigit() and len(code) >= 4 else None
+    return base, first, num
+
+
+def tanda_skip(st, post, now):
+    """True si el post sigue una tanda dentro de la hora desde el primero: mismo texto y
+    (a) el mismo primer número del código (422 3540E249 → 422 3541A100) o
+    (b) el código pegado (+1) a uno ya visto (652506 → 652507).
+    Si no, lo anota como comienzo de una tanda nueva y devuelve False (se publica)."""
+    key = tanda_key(post)
+    if not key:
+        return False
+    base, first, num = key
+    runs = st.setdefault("tandas", {}).setdefault(base, [])
+    for r in runs:
+        if now - r["start"] >= TANDA_SECONDS:
+            continue
+        same_first = r.get("first") == first
+        next_num = num is not None and r.get("lo") is not None and r["lo"] - 1 <= num <= r["hi"] + 1
+        if same_first or next_num:
+            if num is not None and r.get("lo") is not None:
+                r["lo"], r["hi"] = min(r["lo"], num), max(r["hi"], num)
+            r["first"] = first
+            return True
+    runs.append({"start": now, "first": first, "lo": num, "hi": num})
+    return False
+
+
+def clean_tandas(st, now):
+    out = {}
+    for base, runs in st.get("tandas", {}).items():
+        runs = [r for r in runs if now - r["start"] < TANDA_SECONDS]
+        if runs:
+            out[base] = runs
+    st["tandas"] = out
+
+
 # ------------------------------------------------------------ main
 
 def load_seen():
@@ -1156,7 +1245,8 @@ def main():
             print("[yupoo] sin tiempo en esta corrida, sigo en la próxima", file=sys.stderr)
     except Exception as e:  # si Yupoo falla, el resto del bot sigue andando
         print(f"[yupoo] error: {e}", file=sys.stderr)
-    sent = 0
+    sent = skipped_tanda = 0
+    clean_tandas(st, now)
     # Ofertas ya avisadas hace poco (aunque haya sido en otra corrida), para no
     # repetir la misma publicación que otro canal sube unos minutos después.
     window = config.DEDUP_MINUTES * 60
@@ -1187,6 +1277,9 @@ def main():
             continue
         if not info:
             continue
+        if tanda_skip(st, p, now):
+            skipped_tanda += 1
+            continue  # parte de una tanda de 30 modelos del mismo producto: ya avisé el primero
         item = resolve_item(p.get("selftext", "") + " " + p.get("url", ""))
         info["item"] = item
         keys = dup_keys(p, body, item)
@@ -1220,14 +1313,16 @@ def main():
         })
         if st.get("paused"):
             continue
-        send_telegram(format_message(p, info), buttons(p, info), post_image(p))
+        photo = post_image(p)
+        photo_bytes = None if photo else yupoo_photo(p)
+        send_telegram(format_message(p, info), buttons(p, info), photo, photo_bytes)
         sent += 1
 
     st["recent"] = recent
     maybe_summary(st)
     save_seen(seen)
     save_state(st)
-    print(f"posts leídos: {len(posts)} · avisos enviados: {sent}"
+    print(f"posts leídos: {len(posts)} · avisos enviados: {sent} · salteados por tanda: {skipped_tanda}"
           + (" · primera corrida: solo memoricé" if first_run else "")
           + (" · en pausa" if st.get("paused") else ""))
 
