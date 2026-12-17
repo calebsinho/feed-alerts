@@ -40359,22 +40359,42 @@
    "usd": 7.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Stone island bag (23 CP)",
+   "link": "https://t.me/cnbuysheets/826195",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.01,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Supreme_AGT",
+   "link": "https://t.me/dress_and_more/464029",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior T-shirt/Hoodie（39 style TOP",
+   "link": "https://t.me/cnbuysheets/826203",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.37,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7467903713": 1797547215.214571,
-  "txt:dior shorts|price$20.11": 1797547215.214571,
-  "item:weidian:7830848083": 1797547215.214571,
-  "txt:goyard phone cases|price$6.97": 1797547215.214571,
-  "item:weidian:7716720118": 1797547215.214571,
-  "txt:best spreadshee|price$11.59": 1797547215.214571,
-  "item:weidian:7833900180": 1797547215.214571,
-  "txt:dior gold chain bracelet|price$17.36": 1797547215.214571,
-  "item:weidian:7764763396": 1797547215.214571,
-  "txt:name nike air jordan 5 shoes|price27usd": 1797547215.214571,
   "item:weidian:7844868296": 1797547834.9973958,
   "txt:repshub  repshub official store product burberry balenciaga louis vuitton gucci beach slippers plush slides offer price 17 usfan|repshubofficialstoreproductburberrybalenciagalouisvuittonguc": 1797547834.9973958,
   "item:weidian:7460169549": 1797547834.9973958,
@@ -40441,7 +40461,13 @@
   "txt:gucci caps 39 styles|price": 1797550673.4799693,
   "item:weidian:7459897601": 1797550673.4799693,
   "txt:the north face t shirt 30 cp|price$9.90": 1797550673.4799693,
-  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1797550813.4488156
+  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1797550813.4488156,
+  "item:weidian:7459506841": 1797551415.5621524,
+  "txt:stone island bag 23 cp|price$8.01": 1797551415.5621524,
+  "item:weidian:7631789009": 1797551415.5621524,
+  "txt:supreme agt|price5usd": 1797551415.5621524,
+  "item:weidian:7461759792": 1797551415.5621524,
+  "txt:dior t shirt hoodie 39 style top|price$12.37": 1797551415.5621524
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73902,7 +73928,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 206,
+ "yupoo_cursor": 170,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
