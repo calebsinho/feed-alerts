@@ -39979,19 +39979,62 @@
    "usd": 27.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171251",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior lv Balenciaga T-shirt",
+   "link": "https://t.me/cnbuysheets/826140",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310028",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.09,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "CK underwear",
+   "link": "https://t.me/cnbuysheets/826143",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.11,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Yeezy Slippers（Factory direct sales）",
+   "link": "https://t.me/cnbuyvip/703014",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.92,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price8.87€": 1797543618.8132436,
-  "item:weidian:7536151963": 1797543618.8132436,
-  "txt:stone island sweater|price$9.16": 1797543618.8132436,
-  "item:weidian:7599855742": 1797543618.8132436,
-  "txt:ralph lauren socks|price8$": 1797543618.8132436,
-  "item:weidian:7423210358": 1797543618.8132436,
-  "txt:best spreadshee|price$6.69": 1797543618.8132436,
   "txt:community hauls|communityhaulshauls1onrunningsuit€33.162chromeheartslongslee": 1797544242.4546819,
   "txt:community hauls|communityhaulshauls1ralphlaurenknittedhat€18.562offwhitehood": 1797544242.4546819,
   "txt:community hauls|communityhaulshauls1diorpants€38.862thenorthfacejackets€47.2": 1797544242.4546819,
@@ -40029,7 +40072,17 @@
   "item:weidian:7833900180": 1797547215.214571,
   "txt:dior gold chain bracelet|price$17.36": 1797547215.214571,
   "item:weidian:7764763396": 1797547215.214571,
-  "txt:name nike air jordan 5 shoes|price27usd": 1797547215.214571
+  "txt:name nike air jordan 5 shoes|price27usd": 1797547215.214571,
+  "item:weidian:7844868296": 1797547834.9973958,
+  "txt:repshub  repshub official store product burberry balenciaga louis vuitton gucci beach slippers plush slides offer price 17 usfan|repshubofficialstoreproductburberrybalenciagalouisvuittonguc": 1797547834.9973958,
+  "item:weidian:7460169549": 1797547834.9973958,
+  "txt:dior lv balenciaga t shirt|price$14.26": 1797547834.9973958,
+  "item:weidian:7629891969": 1797547834.9973958,
+  "txt:best spreadshee|price$9.09": 1797547834.9973958,
+  "item:weidian:7461614844": 1797547834.9973958,
+  "txt:ck underwear|price$6.11": 1797547834.9973958,
+  "item:weidian:7467895863": 1797547834.9973958,
+  "txt:yeezy slippers factory direct sales|price$9.92": 1797547834.9973958
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73490,6 +73543,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 198,
+ "yupoo_cursor": 46,
  "tandas": {}
 }
