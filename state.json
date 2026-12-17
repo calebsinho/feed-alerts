@@ -40349,6 +40349,16 @@
    "usd": 9.9,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54663",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -40430,7 +40440,8 @@
   "item:weidian:7843036088": 1797550673.4799693,
   "txt:gucci caps 39 styles|price": 1797550673.4799693,
   "item:weidian:7459897601": 1797550673.4799693,
-  "txt:the north face t shirt 30 cp|price$9.90": 1797550673.4799693
+  "txt:the north face t shirt 30 cp|price$9.90": 1797550673.4799693,
+  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1797550813.4488156
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73891,7 +73902,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 6,
+ "yupoo_cursor": 206,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
