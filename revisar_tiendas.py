@@ -39,7 +39,9 @@ def check(store):
         return store, "error", err, []
     cats = yupoo._sale_categories(html)
     if not cats:  # algunas tiendas muestran todas las categorías solo en /categories
-        chtml, _ = yupoo._get(f"{base}/categories")
+        chtml, cerr = yupoo._get(f"{base}/categories")
+        if chtml is None and cerr not in ("HTTP 404", "HTTP 410"):
+            return store, "error", cerr, []
         if chtml:
             cats = yupoo._sale_categories(chtml)
     return store, ("con ofertas" if cats else "sin ofertas"), "", cats
@@ -49,10 +51,16 @@ def main():
     current = yupoo.stores()
     todo = list(dict.fromkeys(current + names(CANDIDATES)))
     t0 = time.time()
-    with ThreadPoolExecutor(max_workers=16) as pool:
-        results = list(pool.map(check, todo))
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        res = {r[0]: r for r in pool.map(check, todo)}
+    # Segunda pasada, más lenta, para las que fallaron (Yupoo corta con 429 si se pide rápido)
+    retry = [s for s in todo if res[s][1] == "error" and res[s][2] not in ("con clave", "HTTP 404", "HTTP 410")]
+    if retry:
+        time.sleep(60)
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            res.update({r[0]: r for r in pool.map(check, retry)})
     took = time.time() - t0
-    res = {r[0]: r for r in results}
+    results = [res[s] for s in todo]
     with REPORT.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["tienda", "estado", "error", "categorias_de_oferta"])
@@ -64,9 +72,10 @@ def main():
           f"sin ofertas {len(todo) - len(ok) - len(errors)} · con error {len(errors)}")
     if "--write" not in sys.argv:
         return
-    # Una tienda que dio error de red queda como estaba (si ya estaba en el bot), para no
-    # sacarla por un corte; las cerradas o con clave sí se sacan.
-    keep_on_error = {s for s in errors if res[s][2] not in ("con clave", "HTTP 404", "HTTP 410")}
+    from collections import Counter
+    print("errores:", dict(Counter(res[s][2] for s in errors)))
+    # Solo quedan las que abrieron y tienen sección de ofertas.
+    keep_on_error = set()
     lines, kept, removed = [], set(), []
     for ln in yupoo.LIST_FILE.read_text(encoding="utf-8").splitlines():
         s = ln.strip()

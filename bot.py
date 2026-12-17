@@ -42,7 +42,7 @@ PRICE_RE = re.compile(
     r"|(?:€\s?\d(?:[.,]\d{1,2})?(?!\d))"                            # €5
     r"|(?:(?<![\d.])\d(?:[.,]\d{1,2})?\s?(?:€|eur|euro)(?![a-z0-9]))"         # 5€ / 5 eur
     r"|(?:(?<![\d.])\d{1,2}(?:[.,]\d{1,2})?\s?(?:zl|zł|pln|lei|ron|kr|sek)(?![a-z0-9]))"  # 19 zł / 20 lei / 50 kr
-    r"|(?:(?:r\$|rs\.?|₹)\s?\d{1,3}(?!\d))",                        # R$20 / ₹299
+    r"|(?:(?:r\$|(?<![a-z])rs\.?|₹)\s?\d{1,3}(?!\d))",                        # R$20 / ₹299
     re.IGNORECASE,
 )
 STORE_LINK_RE = re.compile(
@@ -55,7 +55,7 @@ STORE_LINK_RE = re.compile(
 # Cualquier precio (sin límite de cifras) para comparar antes/ahora.
 ANY_PRICE_RE = re.compile(
     r"(?P<cur1>[¥￥$])\s?(?P<v1>\d{1,5}(?:[.,]\d{1,2})?)"
-    r"|(?P<cur3>€|r\$|rs\.?|₹)\s?(?P<v3>\d{1,5}(?:[.,]\d{1,2})?)"
+    r"|(?P<cur3>€|r\$|(?<![a-z])rs\.?|₹)\s?(?P<v3>\d{1,5}(?:[.,]\d{1,2})?)"
     r"|(?P<v2>\d{1,5}(?:[.,]\d{1,2})?)\s?(?P<cur2>元|yuan|rmb|cny|usd|dollars?|\$|¥|€|eur|euros?|zl|zł|pln|lei|ron|kr|sek)(?![a-z0-9])",
     re.IGNORECASE,
 )

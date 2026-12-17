@@ -25,7 +25,7 @@ KEEP_SEEN = 300          # álbumes recordados por tienda
 CATS_REFRESH = 24 * 3600  # cada cuánto se vuelven a buscar las categorías de oferta
 PER_RUN = 200            # tiendas que se leen por corrida (rotan: todas se leen cada pocas corridas)
 TIME_BUDGET = 150        # segundos máximos leyendo Yupoo en una corrida
-WORKERS = 16
+WORKERS = 8
 
 EMOJI = "🈯️"  # marca los avisos que vienen de Yupoo
 
@@ -207,7 +207,9 @@ def _read_store(store, cats_cache):
     if cats is None:
         cats = _sale_categories(html)
     for cid, cname in cats[:2]:
-        chtml, _ = _get(f"{base}/categories/{cid}")
+        chtml, cerr = _get(f"{base}/categories/{cid}")
+        if chtml is None:  # lectura a medias: mejor reintentar la próxima corrida
+            return store, [], cats, f"sección {cname}: {cerr}"
         if chtml:
             albums = [(aid, title, cname, cover)
                       for aid, title, cover in _albums(chtml, True)] + albums
@@ -256,13 +258,14 @@ def fetch_yupoo(st):
             info["cats_at"] = now
         seen = set(info.get("seen", []))
         first = not info.get("init")
+        cats_done = set(info.get("cats_done", []))
         new_ids = []
         for aid, title, sale_cat, cover in albums:
             if aid in seen or aid in new_ids:
                 continue
             new_ids.append(aid)
-            if first:
-                continue  # primera vez: solo memorizo
+            if first or (sale_cat and sale_cat not in cats_done):
+                continue  # primera vez (tienda o sección): solo memorizo
             url = f"https://{store}.x.yupoo.com/albums/{aid}?uid=1"
             posts.append({
                 "id": f"yupoo:{store}:{aid}",
@@ -285,6 +288,7 @@ def fetch_yupoo(st):
         if store_posts:
             posts = [q for q in posts if q["yupoo"] != store] + sorted(
                 store_posts, key=lambda q: int(q["id"].rsplit(":", 1)[1]))
+        info["cats_done"] = sorted(cats_done | {a[2] for a in albums if a[2]})
         info["init"] = True
     print(f"[yupoo] tiendas leídas: {ok} de {len(all_stores)} (turno de {len(jobs)}) · "
           f"con error: {fail} · álbumes nuevos: {len(posts)}", file=sys.stderr)

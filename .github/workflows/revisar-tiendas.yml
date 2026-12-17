@@ -28,7 +28,10 @@ jobs:
       - run: pip install -r requirements.txt
 
       - name: Revisar tiendas con sección de ofertas
-        run: time python revisar_tiendas.py --write
+        run: |
+          time python revisar_tiendas.py --write
+          echo "=== yupoo.txt ==="; grep -v '^#' yupoo.txt | grep . | tr '\n' ' '; echo
+          sleep 120
 
       - name: Probar fotos de Yupoo
         run: |
