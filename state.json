@@ -40309,6 +40309,46 @@
    "usd": 21.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "SYL Saint Laurent DIOR GUCCI LV Louis Vuitton CB Burberry Balenciaga Off-White Moncler Prada Ralph Lauren Stone Island corteiz Hoodie Knitted crew nec",
+   "link": "https://t.me/Universalfind/825572",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ESSENTIALS/Hoodie/Straight-Leg Pants/Set/Jogger Pants/Crewneck Sweatshirt",
+   "link": "https://t.me/lovegobuyf/550294",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci Caps ( 39 + styles)",
+   "link": "https://t.me/Dr_Stone_480pp1/646942",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "The north face T-shirt (30 CP)",
+   "link": "https://t.me/cnbuysheets/826187",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -40382,7 +40422,15 @@
   "item:weidian:7634785640": 1797550217.1640053,
   "txt:moncler hoodie sweatshirt 20|price9usd": 1797550217.1640053,
   "item:weidian:7469398234": 1797550217.1640053,
-  "txt:fendi dior swimsuit|price$21.90": 1797550217.1640053
+  "txt:fendi dior swimsuit|price$21.90": 1797550217.1640053,
+  "item:weidian:7863597600": 1797550673.4799693,
+  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|price10.69$": 1797550673.4799693,
+  "item:weidian:7920993049": 1797550673.4799693,
+  "txt:essentials hoodie straight leg pants set jogger pants crewneck sweatshirt|essentialshoodiestraightlegpantssetjoggerpantscrewnecksweats": 1797550673.4799693,
+  "item:weidian:7843036088": 1797550673.4799693,
+  "txt:gucci caps 39 styles|price": 1797550673.4799693,
+  "item:weidian:7459897601": 1797550673.4799693,
+  "txt:the north face t shirt 30 cp|price$9.90": 1797550673.4799693
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73843,7 +73891,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 42,
+ "yupoo_cursor": 6,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
