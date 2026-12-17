@@ -40069,16 +40069,112 @@
    "usd": 19.56,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Lacoste shorts ( 40 + styles)",
+   "link": "https://t.me/cnbuysheets/826156",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.61,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/474704",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.48,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/474708",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.86,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/474714",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.19,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310063",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.28,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249781",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249782",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 1.07,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249793",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.62,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ferragamo Gancio Belt",
+   "link": "https://t.me/yupoochinabuy/878954",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DArticle：Goyard wallet / Goyard Travel Bag/Backpack Cap Vert Handbags Card Bag Wallets crossbody bag camera bag Bags Collection",
+   "link": "https://t.me/daubarfinds/192508",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.16,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7761994811": 1797544840.3161,
-  "txt:name nike ski mask|price5usd": 1797544840.3161,
-  "item:weidian:7833846520": 1797544840.3161,
-  "txt:dior oblique pattern belt|price$18.40": 1797544840.3161,
   "item:weidian:7629875859": 1797545419.5406666,
   "txt:olympique de marseille olympic rings tee five rings graphic 40 styles|price¥89$13.26": 1797545419.5406666,
   "item:weidian:7467848749": 1797545419.5406666,
@@ -40119,7 +40215,21 @@
   "txt:chic cartera coach|chiccarteracoachcarteracoach,coachbilletera,billeteracompact": 1797548412.9905288,
   "txt:camisetas estampadas cdg|camisetasestampadascdgcamisetascdg,cdgtshirt,camisetasmoda,t": 1797548412.9905288,
   "item:weidian:7467895827": 1797548412.9905288,
-  "txt:dior suits|price$19.56": 1797548412.9905288
+  "txt:dior suits|price$19.56": 1797548412.9905288,
+  "item:weidian:7459713411": 1797549015.2048783,
+  "txt:lacoste shorts 40 styles|price$9.61": 1797549015.2048783,
+  "txt:bullfinds|price7€": 1797549015.2048783,
+  "txt:bullfinds|price6.86$": 1797549015.2048783,
+  "txt:bullfinds|price9.53€": 1797549015.2048783,
+  "item:weidian:7631357383": 1797549015.2048783,
+  "txt:best spreadshee|price$7.28": 1797549015.2048783,
+  "txt:deepfinds|price5€": 1797549015.2048783,
+  "txt:deepfinds|price1€": 1797549015.2048783,
+  "txt:deepfinds|price13.67€": 1797549015.2048783,
+  "item:weidian:7830904115": 1797549015.2048783,
+  "txt:ferragamo gancio belt|price$8.90": 1797549015.2048783,
+  "item:weidian:7900934372": 1797549015.2048783,
+  "txt:darticle goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price4.83€": 1797549015.2048783
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73580,6 +73690,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 10,
+ "yupoo_cursor": 210,
  "tandas": {}
 }
