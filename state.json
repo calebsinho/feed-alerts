@@ -40029,21 +40029,52 @@
    "usd": 9.92,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple Air Pods / AirPods Max / Apple Watch",
+   "link": "https://t.me/HappycnfansABC/1812422",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Cartera Coach",
+   "link": "https://t.me/hacoolinkfinds/2445",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.76,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Camisetas Estampadas CDG",
+   "link": "https://t.me/hacoolinkfinds/2446",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.53,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Suits",
+   "link": "https://t.me/cnbuyvip/703020",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.56,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:community hauls|communityhaulshauls1onrunningsuit€33.162chromeheartslongslee": 1797544242.4546819,
-  "txt:community hauls|communityhaulshauls1ralphlaurenknittedhat€18.562offwhitehood": 1797544242.4546819,
-  "txt:community hauls|communityhaulshauls1diorpants€38.862thenorthfacejackets€47.2": 1797544242.4546819,
-  "item:weidian:7459819023": 1797544242.4546819,
-  "txt:lacoste polo t shirt 16 style top|price$6.99": 1797544242.4546819,
-  "item:weidian:7764949320": 1797544242.4546819,
-  "txt:name  article name cartier sunglasses price 8 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy |price8usd": 1797544242.4546819,
-  "item:weidian:7634635100": 1797544519.0767057,
-  "txt:syna world tracksuit|price13usd": 1797544519.0767057,
   "item:weidian:7761994811": 1797544840.3161,
   "txt:name nike ski mask|price5usd": 1797544840.3161,
   "item:weidian:7833846520": 1797544840.3161,
@@ -40082,7 +40113,13 @@
   "item:weidian:7461614844": 1797547834.9973958,
   "txt:ck underwear|price$6.11": 1797547834.9973958,
   "item:weidian:7467895863": 1797547834.9973958,
-  "txt:yeezy slippers factory direct sales|price$9.92": 1797547834.9973958
+  "txt:yeezy slippers factory direct sales|price$9.92": 1797547834.9973958,
+  "item:weidian:7467900509": 1797548412.9905288,
+  "txt:apple air pods airpods max apple watch|price18.9$": 1797548412.9905288,
+  "txt:chic cartera coach|chiccarteracoachcarteracoach,coachbilletera,billeteracompact": 1797548412.9905288,
+  "txt:camisetas estampadas cdg|camisetasestampadascdgcamisetascdg,cdgtshirt,camisetasmoda,t": 1797548412.9905288,
+  "item:weidian:7467895827": 1797548412.9905288,
+  "txt:dior suits|price$19.56": 1797548412.9905288
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73543,6 +73580,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 10,
  "tandas": {}
 }
