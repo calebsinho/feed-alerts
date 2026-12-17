@@ -268,7 +268,10 @@ def fetch_yupoo(st):
         if "cats_at" not in info or info["cats_at"] <= now - CATS_REFRESH:
             info["cats_at"] = now
         seen = set(info.get("seen", []))
-        first = not info.get("init")
+        # Tiendas que llegaron al tope viejo de 300: la primera vez con el arreglo solo
+        # memorizo, para no reenviar los álbumes que se habían olvidado.
+        first = not info.get("init") or (len(info.get("seen", [])) >= KEEP_SEEN
+                                          and not info.get("seen_all"))
         cats_done = set(info.get("cats_done", []))
         new_ids = []
         for aid, title, sale_cat, cover in albums:
@@ -293,7 +296,11 @@ def fetch_yupoo(st):
                 "views": 0,
                 "created_utc": now,
             })
-        info["seen"] = (new_ids + info.get("seen", []))[:KEEP_SEEN]
+        # Recuerdo siempre todo lo que muestra la tienda ahora (aunque sean más de
+        # KEEP_SEEN álbumes); si no, los que quedan afuera vuelven como "nuevos" cada corrida.
+        current = list(dict.fromkeys(a[0] for a in albums))
+        keep = max(KEEP_SEEN, len(current) + 50)
+        info["seen"] = list(dict.fromkeys(current + new_ids + info.get("seen", [])))[:keep]
         # en orden de subida (los ids de álbum crecen), así las tandas llegan en orden
         store_posts = [q for q in posts if q["yupoo"] == store]
         if store_posts:
@@ -301,6 +308,7 @@ def fetch_yupoo(st):
                 store_posts, key=lambda q: int(q["id"].rsplit(":", 1)[1]))
         info["cats_done"] = sorted(cats_done | {a[2] for a in albums if a[2]})
         info["init"] = True
+        info["seen_all"] = True
     print(f"[yupoo] tiendas leídas: {ok} de {len(all_stores)} (turno de {len(jobs)}) · "
           f"con error: {fail} · álbumes nuevos: {len(posts)}", file=sys.stderr)
     return posts
