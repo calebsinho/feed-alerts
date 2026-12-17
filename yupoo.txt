@@ -1,5 +1,6 @@
 # Tiendas de Yupoo que lee el bot (una por línea, solo el nombre antes de .x.yupoo.com).
-# Las líneas que empiezan con # se ignoran. Las tiendas con clave o cerradas no van.
+# Las líneas que empiezan con # se ignoran. Solo van tiendas con sección de ofertas o rebajas
+# (las revisa revisar_tiendas.py). Las tiendas con clave, cerradas o sin ofertas no van.
 
 # Zapatillas
 158sir

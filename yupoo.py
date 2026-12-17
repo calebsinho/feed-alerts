@@ -23,6 +23,9 @@ UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
 LIST_FILE = Path(__file__).with_name("yupoo.txt")
 KEEP_SEEN = 300          # álbumes recordados por tienda
 CATS_REFRESH = 24 * 3600  # cada cuánto se vuelven a buscar las categorías de oferta
+PER_RUN = 200            # tiendas que se leen por corrida (rotan: todas se leen cada pocas corridas)
+TIME_BUDGET = 150        # segundos máximos leyendo Yupoo en una corrida
+WORKERS = 16
 
 EMOJI = "🈯️"  # marca los avisos que vienen de Yupoo
 
@@ -88,6 +91,8 @@ def sale_word(text):
     return m.group(0) if m else None
 
 
+PHOTO_RE = re.compile(r"""(?:https?:)?//photo\.yupoo\.com/[^"'\s<>]+?\.(?:jpe?g|png|webp)""", re.I)
+ORIGIN_RE = re.compile(r'data-origin-src="((?:https?:)?//photo\.yupoo\.com/[^"]+)"', re.I)
 ALBUM_RE = re.compile(r'<a\b[^>]*href="(/albums/(\d+)[^"]*)"[^>]*>', re.I)
 CATEGORY_RE = re.compile(r'<a\b[^>]*href="(/categories/(\d+)[^"]*)"[^>]*>(.*?)</a>', re.I | re.S)
 TITLE_ATTR_RE = re.compile(r'title="([^"]*)"', re.I)
@@ -118,8 +123,17 @@ def _get(url):
         return None, e.__class__.__name__
 
 
-def _albums(html):
-    """[(id, título)] de una página de lista de álbumes, en orden."""
+def _full(url):
+    """URL de foto de Yupoo completa y en tamaño mediano."""
+    url = unescape(url)
+    if url.startswith("//"):
+        url = "https:" + url
+    return re.sub(r"/(?:small|square|thumb)\.(jpe?g|png|webp)$", r"/medium.\1", url, flags=re.I)
+
+
+def _albums(html, with_cover=False):
+    """[(id, título)] de una página de lista de álbumes, en orden.
+    Con with_cover=True devuelve [(id, título, foto de portada o None)]."""
     out, seen = [], set()
     for m in ALBUM_RE.finditer(html):
         aid = m.group(2)
@@ -127,15 +141,46 @@ def _albums(html):
             continue
         tag = m.group(0)
         t = TITLE_ATTR_RE.search(tag)
+        block = html[m.end():m.end() + 1500].split("</a>")[0]
         title = unescape(t.group(1)).strip() if t else ""
         if not title:  # si el <a> no tiene title, uso el texto que le sigue
-            after = html[m.end():m.end() + 600]
-            title = unescape(TAG_RE.sub(" ", after.split("</a>")[0])).strip()
+            title = unescape(TAG_RE.sub(" ", block[:600])).strip()
         title = re.sub(r"\s+", " ", title)
         if title:
             seen.add(aid)
-            out.append((aid, title))
+            if with_cover:
+                ph = PHOTO_RE.search(block)
+                out.append((aid, title, _full(ph.group(0)) if ph else None))
+            else:
+                out.append((aid, title))
     return out
+
+
+ALBUM_URL_RE = re.compile(r"https?://([a-z0-9-]+)\.x\.yupoo\.com/albums/\d+[^\s\"'<>]*", re.I)
+
+
+def album_photo(url):
+    """Primera foto de un álbum de Yupoo (URL), o None."""
+    html, _ = _get(url)
+    if not html:
+        return None
+    m = ORIGIN_RE.search(html) or PHOTO_RE.search(html)
+    return _full(m.group(1) if m.re is ORIGIN_RE else m.group(0)) if m else None
+
+
+def download_photo(url, store=None):
+    """Baja una foto de Yupoo. Yupoo la bloquea si no se pide desde su propia página
+    (header Referer), así que la pido como si viniera del álbum."""
+    ref = f"https://{store}.x.yupoo.com/" if store else "https://yupoo.com/"
+    try:
+        r = requests.get(url, headers={"User-Agent": UA, "Referer": ref}, timeout=15)
+        if (r.status_code == 200 and r.content and len(r.content) < 10_000_000
+                and r.headers.get("content-type", "image").startswith("image")):
+            return r.content
+        print(f"[foto yupoo] HTTP {r.status_code}: {url[:80]}", file=sys.stderr)
+    except requests.RequestException as e:
+        print(f"[foto yupoo] {e.__class__.__name__}", file=sys.stderr)
+    return None
 
 
 def _sale_categories(html):
@@ -157,14 +202,15 @@ def _read_store(store, cats_cache):
     html, err = _get(f"{base}/albums")
     if html is None:
         return store, [], cats_cache, err
-    albums = [(aid, title, None) for aid, title in _albums(html)]
+    albums = [(aid, title, None, cover) for aid, title, cover in _albums(html, True)]
     cats = cats_cache
     if cats is None:
         cats = _sale_categories(html)
     for cid, cname in cats[:2]:
         chtml, _ = _get(f"{base}/categories/{cid}")
         if chtml:
-            albums = [(aid, title, cname) for aid, title in _albums(chtml)] + albums
+            albums = [(aid, title, cname, cover)
+                      for aid, title, cover in _albums(chtml, True)] + albums
     return store, albums, cats, None
 
 
@@ -172,15 +218,30 @@ def fetch_yupoo(st):
     """Álbumes nuevos de todas las tiendas. Usa y actualiza st['yupoo']."""
     data = st.setdefault("yupoo", {})
     now = time.time()
+    all_stores = stores()
+    # Rotación: cada corrida lee PER_RUN tiendas, siguiendo desde donde quedó la anterior.
+    start = st.get("yupoo_cursor", 0) % max(len(all_stores), 1)
+    turn = (all_stores[start:] + all_stores[:start])[:PER_RUN]
     jobs = []
-    for store in stores():
+    for store in turn:
         info = data.get(store, {})
         fresh = info.get("cats_at", 0) > now - CATS_REFRESH
         jobs.append((store, info.get("cats") if fresh else None))
 
-    with ThreadPoolExecutor(max_workers=12) as pool:
-        results = list(pool.map(lambda j: _read_store(*j), jobs))
+    results = []
+    pool = ThreadPoolExecutor(max_workers=WORKERS)
+    futures = [pool.submit(_read_store, *j) for j in jobs]
+    deadline = time.time() + TIME_BUDGET
+    for f in futures:
+        try:
+            results.append(f.result(timeout=max(0.1, deadline - time.time())))
+        except Exception:  # se pasó del tiempo: el resto queda para la próxima
+            break
+    pool.shutdown(wait=False, cancel_futures=True)
+    st["yupoo_cursor"] = (start + len(results)) % max(len(all_stores), 1)
 
+    for gone in set(data) - set(all_stores):  # tiendas que ya no están en yupoo.txt
+        data.pop(gone, None)
     posts, ok, fail = [], 0, 0
     for store, albums, cats, err in results:
         info = data.setdefault(store, {})
@@ -196,7 +257,7 @@ def fetch_yupoo(st):
         seen = set(info.get("seen", []))
         first = not info.get("init")
         new_ids = []
-        for aid, title, sale_cat in albums:
+        for aid, title, sale_cat, cover in albums:
             if aid in seen or aid in new_ids:
                 continue
             new_ids.append(aid)
@@ -214,11 +275,17 @@ def fetch_yupoo(st):
                 "sale_word": None if sale_cat else sale_word(title),
                 "link": url,
                 "image": None,
+                "yupoo_cover": cover,
                 "views": 0,
                 "created_utc": now,
             })
         info["seen"] = (new_ids + info.get("seen", []))[:KEEP_SEEN]
+        # en orden de subida (los ids de álbum crecen), así las tandas llegan en orden
+        store_posts = [q for q in posts if q["yupoo"] == store]
+        if store_posts:
+            posts = [q for q in posts if q["yupoo"] != store] + sorted(
+                store_posts, key=lambda q: int(q["id"].rsplit(":", 1)[1]))
         info["init"] = True
-    print(f"[yupoo] tiendas leídas: {ok} · con error: {fail} · álbumes nuevos: {len(posts)}",
-          file=sys.stderr)
+    print(f"[yupoo] tiendas leídas: {ok} de {len(all_stores)} (turno de {len(jobs)}) · "
+          f"con error: {fail} · álbumes nuevos: {len(posts)}", file=sys.stderr)
     return posts
