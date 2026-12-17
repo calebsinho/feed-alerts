@@ -1148,7 +1148,7 @@ def dup_keys(post, body, item):
 
 # ------------------------------------------------------------ tandas
 
-TANDA_SECONDS = 3600  # cuánto dura la pausa de una tanda
+TANDA_SECONDS = 30 * 60  # cuánto dura la pausa de una tanda (30 min)
 CODE_RE = re.compile(r"\d{4,}")
 # Código al final del título: "652506", "422 3540E249", "A123-45"...
 TAIL_CODE_RE = re.compile(r"(?:\s+[A-Za-z]{0,3}\d[\w-]*)+\s*$")
@@ -1177,7 +1177,7 @@ def tanda_key(post):
 
 
 def tanda_skip(st, post, now):
-    """True si el post sigue una tanda dentro de la hora desde el primero: mismo texto y
+    """True si el post sigue una tanda dentro de los 30 min desde el primero: mismo texto y
     (a) el mismo primer número del código (422 3540E249 → 422 3541A100) o
     (b) el código pegado (+1) a uno ya visto (652506 → 652507), o
     (c) en Yupoo, la misma tienda y sección aunque el código salte (0403B55 → 0427F79).
