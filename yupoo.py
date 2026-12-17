@@ -210,8 +210,16 @@ def _read_store(store, cats_cache):
     if cats is None:
         cats = _sale_categories(html)
     for cid, cname in cats[:2]:
-        chtml, cerr = _get(f"{base}/categories/{cid}")
-        if chtml is None:  # lectura a medias: mejor reintentar la próxima corrida
+        # Las subsecciones de Yupoo solo abren con ?isSubCate=true; sin eso dan 404.
+        for q in ("", "?isSubCate=true", "?isSubCate=false"):
+            chtml, cerr = _get(f"{base}/categories/{cid}{q}")
+            if chtml is not None or cerr != "HTTP 404":
+                break
+        if chtml is None and cerr == "HTTP 404":
+            print(f"[yupoo] {store}: no abre la sección {cname} (404), sigo con el resto",
+                  file=sys.stderr)
+            continue
+        if chtml is None:  # lectura a medias (429, corte): mejor reintentar la próxima corrida
             return store, [], cats, f"sección {cname}: {cerr}"
         if chtml:
             albums = [(aid, title, cname, cover)
