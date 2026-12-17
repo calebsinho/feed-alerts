@@ -1,0 +1,63 @@
+name: Revisar tiendas Yupoo (prueba)
+
+# Solo lectura: no usa secretos, no manda nada a Telegram y no sube cambios.
+# Deja el informe y la lista nueva de tiendas como archivo descargable.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - revisar_tiendas.py
+      - tiendas_candidatas.txt
+      - .github/workflows/revisar-tiendas.yml
+
+permissions:
+  contents: read
+
+jobs:
+  revisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - run: pip install -r requirements.txt
+
+      - name: Revisar tiendas con sección de ofertas
+        run: time python revisar_tiendas.py --write
+
+      - name: Probar fotos de Yupoo
+        run: |
+          python - <<'PY'
+          import yupoo
+          stores = [l.strip() for l in open("yupoo.txt") if l.strip() and not l.startswith("#")][:3]
+          for s in stores:
+              html, err = yupoo._get(f"https://{s}.x.yupoo.com/albums")
+              albums = yupoo._albums(html or "", with_cover=True)[:1]
+              for aid, title, cover in albums:
+                  url = cover or yupoo.album_photo(f"https://{s}.x.yupoo.com/albums/{aid}")
+                  data = yupoo.download_photo(url, s) if url else None
+                  print(s, aid, "foto:", len(data) if data else None, "bytes")
+          PY
+
+      - name: Corrida de prueba del bot (DRY_RUN, 2 veces)
+        env:
+          DRY_RUN: "1"
+        run: |
+          for i in 1 2; do
+            start=$(date +%s)
+            timeout 600 python bot.py | tail -40
+            echo "Corrida $i: $(( $(date +%s) - start )) segundos"
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tiendas
+          path: |
+            tiendas_ofertas.csv
+            yupoo.txt
