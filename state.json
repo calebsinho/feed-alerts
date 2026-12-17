@@ -39929,16 +39929,62 @@
    "usd": 6.42,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior shorts",
+   "link": "https://t.me/cnbuyvip/702995",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.11,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Phone Cases",
+   "link": "https://t.me/yupoochinabuy/878922",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.97,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310009",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.59,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior Gold Chain Bracelet",
+   "link": "https://t.me/yupoochinabuy/878926",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.36,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "name:Nike Air Jordan 5 shoes",
+   "link": "https://t.me/dress_and_more/463912",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 27.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7634703302": 1797543022.8143027,
-  "txt:gucci belt|price9usd": 1797543022.8143027,
-  "item:weidian:7634687466": 1797543022.8143027,
-  "txt:lv gloves|price6usd": 1797543022.8143027,
   "txt:bullfinds|price8.87€": 1797543618.8132436,
   "item:weidian:7536151963": 1797543618.8132436,
   "txt:stone island sweater|price$9.16": 1797543618.8132436,
@@ -39973,7 +40019,17 @@
   "item:weidian:7761943489": 1797546022.259029,
   "txt:name  article name lv wallet price 7 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy link loon|price7usd": 1797546022.259029,
   "txt:the north face 6|thenorthface6€": 1797546488.5366938,
-  "txt:the north face pack 3 6|thenorthfacepack36€": 1797546488.5366938
+  "txt:the north face pack 3 6|thenorthfacepack36€": 1797546488.5366938,
+  "item:weidian:7467903713": 1797547215.214571,
+  "txt:dior shorts|price$20.11": 1797547215.214571,
+  "item:weidian:7830848083": 1797547215.214571,
+  "txt:goyard phone cases|price$6.97": 1797547215.214571,
+  "item:weidian:7716720118": 1797547215.214571,
+  "txt:best spreadshee|price$11.59": 1797547215.214571,
+  "item:weidian:7833900180": 1797547215.214571,
+  "txt:dior gold chain bracelet|price$17.36": 1797547215.214571,
+  "item:weidian:7764763396": 1797547215.214571,
+  "txt:name nike air jordan 5 shoes|price27usd": 1797547215.214571
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73434,6 +73490,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 234,
+ "yupoo_cursor": 198,
  "tandas": {}
 }
