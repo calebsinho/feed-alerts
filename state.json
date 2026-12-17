@@ -39809,28 +39809,32 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "name:Nike Ski Mask",
+   "link": "https://t.me/dress_and_more/463850",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Oblique Pattern Belt",
+   "link": "https://t.me/yupoochinabuy/878892",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.4,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7926918640": 1797541225.8435879,
-  "txt:off white out of office mcqueen shoes|price$18.52": 1797541225.8435879,
-  "item:weidian:7926795258": 1797541225.8435879,
-  "txt:chrome hearts hoodie|price$9.05": 1797541225.8435879,
-  "item:weidian:7926854914": 1797541225.8435879,
-  "txt:louis vuitton skate shoes lv trainer shoes sneakers|price$21.85": 1797541225.8435879,
-  "item:weidian:7926964550": 1797541225.8435879,
-  "txt:balenciaga sweater hoodies|price$16.28": 1797541225.8435879,
-  "item:weidian:7923858675": 1797541225.8435879,
-  "txt:syna world x nike nike nocta polo ralph lauren syna world essentials ess angel palm celine philip plein denim tears hellstar corteiz celine moncler ho|price$8.93": 1797541225.8435879,
-  "item:weidian:7923765119": 1797541225.8435879,
-  "txt:calvin klein kenzo versace fendi lacoste puma dior armani burberry underwear boxer briefs|price$8.55": 1797541225.8435879,
-  "item:weidian:7760610065": 1797541225.8435879,
-  "txt:name chanel glasses|price8usd": 1797541225.8435879,
-  "item:weidian:7911064159": 1797541225.8435879,
-  "txt:darticle stone island t shirts tee sweatshirt hoodie pants sweaters crew neck sweatshirts|price8.09€": 1797541225.8435879,
   "item:weidian:7631852807": 1797541813.3919168,
   "txt:best spreadshee|price$3.57": 1797541813.3919168,
   "item:weidian:7879107820": 1797541813.3919168,
@@ -39882,7 +39886,11 @@
   "item:weidian:7764949320": 1797544242.4546819,
   "txt:name  article name cartier sunglasses price 8 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy |price8usd": 1797544242.4546819,
   "item:weidian:7634635100": 1797544519.0767057,
-  "txt:syna world tracksuit|price13usd": 1797544519.0767057
+  "txt:syna world tracksuit|price13usd": 1797544519.0767057,
+  "item:weidian:7761994811": 1797544840.3161,
+  "txt:name nike ski mask|price5usd": 1797544840.3161,
+  "item:weidian:7833846520": 1797544840.3161,
+  "txt:dior oblique pattern belt|price$18.40": 1797544840.3161
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73343,6 +73351,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 10,
+ "yupoo_cursor": 210,
  "tandas": {}
 }
