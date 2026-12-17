@@ -39829,16 +39829,52 @@
    "usd": 18.4,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Olympique de Marseille Olympic Rings Tee Five Rings Graphic [40 styles]",
+   "link": "https://t.me/cnbuyfinds/1309958",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "EE Shorts",
+   "link": "https://t.me/cnbuyvip/702974",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.64,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Denim Tears Set",
+   "link": "https://t.me/cnbuysheets/826109",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.61,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton  Thick-soled Velcro slippers shoes",
+   "link": "https://t.me/hipobuyfindsesp/111179",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.16,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7631852807": 1797541813.3919168,
-  "txt:best spreadshee|price$3.57": 1797541813.3919168,
-  "item:weidian:7879107820": 1797541813.3919168,
-  "txt:burberry hoodies sweatshirts sweaters down jacket|burberryhoodies,sweatshirts,sweaters,downjackethighquality13": 1797541813.3919168,
   "txt:corteiz gorro de punto|corteizgorrodepuntodesde4€12estilos": 1797542235.238761,
   "item:weidian:7931391191": 1797542235.238761,
   "txt:darticle syna world x nike nike nocta polo ralph lauren syna world essentials 1977 set angel palm celine philip plein hoodie denim tears hel|price10.32€": 1797542235.238761,
@@ -39890,7 +39926,14 @@
   "item:weidian:7761994811": 1797544840.3161,
   "txt:name nike ski mask|price5usd": 1797544840.3161,
   "item:weidian:7833846520": 1797544840.3161,
-  "txt:dior oblique pattern belt|price$18.40": 1797544840.3161
+  "txt:dior oblique pattern belt|price$18.40": 1797544840.3161,
+  "item:weidian:7629875859": 1797545419.5406666,
+  "txt:olympique de marseille olympic rings tee five rings graphic 40 styles|price¥89$13.26": 1797545419.5406666,
+  "item:weidian:7467848749": 1797545419.5406666,
+  "txt:ee shorts|price$9.64": 1797545419.5406666,
+  "item:weidian:7461795936": 1797545419.5406666,
+  "txt:denim tears set|price$9.61": 1797545419.5406666,
+  "txt:louis vuitton thick soled velcro slippers shoes|price16.05€": 1797545419.5406666
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73351,6 +73394,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 210,
+ "yupoo_cursor": 174,
  "tandas": {}
 }
