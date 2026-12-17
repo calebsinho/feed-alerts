@@ -39909,6 +39909,26 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "THE NORTH FACE —-> 6€",
+   "link": "https://t.me/hacooesp/47391",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.42,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "THE NORTH FACE (pack 3) —-> 6€",
+   "link": "https://t.me/hacooesp/47392",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.42,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -39951,7 +39971,9 @@
   "item:weidian:7896394380": 1797546022.259029,
   "txt:darticle chanel beanie lv knitted hat louis vuitton scarf set cap rl ralph lauren scarf nike gloves|price6.26€": 1797546022.259029,
   "item:weidian:7761943489": 1797546022.259029,
-  "txt:name  article name lv wallet price 7 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy link loon|price7usd": 1797546022.259029
+  "txt:name  article name lv wallet price 7 usd weidian link cnfans link kakobuy link oopbuy link mulebuy link allchinabuy link loon|price7usd": 1797546022.259029,
+  "txt:the north face 6|thenorthface6€": 1797546488.5366938,
+  "txt:the north face pack 3 6|thenorthfacepack36€": 1797546488.5366938
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73412,6 +73434,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 138,
+ "yupoo_cursor": 234,
  "tandas": {}
 }
