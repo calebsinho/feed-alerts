@@ -39469,6 +39469,26 @@
    "usd": 8.65,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1309845",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.57,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry hoodies, sweatshirts, sweaters，down jacket",
+   "link": "https://t.me/cnfansfranca/734840",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.22,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -39705,7 +39725,11 @@
   "item:weidian:7760610065": 1797541225.8435879,
   "txt:name chanel glasses|price8usd": 1797541225.8435879,
   "item:weidian:7911064159": 1797541225.8435879,
-  "txt:darticle stone island t shirts tee sweatshirt hoodie pants sweaters crew neck sweatshirts|price8.09€": 1797541225.8435879
+  "txt:darticle stone island t shirts tee sweatshirt hoodie pants sweaters crew neck sweatshirts|price8.09€": 1797541225.8435879,
+  "item:weidian:7631852807": 1797541813.3919168,
+  "txt:best spreadshee|price$3.57": 1797541813.3919168,
+  "item:weidian:7879107820": 1797541813.3919168,
+  "txt:burberry hoodies sweatshirts sweaters down jacket|burberryhoodies,sweatshirts,sweaters,downjackethighquality13": 1797541813.3919168
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -57075,12 +57099,6 @@
    ],
    "cats_at": 1797525586.299625,
    "seen": [
-    "267110555",
-    "267109930",
-    "267108779",
-    "267108007",
-    "267107270",
-    "267106925",
     "258194692",
     "256452756",
     "252021597",
@@ -57102,6 +57120,12 @@
     "235967950",
     "235967880",
     "235967817",
+    "267110555",
+    "267109930",
+    "267108779",
+    "267108007",
+    "267107270",
+    "267106925",
     "267106591",
     "267105680",
     "267105385",
@@ -57226,7 +57250,8 @@
    "cats_done": [
     "Anti-Promo"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hch-vip": {
    "cats": [
@@ -57309,7 +57334,8 @@
    "cats_done": [
     "Clearance Sale（Only One）"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hcxb": {
    "cats": [
@@ -57391,7 +57417,8 @@
    "cats_done": [
     "特惠套餐，组合"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hebyshop": {
    "cats": [
@@ -57510,7 +57537,8 @@
     "Factory promotion",
     "Promotion"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "heimayeezy": {
    "cats": [
@@ -57628,7 +57656,8 @@
    "cats_done": [
     "断码特价区"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hema168": {
    "cats": [
@@ -57746,7 +57775,8 @@
    "cats_done": [
     "低价清仓产品"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hotclubjersey": {
    "cats": [
@@ -57843,7 +57873,8 @@
     "Cheap Soccer Jerseys Whatsapp: +86 13251290757",
     "Cheap Soccer Jerseys,Football Jerseys Yupoo"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "huangjcb2010": {
    "cats": [
@@ -57966,7 +57997,8 @@
    "cats_done": [
     "special offer"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hwf13579000": {
    "cats": [
@@ -58074,7 +58106,8 @@
    "cats_done": [
     "特价款式"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "hxl1688": {
    "cats": [
@@ -58086,7 +58119,8 @@
    "cats_at": 1797525586.299625,
    "seen": [],
    "cats_done": [],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "iurare": {
    "cats": [
@@ -58183,7 +58217,8 @@
     "111787944"
    ],
    "cats_done": [],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "iyuebaby": {
    "cats": [
@@ -58346,7 +58381,8 @@
     "Special Price Scarf",
     "Special price style, single style single piece"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jeffyeezy": {
    "cats": [
@@ -58450,7 +58486,8 @@
    "cats_done": [
     "Special sale"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jersey-top": {
    "cats": [
@@ -58547,7 +58584,8 @@
    "cats_done": [
     "🔥Mystery Box (LIMITED OFFER)🔥"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jerseyyupoo": {
    "cats": [
@@ -58672,7 +58710,8 @@
    "cats_done": [
     "Other offer"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jessieyeezy": {
    "cats": [
@@ -58776,7 +58815,8 @@
     "260623101"
    ],
    "cats_done": [],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jimioptical": {
    "cats": [
@@ -58825,7 +58865,8 @@
     "Christmas Sale",
     "Limited Stock Clearance Sale"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jm8888": {
    "cats": [
@@ -59036,7 +59077,8 @@
     "现货 TN3代，断码严重",
     "现货 ，基本断，不补款 2021 Nike Air VaporMax 2021，真标真气垫，断码严重"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "jmp81314": {
    "cats": [
@@ -59320,7 +59362,8 @@
     "🔥名牌●促銷包🔥",
     "🔥名牌●促銷錢包🔥"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "joyjerseys": {
    "cats": [
@@ -59413,7 +59456,8 @@
    "cats_done": [
     "Joy Deals AAAA Jerseys WhatsApp:+86 16602027525"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kaletakicks": {
    "cats": [
@@ -59618,7 +59662,8 @@
    "cats_done": [
     "★★Special Sale★★"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kapao": {
    "cats": [
@@ -59726,7 +59771,8 @@
    "cats_done": [
     "Anti-Promo"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kara2018": {
    "cats": [
@@ -59959,7 +60005,8 @@
    "cats_done": [
     "【Special Sale!!!】"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kdi220": {
    "cats": [
@@ -60045,7 +60092,8 @@
    "cats_done": [
     "🎁🎁Special Discount"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kickgost": {
    "cats": [
@@ -60097,7 +60145,8 @@
    "cats_done": [
     "清仓捡漏款"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kickssneakers": {
    "cats": [
@@ -60189,7 +60238,8 @@
    "cats_done": [
     "【On Sales】"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kingsemsport": {
    "cats": [
@@ -60252,7 +60302,8 @@
    "cats_done": [
     "OTHER OFFER"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kingsemsport2": {
    "cats": [
@@ -60381,7 +60432,8 @@
    "cats_done": [
     "Other offer"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "kklux123": {
    "cats": [
@@ -60398,7 +60450,8 @@
    "cats_done": [
     "2026 summer sales"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "lady-mia": {
    "cats": [
@@ -60616,7 +60669,8 @@
     "💍Accessories on sale💍",
     "🔥Special offers🔥"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "lee-fashion": {
    "cats": [
@@ -60751,7 +60805,8 @@
    "cats_done": [
     "Big sales"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "leokicks": {
    "cats": [
@@ -60919,7 +60974,8 @@
    "cats_done": [
     "Special Sale!!!"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "li-jersey": {
    "cats": [
@@ -61006,7 +61062,8 @@
    "cats_done": [
     "Exclusive sale"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "lindayeezy": {
    "cats": [
@@ -61154,7 +61211,8 @@
    "cats_done": [
     "Special Sale"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "lisa100": {
    "cats": [
@@ -61222,7 +61280,8 @@
    "cats_done": [
     "📢 Hot Sale"
    ],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "lisasneaker": {
    "cats": [
@@ -61339,7 +61398,8 @@
     "264902751"
    ],
    "cats_done": [],
-   "init": true
+   "init": true,
+   "seen_all": true
   },
   "listshoes": {
    "cats": [
@@ -73130,161 +73190,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 113,
+ "yupoo_cursor": 77,
  "tandas": {
-  "🔥sale🔥¥~128←178 d⭐n⭐m t⭐⭐rs hoodie (im 170cm 60kg i wear size l in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "532068",
-    "lo": 532068,
-    "hi": 532068,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥sale🔥¥~79 ra⭐️ph ⭐️au⭐️en t-shirt (im 170cm 60kg i wear size m in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "5708230",
-    "lo": 5708230,
-    "hi": 5708233,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥sale🔥¥~228←258 stussy jacket fleece (im 170cm 60kg i wear size m in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "60730211",
-    "lo": 60730211,
-    "hi": 60730211,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~76 c⭐️rh⭐️rtt t-shirt (im 170cm 60kg i wear size s in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "580412",
-    "lo": 580412,
-    "hi": 580412,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥sale🔥¥~ 88 a⭐️i t-shirt (im 170cm 60kg i wear size s in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "5904317",
-    "lo": 5904317,
-    "hi": 5904317,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥sale🔥¥~415 ← 588 m⭐⭐⭐⭐⭐r down jacket (im 170cm 60kg i wear size 2 in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "5917201",
-    "lo": 5917201,
-    "hi": 5917201,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~76 t⭐m⭐⭐⭐l⭐⭐d t-shirt (im 170cm 60kg i wear size l in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "51019319",
-    "lo": 51019319,
-    "hi": 51019319,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~65 c⭐️rh⭐️rtt t-shirt (im 170cm 60kg i wear size s in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "642301",
-    "lo": 642301,
-    "hi": 642301,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "¥~68 s⭐️p⭐️e⭐️e t-shirt (im 170cm 60kg i wear size xl in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "663061",
-    "lo": 663061,
-    "hi": 663061,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~68 y⭐⭐ng⭐a t-shirt (im 170cm 60kg i wear size s in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "671430",
-    "lo": 671430,
-    "hi": 671430,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥sale🔥¥~378 p⭐a⭐a down jacket (im 170cm 60kg i wear size xl in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "60720201",
-    "lo": 60720201,
-    "hi": 60720201,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~78 r⭐l⭐ t-shirt (im 170cm 60kg i wear size m in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "672400",
-    "lo": 672400,
-    "hi": 672400,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~78 c⭐s⭐bl⭐⭐c⭐ t-shirt (im 170cm 60kg i wear size m in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "672402",
-    "lo": 672402,
-    "hi": 672402,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥¥~78 c⭐rt⭐⭐z t-shirt (im 170cm 60kg i wear size l in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "672401",
-    "lo": 672401,
-    "hi": 672401,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "🔥sale🔥¥~78 r⭐l⭐ long-sleeve (im 170cm 60kg i wear size m in the photo)": [
-   {
-    "start": 1797539861.2756035,
-    "first": "60910302",
-    "lo": 60910302,
-    "hi": 60910302,
-    "src": "rainbowreps|🔥SALE🔥"
-   }
-  ],
-  "ysl": [
-   {
-    "start": 1797539861.2756035,
-    "first": "100",
-    "lo": null,
-    "hi": null,
-    "src": "buyclothes|Hot Sale Perfume"
-   }
-  ],
-  "ysl perfume": [
-   {
-    "start": 1797539861.2756035,
-    "first": "100",
-    "lo": null,
-    "hi": null,
-    "src": "buyclothes|Hot Sale Perfume"
-   }
-  ],
   "giuseppe zanotti yupoo gz": [
    {
     "start": 1797540619.482169,
@@ -73625,6 +73532,15 @@
     "lo": 61203536,
     "hi": 61203536,
     "src": "rainbowreps|🔥🔥🔥HOT SALES PRODUCTS"
+   }
+  ],
+  "aj4/asics gel-nyc/mc.queen shoes/dior b22 b30/lv shoes/louboutin shoes/nike mind 001/hermes bouncing/chanel cc runner sneakers/newbalance 【high qua": [
+   {
+    "start": 1797541813.3919168,
+    "first": "9060",
+    "lo": 9060,
+    "hi": 9060,
+    "src": null
    }
   ]
  }
