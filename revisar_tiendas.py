@@ -38,13 +38,28 @@ def check(store):
     if html is None:
         return store, "error", err, []
     cats = yupoo._sale_categories(html)
+    names_seen = all_cats(html)
     if not cats:  # algunas tiendas muestran todas las categorías solo en /categories
         chtml, cerr = yupoo._get(f"{base}/categories")
         if chtml is None and cerr not in ("HTTP 404", "HTTP 410"):
             return store, "error", cerr, []
         if chtml:
             cats = yupoo._sale_categories(chtml)
-    return store, ("con ofertas" if cats else "sin ofertas"), "", cats
+            names_seen += all_cats(chtml)
+    if not cats:  # para revisar a mano qué secciones tiene: van en la columna de error
+        return store, "sin ofertas", " | ".join(dict.fromkeys(names_seen))[:400], []
+    return store, "con ofertas", "", cats
+
+
+def all_cats(html):
+    out = []
+    for m in yupoo.CATEGORY_RE.finditer(html):
+        t = yupoo.TITLE_ATTR_RE.search(m.group(0))
+        n = yupoo.unescape(t.group(1) if t else yupoo.TAG_RE.sub(" ", m.group(3))).strip()
+        n = " ".join(n.split())
+        if n:
+            out.append(n)
+    return out
 
 
 def main():
@@ -63,13 +78,22 @@ def main():
     results = [res[s] for s in todo]
     with REPORT.open("w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
-        w.writerow(["tienda", "estado", "error", "categorias_de_oferta"])
+        w.writerow(["tienda", "estado", "error_o_secciones", "categorias_de_oferta"])
         for store, status, err, cats in results:
             w.writerow([store, status, err, " | ".join(n for _, n in cats)])
     ok = [s for s in todo if res[s][1] == "con ofertas"]
     errors = [s for s in todo if res[s][1] == "error"]
     print(f"revisadas {len(todo)} en {took:.0f} s · con ofertas {len(ok)} · "
           f"sin ofertas {len(todo) - len(ok) - len(errors)} · con error {len(errors)}")
+    from collections import Counter
+    words = Counter()
+    for st_, status, err, _ in results:
+        if status == "sin ofertas":
+            words.update({w.lower() for w in err.split(" | ") if w})
+    sin_cats = sum(1 for r in results if r[1] == "sin ofertas" and not r[2])
+    print(f"sin ofertas y sin ninguna sección: {sin_cats}")
+    print("secciones más comunes en tiendas sin ofertas:",
+          " ; ".join(f"{w} ({n})" for w, n in words.most_common(150)))
     if "--write" not in sys.argv:
         return
     from collections import Counter

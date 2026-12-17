@@ -1150,36 +1150,53 @@ def dup_keys(post, body, item):
 
 TANDA_SECONDS = 3600  # cuánto dura la pausa de una tanda
 CODE_RE = re.compile(r"\d{4,}")
+# Código al final del título: "652506", "422 3540E249", "A123-45"...
+TAIL_CODE_RE = re.compile(r"(?:\s+[A-Za-z]{0,3}\d[\w-]*)+\s*$")
 
 
 def tanda_key(post):
-    """(texto sin el código, código) de un post tipo "¥~60 S⭐P⭐E⭐E T-SHIRT 652506".
-    None si el título no tiene un código numérico (4 cifras o más)."""
-    title = post.get("title", "")
-    codes = list(CODE_RE.finditer(title))
-    if not codes:
-        return None
-    m = codes[-1]
-    base = re.sub(r"\s+", " ", norm(title[:m.start()] + " " + title[m.end():])).strip()
+    """(texto sin el código, primer número del código, código numérico o None) de un
+    post tipo "¥~60 S⭐P⭐E⭐E T-SHIRT 652506" o "... T-SHIRT 422 3540E249".
+    None si el título no tiene código."""
+    title = post.get("title", "").strip()
+    m = TAIL_CODE_RE.search(" " + title)
+    if m and m.start() > 0:
+        rest, code = (" " + title)[:m.start()], m.group(0).strip()
+    else:
+        codes = list(CODE_RE.finditer(title))
+        if not codes:
+            return None
+        c = codes[-1]
+        rest, code = title[:c.start()] + " " + title[c.end():], c.group(0)
+    base = re.sub(r"\s+", " ", norm(rest)).strip()
     if len(base) < 3:
         return None
-    return base, int(m.group(0))
+    first = re.search(r"\d+", code).group(0)
+    num = int(code) if code.isdigit() and len(code) >= 4 else None
+    return base, first, num
 
 
 def tanda_skip(st, post, now):
-    """True si el post sigue una tanda: mismo texto y código pegado (+1) a uno ya
-    avisado o salteado, dentro de la hora desde el primero. Si no, lo anota como
-    comienzo de una tanda nueva y devuelve False (se publica normal)."""
+    """True si el post sigue una tanda dentro de la hora desde el primero: mismo texto y
+    (a) el mismo primer número del código (422 3540E249 → 422 3541A100) o
+    (b) el código pegado (+1) a uno ya visto (652506 → 652507).
+    Si no, lo anota como comienzo de una tanda nueva y devuelve False (se publica)."""
     key = tanda_key(post)
     if not key:
         return False
-    base, code = key
+    base, first, num = key
     runs = st.setdefault("tandas", {}).setdefault(base, [])
     for r in runs:
-        if now - r["start"] < TANDA_SECONDS and r["lo"] - 1 <= code <= r["hi"] + 1:
-            r["lo"], r["hi"] = min(r["lo"], code), max(r["hi"], code)
+        if now - r["start"] >= TANDA_SECONDS:
+            continue
+        same_first = r.get("first") == first
+        next_num = num is not None and r.get("lo") is not None and r["lo"] - 1 <= num <= r["hi"] + 1
+        if same_first or next_num:
+            if num is not None and r.get("lo") is not None:
+                r["lo"], r["hi"] = min(r["lo"], num), max(r["hi"], num)
+            r["first"] = first
             return True
-    runs.append({"start": now, "lo": code, "hi": code})
+    runs.append({"start": now, "first": first, "lo": num, "hi": num})
     return False
 
 
