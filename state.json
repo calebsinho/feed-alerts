@@ -239,22 +239,72 @@
    "usd": 5.34,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "NIKE Hoodie",
+   "link": "https://t.me/AlphaFinds/442324",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Trapstar Sudadera con capucha con cremallera completa",
+   "link": "https://t.me/AlphaFinds/442325",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Jordan 1 AJ 1 High-Top (estilo 40)",
+   "link": "https://t.me/AlphaFinds/442326",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada",
+   "link": "https://t.me/AlphaFinds/442337",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Palace Sunglasses",
+   "link": "https://t.me/yupoochinabuy/879120",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.6,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Longsleeve",
+   "link": "https://t.me/usfanseu/201725",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7712795989": 1797555621.6938536,
-  "txt:tommy hilfiger flag stripe swim shorts classic flag band 7 styles|price¥82$12.16": 1797555621.6938536,
-  "item:weidian:7765041166": 1797555621.6938536,
-  "txt:name supreme bag|price5usd": 1797555621.6938536,
-  "item:weidian:7469359326": 1797555621.6938536,
-  "txt:psd ice silk underwear collection|price$8.26": 1797555621.6938536,
-  "item:weidian:7629961711": 1797555621.6938536,
-  "txt:polo ralph lauren polo cap classic embroidered beige 6 styles|price¥58$8.64": 1797555621.6938536,
-  "item:weidian:7765014344": 1797555621.6938536,
-  "txt:name supreme bag|price6usd": 1797555621.6938536,
   "item:weidian:7762000675": 1797556239.6043527,
   "txt:name supreme bag|price8usd": 1797556239.6043527,
   "item:weidian:7467484841": 1797556239.6043527,
@@ -296,7 +346,19 @@
   "item:weidian:7835877650": 1797558641.435537,
   "txt:adidas yeezy slide sandals|price$9.20": 1797558641.435537,
   "item:weidian:7835810764": 1797559028.5178146,
-  "txt:stone island beanie|price$5.34": 1797559028.5178146
+  "txt:stone island beanie|price$5.34": 1797559028.5178146,
+  "item:weidian:7899808920": 1797559232.8371668,
+  "txt:nike hoodie|price$8": 1797559232.8371668,
+  "item:weidian:7896665529": 1797559232.8371668,
+  "txt:trapstar sudadera con capucha con cremallera completa|price$10": 1797559232.8371668,
+  "item:weidian:7899779090": 1797559232.8371668,
+  "txt:nike air jordan 1 aj 1 high top estilo 40|price$20": 1797559232.8371668,
+  "item:weidian:7902154596": 1797559232.8371668,
+  "txt:canada  product canada goose stone island polo ralph lauren lacoste half zip sweatshirt long sleeve pullover cotton casual spor|price$4": 1797559232.8371668,
+  "item:weidian:7832822605": 1797559232.8371668,
+  "txt:palace sunglasses|price$4.60": 1797559232.8371668,
+  "item:weidian:7700345900": 1797559232.8371668,
+  "txt:nike longsleeve|price9.32$": 1797559232.8371668
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -28872,6 +28934,8 @@
     "266889829",
     "266889819",
     "266889809",
+    "267142411",
+    "267142370",
     "267141473",
     "267141436",
     "266992722",
@@ -33855,6 +33919,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 188,
+ "yupoo_cursor": 62,
  "tandas": {}
 }
