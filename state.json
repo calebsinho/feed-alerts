@@ -3349,21 +3349,112 @@
    "usd": 8.38,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph Lauren hat  (15%off)",
+   "link": "https://t.me/Cnfansofficial/200535",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.56,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "YSL Saint Laurent/CB Cole Buxton/Dior/AMI/Studios sweater hoodie",
+   "link": "https://t.me/ItaliaUniversal/532817",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hermes Louis Vuitton Gucci AMIRI Diesel",
+   "link": "https://t.me/ItaliaUniversal/532820",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior VERSACE CHANEL Maison Francis Perfume",
+   "link": "https://t.me/ItaliaUniversal/532821",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Tracksuit",
+   "link": "https://t.me/dress_and_more/465053",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1311265",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.28,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LV Louis Vuitton Belt",
+   "link": "https://t.me/cnbuyvip/703669",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.92,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike Shox TL（Limited Time Offer",
+   "link": "https://t.me/cnfansbuyvip/607386",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior Set",
+   "link": "https://t.me/cnbuysheets/826792",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.18,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Camiseta Carhartt Tendencia",
+   "link": "https://t.me/DavidTheTester/2206",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.65,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7468863886": 1797586823.4591098,
-  "txt:ee shorts|price¥88$12.22": 1797586823.4591098,
-  "txt:chic billetera dior|chicbilleteradiorcarteradior,diorbilletera,billeteramujer,ta": 1797586823.4591098,
-  "item:weidian:7593329022": 1797586823.4591098,
-  "txt:ck under armour burberry supreme kenzo etc underwear|price8$": 1797586823.4591098,
-  "item:weidian:7468804760": 1797586823.4591098,
-  "txt:brasil tees|price¥99$13.75": 1797586823.4591098,
-  "item:weidian:7835071717": 1797586823.4591098,
-  "txt:acne studios belt|price$6.25": 1797586823.4591098,
   "item:weidian:7822175575": 1797587416.1702042,
   "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1797587416.1702042,
   "item:weidian:7833197486": 1797587416.1702042,
@@ -3434,7 +3525,26 @@
   "item:weidian:7239355309": 1797589819.8452857,
   "txt:bape bag|price$9": 1797589819.8452857,
   "item:weidian:7711093793": 1797589819.8452857,
-  "txt:best spreadshee|price$8.38": 1797589819.8452857
+  "txt:best spreadshee|price$8.38": 1797589819.8452857,
+  "item:weidian:7629457512": 1797590428.8192706,
+  "txt:ralph lauren hat 15 off|price9.56$": 1797590428.8192706,
+  "item:weidian:7758173644": 1797590428.8192706,
+  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price19$": 1797590428.8192706,
+  "item:weidian:7870504832": 1797590428.8192706,
+  "txt:hermes louis vuitton gucci amiri diesel|price8$": 1797590428.8192706,
+  "item:weidian:7806373957": 1797590428.8192706,
+  "txt:dior versace chanel maison francis perfume|price16$": 1797590428.8192706,
+  "item:weidian:7633724319": 1797590428.8192706,
+  "txt:nike tracksuit|price5usd": 1797590428.8192706,
+  "item:weidian:7630901576": 1797590428.8192706,
+  "txt:best spreadshee|price$7.28": 1797590428.8192706,
+  "item:weidian:7466769645": 1797590428.8192706,
+  "txt:lv louis vuitton belt|price¥80$11.11": 1797590428.8192706,
+  "item:weidian:7715213053": 1797590428.8192706,
+  "txt:nike shox tl limited time offer|price39.60": 1797590428.8192706,
+  "item:weidian:7458422952": 1797590428.8192706,
+  "txt:dior set|price$17.18": 1797590428.8192706,
+  "txt:camiseta carhartt tendencia|camisetacarhartttendenciacamisetacarhartt,carhartttee,carhar": 1797590428.8192706
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -32981,6 +33091,10 @@
     "264340348",
     "264352166",
     "264235233",
+    "267119886",
+    "267093851",
+    "267085636",
+    "267084775",
     "266705743",
     "266705666",
     "265372207",
@@ -33000,10 +33114,6 @@
     "265728746",
     "265728213",
     "265709364",
-    "265706071",
-    "265705788",
-    "265605556",
-    "265605354",
     "266681087",
     "266680681",
     "266678751",
@@ -33049,7 +33159,11 @@
     "264500928",
     "264500916",
     "264500910",
-    "264500901"
+    "264500901",
+    "265706071",
+    "265705788",
+    "265605556",
+    "265605354"
    ],
    "cats_done": [
     "Sale"
@@ -37763,6 +37877,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 180,
+ "yupoo_cursor": 29,
  "tandas": {}
 }
