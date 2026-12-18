@@ -399,6 +399,56 @@
    "usd": 8.19,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Louis Vuitton  GUCCI GUESS Dior hand shoulder bags",
+   "link": "https://t.me/daubuyfinds/138019",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.91,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton  Thick-soled Velcro slippers shoes",
+   "link": "https://t.me/hipobuyfindsesp/111179",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.2,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry scarf   （8 style）",
+   "link": "https://t.me/cnbuyvip/703229",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Polo Ralph Lauren Half-Zip Sweater",
+   "link": "https://t.me/yupoochinabuy/879158",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.73,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chrome Hearts Clear Frame Eyewear",
+   "link": "https://t.me/yupoochinabuy/879166",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.49,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -454,7 +504,15 @@
   "item:weidian:7635161978": 1797561631.9036276,
   "txt:best spreadshee|price$20.80": 1797561631.9036276,
   "item:weidian:7837604062": 1797561631.9036276,
-  "txt:nike s new quick drying sportswear|price$8.19": 1797561631.9036276
+  "txt:nike s new quick drying sportswear|price$8.19": 1797561631.9036276,
+  "txt:louis vuitton gucci guess dior hand shoulder bags|price12.05€": 1797562240.460363,
+  "txt:louis vuitton thick soled velcro slippers shoes|price16.05€": 1797562240.460363,
+  "item:weidian:7469275074": 1797562240.460363,
+  "txt:burberry scarf 8 style|price$9.50": 1797562240.460363,
+  "item:weidian:7832757575": 1797562240.460363,
+  "txt:polo ralph lauren half zip sweater|price$15.73": 1797562240.460363,
+  "item:weidian:7832787267": 1797562240.460363,
+  "txt:chrome hearts clear frame eyewear|price$5.49": 1797562240.460363
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -34123,6 +34181,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 140,
+ "yupoo_cursor": 45,
  "tandas": {}
 }
