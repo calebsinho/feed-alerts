@@ -6279,23 +6279,29 @@
    "usd": 5.53,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Trendy Camiseta Stussy",
+   "link": "https://t.me/canfansoopbuy/7403",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.13,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7756766357": 1797619233.4808617,
-  "txt:cc price 128cny|ccprice128cnydiscountedproductsnorefundnoexchange": 1797619233.4808617,
-  "item:weidian:7845226693": 1797619233.4808617,
-  "txt:ac price 268cny|acprice268cnydiscountedproductsnorefundnoexchange": 1797619233.4808617,
-  "txt:calvin klein briefs|price5$": 1797619818.7822957,
   "item:weidian:7935381604": 1797620440.6404574,
   "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797620440.6404574,
   "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797621038.5450878,
   "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797621616.2408226,
   "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797621616.2408226,
-  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797621616.2408226
+  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797621616.2408226,
+  "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797623419.5126247
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -40966,7 +40972,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 135,
+ "yupoo_cursor": 99,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41810,7 +41816,8 @@
     "hipobuyfindsesp/111325",
     "hipobuyfindsesp/111329",
     "hipobuyfindsesp/111338",
-    "hipobuyfindsesp/111347"
+    "hipobuyfindsesp/111347",
+    "hipobuyfindsesp/111348"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41834,7 +41841,8 @@
     "daubuyfinds/138166",
     "daubuyfinds/138175",
     "daubuyfinds/138176",
-    "daubuyfinds/138177"
+    "daubuyfinds/138177",
+    "daubuyfinds/138183"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -42618,7 +42626,14 @@
     "DavidTheTester/2210",
     "DavidTheTester/2211",
     "DavidTheTester/2212",
-    "DavidTheTester/2213"
+    "DavidTheTester/2213",
+    "DavidTheTester/2214",
+    "DavidTheTester/2215",
+    "DavidTheTester/2216",
+    "DavidTheTester/2217",
+    "DavidTheTester/2218",
+    "DavidTheTester/2219",
+    "DavidTheTester/2220"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1303942",
@@ -42997,6 +43012,15 @@
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:267170157"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7403",
+    "canfansoopbuy/7404",
+    "canfansoopbuy/7405",
+    "canfansoopbuy/7406",
+    "canfansoopbuy/7407",
+    "canfansoopbuy/7408",
+    "canfansoopbuy/7409"
    ]
   },
   "sent": [
@@ -43044,7 +43068,8 @@
    "yupoo:thethunder",
    "yupoo:tmf001",
    "tg:hoobuyfinds5",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "tg:canfansoopbuy"
   ],
   "blocked": [
    "yupoo:hotclubjersey",
