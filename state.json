@@ -6139,6 +6139,26 @@
    "usd": 16.3,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67895",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 22.56,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chanel The North Face Canada Goose Louis Vuitton Moncler Lacoste Chrome Hearts Burberry Arc'teryx Fendi Ralph Lauren beanie knit hat woolen hat skullc",
+   "link": "https://t.me/daubuyfinds/138157",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.18,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -6149,7 +6169,10 @@
   "txt:gucci graphic print t shirt|guccigraphicprinttshirt$11.83": 1797613788.3235457,
   "txt:dior gucci lv burberry lacoste bags top quality|price13.15€": 1797614419.6536026,
   "item:weidian:7932836073": 1797615021.5383863,
-  "txt:ugg lace up sneakers fuzzy|price16.30$": 1797615021.5383863
+  "txt:ugg lace up sneakers fuzzy|price16.30$": 1797615021.5383863,
+  "item:weidian:7919950975": 1797615620.9161866,
+  "txt:  item new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes price 22 56 |price22.56$": 1797615620.9161866,
+  "txt:chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry arc teryx fendi ralph lauren beanie knit hat woolen hat skullc|price9.5€": 1797615620.9161866
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -10647,6 +10670,15 @@
     "249059484",
     "81533869",
     "86381703",
+    "267237021",
+    "267237015",
+    "267237009",
+    "267237004",
+    "267236996",
+    "267236991",
+    "267236975",
+    "267236972",
+    "267236968",
     "267237098",
     "267237095",
     "267237050",
@@ -10661,15 +10693,21 @@
     "267236923",
     "267236918",
     "267236911",
-    "267236907",
-    "267236904",
-    "267236902",
-    "267236895",
-    "267236891",
-    "267236844",
-    "267236833",
-    "267236823",
-    "267236816",
+    "257503916",
+    "253830598",
+    "253830593",
+    "253830587",
+    "253830585",
+    "253830571",
+    "253830577",
+    "253830581",
+    "254137072",
+    "254137070",
+    "254137034",
+    "254137028",
+    "254137021",
+    "254137015",
+    "254137006",
     "264326863",
     "254845412",
     "254845409",
@@ -10693,15 +10731,6 @@
     "254662915",
     "254662910",
     "254662907",
-    "267237021",
-    "267237015",
-    "267237009",
-    "267237004",
-    "267236996",
-    "267236991",
-    "267236975",
-    "267236972",
-    "267236968",
     "267081092",
     "267081081",
     "267081075",
@@ -10725,6 +10754,15 @@
     "258562473",
     "258562464",
     "258556329",
+    "267236907",
+    "267236904",
+    "267236902",
+    "267236895",
+    "267236891",
+    "267236844",
+    "267236833",
+    "267236823",
+    "267236816",
     "265969318",
     "265968676",
     "265968329",
@@ -10884,22 +10922,7 @@
     "266421618",
     "266661880",
     "266661877",
-    "266661874",
-    "266661867",
-    "266661865",
-    "253706505",
-    "253706314",
-    "255650981",
-    "253135503",
-    "253135495",
-    "253135486",
-    "253135491",
-    "253135476",
-    "253706117",
-    "253705885",
-    "253706004",
-    "253135507",
-    "256920811"
+    "266661874"
    ],
    "init": true,
    "cats_done": [
@@ -40791,7 +40814,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 82,
+ "yupoo_cursor": 46,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40900,7 +40923,8 @@
     "hacoouk/218575",
     "hacoouk/218585",
     "hacoouk/218595",
-    "hacoouk/218605"
+    "hacoouk/218605",
+    "hacoouk/218615"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
@@ -40949,7 +40973,11 @@
     "pandaxhoobuy/259203",
     "pandaxhoobuy/259258",
     "pandaxhoobuy/259266",
-    "pandaxhoobuy/259275"
+    "pandaxhoobuy/259275",
+    "pandaxhoobuy/259367",
+    "pandaxhoobuy/259371",
+    "pandaxhoobuy/259374",
+    "pandaxhoobuy/259378"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38257",
@@ -41577,7 +41605,9 @@
     "repplug1/886860",
     "repplug1/886861",
     "repplug1/886862",
-    "repplug1/886863"
+    "repplug1/886863",
+    "repplug1/886864",
+    "repplug1/886865"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111244",
@@ -41597,7 +41627,8 @@
     "hipobuyfindsesp/111290",
     "hipobuyfindsesp/111299",
     "hipobuyfindsesp/111308",
-    "hipobuyfindsesp/111314"
+    "hipobuyfindsesp/111314",
+    "hipobuyfindsesp/111320"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41616,7 +41647,8 @@
     "daubuyfinds/138153",
     "daubuyfinds/138154",
     "daubuyfinds/138155",
-    "daubuyfinds/138156"
+    "daubuyfinds/138156",
+    "daubuyfinds/138157"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -42559,7 +42591,9 @@
     "compartiendolinkshacoo/34238",
     "compartiendolinkshacoo/34239",
     "compartiendolinkshacoo/34240",
-    "compartiendolinkshacoo/34241"
+    "compartiendolinkshacoo/34241",
+    "compartiendolinkshacoo/34242",
+    "compartiendolinkshacoo/34243"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/176626",
@@ -42788,7 +42822,8 @@
    "tg:pandabuyvip",
    "tg:hoobuy_find",
    "tg:allchinabuyfinds",
-   "yupoo:jinlaifu888"
+   "yupoo:jinlaifu888",
+   "tg:pandaxhoobuy"
   ]
  }
 }
