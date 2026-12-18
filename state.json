@@ -4279,42 +4279,22 @@
    "usd": 8.26,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1311413",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.28,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7666379659": 1797591019.388302,
-  "txt:ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater 40 styles|price$14.22": 1797591019.388302,
-  "item:weidian:7839330514": 1797591019.388302,
-  "txt:lv gucci burberry loewe amiri moncler gd gallery dept acne studios margiela cp sup supreme prada balenciaga celineteetshirtt shirts collect|price10$": 1797591019.388302,
-  "item:weidian:7846868411": 1797591019.388302,
-  "txt:canada goose burberry moncler down jacket|price17$": 1797591019.388302,
-  "item:weidian:7387859654": 1797591019.388302,
-  "txt:best spreadshee|price$8.17": 1797591019.388302,
-  "item:weidian:7633758197": 1797591019.388302,
-  "txt:hat 40 style top|price7usd": 1797591019.388302,
-  "item:weidian:7668542070": 1797591019.388302,
-  "txt:nike x nocta tech fleece hoodie suits set|price$13": 1797591019.388302,
-  "item:weidian:7870115256": 1797591019.388302,
-  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1797591019.388302,
-  "item:weidian:7551604586": 1797591019.388302,
-  "txt:versace dior tom ford creed perfume|price$13": 1797591019.388302,
-  "item:weidian:7636710440": 1797591019.388302,
-  "txt:lv beanie knitted hat louis vuitton scarf set ralph lauren cap ralph lauren scarf|price6usd": 1797591019.388302,
-  "item:weidian:7770421880": 1797591019.388302,
-  "txt:cartier sunglasses|price8usd": 1797591019.388302,
-  "item:weidian:7466753933": 1797591019.388302,
-  "txt:dior t shirt 40 style top|price¥139$19.31": 1797591019.388302,
-  "txt:2011 12 real madrid windbreaker jackets yupoo|201112realmadridwindbreakerjacketsyupoolaligaleaguecheapsocc": 1797591019.388302,
-  "txt:26 27 real madrid training soccer suit yupoo|2627realmadridtrainingsoccersuityupoolaligaleaguecheapsoccer": 1797591019.388302,
-  "txt:2017 18 man united third retro cheap soccer jerseys yupoo|201718manunitedthirdretrocheapsoccerjerseysyupoopremierleagu": 1797591019.388302,
-  "txt:2016 17 man united third retro cheap soccer jerseys yupoo|201617manunitedthirdretrocheapsoccerjerseysyupoopremierleagu": 1797591019.388302,
-  "txt:26 27 tenerife third kids cheap soccer jerseys and shorts yupoo|2627tenerifethirdkidscheapsoccerjerseysandshortsyupoolaligal": 1797591019.388302,
-  "txt:26 27 bologna cheap soccer jerseys yupoo|2627bolognacheapsoccerjerseysyupoo": 1797591019.388302,
-  "txt:26 27 manchester city fourth kids cheap soccer jerseys and shorts yupoo|2627manchestercityfourthkidscheapsoccerjerseysandshortsyupoo": 1797591019.388302,
-  "txt:26 27 bohemia special cheap soccer jerseys yupoo|2627bohemiaspecialcheapsoccerjerseysyupoo": 1797591019.388302,
   "item:weidian:7657856527": 1797591624.2034147,
   "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|yslsaintlaurentcbcolebuxtondioramistudiossweaterhoodiecssbuy": 1797591624.2034147,
   "item:weidian:7636648816": 1797591624.2034147,
@@ -4423,7 +4403,9 @@
   "item:weidian:7930892969": 1797594619.2930105,
   "txt:c p company phone cases|price$2": 1797594619.2930105,
   "item:weidian:7466719823": 1797594619.2930105,
-  "txt:nike sports t shirt shorts set|price$8.26": 1797594619.2930105
+  "txt:nike sports t shirt shorts set|price$8.26": 1797594619.2930105,
+  "item:weidian:7630928816": 1797595220.5578132,
+  "txt:best spreadshee|price$7.28": 1797595220.5578132
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -8064,6 +8046,11 @@
     "192203024",
     "192203448",
     "192203718",
+    "267229337",
+    "267229327",
+    "267229315",
+    "267229301",
+    "267229291",
     "192722663",
     "192721816",
     "192721421",
@@ -38772,6 +38759,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 101,
+ "yupoo_cursor": 65,
  "tandas": {}
 }
