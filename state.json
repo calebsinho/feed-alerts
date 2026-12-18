@@ -40489,21 +40489,32 @@
    "usd": 11.71,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Moncler T-shirt",
+   "link": "https://t.me/cnbuysheets/826241",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.44,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310225",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.24,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7863597600": 1797550673.4799693,
-  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|price10.69$": 1797550673.4799693,
-  "item:weidian:7920993049": 1797550673.4799693,
-  "txt:essentials hoodie straight leg pants set jogger pants crewneck sweatshirt|essentialshoodiestraightlegpantssetjoggerpantscrewnecksweats": 1797550673.4799693,
-  "item:weidian:7843036088": 1797550673.4799693,
-  "txt:gucci caps 39 styles|price": 1797550673.4799693,
-  "item:weidian:7459897601": 1797550673.4799693,
-  "txt:the north face t shirt 30 cp|price$9.90": 1797550673.4799693,
-  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1797550813.4488156,
   "item:weidian:7459506841": 1797551415.5621524,
   "txt:stone island bag 23 cp|price$8.01": 1797551415.5621524,
   "item:weidian:7631789009": 1797551415.5621524,
@@ -40529,7 +40540,11 @@
   "item:weidian:7632130551": 1797553213.1040323,
   "txt:burberry beanie|price6usd": 1797553213.1040323,
   "item:weidian:7467507065": 1797553817.5579033,
-  "txt:the north face gucci t shirt 40 style top|price$11.71": 1797553817.5579033
+  "txt:the north face gucci t shirt 40 style top|price$11.71": 1797553817.5579033,
+  "item:weidian:7461214418": 1797554415.4705708,
+  "txt:moncler t shirt|price$8.44": 1797554415.4705708,
+  "item:weidian:7631625033": 1797554415.4705708,
+  "txt:best spreadshee|price$6.24": 1797554415.4705708
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -74027,6 +74042,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 226,
+ "yupoo_cursor": 190,
  "tandas": {}
 }
