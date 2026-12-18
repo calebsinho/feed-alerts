@@ -1009,23 +1009,42 @@
    "usd": 6.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gallery Dept T-SHIRT",
+   "link": "https://t.me/dress_and_more/464513",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Stone Island  sweater down jacket",
+   "link": "https://t.me/dress_and_more/464516",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310685",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.36,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7812955093": 1797565818.9078279,
-  "txt:nike air max 90 sneakers shoes|price19$": 1797565818.9078279,
-  "txt:yupoo luxury cheap down jacket code ccc1103|yupooluxurycheapdownjacketcodeccc1103blackfridaysale": 1797565818.9078279,
-  "txt:yupoo high quality perfect down jacket code ccc1104|yupoohighqualityperfectdownjacketcodeccc1104blackfridaysale": 1797565818.9078279,
-  "txt:yupoo perfect quality down jacket code ccc1105|yupooperfectqualitydownjacketcodeccc1105blackfridaysale": 1797565818.9078279,
-  "txt:yupoo valentino down jacket code ccc1106|yupoovalentinodownjacketcodeccc1106blackfridaysale": 1797565818.9078279,
-  "txt:yupoo loewe down jacket code ccc1109|yupooloewedownjacketcodeccc1109blackfridaysale": 1797565818.9078279,
-  "txt:yupoo top quality online store down jacket code ccc1110|yupootopqualityonlinestoredownjacketcodeccc1110blackfridaysa": 1797565818.9078279,
-  "txt:yupoo designer 1 1 down jacket code ccc1112|yupoodesigner11downjacketcodeccc1112blackfridaysale": 1797565818.9078279,
-  "txt:yupoo maxmara down jacket code ccc1114|yupoomaxmaradownjacketcodeccc1114blackfridaysale": 1797565818.9078279,
-  "txt:yupoo flawless down jacket code ccc1115|yupooflawlessdownjacketcodeccc1115blackfridaysale": 1797565818.9078279,
   "item:weidian:7635033202": 1797566439.7334826,
   "txt:lv burberry belt|price8usd": 1797566439.7334826,
   "item:weidian:7459168437": 1797566439.7334826,
@@ -1051,7 +1070,13 @@
   "item:weidian:7761940469": 1797569416.8130772,
   "txt:supreme underwear panties three pack 10|price2usd": 1797569416.8130772,
   "item:weidian:7764948264": 1797569416.8130772,
-  "txt:under armour t shirt shorts suit set 15|price6usd": 1797569416.8130772
+  "txt:under armour t shirt shorts suit set 15|price6usd": 1797569416.8130772,
+  "item:weidian:7761993763": 1797570018.9803796,
+  "txt:gallery dept t shirt|price7usd": 1797570018.9803796,
+  "item:weidian:7635092788": 1797570018.9803796,
+  "txt:stone island sweater down jacket|price13usd": 1797570018.9803796,
+  "item:weidian:7632071762": 1797570018.9803796,
+  "txt:best spreadshee|price$9.36": 1797570018.9803796
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -1600,6 +1625,13 @@
    ],
    "cats_at": 1797492039.0737422,
    "seen": [
+    "267161658",
+    "267161653",
+    "267161632",
+    "267161583",
+    "267161580",
+    "267161545",
+    "267161504",
     "267161012",
     "267160997",
     "267160950",
@@ -30907,6 +30939,7 @@
     "267151347",
     "267151341",
     "267151336",
+    "267151331",
     "267025276",
     "267025272",
     "267025264",
@@ -34856,6 +34889,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 154,
  "tandas": {}
 }
