@@ -6329,13 +6329,35 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Estilo Carhartt Gorro",
+   "link": "https://t.me/hacoolinkfinds/2461",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/748885",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:calvin klein briefs|price5$": 1797633618.3989458
+  "txt:calvin klein briefs|price5$": 1797633618.3989458,
+  "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797636020.360857,
+  "txt:universal top find|price18$": 1797636020.360857
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -41089,7 +41111,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 56,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -43183,7 +43205,14 @@
     "cnfansuniversal/748790",
     "cnfansuniversal/748791",
     "cnfansuniversal/748792",
-    "cnfansuniversal/748796"
+    "cnfansuniversal/748796",
+    "cnfansuniversal/748879",
+    "cnfansuniversal/748883",
+    "cnfansuniversal/748884",
+    "cnfansuniversal/748885",
+    "cnfansuniversal/748889",
+    "cnfansuniversal/748892",
+    "cnfansuniversal/748896"
    ],
    "yupoo:artisanfootball": [
     "yupoo:artisanfootball:267293233",
@@ -43250,7 +43279,8 @@
    "yupoo:tmf001",
    "tg:hoobuyfinds5",
    "tg:hacoofam",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:cnfansuniversal"
   ],
   "blocked": [
    "yupoo:hotclubjersey",
