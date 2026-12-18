@@ -6315,10 +6315,6 @@
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797621038.5450878,
-  "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797621616.2408226,
-  "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797621616.2408226,
-  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797621616.2408226,
   "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797623419.5126247,
   "item:weidian:7935383598": 1797624025.2938673,
   "txt:120y em max 95 sale|120yemmax95sale": 1797624025.2938673,
@@ -40996,7 +40992,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 227,
+ "yupoo_cursor": 191,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41202,7 +41198,8 @@
     "enlaces_hacoo/38280",
     "enlaces_hacoo/38282",
     "enlaces_hacoo/38287",
-    "enlaces_hacoo/38289"
+    "enlaces_hacoo/38289",
+    "enlaces_hacoo/38290"
    ],
    "tg:oopbuy": [
     "oopbuy/305206",
@@ -42955,7 +42952,8 @@
    "tg:allreplica": [
     "allreplica/12473",
     "allreplica/12474",
-    "allreplica/12475"
+    "allreplica/12475",
+    "allreplica/12476"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170148",
@@ -43164,7 +43162,8 @@
    "tg:repplug1",
    "tg:w2cfinds",
    "tg:fashionrep",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:enlaces_hacoo"
   ]
  }
 }
