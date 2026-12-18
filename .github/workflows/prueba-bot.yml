@@ -1,0 +1,40 @@
+name: Probar bot (DRY_RUN, solo rama)
+
+# Solo lectura: no usa secretos, no manda nada a Telegram y no sube cambios.
+on:
+  push:
+    branches: ["claude/**"]
+    paths:
+      - bot.py
+      - yupoo.py
+      - config.py
+      - .github/workflows/prueba-bot.yml
+
+permissions:
+  contents: read
+
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Corrida de prueba (DRY_RUN, 2 veces)
+        env:
+          DRY_RUN: "1"
+        run: |
+          git fetch -q origin main
+          git show origin/main:seen.json > seen.json
+          git show origin/main:state.json > state.json
+          for i in 1 2; do
+            start=$(date +%s)
+            timeout 600 python bot.py > out.txt 2> err.txt || true
+            grep -c "Primer post del día" out.txt || true
+            grep "inunda\|tiendas leídas\|Traceback" err.txt | head -40 || true
+            tail -2 out.txt
+            echo "Corrida $i: $(( $(date +%s) - start )) segundos"
+          done
