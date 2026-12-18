@@ -1109,6 +1109,46 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Lacoste T-shirt (40 CP)",
+   "link": "https://t.me/cnbuysheets/826504",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Supreme underwear collection",
+   "link": "https://t.me/dress_and_more/464563",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "雷蛇 Viper Sports Sunglasses",
+   "link": "https://t.me/yupoochinabuy/879319",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.94,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior suit (38 CP)",
+   "link": "https://t.me/cnbuysheets/826512",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.94,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1146,7 +1186,15 @@
   "item:weidian:7835832634": 1797571237.0146468,
   "txt:air jordan 4 retro sneakers|price$13.06": 1797571237.0146468,
   "item:weidian:7632168239": 1797571237.0146468,
-  "txt:ralph lauren socks 6 pairs|price5usd": 1797571237.0146468
+  "txt:ralph lauren socks 6 pairs|price5usd": 1797571237.0146468,
+  "item:weidian:7459207903": 1797571823.8725722,
+  "txt:lacoste t shirt 40 cp|price$8.59": 1797571823.8725722,
+  "item:weidian:7635144282": 1797571823.8725722,
+  "txt:supreme underwear collection|price3usd": 1797571823.8725722,
+  "item:weidian:7835847946": 1797571823.8725722,
+  "txt:雷蛇 viper sports sunglasses|price$5.94": 1797571823.8725722,
+  "item:weidian:7459134343": 1797571823.8725722,
+  "txt:dior suit 38 cp|price$19.94": 1797571823.8725722
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -27956,6 +28004,28 @@
     "234135745",
     "234135602",
     "234135558",
+    "267164636",
+    "267164607",
+    "267164587",
+    "267164559",
+    "267164527",
+    "267164415",
+    "267164389",
+    "267164359",
+    "267164328",
+    "267164304",
+    "267164251",
+    "267164203",
+    "267164176",
+    "267164144",
+    "267164113",
+    "267164092",
+    "267164028",
+    "267163993",
+    "267163958",
+    "267163935",
+    "267163895",
+    "267163834",
     "267094841",
     "267094796",
     "267094761",
@@ -34959,6 +35029,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 167,
+ "yupoo_cursor": 131,
  "tandas": {}
 }
