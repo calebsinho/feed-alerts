@@ -6349,15 +6349,47 @@
    "usd": 18.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Caluroso Gorro Carhartt",
+   "link": "https://t.me/hacoofam/3746",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.62,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Carcasa Stussy Anticaída",
+   "link": "https://t.me/hacoofam/3747",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.99,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Polo Ralph Lauren",
+   "link": "https://t.me/hacoofam/3752",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.53,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:calvin klein briefs|price5$": 1797633618.3989458,
   "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797636020.360857,
-  "txt:universal top find|price18$": 1797636020.360857
+  "txt:universal top find|price18$": 1797636020.360857,
+  "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797637218.686801,
+  "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797637218.686801,
+  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797637218.686801
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -41111,7 +41143,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 220,
+ "yupoo_cursor": 184,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
