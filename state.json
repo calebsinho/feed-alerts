@@ -1069,16 +1069,52 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike Everyday Cushioned Ankle Socks",
+   "link": "https://t.me/yupoochinabuy/879303",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Graphic Tee FEAR OF GOD New York Print Beige [40 styles]",
+   "link": "https://t.me/cnbuyfinds/1310712",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Air Jordan 4 Retro Sneakers",
+   "link": "https://t.me/yupoochinabuy/879307",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.06,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren socks (6 pairs)",
+   "link": "https://t.me/dress_and_more/464546",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7812882881": 1797567615.4062636,
-  "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797567615.4062636,
-  "item:weidian:7855158013": 1797567615.4062636,
-  "txt:syna world tracksuit set|price11$": 1797567615.4062636,
   "item:weidian:7469185186": 1797568228.1623492,
   "txt:nike slide 30 style|price¥50$6.94": 1797568228.1623492,
   "item:weidian:7468901196": 1797568228.1623492,
@@ -1102,7 +1138,15 @@
   "item:weidian:7632168227": 1797570636.8400877,
   "txt:dior hoodie pants|price13usd": 1797570636.8400877,
   "item:weidian:7839983825": 1797570636.8400877,
-  "txt:article  article article brand category cartier agt sunglasses agt price 9 usd kakobuy link lovegobuy link 500 20 off 5cash litb|price9usd": 1797570636.8400877
+  "txt:article  article article brand category cartier agt sunglasses agt price 9 usd kakobuy link lovegobuy link 500 20 off 5cash litb|price9usd": 1797570636.8400877,
+  "item:weidian:7832771277": 1797571237.0146468,
+  "txt:nike everyday cushioned ankle socks|price$4.90": 1797571237.0146468,
+  "item:weidian:7709317459": 1797571237.0146468,
+  "txt:graphic tee fear of god new york print beige 40 styles|price¥89$13.26": 1797571237.0146468,
+  "item:weidian:7835832634": 1797571237.0146468,
+  "txt:air jordan 4 retro sneakers|price$13.06": 1797571237.0146468,
+  "item:weidian:7632168239": 1797571237.0146468,
+  "txt:ralph lauren socks 6 pairs|price5usd": 1797571237.0146468
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -34915,6 +34959,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 37,
+ "yupoo_cursor": 167,
  "tandas": {}
 }
