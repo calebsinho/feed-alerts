@@ -6079,37 +6079,22 @@
    "usd": 21.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171361",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:ralph lauren sweater 33 styles|pricecny¥9913$": 1797606620.3241587,
-  "item:weidian:7738443762": 1797606620.3241587,
-  "txt:dior lacoste puma kenzo underwear supreme ck calvin klein underwear versace underwear boxer briefs|diorlacostepumakenzounderwearsupremeckcalvinkleinunderwearve": 1797606620.3241587,
-  "item:weidian:7762485204": 1797606620.3241587,
-  "txt:dar dar ticle stone island sweatshirts t shirts shorts hoodies set price 5 hipobuy link usfans link kakobuy link 25 descuent|price€5": 1797606620.3241587,
-  "item:weidian:7929360583": 1797606620.3241587,
-  "txt:dar dar ticle moncler lv louis vuitton stone island rl ralph lauren burberry gucci ysl saint laurent thom browne dior acne s|price€5": 1797606620.3241587,
-  "item:weidian:7913386804": 1797606620.3241587,
-  "txt:dar dar ticle nike under tracksuits 40 style top price 4 hipobuy link usfans link kakobuy link 25 descuento aqui |price€4": 1797606620.3241587,
-  "item:weidian:7882836612": 1797606620.3241587,
-  "txt:dar dar ticle asics gel nyc kayano 14 nike aj1 aj4 lv louis vuitton dior b22 b30 mc queen shoes 40 styles price 5 hipobuy li|price€5": 1797606620.3241587,
-  "item:weidian:7910334849": 1797606620.3241587,
-  "txt:dar dar ticle nike running tokyo berlin under armour phenom pants collection streetwear nike running dri fit phenom elite ch|price€6": 1797606620.3241587,
-  "item:weidian:7932430164": 1797606620.3241587,
-  "txt:article  article ralph lauren sweater 33 styles price 13 litbuy link acbuy link kakoduy link usfans link hipobuy link lovegobuy |price13$": 1797606620.3241587,
-  "item:weidian:7929388169": 1797606620.3241587,
-  "txt:article  article rimowa suitcase bag watch box phone case price 6 9 litbuy link acbuy link kakoduy link usfans link hipobuy link|price6.9$": 1797606620.3241587,
-  "txt:moncler nike arc teryx under armour stone island asics c p running jacket|price13$": 1797606620.3241587,
-  "txt:goyard bag 36 style|price8$": 1797606620.3241587,
-  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price9.60€": 1797606620.3241587,
-  "item:weidian:7392634547": 1797607218.0414257,
-  "txt:kenzo longsleeves|price8$": 1797607218.0414257,
-  "item:weidian:7522340270": 1797607218.0414257,
-  "txt:moncler hoodie 30 off|price9.16$": 1797607218.0414257,
-  "txt:stone island|price19€": 1797607218.0414257,
   "item:weidian:7930892969": 1797607843.5405908,
   "txt:c p company phone cases|price$2": 1797607843.5405908,
   "txt:cdg play ralph lauren chrome hearts zip up hooded|price10.10€": 1797608440.8499563,
@@ -6160,7 +6145,9 @@
   "item:weidian:7480483573": 1797610219.085682,
   "txt:dior perfume|price$16.49": 1797610219.085682,
   "item:weidian:7390475653": 1797610219.085682,
-  "txt:dior t shirt 40 cp|price21$": 1797610219.085682
+  "txt:dior t shirt 40 cp|price21$": 1797610219.085682,
+  "item:weidian:7847344543": 1797610821.302645,
+  "txt:repshub  repshub official store product moncler lv stoneisland burberry gucci dior prada ami sweater hoodie offer price 5 usfans|repshubofficialstoreproductmonclerlvstoneislandburberrygucci": 1797610821.302645
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -33213,6 +33200,11 @@
     "166143191",
     "166142727",
     "166237495",
+    "267265553",
+    "267264944",
+    "267264016",
+    "267263086",
+    "267262129",
     "267260866",
     "267260090",
     "267256765",
@@ -33231,11 +33223,6 @@
     "267239796",
     "267238731",
     "267238267",
-    "267237226",
-    "267236048",
-    "267234978",
-    "267234709",
-    "267118408",
     "190833797",
     "183049891",
     "183049563",
@@ -33296,6 +33283,11 @@
     "262032883",
     "262032878",
     "262032869",
+    "267237226",
+    "267236048",
+    "267234978",
+    "267234709",
+    "267118408",
     "267118106",
     "267117951",
     "267117795",
@@ -40638,7 +40630,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 170,
+ "yupoo_cursor": 134,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40795,7 +40787,8 @@
     "enlaces_hacoo/38251",
     "enlaces_hacoo/38255",
     "enlaces_hacoo/38256",
-    "enlaces_hacoo/38260"
+    "enlaces_hacoo/38260",
+    "enlaces_hacoo/38262"
    ],
    "tg:oopbuy": [
     "oopbuy/305206",
@@ -41208,7 +41201,8 @@
     "kakobuy_officials/323367",
     "kakobuy_officials/323371",
     "kakobuy_officials/323375",
-    "kakobuy_officials/323379"
+    "kakobuy_officials/323379",
+    "kakobuy_officials/323383"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1311531",
@@ -41369,7 +41363,8 @@
     "pandabuyvip/422251",
     "pandabuyvip/422255",
     "pandabuyvip/422259",
-    "pandabuyvip/422263"
+    "pandabuyvip/422263",
+    "pandabuyvip/422267"
    ],
    "tg:repplug1": [
     "repplug1/886828",
@@ -41383,7 +41378,8 @@
     "repplug1/886837",
     "repplug1/886826",
     "repplug1/886827",
-    "repplug1/886841"
+    "repplug1/886841",
+    "repplug1/886842"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111244",
@@ -41728,7 +41724,8 @@
     "hypeallie/780363",
     "hypeallie/780371",
     "hypeallie/780375",
-    "hypeallie/780378"
+    "hypeallie/780378",
+    "hypeallie/780381"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5093",
@@ -41766,7 +41763,11 @@
     "USFANS_OOPBUY_LITBUY/171341",
     "USFANS_OOPBUY_LITBUY/171345",
     "USFANS_OOPBUY_LITBUY/171349",
-    "USFANS_OOPBUY_LITBUY/171353"
+    "USFANS_OOPBUY_LITBUY/171353",
+    "USFANS_OOPBUY_LITBUY/171357",
+    "USFANS_OOPBUY_LITBUY/171361",
+    "USFANS_OOPBUY_LITBUY/171362",
+    "USFANS_OOPBUY_LITBUY/171363"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156092",
@@ -41791,7 +41792,10 @@
     "CNFans_Official_Channel/156157",
     "CNFans_Official_Channel/156161",
     "CNFans_Official_Channel/156165",
-    "CNFans_Official_Channel/156169"
+    "CNFans_Official_Channel/156169",
+    "CNFans_Official_Channel/156170",
+    "CNFans_Official_Channel/156174",
+    "CNFans_Official_Channel/156175"
    ],
    "tg:hacoofam": [
     "hacoofam/3739",
@@ -42506,7 +42510,8 @@
    "tg:daubarfinds",
    "tg:cnfansfranca",
    "tg:italiauniversal",
-   "tg:hoobuy_links"
+   "tg:hoobuy_links",
+   "tg:cnfans_official_channel"
   ]
  }
 }
