@@ -1429,6 +1429,56 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Hermes H Buckle Leather Belt",
+   "link": "https://t.me/yupoochinabuy/879413",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.52,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gallery DEPT jeans",
+   "link": "https://t.me/cnbuysheets/826601",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.81,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/hoobuyfindsw/819943",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/hoobuyfindsw/819946",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/hoobuyfindsw/819952",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1463,7 +1513,17 @@
   "item:weidian:7767384493": 1797577222.9910917,
   "txt:name ralph lauren hat|price7usd": 1797577222.9910917,
   "item:weidian:7632140535": 1797577222.9910917,
-  "txt:dior jeans|price13usd": 1797577222.9910917
+  "txt:dior jeans|price13usd": 1797577222.9910917,
+  "item:weidian:7836981096": 1797577818.433408,
+  "txt:hermes h buckle leather belt|price$9.52": 1797577818.433408,
+  "item:weidian:7459618902": 1797577818.433408,
+  "txt:gallery dept jeans|price$12.81": 1797577818.433408,
+  "item:weidian:7822175575": 1797577818.433408,
+  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1797577818.433408,
+  "item:weidian:7833197486": 1797577818.433408,
+  "txt:adidas originals handball spezial moral training shoes|price$15": 1797577818.433408,
+  "item:weidian:7806398035": 1797577818.433408,
+  "txt:goyard shoulder bag|price$9": 1797577818.433408
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -2519,6 +2579,7 @@
     "245105006",
     "245804695",
     "211462610",
+    "267178274",
     "267177282",
     "267029967",
     "266741339",
@@ -6208,6 +6269,8 @@
     "261303321",
     "261302948",
     "261302619",
+    "267180317",
+    "267179345",
     "267176996",
     "267176783",
     "267176524",
@@ -6229,8 +6292,6 @@
     "266755153",
     "266754763",
     "266738157",
-    "266737747",
-    "266649085",
     "225751209",
     "250885710",
     "220548263",
@@ -6290,6 +6351,8 @@
     "261048167",
     "261047869",
     "261047540",
+    "266737747",
+    "266649085",
     "266644592",
     "266644048",
     "266639033",
@@ -15277,6 +15340,10 @@
     "183842484",
     "183842724",
     "183842727",
+    "267044691",
+    "267057139",
+    "267057131",
+    "267044673",
     "267044574",
     "267044561",
     "267044545",
@@ -15550,11 +15617,7 @@
     "266878984",
     "266878974",
     "266878969",
-    "266878955",
-    "266878949",
-    "266878941",
-    "165528203",
-    "167560502"
+    "266878955"
    ],
    "cats_done": [
     "🔥SALE"
@@ -27231,6 +27294,11 @@
     "267050287",
     "267050243",
     "267050214",
+    "265683961",
+    "265684001",
+    "265683929",
+    "265684036",
+    "266094851",
     "263818925",
     "263818896",
     "263818857",
@@ -35517,6 +35585,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 213,
+ "yupoo_cursor": 177,
  "tandas": {}
 }
