@@ -40509,18 +40509,42 @@
    "usd": 6.24,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/748612",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.05,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "SYNA WORLD SET",
+   "link": "https://t.me/hoobuyofficial/247350",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry belt",
+   "link": "https://t.me/dress_and_more/464128",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7459506841": 1797551415.5621524,
-  "txt:stone island bag 23 cp|price$8.01": 1797551415.5621524,
-  "item:weidian:7631789009": 1797551415.5621524,
-  "txt:supreme agt|price5usd": 1797551415.5621524,
-  "item:weidian:7461759792": 1797551415.5621524,
-  "txt:dior t shirt hoodie 39 style top|price$12.37": 1797551415.5621524,
   "item:weidian:7812882881": 1797552428.957514,
   "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797552428.957514,
   "item:weidian:7855158013": 1797552428.957514,
@@ -40544,7 +40568,13 @@
   "item:weidian:7461214418": 1797554415.4705708,
   "txt:moncler t shirt|price$8.44": 1797554415.4705708,
   "item:weidian:7631625033": 1797554415.4705708,
-  "txt:best spreadshee|price$6.24": 1797554415.4705708
+  "txt:best spreadshee|price$6.24": 1797554415.4705708,
+  "item:weidian:7889054053": 1797555018.8466377,
+  "txt:universal top find|price13.05$": 1797555018.8466377,
+  "item:weidian:7786047929": 1797555018.8466377,
+  "txt:syna world set|price16$": 1797555018.8466377,
+  "item:weidian:7635047016": 1797555018.8466377,
+  "txt:burberry belt|price9usd": 1797555018.8466377
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -74042,6 +74072,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 154,
  "tandas": {}
 }
