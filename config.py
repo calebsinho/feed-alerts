@@ -59,7 +59,7 @@ DEDUP_MINUTES = 60
 # Fuente que inunda: si un canal de Telegram o una tienda de Yupoo sube más de
 # estos posts en el mismo día (hora Córdoba), no se avisa nada más de ahí hasta
 # la medianoche.
-FLOOD_LIMIT_TELEGRAM = 15
+FLOOD_LIMIT_TELEGRAM = 25
 FLOOD_LIMIT_YUPOO = 15
 
 # ------------------------------------------------------------- categorías
