@@ -949,28 +949,32 @@
    "usd": 11.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Slide （30 Style）",
+   "link": "https://t.me/cnbuyvip/703323",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.94,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry T-shirt  (22 CP)",
+   "link": "https://t.me/cnbuyvip/703331",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7459203979": 1797564038.043279,
-  "txt:adidas campus samba shoes|price$12.95": 1797564038.043279,
-  "item:weidian:7469238678": 1797564038.043279,
-  "txt:prada shorts|price¥95$13.19": 1797564038.043279,
-  "item:weidian:7632088855": 1797564038.043279,
-  "txt:ralph lauren hoodies|price10usd": 1797564038.043279,
-  "item:weidian:7467409667": 1797564038.043279,
-  "txt:ralph lauren polo t shirt 35|price¥76$10.56": 1797564038.043279,
-  "item:weidian:7701759366": 1797564038.043279,
-  "txt:  product stussy wallet price 5 85 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price5.85$": 1797564038.043279,
-  "item:weidian:7631272415": 1797564514.5376217,
-  "txt:best spreadshee|price$2.21": 1797564514.5376217,
-  "txt:yupoo designer 1 1 down jacket code ccc1103|yupoodesigner11downjacketcodeccc1103downjacketsale": 1797564514.5376217,
-  "txt:yupoo luxury cheap down jacket code ccc1104|yupooluxurycheapdownjacketcodeccc1104downjacketsale": 1797564514.5376217,
-  "txt:yupoo high quality perfect down jacket code ccc1106|yupoohighqualityperfectdownjacketcodeccc1106downjacketsale": 1797564514.5376217,
-  "txt:code ccc1107|codeccc1107downjacketsale": 1797564514.5376217,
   "txt:bullfinds|price7€": 1797565238.9027257,
   "txt:bullfinds|price6.86$": 1797565238.9027257,
   "txt:bullfinds|price9.53€": 1797565238.9027257,
@@ -1015,7 +1019,11 @@
   "item:weidian:7812882881": 1797567615.4062636,
   "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797567615.4062636,
   "item:weidian:7855158013": 1797567615.4062636,
-  "txt:syna world tracksuit set|price11$": 1797567615.4062636
+  "txt:syna world tracksuit set|price11$": 1797567615.4062636,
+  "item:weidian:7469185186": 1797568228.1623492,
+  "txt:nike slide 30 style|price¥50$6.94": 1797568228.1623492,
+  "item:weidian:7468901196": 1797568228.1623492,
+  "txt:burberry t shirt 22 cp|price$8.68": 1797568228.1623492
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -19120,6 +19128,10 @@
     "151531057",
     "151531035",
     "151478384",
+    "267158763",
+    "267158733",
+    "267158712",
+    "267158615",
     "265892000",
     "265891969",
     "265891944",
@@ -19139,9 +19151,6 @@
     "263215743",
     "263215646",
     "263215543",
-    "263215444",
-    "261742850",
-    "261742821",
     "261742758",
     "261081067",
     "261081038",
@@ -19179,6 +19188,8 @@
     "209944986",
     "210564344",
     "210564255",
+    "261742850",
+    "261742821",
     "261137890",
     "260993343",
     "258359059",
@@ -19217,6 +19228,7 @@
     "166863937",
     "166863928",
     "158095072",
+    "263215444",
     "145667068"
    ],
    "cats_done": [
@@ -30852,6 +30864,12 @@
     "267151424",
     "267151412",
     "267151405",
+    "267151403",
+    "267151397",
+    "267151389",
+    "267151382",
+    "267151380",
+    "267151368",
     "267025276",
     "267025272",
     "267025264",
@@ -34801,88 +34819,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 81,
- "tandas": {
-  "yupoo-designer 1:1 down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1112",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-luxury cheap down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1113",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-high quality perfect down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1104",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-perfect quality down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1117",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-valentino down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1106",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-loewe down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1109",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-top quality online store down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1110",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-maxmara down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1116",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ],
-  "yupoo-flawless down jacket code:": [
-   {
-    "start": 1797565818.9078279,
-    "first": "1118",
-    "lo": null,
-    "hi": null,
-    "src": "copyaaa|》》Black Friday SALE"
-   }
-  ]
- }
+ "yupoo_cursor": 35,
+ "tandas": {}
 }
