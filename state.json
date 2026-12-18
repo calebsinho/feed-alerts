@@ -979,32 +979,42 @@
    "usd": 6.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "GALLERY DEPT T-shirt tee (10+)",
+   "link": "https://t.me/dress_and_more/464490",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Supreme underwear panties（Three pack）（10+）",
+   "link": "https://t.me/dress_and_more/464497",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Under Armour T-shirt shorts suit set（15+）",
+   "link": "https://t.me/dress_and_more/464505",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price7€": 1797565238.9027257,
-  "txt:bullfinds|price6.86$": 1797565238.9027257,
-  "txt:bullfinds|price9.53€": 1797565238.9027257,
-  "txt:deepfinds|price5€": 1797565238.9027257,
-  "txt:deepfinds|price1€": 1797565238.9027257,
-  "txt:deepfinds|price13.67€": 1797565238.9027257,
-  "item:weidian:7900934372": 1797565238.9027257,
-  "txt:darticle goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price4.83€": 1797565238.9027257,
-  "item:weidian:7659546794": 1797565238.9027257,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1797565238.9027257,
-  "item:weidian:7870115256": 1797565238.9027257,
-  "txt:hermes louis vuitton gucci amiri diesel|price$8": 1797565238.9027257,
-  "item:weidian:7768861570": 1797565238.9027257,
-  "txt:dior versace chanel maison francis perfume|price$16": 1797565238.9027257,
-  "item:weidian:7469271996": 1797565238.9027257,
-  "txt:dior shorts 5|price¥120$16.67": 1797565238.9027257,
-  "item:weidian:7631298207": 1797565238.9027257,
-  "txt:best spreadshee|price$13.22": 1797565238.9027257,
-  "item:weidian:7467043195": 1797565238.9027257,
-  "txt:nike shorts|price¥89$12.36": 1797565238.9027257,
   "item:weidian:7812955093": 1797565818.9078279,
   "txt:nike air max 90 sneakers shoes|price19$": 1797565818.9078279,
   "txt:yupoo luxury cheap down jacket code ccc1103|yupooluxurycheapdownjacketcodeccc1103blackfridaysale": 1797565818.9078279,
@@ -1035,7 +1045,13 @@
   "item:weidian:7468901196": 1797568228.1623492,
   "txt:burberry t shirt 22 cp|price$8.68": 1797568228.1623492,
   "item:weidian:7765024256": 1797568819.0189285,
-  "txt:new era cap|price6usd": 1797568819.0189285
+  "txt:new era cap|price6usd": 1797568819.0189285,
+  "item:weidian:7764920532": 1797569416.8130772,
+  "txt:gallery dept t shirt tee 10|price6usd": 1797569416.8130772,
+  "item:weidian:7761940469": 1797569416.8130772,
+  "txt:supreme underwear panties three pack 10|price2usd": 1797569416.8130772,
+  "item:weidian:7764948264": 1797569416.8130772,
+  "txt:under armour t shirt shorts suit set 15|price6usd": 1797569416.8130772
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -1584,6 +1600,9 @@
    ],
    "cats_at": 1797492039.0737422,
    "seen": [
+    "267161012",
+    "267160997",
+    "267160950",
     "186317501",
     "186318933",
     "186244027",
@@ -34837,6 +34856,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 226,
+ "yupoo_cursor": 190,
  "tandas": {}
 }
