@@ -6249,6 +6249,36 @@
    "usd": 9.59,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Caluroso Gorro Carhartt",
+   "link": "https://t.me/hacoofam/3746",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.62,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Carcasa Stussy Anticaída",
+   "link": "https://t.me/hacoofam/3747",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.99,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Polo Ralph Lauren",
+   "link": "https://t.me/hacoofam/3752",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.53,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -6269,7 +6299,10 @@
   "txt:calvin klein briefs|price5$": 1797619818.7822957,
   "item:weidian:7935381604": 1797620440.6404574,
   "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797620440.6404574,
-  "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797621038.5450878
+  "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797621038.5450878,
+  "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797621616.2408226,
+  "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797621616.2408226,
+  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797621616.2408226
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -40940,7 +40973,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 7,
+ "yupoo_cursor": 207,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41779,7 +41812,8 @@
     "hipobuyfindsesp/111320",
     "hipobuyfindsesp/111325",
     "hipobuyfindsesp/111329",
-    "hipobuyfindsesp/111338"
+    "hipobuyfindsesp/111338",
+    "hipobuyfindsesp/111347"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41802,7 +41836,8 @@
     "daubuyfinds/138157",
     "daubuyfinds/138166",
     "daubuyfinds/138175",
-    "daubuyfinds/138176"
+    "daubuyfinds/138176",
+    "daubuyfinds/138177"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -42209,7 +42244,14 @@
     "hacoofam/3742",
     "hacoofam/3743",
     "hacoofam/3744",
-    "hacoofam/3745"
+    "hacoofam/3745",
+    "hacoofam/3746",
+    "hacoofam/3747",
+    "hacoofam/3748",
+    "hacoofam/3749",
+    "hacoofam/3750",
+    "hacoofam/3751",
+    "hacoofam/3752"
    ],
    "tg:globalfind": [
     "globalfind/612198",
@@ -43003,7 +43045,8 @@
    "tg:kakobuyfinds",
    "yupoo:thethunder",
    "yupoo:tmf001",
-   "tg:hoobuyfinds5"
+   "tg:hoobuyfinds5",
+   "tg:hacoofam"
   ],
   "blocked": [
    "yupoo:hotclubjersey",
