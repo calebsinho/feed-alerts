@@ -599,6 +599,56 @@
    "usd": 5.85,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310528",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Designer 1:1 down jacket Code: CCC1103",
+   "link": "https://copy-brand.x.yupoo.com/albums/267151238?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Luxury Cheap down jacket Code: CCC1104",
+   "link": "https://copy-brand.x.yupoo.com/albums/267151281?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-High Quality Perfect down jacket Code: CCC1106",
+   "link": "https://copy-brand.x.yupoo.com/albums/267151985?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Code: CCC1107",
+   "link": "https://copy-brand.x.yupoo.com/albums/267152003?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -648,7 +698,13 @@
   "item:weidian:7467409667": 1797564038.043279,
   "txt:ralph lauren polo t shirt 35|price¥76$10.56": 1797564038.043279,
   "item:weidian:7701759366": 1797564038.043279,
-  "txt:  product stussy wallet price 5 85 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price5.85$": 1797564038.043279
+  "txt:  product stussy wallet price 5 85 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price5.85$": 1797564038.043279,
+  "item:weidian:7631272415": 1797564514.5376217,
+  "txt:best spreadshee|price$2.21": 1797564514.5376217,
+  "txt:yupoo designer 1 1 down jacket code ccc1103|yupoodesigner11downjacketcodeccc1103downjacketsale": 1797564514.5376217,
+  "txt:yupoo luxury cheap down jacket code ccc1104|yupooluxurycheapdownjacketcodeccc1104downjacketsale": 1797564514.5376217,
+  "txt:yupoo high quality perfect down jacket code ccc1106|yupoohighqualityperfectdownjacketcodeccc1106downjacketsale": 1797564514.5376217,
+  "txt:code ccc1107|codeccc1107downjacketsale": 1797564514.5376217
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -13333,6 +13389,22 @@
    "cats_at": 1797525586.299625,
    "seen": [
     "260243240",
+    "267152956",
+    "267152942",
+    "267152915",
+    "267152817",
+    "267152808",
+    "267152796",
+    "267152780",
+    "267152763",
+    "267152654",
+    "267152639",
+    "267152609",
+    "267152003",
+    "267151985",
+    "267151342",
+    "267151281",
+    "267151238",
     "267005086",
     "267005068",
     "267005041",
@@ -13437,22 +13509,6 @@
     "250842379",
     "250842366",
     "250842352",
-    "245186914",
-    "245186899",
-    "245186870",
-    "245186851",
-    "245186754",
-    "245186703",
-    "245186676",
-    "245185923",
-    "245185911",
-    "245185861",
-    "245185844",
-    "245185832",
-    "245185761",
-    "245183732",
-    "245183612",
-    "220172701",
     "262734223",
     "262734216",
     "262734210",
@@ -13648,7 +13704,23 @@
     "104617174",
     "104617164",
     "3375556",
-    "2554985"
+    "2554985",
+    "245186914",
+    "245186899",
+    "245186870",
+    "245186851",
+    "245186754",
+    "245186703",
+    "245186676",
+    "245185923",
+    "245185911",
+    "245185861",
+    "245185844",
+    "245185832",
+    "245185761",
+    "245183732",
+    "245183612",
+    "220172701"
    ],
    "cats_done": [
     "》》Black Friday SALE",
@@ -14385,6 +14457,10 @@
     "267086929",
     "267086860",
     "267086810",
+    "267086769",
+    "267086745",
+    "267086729",
+    "267086713",
     "267086690",
     "267086576",
     "267086493",
@@ -14446,6 +14522,7 @@
     "267084875",
     "267084801",
     "267084517",
+    "267084446",
     "267084298",
     "267084280",
     "267084269",
@@ -14603,10 +14680,7 @@
     "245926696",
     "265385341",
     "264314452",
-    "264314446",
-    "264314372",
-    "264314366",
-    "217960212"
+    "264314446"
    ],
    "cats_done": [
     "🔥SALE"
@@ -34397,6 +34471,43 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
- "tandas": {}
+ "yupoo_cursor": 28,
+ "tandas": {
+  "yupoo-designer 1:1 down jacket code:": [
+   {
+    "start": 1797564514.5376217,
+    "first": "1105",
+    "lo": null,
+    "hi": null,
+    "src": "copy-brand|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-luxury cheap down jacket code:": [
+   {
+    "start": 1797564514.5376217,
+    "first": "1104",
+    "lo": null,
+    "hi": null,
+    "src": "copy-brand|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-high quality perfect down jacket code:": [
+   {
+    "start": 1797564514.5376217,
+    "first": "1106",
+    "lo": null,
+    "hi": null,
+    "src": "copy-brand|》》Down Jacket SALE"
+   }
+  ],
+  "code:": [
+   {
+    "start": 1797564514.5376217,
+    "first": "1118",
+    "lo": null,
+    "hi": null,
+    "src": "copy-brand|》》Down Jacket SALE"
+   }
+  ]
+ }
 }
