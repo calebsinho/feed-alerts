@@ -329,18 +329,52 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Suits（32+ Styles）",
+   "link": "https://t.me/dress_and_more/464269",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Carhartt Work In Progress Socks",
+   "link": "https://t.me/yupoochinabuy/879132",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.3,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Cross Pendant Necklace",
+   "link": "https://t.me/yupoochinabuy/879135",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.98,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "NIKE Shorts",
+   "link": "https://t.me/dress_and_more/464276",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7762000675": 1797556239.6043527,
-  "txt:name supreme bag|price8usd": 1797556239.6043527,
-  "item:weidian:7467484841": 1797556239.6043527,
-  "txt:1 1 original ck underwear three pack gift set|price$3.99": 1797556239.6043527,
-  "item:weidian:7835822840": 1797556239.6043527,
-  "txt:louis vuitton monogram beanie hats|price$6.23": 1797556239.6043527,
   "item:weidian:7697304679": 1797556818.083846,
   "txt:airpods  product airpods 2 price 9 15 weidian link usfans link boonbuy link oopbuy link kakobuy link hipobuy link litbuy link |price9.15$": 1797556818.083846,
   "item:weidian:7467514435": 1797556818.083846,
@@ -394,7 +428,15 @@
   "item:weidian:7467450757": 1797559826.3704722,
   "txt:canada goose hat 29 cp|price$9.37": 1797559826.3704722,
   "item:weidian:7632116679": 1797559826.3704722,
-  "txt:dior hoodie sweatshirt 27 styles|price10usd": 1797559826.3704722
+  "txt:dior hoodie sweatshirt 27 styles|price10usd": 1797559826.3704722,
+  "item:weidian:7635074686": 1797560417.2648056,
+  "txt:ralph lauren suits 32 styles|price8usd": 1797560417.2648056,
+  "item:weidian:7835791132": 1797560417.2648056,
+  "txt:carhartt work in progress socks|price$4.30": 1797560417.2648056,
+  "item:weidian:7835836270": 1797560417.2648056,
+  "txt:cross pendant necklace|price$6.98": 1797560417.2648056,
+  "item:weidian:7635102630": 1797560417.2648056,
+  "txt:nike shorts|price6usd": 1797560417.2648056
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -33955,6 +33997,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 212,
  "tandas": {}
 }
