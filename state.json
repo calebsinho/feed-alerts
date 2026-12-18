@@ -6229,6 +6229,16 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "【70Y】【 AD originals Adimatic blind box SALE】",
+   "link": "https://tmf001.x.yupoo.com/albums/267280690?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -6246,7 +6256,9 @@
   "txt:cc price 128cny|ccprice128cnydiscountedproductsnorefundnoexchange": 1797619233.4808617,
   "item:weidian:7845226693": 1797619233.4808617,
   "txt:ac price 268cny|acprice268cnydiscountedproductsnorefundnoexchange": 1797619233.4808617,
-  "txt:calvin klein briefs|price5$": 1797619818.7822957
+  "txt:calvin klein briefs|price5$": 1797619818.7822957,
+  "item:weidian:7935381604": 1797620440.6404574,
+  "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797620440.6404574
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -12224,7 +12236,6 @@
     "262707062",
     "262707099",
     "262707200",
-    "262707142",
     "262707493",
     "262101934",
     "261569948",
@@ -12234,6 +12245,8 @@
     "261020106",
     "253369240",
     "260535292",
+    "260535639",
+    "262707142",
     "239486045",
     "252350899",
     "189017378"
@@ -35791,6 +35804,7 @@
     "197221414",
     "197221407",
     "197221400",
+    "267280690",
     "267279696",
     "266978673",
     "266681871",
@@ -35813,7 +35827,6 @@
     "253129272",
     "253129197",
     "251579771",
-    "251551360",
     "263443389",
     "263443330",
     "263443287",
@@ -35837,6 +35850,7 @@
     "260121990",
     "260121920",
     "260121719",
+    "251551360",
     "251231431"
    ],
    "cats_done": [],
@@ -36040,6 +36054,7 @@
     "265728746",
     "265728213",
     "265709364",
+    "267170157",
     "266681087",
     "266680681",
     "266678751",
@@ -36062,7 +36077,6 @@
     "258053589",
     "257128009",
     "257133311",
-    "257132278",
     "265613372",
     "265613374",
     "264951699",
@@ -36086,6 +36100,7 @@
     "264500916",
     "264500910",
     "264500901",
+    "257132278",
     "265706071",
     "265705788",
     "265605556",
@@ -40914,7 +40929,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 194,
+ "yupoo_cursor": 158,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41739,7 +41754,8 @@
     "hipobuyfindsesp/111314",
     "hipobuyfindsesp/111320",
     "hipobuyfindsesp/111325",
-    "hipobuyfindsesp/111329"
+    "hipobuyfindsesp/111329",
+    "hipobuyfindsesp/111338"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41761,7 +41777,8 @@
     "daubuyfinds/138156",
     "daubuyfinds/138157",
     "daubuyfinds/138166",
-    "daubuyfinds/138175"
+    "daubuyfinds/138175",
+    "daubuyfinds/138176"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -42083,7 +42100,8 @@
     "hypeallie/780385",
     "hypeallie/780387",
     "hypeallie/780391",
-    "hypeallie/780398"
+    "hypeallie/780398",
+    "hypeallie/780405"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5093",
@@ -42734,7 +42752,8 @@
     "Designer_Outlet_UK_Stock/177081",
     "Designer_Outlet_UK_Stock/177084",
     "Designer_Outlet_UK_Stock/177094",
-    "Designer_Outlet_UK_Stock/177095"
+    "Designer_Outlet_UK_Stock/177095",
+    "Designer_Outlet_UK_Stock/177096"
    ],
    "tg:hacooeu": [
     "hacooeu/28958",
@@ -42853,7 +42872,8 @@
    "yupoo:thethunder": [
     "yupoo:thethunder:237374804",
     "yupoo:thethunder:236521978",
-    "yupoo:thethunder:253369434"
+    "yupoo:thethunder:253369434",
+    "yupoo:thethunder:260535639"
    ],
    "tg:onlyreeps": [
     "onlyreeps/56645",
@@ -42878,7 +42898,8 @@
     "onlyreeps/56664"
    ],
    "yupoo:tmf001": [
-    "yupoo:tmf001:267279696"
+    "yupoo:tmf001:267279696",
+    "yupoo:tmf001:267280690"
    ],
    "yupoo:abcmart": [
     "yupoo:abcmart:267281145",
@@ -42905,6 +42926,9 @@
     "yupoo:zoestreet:267183070",
     "yupoo:zoestreet:267185749",
     "yupoo:zoestreet:267188586"
+   ],
+   "yupoo:tophotfashion": [
+    "yupoo:tophotfashion:267170157"
    ]
   },
   "sent": [
