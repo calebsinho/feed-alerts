@@ -6159,18 +6159,29 @@
    "usd": 10.18,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "B/R price：108CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/237374804?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.09,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:dior gucci lv burberry lacoste bags top quality|price13.15€": 1797614419.6536026,
   "item:weidian:7932836073": 1797615021.5383863,
   "txt:ugg lace up sneakers fuzzy|price16.30$": 1797615021.5383863,
   "item:weidian:7919950975": 1797615620.9161866,
   "txt:  item new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes price 22 56 |price22.56$": 1797615620.9161866,
-  "txt:chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry arc teryx fendi ralph lauren beanie knit hat woolen hat skullc|price9.5€": 1797615620.9161866
+  "txt:chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry arc teryx fendi ralph lauren beanie knit hat woolen hat skullc|price9.5€": 1797615620.9161866,
+  "item:weidian:7764505288": 1797618163.2182505,
+  "txt:b r price 108cny|brprice108cnydiscountedproductsnorefundnoexchange": 1797618163.2182505
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -12033,6 +12044,7 @@
    ],
    "cats_at": 1797578449.7103043,
    "seen": [
+    "237374804",
     "199968468",
     "134680946",
     "206206512",
@@ -40819,7 +40831,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 102,
+ "yupoo_cursor": 66,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -42748,6 +42760,9 @@
     "yupoo:jinlaifu888:254845360",
     "yupoo:jinlaifu888:254845370",
     "yupoo:jinlaifu888:254845375"
+   ],
+   "yupoo:thethunder": [
+    "yupoo:thethunder:237374804"
    ]
   },
   "sent": [
@@ -42791,7 +42806,8 @@
    "tg:cnfansofficial",
    "tg:hoobuy_links",
    "tg:costpricebuy",
-   "tg:kakobuyfinds"
+   "tg:kakobuyfinds",
+   "yupoo:thethunder"
   ],
   "blocked": [
    "yupoo:hotclubjersey",
