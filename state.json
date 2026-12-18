@@ -5819,26 +5819,22 @@
    "usd": 2.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "CDG Play/Ralph Lauren/Chrome Hearts Zip Up Hooded",
+   "link": "https://t.me/daubuyfinds/138152",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.82,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7657856527": 1797604816.129614,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|yslsaintlaurentcbcolebuxtondioramistudiossweaterhoodiecssbuy": 1797604816.129614,
-  "item:weidian:7870318740": 1797604816.129614,
-  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1797604816.129614,
-  "item:weidian:7769040434": 1797604816.129614,
-  "txt:dior versace chanel maison francis perfume|diorversacechanelmaisonfrancisperfumecssbuykakobuy16$highver": 1797604816.129614,
-  "item:weidian:7872924559": 1797604816.129614,
-  "txt:best spread sheet|price9€": 1797604816.129614,
-  "item:weidian:7463372555": 1797604816.129614,
-  "txt:c p company knitted hat|price¥56$7.78": 1797604816.129614,
-  "item:weidian:7907505145": 1797604816.129614,
-  "txt:repshub  repshub official store product calvin klein underwear offer price 2 usfans link kakobuy link oopbuy link any trouble fo|repshubofficialstoreproductcalvinkleinunderwearofferprice2$u": 1797604816.129614,
-  "item:weidian:7807673698": 1797604816.129614,
-  "txt:repshub  repshub official store product boss lv swimming trunks shortsbt burberry lacoste stone island gucci corteiz dior prada |repshubofficialstoreproductbosslvswimmingtrunksshortsbtburbe": 1797604816.129614,
   "txt:ralph lauren sweater 33 styles|pricecny¥9913$": 1797606620.3241587,
   "item:weidian:7738443762": 1797606620.3241587,
   "txt:dior lacoste puma kenzo underwear supreme ck calvin klein underwear versace underwear boxer briefs|diorlacostepumakenzounderwearsupremeckcalvinkleinunderwearve": 1797606620.3241587,
@@ -5865,7 +5861,8 @@
   "txt:moncler hoodie 30 off|price9.16$": 1797607218.0414257,
   "txt:stone island|price19€": 1797607218.0414257,
   "item:weidian:7930892969": 1797607843.5405908,
-  "txt:c p company phone cases|price$2": 1797607843.5405908
+  "txt:c p company phone cases|price$2": 1797607843.5405908,
+  "txt:cdg play ralph lauren chrome hearts zip up hooded|price10.10€": 1797608440.8499563
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -40306,7 +40303,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 17,
+ "yupoo_cursor": 116,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40374,7 +40371,9 @@
     "RepCN/283318",
     "RepCN/283324",
     "RepCN/283330",
-    "RepCN/283336"
+    "RepCN/283336",
+    "RepCN/283342",
+    "RepCN/283348"
    ],
    "tg:cnw2c": [
     "cnw2c/2257567",
@@ -40409,7 +40408,8 @@
     "hacoouk/218537",
     "hacoouk/218545",
     "hacoouk/218555",
-    "hacoouk/218565"
+    "hacoouk/218565",
+    "hacoouk/218575"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
@@ -40480,7 +40480,9 @@
     "oopbuy/305317",
     "oopbuy/305323",
     "oopbuy/305329",
-    "oopbuy/305335"
+    "oopbuy/305335",
+    "oopbuy/305341",
+    "oopbuy/305347"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/703803",
@@ -40534,7 +40536,8 @@
     "hoobuy/245156",
     "hoobuy/245162",
     "hoobuy/245168",
-    "hoobuy/245174"
+    "hoobuy/245174",
+    "hoobuy/245180"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/632576",
@@ -40859,7 +40862,8 @@
     "kakobuy_officials/323350",
     "kakobuy_officials/323354",
     "kakobuy_officials/323358",
-    "kakobuy_officials/323363"
+    "kakobuy_officials/323363",
+    "kakobuy_officials/323367"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1311531",
@@ -41016,7 +41020,8 @@
     "pandabuyvip/422234",
     "pandabuyvip/422238",
     "pandabuyvip/422243",
-    "pandabuyvip/422247"
+    "pandabuyvip/422247",
+    "pandabuyvip/422251"
    ],
    "tg:repplug1": [
     "repplug1/886828",
@@ -41041,7 +41046,8 @@
     "hipobuyfindsesp/111271",
     "hipobuyfindsesp/111275",
     "hipobuyfindsesp/111282",
-    "hipobuyfindsesp/111283"
+    "hipobuyfindsesp/111283",
+    "hipobuyfindsesp/111284"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41055,7 +41061,8 @@
     "daubuyfinds/138139",
     "daubuyfinds/138143",
     "daubuyfinds/138150",
-    "daubuyfinds/138151"
+    "daubuyfinds/138151",
+    "daubuyfinds/138152"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -41210,7 +41217,8 @@
     "daubarfinds/192543",
     "daubarfinds/192544",
     "daubarfinds/192545",
-    "daubarfinds/192551"
+    "daubarfinds/192551",
+    "daubarfinds/192557"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/532832",
@@ -41364,7 +41372,9 @@
     "USFANS_OOPBUY_LITBUY/171311",
     "USFANS_OOPBUY_LITBUY/171312",
     "USFANS_OOPBUY_LITBUY/171313",
-    "USFANS_OOPBUY_LITBUY/171318"
+    "USFANS_OOPBUY_LITBUY/171318",
+    "USFANS_OOPBUY_LITBUY/171319",
+    "USFANS_OOPBUY_LITBUY/171320"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156092",
@@ -41375,7 +41385,9 @@
     "CNFans_Official_Channel/156119",
     "CNFans_Official_Channel/156120",
     "CNFans_Official_Channel/156121",
-    "CNFans_Official_Channel/156126"
+    "CNFans_Official_Channel/156126",
+    "CNFans_Official_Channel/156127",
+    "CNFans_Official_Channel/156128"
    ],
    "tg:hacoofam": [
     "hacoofam/3739",
@@ -41985,7 +41997,9 @@
    "tg:dr_stone_480pp1",
    "tg:cnfanskakobuyfind",
    "tg:sgtopluxury",
-   "tg:cnfansbuyfinds"
+   "tg:cnfansbuyfinds",
+   "tg:repcn",
+   "tg:oopbuy"
   ]
  }
 }
