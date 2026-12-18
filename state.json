@@ -1039,22 +1039,42 @@
    "usd": 9.36,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "SYNA WORLD SET",
+   "link": "https://t.me/hoobuyofficial/247350",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior  Hoodie+Pants",
+   "link": "https://t.me/dress_and_more/464523",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article:",
+   "link": "https://t.me/CNfanskakobuyFind/435288",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7635033202": 1797566439.7334826,
-  "txt:lv burberry belt|price8usd": 1797566439.7334826,
-  "item:weidian:7459168437": 1797566439.7334826,
-  "txt:nike shoulder bag|price$9.59": 1797566439.7334826,
-  "item:weidian:7632140477": 1797566439.7334826,
-  "txt:ralph lauren hoodie|price13usd": 1797566439.7334826,
-  "item:weidian:7469220844": 1797567019.6323993,
-  "txt:kaws figure 20 style|price¥45$6.25": 1797567019.6323993,
-  "item:weidian:7469228594": 1797567019.6323993,
-  "txt:stussy hoodie sweatshirt|price¥89$12.36": 1797567019.6323993,
   "item:weidian:7812882881": 1797567615.4062636,
   "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797567615.4062636,
   "item:weidian:7855158013": 1797567615.4062636,
@@ -1076,7 +1096,13 @@
   "item:weidian:7635092788": 1797570018.9803796,
   "txt:stone island sweater down jacket|price13usd": 1797570018.9803796,
   "item:weidian:7632071762": 1797570018.9803796,
-  "txt:best spreadshee|price$9.36": 1797570018.9803796
+  "txt:best spreadshee|price$9.36": 1797570018.9803796,
+  "item:weidian:7786047929": 1797570636.8400877,
+  "txt:syna world set|price16$": 1797570636.8400877,
+  "item:weidian:7632168227": 1797570636.8400877,
+  "txt:dior hoodie pants|price13usd": 1797570636.8400877,
+  "item:weidian:7839983825": 1797570636.8400877,
+  "txt:article  article article brand category cartier agt sunglasses agt price 9 usd kakobuy link lovegobuy link 500 20 off 5cash litb|price9usd": 1797570636.8400877
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -34889,6 +34915,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 154,
+ "yupoo_cursor": 37,
  "tandas": {}
 }
