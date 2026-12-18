@@ -4519,22 +4519,62 @@
    "usd": 14.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "HAT",
+   "link": "https://t.me/globalfind/612145",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Under Armour bag",
+   "link": "https://t.me/COSTPRICEBUY/170163",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "nike socks",
+   "link": "https://t.me/COSTPRICEBUY/170166",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.71,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior swimsuit",
+   "link": "https://t.me/cnbuyvip/703792",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.49,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(159CNY） Bai Jingting's style Item ID:610650",
+   "link": "https://andymade.x.yupoo.com/albums/240644485?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.69,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7456494165": 1797594309.8068058,
-  "txt:dior cap|price$17.18": 1797594309.8068058,
-  "item:weidian:7392634547": 1797594619.2930105,
-  "txt:kenzo longsleeves|price8$": 1797594619.2930105,
-  "item:weidian:7522340270": 1797594619.2930105,
-  "txt:moncler hoodie 30 off|price9.16$": 1797594619.2930105,
-  "item:weidian:7930892969": 1797594619.2930105,
-  "txt:c p company phone cases|price$2": 1797594619.2930105,
-  "item:weidian:7466719823": 1797594619.2930105,
-  "txt:nike sports t shirt shorts set|price$8.26": 1797594619.2930105,
   "item:weidian:7630928816": 1797595220.5578132,
   "txt:best spreadshee|price$7.28": 1797595220.5578132,
   "txt:gafas miu chic|gafasmiuchicgafassol,gafasmiu,lentessol,miugafas8.89€miusung": 1797595840.9485512,
@@ -4576,7 +4616,17 @@
   "item:weidian:7891439623": 1797597023.4475777,
   "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1797597023.4475777,
   "item:weidian:7466407133": 1797597618.4817755,
-  "txt:dior hoodies|price¥99$13.75": 1797597618.4817755
+  "txt:dior hoodies|price¥99$13.75": 1797597618.4817755,
+  "item:weidian:7870505545": 1797598233.9775767,
+  "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1797598233.9775767,
+  "item:weidian:7256872953": 1797598233.9775767,
+  "txt:under armour bag|price$7": 1797598233.9775767,
+  "item:weidian:7539521608": 1797598233.9775767,
+  "txt:nike socks|price1.71$": 1797598233.9775767,
+  "item:weidian:7467202900": 1797598233.9775767,
+  "txt:dior swimsuit|price$21.49": 1797598233.9775767,
+  "item:weidian:7780037883": 1797598233.9775767,
+  "txt:159cny bai jingting s style item id 610650|159cnybaijingtingsstyleitemid610650discountedstock": 1797598233.9775767
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -13822,7 +13872,6 @@
     "252687311",
     "247531103",
     "253460835",
-    "243403929",
     "249989824",
     "243403895",
     "246076168",
@@ -13881,6 +13930,7 @@
     "236792278",
     "236792262",
     "236792274",
+    "240644485",
     "266617038",
     "260974071",
     "250866741",
@@ -13957,7 +14007,8 @@
     "262916449",
     "262916309",
     "224067639",
-    "255639391"
+    "255639391",
+    "243403929"
    ],
    "cats_done": [
     "🔥Discounted stock🔥"
@@ -31530,6 +31581,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267234978",
+    "267234709",
     "267118408",
     "267118106",
     "267117951",
@@ -31551,8 +31604,6 @@
     "267112449",
     "267106783",
     "267106302",
-    "267105836",
-    "267105454",
     "190833797",
     "183049891",
     "183049563",
@@ -31613,6 +31664,8 @@
     "262032883",
     "262032878",
     "262032869",
+    "267105836",
+    "267105454",
     "267105006",
     "267104592",
     "267104170",
@@ -38931,24 +38984,15 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 54,
+ "yupoo_cursor": 18,
  "tandas": {
-  "syna world x nike & nike nocta& polo ralph lauren& syna world& essentials set& angel palm &celine &philip plein hoodie &denim tears &hellstar tra": [
+  "💰(159cny) bai jingting's style item id:": [
    {
-    "start": 1797595840.9485512,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ],
-  "airpods pro": [
-   {
-    "start": 1797595840.9485512,
-    "first": "2",
-    "lo": null,
-    "hi": null,
-    "src": null
+    "start": 1797598233.9775767,
+    "first": "610650",
+    "lo": 610650,
+    "hi": 610650,
+    "src": "andymade|🔥Discounted stock🔥"
    }
   ]
  }
