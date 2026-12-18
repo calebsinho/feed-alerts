@@ -40419,6 +40419,66 @@
    "usd": 23.63,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Canada goose/RL Ralph Lauren/Moncler/Burberry/Stone Island",
+   "link": "https://t.me/HappycnfansABC/1812419",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.99,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/259009",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gallery Dept Pants（39+ Styles）",
+   "link": "https://t.me/dress_and_more/464072",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310193",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.28,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior/LV T-shirt（40 style TOP）",
+   "link": "https://t.me/cnbuyvip/703093",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.71,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry Beanie",
+   "link": "https://t.me/dress_and_more/464081",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -40473,7 +40533,19 @@
   "item:weidian:7855158013": 1797552428.957514,
   "txt:syna world tracksuit set|price11$": 1797552428.957514,
   "item:weidian:7629966309": 1797552428.957514,
-  "txt:best spreadshee|price$23.63": 1797552428.957514
+  "txt:best spreadshee|price$23.63": 1797552428.957514,
+  "item:weidian:7467900509": 1797553213.1040323,
+  "txt:canada goose rl ralph lauren moncler burberry stone island|price20.99$": 1797553213.1040323,
+  "item:weidian:7872924559": 1797553213.1040323,
+  "txt:best spread sheet|price10$": 1797553213.1040323,
+  "item:weidian:7635146170": 1797553213.1040323,
+  "txt:gallery dept pants 39 styles|price6usd": 1797553213.1040323,
+  "item:weidian:7387751506": 1797553213.1040323,
+  "txt:best spreadshee|price$7.28": 1797553213.1040323,
+  "item:weidian:7467583965": 1797553213.1040323,
+  "txt:dior lv t shirt 40 style top|price$11.71": 1797553213.1040323,
+  "item:weidian:7632130551": 1797553213.1040323,
+  "txt:burberry beanie|price6usd": 1797553213.1040323
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73934,6 +74006,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 26,
  "tandas": {}
 }
