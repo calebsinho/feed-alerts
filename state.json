@@ -6029,6 +6029,56 @@
    "usd": 4.43,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior Longsleeve",
+   "link": "https://t.me/usfansfindofficial/347565",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.71,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren/Lacoste Hoodie Suit",
+   "link": "https://t.me/FashionRep/674854",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.53,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Van Cleef & Arpels bracelet",
+   "link": "https://t.me/FashionRep/674857",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.48,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Perfume",
+   "link": "https://t.me/FashionRep/674868",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.49,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior T-shirt  (40 CP)",
+   "link": "https://t.me/haulvault/1480906",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -6100,7 +6150,17 @@
   "item:weidian:7539521608": 1797609627.2971878,
   "txt:nike socks|price1.71$": 1797609627.2971878,
   "item:weidian:7820771834": 1797609627.2971878,
-  "txt:hermes bath towels|price$4.43": 1797609627.2971878
+  "txt:hermes bath towels|price$4.43": 1797609627.2971878,
+  "item:weidian:7711094713": 1797610219.085682,
+  "txt:dior longsleeve|price$15.71": 1797610219.085682,
+  "item:weidian:7482044470": 1797610219.085682,
+  "txt:ralph lauren lacoste hoodie suit|price$10.53": 1797610219.085682,
+  "item:weidian:7482107864": 1797610219.085682,
+  "txt:van cleef arpels bracelet|price$7.48": 1797610219.085682,
+  "item:weidian:7480483573": 1797610219.085682,
+  "txt:dior perfume|price$16.49": 1797610219.085682,
+  "item:weidian:7390475653": 1797610219.085682,
+  "txt:dior t shirt 40 cp|price21$": 1797610219.085682
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -40578,7 +40638,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 206,
+ "yupoo_cursor": 170,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40684,7 +40744,8 @@
     "hacoouk/218545",
     "hacoouk/218555",
     "hacoouk/218565",
-    "hacoouk/218575"
+    "hacoouk/218575",
+    "hacoouk/218585"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
@@ -40719,7 +40780,10 @@
     "pandaxhoobuy/259200",
     "pandaxhoobuy/259201",
     "pandaxhoobuy/259202",
-    "pandaxhoobuy/259203"
+    "pandaxhoobuy/259203",
+    "pandaxhoobuy/259258",
+    "pandaxhoobuy/259266",
+    "pandaxhoobuy/259275"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38257",
@@ -41143,7 +41207,8 @@
     "kakobuy_officials/323363",
     "kakobuy_officials/323367",
     "kakobuy_officials/323371",
-    "kakobuy_officials/323375"
+    "kakobuy_officials/323375",
+    "kakobuy_officials/323379"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1311531",
@@ -41303,7 +41368,8 @@
     "pandabuyvip/422247",
     "pandabuyvip/422251",
     "pandabuyvip/422255",
-    "pandabuyvip/422259"
+    "pandabuyvip/422259",
+    "pandabuyvip/422263"
    ],
    "tg:repplug1": [
     "repplug1/886828",
@@ -41316,7 +41382,8 @@
     "repplug1/886836",
     "repplug1/886837",
     "repplug1/886826",
-    "repplug1/886827"
+    "repplug1/886827",
+    "repplug1/886841"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111244",
@@ -41584,7 +41651,13 @@
     "FashionRep/674714",
     "FashionRep/674717",
     "FashionRep/674721",
-    "FashionRep/674725"
+    "FashionRep/674725",
+    "FashionRep/674851",
+    "FashionRep/674854",
+    "FashionRep/674857",
+    "FashionRep/674861",
+    "FashionRep/674864",
+    "FashionRep/674868"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:266996812",
@@ -41691,7 +41764,9 @@
     "USFANS_OOPBUY_LITBUY/171334",
     "USFANS_OOPBUY_LITBUY/171337",
     "USFANS_OOPBUY_LITBUY/171341",
-    "USFANS_OOPBUY_LITBUY/171345"
+    "USFANS_OOPBUY_LITBUY/171345",
+    "USFANS_OOPBUY_LITBUY/171349",
+    "USFANS_OOPBUY_LITBUY/171353"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156092",
@@ -41712,7 +41787,11 @@
     "CNFans_Official_Channel/156142",
     "CNFans_Official_Channel/156145",
     "CNFans_Official_Channel/156149",
-    "CNFans_Official_Channel/156153"
+    "CNFans_Official_Channel/156153",
+    "CNFans_Official_Channel/156157",
+    "CNFans_Official_Channel/156161",
+    "CNFans_Official_Channel/156165",
+    "CNFans_Official_Channel/156169"
    ],
    "tg:hacoofam": [
     "hacoofam/3739",
@@ -41916,7 +41995,13 @@
     "haulvault/1480863",
     "haulvault/1480868",
     "haulvault/1480871",
-    "haulvault/1480873"
+    "haulvault/1480873",
+    "haulvault/1480898",
+    "haulvault/1480902",
+    "haulvault/1480906",
+    "haulvault/1480910",
+    "haulvault/1480913",
+    "haulvault/1480914"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1310276",
@@ -42333,6 +42418,9 @@
     "COSTPRICEBUY/170159",
     "COSTPRICEBUY/170163",
     "COSTPRICEBUY/170166"
+   ],
+   "tg:kakobuyfinds": [
+    "kakobuyfinds/6799"
    ]
   },
   "sent": [
