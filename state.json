@@ -299,6 +299,36 @@
    "usd": 9.32,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph Lauren Polo Sweatshirt",
+   "link": "https://t.me/dress_and_more/464253",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada goose hat  (29 CP)",
+   "link": "https://t.me/cnbuyvip/703195",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.37,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Hoodie/Sweatshirt（27+ Styles）",
+   "link": "https://t.me/dress_and_more/464262",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -358,7 +388,13 @@
   "item:weidian:7832822605": 1797559232.8371668,
   "txt:palace sunglasses|price$4.60": 1797559232.8371668,
   "item:weidian:7700345900": 1797559232.8371668,
-  "txt:nike longsleeve|price9.32$": 1797559232.8371668
+  "txt:nike longsleeve|price9.32$": 1797559232.8371668,
+  "item:weidian:7635035212": 1797559826.3704722,
+  "txt:ralph lauren polo sweatshirt|price10usd": 1797559826.3704722,
+  "item:weidian:7467450757": 1797559826.3704722,
+  "txt:canada goose hat 29 cp|price$9.37": 1797559826.3704722,
+  "item:weidian:7632116679": 1797559826.3704722,
+  "txt:dior hoodie sweatshirt 27 styles|price10usd": 1797559826.3704722
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -33919,6 +33955,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 12,
  "tandas": {}
 }
