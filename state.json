@@ -4229,31 +4229,22 @@
    "usd": 6.48,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior Cap",
+   "link": "https://t.me/cnbuysheets/826845",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.18,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7629457512": 1797590428.8192706,
-  "txt:ralph lauren hat 15 off|price9.56$": 1797590428.8192706,
-  "item:weidian:7758173644": 1797590428.8192706,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price19$": 1797590428.8192706,
-  "item:weidian:7870504832": 1797590428.8192706,
-  "txt:hermes louis vuitton gucci amiri diesel|price8$": 1797590428.8192706,
-  "item:weidian:7806373957": 1797590428.8192706,
-  "txt:dior versace chanel maison francis perfume|price16$": 1797590428.8192706,
-  "item:weidian:7633724319": 1797590428.8192706,
-  "txt:nike tracksuit|price5usd": 1797590428.8192706,
-  "item:weidian:7630901576": 1797590428.8192706,
-  "txt:best spreadshee|price$7.28": 1797590428.8192706,
-  "item:weidian:7466769645": 1797590428.8192706,
-  "txt:lv louis vuitton belt|price¥80$11.11": 1797590428.8192706,
-  "item:weidian:7715213053": 1797590428.8192706,
-  "txt:nike shox tl limited time offer|price39.60": 1797590428.8192706,
-  "item:weidian:7458422952": 1797590428.8192706,
-  "txt:dior set|price$17.18": 1797590428.8192706,
-  "txt:camiseta carhartt tendencia|camisetacarhartttendenciacamisetacarhartt,carhartttee,carhar": 1797590428.8192706,
   "item:weidian:7666379659": 1797591019.388302,
   "txt:ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater 40 styles|price$14.22": 1797591019.388302,
   "item:weidian:7839330514": 1797591019.388302,
@@ -4382,7 +4373,9 @@
   "item:weidian:7466675025": 1797594013.8895655,
   "txt:eric emanuel shorts|price¥49$6.81": 1797594013.8895655,
   "item:weidian:7920993049": 1797594013.8895655,
-  "txt:items  items ralph lauren nike prada moncler casablanca burberry t shirts short sleeved shirts polo shirts 6 05 link lovegobuy|itemsralphlauren,nike,prada,moncler,casablanca,burberrytshir": 1797594013.8895655
+  "txt:items  items ralph lauren nike prada moncler casablanca burberry t shirts short sleeved shirts polo shirts 6 05 link lovegobuy|itemsralphlauren,nike,prada,moncler,casablanca,burberrytshir": 1797594013.8895655,
+  "item:weidian:7456494165": 1797594309.8068058,
+  "txt:dior cap|price$17.18": 1797594309.8068058
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -38731,43 +38724,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 49,
- "tandas": {
-  "acne , chrome hearts, moncler, stone island, burberry london, kenzo, maison margiela, corteiz allstarz, and essentials fog (sweatshirts or long-sl": [
-   {
-    "start": 1797592247.7491062,
-    "first": "1996",
-    "lo": 1996,
-    "hi": 1996,
-    "src": null
-   }
-  ],
-  "new balance nb9060 nb sports shoes": [
-   {
-    "start": 1797592247.7491062,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ],
-  "nike air force": [
-   {
-    "start": 1797592247.7491062,
-    "first": "1",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
-  "air jordan": [
-   {
-    "start": 1797592247.7491062,
-    "first": "3",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- }
+ "yupoo_cursor": 137,
+ "tandas": {}
 }
