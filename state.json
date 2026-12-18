@@ -6324,9 +6324,7 @@
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
- "recent": {
-  "txt:gucci graphic print t shirt|guccigraphicprinttshirt$11.83": 1797625822.3236597
- },
+ "recent": {},
  "last_summary": "2026-12-17",
  "yupoo": {
   "775180006": {
@@ -16112,6 +16110,29 @@
     "211687135",
     "211687382",
     "221713459",
+    "267294382",
+    "267294323",
+    "267294317",
+    "267294311",
+    "267294303",
+    "267294293",
+    "267294285",
+    "267294276",
+    "267294269",
+    "267294205",
+    "267294196",
+    "267294188",
+    "267294182",
+    "267294174",
+    "267294169",
+    "267294160",
+    "267294137",
+    "267294129",
+    "267294121",
+    "267294112",
+    "267294102",
+    "267294099",
+    "267294087",
     "267293291",
     "267293275",
     "267293261",
@@ -41005,7 +41026,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 54,
+ "yupoo_cursor": 18,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41130,7 +41151,8 @@
     "hacoouk/218646",
     "hacoouk/218656",
     "hacoouk/218664",
-    "hacoouk/218671"
+    "hacoouk/218671",
+    "hacoouk/218681"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
@@ -43096,7 +43118,18 @@
     "yupoo:artisanfootball:267293248",
     "yupoo:artisanfootball:267293261",
     "yupoo:artisanfootball:267293275",
-    "yupoo:artisanfootball:267293291"
+    "yupoo:artisanfootball:267293291",
+    "yupoo:artisanfootball:267294087",
+    "yupoo:artisanfootball:267294099",
+    "yupoo:artisanfootball:267294102",
+    "yupoo:artisanfootball:267294112",
+    "yupoo:artisanfootball:267294121",
+    "yupoo:artisanfootball:267294129",
+    "yupoo:artisanfootball:267294137",
+    "yupoo:artisanfootball:267294160",
+    "yupoo:artisanfootball:267294169",
+    "yupoo:artisanfootball:267294174",
+    "yupoo:artisanfootball:267294182"
    ]
   },
   "sent": [
@@ -43205,7 +43238,8 @@
    "tg:haulvault",
    "tg:enlaces_hacoo",
    "tg:hipobuyfindsesp",
-   "tg:daubuyfinds"
+   "tg:daubuyfinds",
+   "yupoo:artisanfootball"
   ]
  }
 }
