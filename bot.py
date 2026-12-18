@@ -1204,6 +1204,59 @@ def tanda_skip(st, post, now):
     return False
 
 
+# ------------------------------------------------------------ fuentes que inundan
+
+CBA_OFFSET = -3 * 3600  # Córdoba, UTC-3 todo el año
+
+
+def cba_day(ts):
+    return time.strftime("%Y-%m-%d", time.gmtime(ts + CBA_OFFSET))
+
+
+def flood_skip(st, post, now):
+    """True si la fuente del post (canal de Telegram o tienda de Yupoo) ya subió más
+    posts de la cuenta hoy (hora Córdoba): no se avisa nada más de ahí hasta mañana.
+    Cuenta los posts nuevos que ve el bot, se manden o no."""
+    if post.get("yupoo"):
+        src, limit = f"yupoo:{post['yupoo']}", config.FLOOD_LIMIT_YUPOO
+    elif post.get("source"):
+        src, limit = f"tg:{post['source'].lower()}", config.FLOOD_LIMIT_TELEGRAM
+    else:
+        return False
+    today = cba_day(now)
+    fl = st.get("flood")
+    if not fl or fl.get("day") != today:
+        fl = st["flood"] = {"day": today, "src": {}}
+    if cba_day(post.get("created_utc") or now) != today:
+        return src in fl.get("blocked", [])  # post de otro día: no suma
+    ids = fl["src"].setdefault(src, [])
+    if post["id"] not in ids and len(ids) <= limit:
+        ids.append(post["id"])
+    if len(ids) > limit:
+        if src not in fl.setdefault("blocked", []):
+            fl["blocked"].append(src)
+            print(f"[inunda] {src}: más de {limit} posts hoy, pausado hasta mañana",
+                  file=sys.stderr)
+        return True
+    return False
+
+
+def first_of_day(st, post, now):
+    """True la primera vez en el día (hora Córdoba) que se avisa algo de esa fuente."""
+    src = (f"yupoo:{post['yupoo']}" if post.get("yupoo")
+           else f"tg:{post['source'].lower()}" if post.get("source") else None)
+    if not src:
+        return False
+    fl = st.get("flood")
+    if not fl or fl.get("day") != cba_day(now):
+        fl = st["flood"] = {"day": cba_day(now), "src": {}}
+    done = fl.setdefault("sent", [])
+    if src in done:
+        return False
+    done.append(src)
+    return True
+
+
 def clean_tandas(st, now):
     out = {}
     for base, runs in st.get("tandas", {}).items():
@@ -1249,7 +1302,7 @@ def main():
             print("[yupoo] sin tiempo en esta corrida, sigo en la próxima", file=sys.stderr)
     except Exception as e:  # si Yupoo falla, el resto del bot sigue andando
         print(f"[yupoo] error: {e}", file=sys.stderr)
-    sent = skipped_tanda = 0
+    sent = skipped_tanda = skipped_flood = 0
     clean_tandas(st, now)
     # Ofertas ya avisadas hace poco (aunque haya sido en otra corrida), para no
     # repetir la misma publicación que otro canal sube unos minutos después.
@@ -1268,6 +1321,9 @@ def main():
             continue  # la primera vez solo memoriza, para no llenarte de avisos viejos
         if now - p.get("created_utc", now) > config.MAX_AGE_HOURS * 3600:
             continue
+        if flood_skip(st, p, now):
+            skipped_flood += 1
+            continue  # esa fuente ya subió más de la cuenta hoy
         tg_post = bool(p.get("source"))
         body = strip_boilerplate(p.get("selftext", "")) if tg_post else p.get("selftext", "")
         try:
@@ -1319,14 +1375,18 @@ def main():
             continue
         photo = post_image(p)
         photo_bytes = None if photo else yupoo_photo(p)
-        send_telegram(format_message(p, info), buttons(p, info), photo, photo_bytes)
+        msg = format_message(p, info)
+        if first_of_day(st, p, now):
+            msg = "1️⃣ <b>Primer post del día</b> de esta fuente\n" + msg
+        send_telegram(msg, buttons(p, info), photo, photo_bytes)
         sent += 1
 
     st["recent"] = recent
     maybe_summary(st)
     save_seen(seen)
     save_state(st)
-    print(f"posts leídos: {len(posts)} · avisos enviados: {sent} · salteados por tanda: {skipped_tanda}"
+    print(f"posts leídos: {len(posts)} · avisos enviados: {sent} · salteados por tanda: {skipped_tanda} · "
+          f"pausados por inundar: {skipped_flood}"
           + (" · primera corrida: solo memoricé" if first_run else "")
           + (" · en pausa" if st.get("paused") else ""))
 
