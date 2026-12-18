@@ -6169,19 +6169,52 @@
    "usd": 16.09,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DIOR&Lacoste&puma&KENZO Underwear &supreme&CK Calvin Klein Underwear&Versace/underwear\\boxer briefs",
+   "link": "https://t.me/cssbuyfinds/513357",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Prada Dior B30 B22 Nike x Nocta Hot Step2",
+   "link": "https://t.me/daubuyfinds/138175",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.06,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【120Y】【EM MAX 95 SALE】",
+   "link": "https://tmf001.x.yupoo.com/albums/267279696?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7932836073": 1797615021.5383863,
-  "txt:ugg lace up sneakers fuzzy|price16.30$": 1797615021.5383863,
   "item:weidian:7919950975": 1797615620.9161866,
   "txt:  item new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes price 22 56 |price22.56$": 1797615620.9161866,
   "txt:chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry arc teryx fendi ralph lauren beanie knit hat woolen hat skullc|price9.5€": 1797615620.9161866,
   "item:weidian:7764505288": 1797618163.2182505,
-  "txt:b r price 108cny|brprice108cnydiscountedproductsnorefundnoexchange": 1797618163.2182505
+  "txt:b r price 108cny|brprice108cnydiscountedproductsnorefundnoexchange": 1797618163.2182505,
+  "item:weidian:7738443762": 1797618621.6355073,
+  "txt:dior lacoste puma kenzo underwear supreme ck calvin klein underwear versace underwear boxer briefs|diorlacostepumakenzounderwearsupremeckcalvinkleinunderwearve": 1797618621.6355073,
+  "txt:prada dior b30 b22 nike x nocta hot step2|price15.92€": 1797618621.6355073,
+  "item:weidian:7935383598": 1797618621.6355073,
+  "txt:120y em max 95 sale|120yemmax95sale": 1797618621.6355073
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -35720,6 +35753,7 @@
     "197221414",
     "197221407",
     "197221400",
+    "267279696",
     "266978673",
     "266681871",
     "265292619",
@@ -35742,7 +35776,6 @@
     "253129197",
     "251579771",
     "251551360",
-    "251231431",
     "263443389",
     "263443330",
     "263443287",
@@ -35765,7 +35798,8 @@
     "260122054",
     "260121990",
     "260121920",
-    "260121719"
+    "260121719",
+    "251231431"
    ],
    "cats_done": [],
    "init": true,
@@ -40831,7 +40865,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 66,
+ "yupoo_cursor": 30,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41652,7 +41686,8 @@
     "hipobuyfindsesp/111308",
     "hipobuyfindsesp/111314",
     "hipobuyfindsesp/111320",
-    "hipobuyfindsesp/111325"
+    "hipobuyfindsesp/111325",
+    "hipobuyfindsesp/111329"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41673,7 +41708,8 @@
     "daubuyfinds/138155",
     "daubuyfinds/138156",
     "daubuyfinds/138157",
-    "daubuyfinds/138166"
+    "daubuyfinds/138166",
+    "daubuyfinds/138175"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -42763,6 +42799,31 @@
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:237374804"
+   ],
+   "tg:onlyreeps": [
+    "onlyreeps/56645",
+    "onlyreeps/56646",
+    "onlyreeps/56647",
+    "onlyreeps/56648",
+    "onlyreeps/56649",
+    "onlyreeps/56650",
+    "onlyreeps/56651",
+    "onlyreeps/56652",
+    "onlyreeps/56653",
+    "onlyreeps/56654",
+    "onlyreeps/56655",
+    "onlyreeps/56656",
+    "onlyreeps/56657",
+    "onlyreeps/56658",
+    "onlyreeps/56659",
+    "onlyreeps/56660",
+    "onlyreeps/56661",
+    "onlyreeps/56662",
+    "onlyreeps/56663",
+    "onlyreeps/56664"
+   ],
+   "yupoo:tmf001": [
+    "yupoo:tmf001:267279696"
    ]
   },
   "sent": [
@@ -42807,7 +42868,8 @@
    "tg:hoobuy_links",
    "tg:costpricebuy",
    "tg:kakobuyfinds",
-   "yupoo:thethunder"
+   "yupoo:thethunder",
+   "yupoo:tmf001"
   ],
   "blocked": [
    "yupoo:hotclubjersey",
