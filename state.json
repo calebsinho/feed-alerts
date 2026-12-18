@@ -1479,25 +1479,72 @@
    "usd": 9.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Article:",
+   "link": "https://t.me/CNfanskakobuyFind/435383",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/dress_and_more/464731",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ami Shorts",
+   "link": "https://t.me/cnbuysheets/826608",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/ItaliaUniversal/532766",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/ItaliaUniversal/532769",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/ItaliaUniversal/532775",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7635068892": 1797574219.923086,
-  "txt:air pods air pods pro|price4usd": 1797574219.923086,
-  "item:weidian:7467174277": 1797574219.923086,
-  "txt:eric emanuel shorts|price$7.58": 1797574219.923086,
-  "txt:rolex carteir casio g shock patek philippe nautilus richard mille ome ga watch wristwatch mechanical watch quartz watch utomatic watch|pricecny¥54": 1797574219.923086,
-  "txt:gucci fendi tommy armani ck calvin klein dior ua under armour versace kenzo prada lv burberry lacoste underwear underwear gift box|pricecny¥44": 1797574219.923086,
-  "txt:nike ski mask hip hop mask motorcycle mask corteiz mask nike gloves adidas nike ski mask gloves set|pricecny¥54": 1797574219.923086,
-  "item:weidian:7632083001": 1797574219.923086,
-  "txt:ralph lauren hat|price2usd": 1797574219.923086,
-  "item:weidian:7466885017": 1797574820.4197736,
-  "txt:rhude hoodie 37 cp|price¥65$9.03": 1797574820.4197736,
-  "item:weidian:7457784787": 1797574820.4197736,
-  "txt:under armour t shirt tee shorts set|price$8.59": 1797574820.4197736,
   "item:weidian:7635116598": 1797575420.7815409,
   "txt:corteiz hoodie set|price13usd": 1797575420.7815409,
   "txt:dsquared 2 hoodies short sleeved t shirts long sleeved shirts jeans shorts 40 styles|pricecny¥9814$": 1797576619.9961119,
@@ -1523,7 +1570,19 @@
   "item:weidian:7833197486": 1797577818.433408,
   "txt:adidas originals handball spezial moral training shoes|price$15": 1797577818.433408,
   "item:weidian:7806398035": 1797577818.433408,
-  "txt:goyard shoulder bag|price$9": 1797577818.433408
+  "txt:goyard shoulder bag|price$9": 1797577818.433408,
+  "item:weidian:7842991602": 1797578420.939211,
+  "txt:article  article article lv beanie knitted hat louis vuitton scarf set 28 styles ralph lauren cap ralph lauren scarf price 7 usd|price7usd": 1797578420.939211,
+  "item:weidian:7632706431": 1797578420.939211,
+  "txt:article  article article nike air force 1 af1 31 models price 9 usd weidian link cnfans link kakobuy link oopbuy link mulebuy li|price9usd": 1797578420.939211,
+  "item:weidian:7457814155": 1797578420.939211,
+  "txt:ami shorts|price$7.13": 1797578420.939211,
+  "item:weidian:7822313827": 1797578420.939211,
+  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1797578420.939211,
+  "item:weidian:7833488866": 1797578420.939211,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1797578420.939211,
+  "item:weidian:7806748373": 1797578420.939211,
+  "txt:goyard shoulder bag|price9$": 1797578420.939211
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -1534,7 +1593,7 @@
      "大跳水特价区（处理结束随时更新下架）"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "206445671",
     "179977338",
@@ -2070,7 +2129,7 @@
      "On Sale"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "267161658",
     "267161653",
@@ -2424,7 +2483,7 @@
      "❤近期特价分类❤"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "179983277",
     "208141204",
@@ -2721,7 +2780,7 @@
      "Big 2026 Discount for thanks"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "215950135",
     "215950152",
@@ -3097,7 +3156,7 @@
      "🔥🔥ON SALE!!🔥🔥"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "205622926",
     "120630597",
@@ -3295,7 +3354,7 @@
      "💥Super Discount💥"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "260864618",
     "260863444",
@@ -3378,7 +3437,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "215181711",
     "257573210",
@@ -3551,7 +3610,7 @@
      "Anti Promo"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "265645291",
     "265645275",
@@ -3768,7 +3827,7 @@
      "🔥SALE"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "251009503",
     "251009488",
@@ -4084,7 +4143,7 @@
      "DISCOUNT ITEM"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "219911357",
     "218138933",
@@ -4154,7 +4213,7 @@
      "￥35 EE Shorts【Old Batch discount】"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "176770915",
     "177012014",
@@ -4402,7 +4461,7 @@
      "50% off"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "220548812",
     "220548763",
@@ -4552,7 +4611,7 @@
      "New Release 15TH (10% OFF)"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "266900297",
     "266796458",
@@ -5126,7 +5185,7 @@
      "💝Global sales-Tracking number"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "192201352",
     "192201522",
@@ -5218,7 +5277,7 @@
      "Rol*X 全系列 钢壳 低价批发代发 欢迎日本东南亚贸易公司合作"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "89237289",
     "89249004",
@@ -5417,7 +5476,7 @@
      "Anti promo"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "265664787",
     "265664764",
@@ -5588,7 +5647,7 @@
      "🔥Hot Sale"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "264958539",
     "204487963",
@@ -5732,7 +5791,7 @@
      "🎁Special Discount🎁（Limited stock）"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "254487266",
     "264499678",
@@ -5917,7 +5976,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "251256470",
     "251256461",
@@ -5938,7 +5997,7 @@
      "NIKE VOMERO 18 【GT.特价】"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "257623948",
     "257623925",
@@ -6404,7 +6463,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "211869054",
     "211869027",
@@ -7022,6 +7081,11 @@
     "213803512",
     "209019205",
     "189470809",
+    "267136334",
+    "267136330",
+    "267136327",
+    "267136128",
+    "267136125",
     "263211252",
     "263211237",
     "263211225",
@@ -7187,7 +7251,7 @@
      "Discount(Won't Restock if sold out)"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "250813194",
     "198289561",
@@ -7229,7 +7293,7 @@
      "Clearance Sale"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "233566421",
     "190026339",
@@ -7333,7 +7397,7 @@
      "Discounted products no refund / no exchange"
     ]
    ],
-   "cats_at": 1797492039.0737422,
+   "cats_at": 1797578449.7103043,
    "seen": [
     "199968468",
     "134680946",
@@ -15344,6 +15408,11 @@
     "267057139",
     "267057131",
     "267044673",
+    "267044681",
+    "267044477",
+    "267044552",
+    "267044619",
+    "267044579",
     "267044574",
     "267044561",
     "267044545",
@@ -15612,12 +15681,7 @@
     "266879028",
     "266879023",
     "266879011",
-    "266878999",
-    "266878995",
-    "266878984",
-    "266878974",
-    "266878969",
-    "266878955"
+    "266878999"
    ],
    "cats_done": [
     "🔥SALE"
@@ -18376,6 +18440,16 @@
     "147608904",
     "147608727",
     "147608534",
+    "267183372",
+    "267183145",
+    "267183053",
+    "267182968",
+    "267182633",
+    "267182562",
+    "267182237",
+    "267182138",
+    "267181962",
+    "267181845",
     "267055051",
     "267054969",
     "267054761",
@@ -28686,6 +28760,7 @@
     "209238166",
     "207858728",
     "204733055",
+    "267044373",
     "267061047",
     "267058916",
     "267058627",
@@ -31591,6 +31666,19 @@
     "267154221",
     "267154214",
     "267154209",
+    "267151806",
+    "267151798",
+    "267151792",
+    "267151785",
+    "267151779",
+    "267151769",
+    "267151753",
+    "267151745",
+    "267151733",
+    "267151725",
+    "267151719",
+    "267151706",
+    "267151699",
     "267151424",
     "267151412",
     "267151405",
@@ -31741,20 +31829,7 @@
     "266836310",
     "266836304",
     "266836299",
-    "266836297",
-    "266836292",
-    "266836287",
-    "266836280",
-    "266836276",
-    "266836271",
-    "266833298",
-    "266833286",
-    "266833274",
-    "266833268",
-    "266833263",
-    "266833252",
-    "266833242",
-    "266833234"
+    "266836297"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -35585,6 +35660,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 177,
+ "yupoo_cursor": 141,
  "tandas": {}
 }
