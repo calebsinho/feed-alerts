@@ -1149,18 +1149,32 @@
    "usd": 19.94,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Corteiz suit (40 CP)",
+   "link": "https://t.me/cnbuysheets/826520",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV Trainer Sneakers",
+   "link": "https://crestbuy.x.yupoo.com/albums/267165335?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7469185186": 1797568228.1623492,
-  "txt:nike slide 30 style|price¥50$6.94": 1797568228.1623492,
-  "item:weidian:7468901196": 1797568228.1623492,
-  "txt:burberry t shirt 22 cp|price$8.68": 1797568228.1623492,
-  "item:weidian:7765024256": 1797568819.0189285,
-  "txt:new era cap|price6usd": 1797568819.0189285,
   "item:weidian:7764920532": 1797569416.8130772,
   "txt:gallery dept t shirt tee 10|price6usd": 1797569416.8130772,
   "item:weidian:7761940469": 1797569416.8130772,
@@ -1194,7 +1208,10 @@
   "item:weidian:7835847946": 1797571823.8725722,
   "txt:雷蛇 viper sports sunglasses|price$5.94": 1797571823.8725722,
   "item:weidian:7459134343": 1797571823.8725722,
-  "txt:dior suit 38 cp|price$19.94": 1797571823.8725722
+  "txt:dior suit 38 cp|price$19.94": 1797571823.8725722,
+  "item:weidian:7461081904": 1797572420.7955153,
+  "txt:corteiz suit 40 cp|price$12.95": 1797572420.7955153,
+  "txt:lv trainer sneakers|lvtrainersneakershotsales": 1797572420.7955153
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -14619,6 +14636,7 @@
    ],
    "cats_at": 1797525586.299625,
    "seen": [
+    "267165335",
     "266252971",
     "257684872",
     "257408832",
@@ -35029,6 +35047,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 131,
+ "yupoo_cursor": 95,
  "tandas": {}
 }
