@@ -6319,12 +6319,24 @@
    "usd": 11.83,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Calvin Klein Briefs",
+   "link": "https://t.me/hoobuyfinds5/54681",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:calvin klein briefs|price5$": 1797633618.3989458
+ },
  "last_summary": "2026-12-17",
  "yupoo": {
   "775180006": {
@@ -41077,7 +41089,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 36,
+ "yupoo_cursor": 0,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41204,7 +41216,8 @@
     "hacoouk/218664",
     "hacoouk/218671",
     "hacoouk/218681",
-    "hacoouk/218691"
+    "hacoouk/218691",
+    "hacoouk/218698"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
