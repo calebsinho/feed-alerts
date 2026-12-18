@@ -40389,6 +40389,36 @@
    "usd": 12.37,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike x Nocta Tech Fleece Hoodie suits set",
+   "link": "https://t.me/ItaliaUniversal/532752",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna world tracksuit / set",
+   "link": "https://t.me/ItaliaUniversal/532753",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1310169",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.63,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -40451,7 +40481,13 @@
   "item:weidian:7631789009": 1797551415.5621524,
   "txt:supreme agt|price5usd": 1797551415.5621524,
   "item:weidian:7461759792": 1797551415.5621524,
-  "txt:dior t shirt hoodie 39 style top|price$12.37": 1797551415.5621524
+  "txt:dior t shirt hoodie 39 style top|price$12.37": 1797551415.5621524,
+  "item:weidian:7812882881": 1797552428.957514,
+  "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797552428.957514,
+  "item:weidian:7855158013": 1797552428.957514,
+  "txt:syna world tracksuit set|price11$": 1797552428.957514,
+  "item:weidian:7629966309": 1797552428.957514,
+  "txt:best spreadshee|price$23.63": 1797552428.957514
  },
  "last_summary": "2026-12-16",
  "yupoo": {
@@ -73912,6 +73948,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 134,
+ "yupoo_cursor": 98,
  "tandas": {}
 }
