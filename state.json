@@ -1169,6 +1169,26 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Hoodie (35+)",
+   "link": "https://t.me/dress_and_more/464589",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Stone Island Prada Moncler Acne Corteiz Forget Raven C.P. Company Nike Hellstar Dior Chrome Hearts BAPE Burberry Ralph Lauren Hoodie",
+   "link": "https://t.me/lovegobuyf/550354",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.46,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1211,7 +1231,11 @@
   "txt:dior suit 38 cp|price$19.94": 1797571823.8725722,
   "item:weidian:7461081904": 1797572420.7955153,
   "txt:corteiz suit 40 cp|price$12.95": 1797572420.7955153,
-  "txt:lv trainer sneakers|lvtrainersneakershotsales": 1797572420.7955153
+  "txt:lv trainer sneakers|lvtrainersneakershotsales": 1797572420.7955153,
+  "item:weidian:7635114510": 1797573015.0664551,
+  "txt:ralph lauren hoodie 35|price10usd": 1797573015.0664551,
+  "item:weidian:7920993049": 1797573015.0664551,
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1797573015.0664551
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -31082,6 +31106,11 @@
     "205523826",
     "211499801",
     "214072735",
+    "267154288",
+    "267154281",
+    "267154275",
+    "267154271",
+    "267154268",
     "267151424",
     "267151412",
     "267151405",
@@ -35047,6 +35076,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
+ "yupoo_cursor": 59,
  "tandas": {}
 }
