@@ -4239,6 +4239,46 @@
    "usd": 17.18,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "kenzo longsleeves",
+   "link": "https://t.me/Cnfansofficial/200564",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "moncler hoodie (30% off)",
+   "link": "https://t.me/Cnfansofficial/200567",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.16,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "c.p. company phone cases",
+   "link": "https://t.me/Cnfansofficial/200576",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike Sports T-shirt & Shorts Set",
+   "link": "https://t.me/cnbuyvip/703739",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4375,7 +4415,15 @@
   "item:weidian:7920993049": 1797594013.8895655,
   "txt:items  items ralph lauren nike prada moncler casablanca burberry t shirts short sleeved shirts polo shirts 6 05 link lovegobuy|itemsralphlauren,nike,prada,moncler,casablanca,burberrytshir": 1797594013.8895655,
   "item:weidian:7456494165": 1797594309.8068058,
-  "txt:dior cap|price$17.18": 1797594309.8068058
+  "txt:dior cap|price$17.18": 1797594309.8068058,
+  "item:weidian:7392634547": 1797594619.2930105,
+  "txt:kenzo longsleeves|price8$": 1797594619.2930105,
+  "item:weidian:7522340270": 1797594619.2930105,
+  "txt:moncler hoodie 30 off|price9.16$": 1797594619.2930105,
+  "item:weidian:7930892969": 1797594619.2930105,
+  "txt:c p company phone cases|price$2": 1797594619.2930105,
+  "item:weidian:7466719823": 1797594619.2930105,
+  "txt:nike sports t shirt shorts set|price$8.26": 1797594619.2930105
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -38724,6 +38772,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 137,
+ "yupoo_cursor": 101,
  "tandas": {}
 }
