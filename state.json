@@ -29,24 +29,32 @@
    "usd": 6.23,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Airpods",
+   "link": "https://t.me/usfanseu/201616",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.15,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton hat（39 STYLE TOP）",
+   "link": "https://t.me/cnbuyvip/703148",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.64,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7467900509": 1797553213.1040323,
-  "txt:canada goose rl ralph lauren moncler burberry stone island|price20.99$": 1797553213.1040323,
-  "item:weidian:7872924559": 1797553213.1040323,
-  "txt:best spread sheet|price10$": 1797553213.1040323,
-  "item:weidian:7635146170": 1797553213.1040323,
-  "txt:gallery dept pants 39 styles|price6usd": 1797553213.1040323,
-  "item:weidian:7387751506": 1797553213.1040323,
-  "txt:best spreadshee|price$7.28": 1797553213.1040323,
-  "item:weidian:7467583965": 1797553213.1040323,
-  "txt:dior lv t shirt 40 style top|price$11.71": 1797553213.1040323,
-  "item:weidian:7632130551": 1797553213.1040323,
-  "txt:burberry beanie|price6usd": 1797553213.1040323,
   "item:weidian:7467507065": 1797553817.5579033,
   "txt:the north face gucci t shirt 40 style top|price$11.71": 1797553817.5579033,
   "item:weidian:7461214418": 1797554415.4705708,
@@ -74,7 +82,11 @@
   "item:weidian:7467484841": 1797556239.6043527,
   "txt:1 1 original ck underwear three pack gift set|price$3.99": 1797556239.6043527,
   "item:weidian:7835822840": 1797556239.6043527,
-  "txt:louis vuitton monogram beanie hats|price$6.23": 1797556239.6043527
+  "txt:louis vuitton monogram beanie hats|price$6.23": 1797556239.6043527,
+  "item:weidian:7697304679": 1797556818.083846,
+  "txt:airpods  product airpods 2 price 9 15 weidian link usfans link boonbuy link oopbuy link kakobuy link hipobuy link litbuy link |price9.15$": 1797556818.083846,
+  "item:weidian:7467514435": 1797556818.083846,
+  "txt:louis vuitton hat 39 style top|price$13.64": 1797556818.083846
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -33572,6 +33584,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 220,
+ "yupoo_cursor": 184,
  "tandas": {}
 }
