@@ -549,26 +549,62 @@
    "usd": 6.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Adidas Campus Samba Shoes",
+   "link": "https://t.me/cnbuysheets/826384",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Prada Shorts",
+   "link": "https://t.me/cnbuyvip/703259",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.15,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Hoodies",
+   "link": "https://t.me/dress_and_more/464361",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Polo T-shirt （35+）",
+   "link": "https://t.me/cnbuyvip/703262",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.32,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "𝐐𝐂𝐃𝐀𝐓𝐀𝐁𝐀𝐒𝐄",
+   "link": "https://t.me/kakobuy/120935",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.85,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7635035212": 1797559826.3704722,
-  "txt:ralph lauren polo sweatshirt|price10usd": 1797559826.3704722,
-  "item:weidian:7467450757": 1797559826.3704722,
-  "txt:canada goose hat 29 cp|price$9.37": 1797559826.3704722,
-  "item:weidian:7632116679": 1797559826.3704722,
-  "txt:dior hoodie sweatshirt 27 styles|price10usd": 1797559826.3704722,
-  "item:weidian:7635074686": 1797560417.2648056,
-  "txt:ralph lauren suits 32 styles|price8usd": 1797560417.2648056,
-  "item:weidian:7835791132": 1797560417.2648056,
-  "txt:carhartt work in progress socks|price$4.30": 1797560417.2648056,
-  "item:weidian:7835836270": 1797560417.2648056,
-  "txt:cross pendant necklace|price$6.98": 1797560417.2648056,
-  "item:weidian:7635102630": 1797560417.2648056,
-  "txt:nike shorts|price6usd": 1797560417.2648056,
   "item:weidian:7467409077": 1797561024.1217675,
   "txt:eric emanuel shorts|price$6.75": 1797561024.1217675,
   "item:weidian:7635161978": 1797561631.9036276,
@@ -602,7 +638,17 @@
   "item:weidian:7469203282": 1797563414.634581,
   "txt:lacoste polo|price$9.92": 1797563414.634581,
   "item:weidian:7635024830": 1797563414.634581,
-  "txt:moncler beanie|price6usd": 1797563414.634581
+  "txt:moncler beanie|price6usd": 1797563414.634581,
+  "item:weidian:7459203979": 1797564038.043279,
+  "txt:adidas campus samba shoes|price$12.95": 1797564038.043279,
+  "item:weidian:7469238678": 1797564038.043279,
+  "txt:prada shorts|price¥95$13.19": 1797564038.043279,
+  "item:weidian:7632088855": 1797564038.043279,
+  "txt:ralph lauren hoodies|price10usd": 1797564038.043279,
+  "item:weidian:7467409667": 1797564038.043279,
+  "txt:ralph lauren polo t shirt 35|price¥76$10.56": 1797564038.043279,
+  "item:weidian:7701759366": 1797564038.043279,
+  "txt:  product stussy wallet price 5 85 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price5.85$": 1797564038.043279
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -34351,6 +34397,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 64,
  "tandas": {}
 }
