@@ -1,15 +1,40 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "name:Supreme Bag",
+   "link": "https://t.me/dress_and_more/464148",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "1:1 original CK UNDERWEAR（Three pack Gift set）",
+   "link": "https://t.me/cnbuyvip/703140",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.99,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton Monogram Beanie Hats",
+   "link": "https://t.me/yupoochinabuy/879073",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.23,
+   "wish": false,
+   "real": true
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7812882881": 1797552428.957514,
-  "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797552428.957514,
-  "item:weidian:7855158013": 1797552428.957514,
-  "txt:syna world tracksuit set|price11$": 1797552428.957514,
-  "item:weidian:7629966309": 1797552428.957514,
-  "txt:best spreadshee|price$23.63": 1797552428.957514,
   "item:weidian:7467900509": 1797553213.1040323,
   "txt:canada goose rl ralph lauren moncler burberry stone island|price20.99$": 1797553213.1040323,
   "item:weidian:7872924559": 1797553213.1040323,
@@ -43,7 +68,13 @@
   "item:weidian:7629961711": 1797555621.6938536,
   "txt:polo ralph lauren polo cap classic embroidered beige 6 styles|price¥58$8.64": 1797555621.6938536,
   "item:weidian:7765014344": 1797555621.6938536,
-  "txt:name supreme bag|price6usd": 1797555621.6938536
+  "txt:name supreme bag|price6usd": 1797555621.6938536,
+  "item:weidian:7762000675": 1797556239.6043527,
+  "txt:name supreme bag|price8usd": 1797556239.6043527,
+  "item:weidian:7467484841": 1797556239.6043527,
+  "txt:1 1 original ck underwear three pack gift set|price$3.99": 1797556239.6043527,
+  "item:weidian:7835822840": 1797556239.6043527,
+  "txt:louis vuitton monogram beanie hats|price$6.23": 1797556239.6043527
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -26314,11 +26345,11 @@
     "216796407",
     "216796100",
     "216795885",
-    "214937356",
     "214936346",
     "214936134",
     "214936024",
-    "214935058"
+    "214935058",
+    "214937356"
    ],
    "cats_done": [
     "RM-Sale Project"
@@ -33541,6 +33572,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 118,
+ "yupoo_cursor": 220,
  "tandas": {}
 }
