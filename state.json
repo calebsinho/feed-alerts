@@ -6289,6 +6289,16 @@
    "usd": 9.13,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "【120Y】【EM MAX 95 SALE】",
+   "link": "https://tmf001.x.yupoo.com/albums/267283682?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -6301,7 +6311,9 @@
   "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797621616.2408226,
   "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797621616.2408226,
   "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797621616.2408226,
-  "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797623419.5126247
+  "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797623419.5126247,
+  "item:weidian:7935383598": 1797624025.2938673,
+  "txt:120y em max 95 sale|120yemmax95sale": 1797624025.2938673
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -35847,6 +35859,7 @@
     "197221414",
     "197221407",
     "197221400",
+    "267283682",
     "266978673",
     "266681871",
     "265292619",
@@ -35869,7 +35882,6 @@
     "253129197",
     "251579771",
     "251551360",
-    "251231431",
     "263443389",
     "263443330",
     "263443287",
@@ -35893,6 +35905,7 @@
     "260121990",
     "260121920",
     "260121719",
+    "251231431",
     "267280690",
     "267279696"
    ],
@@ -40972,7 +40985,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 63,
+ "yupoo_cursor": 27,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -42171,7 +42184,8 @@
     "hypeallie/780391",
     "hypeallie/780398",
     "hypeallie/780405",
-    "hypeallie/780412"
+    "hypeallie/780412",
+    "hypeallie/780415"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5093",
@@ -42983,7 +42997,8 @@
    ],
    "yupoo:tmf001": [
     "yupoo:tmf001:267279696",
-    "yupoo:tmf001:267280690"
+    "yupoo:tmf001:267280690",
+    "yupoo:tmf001:267283682"
    ],
    "yupoo:abcmart": [
     "yupoo:abcmart:267281145",
