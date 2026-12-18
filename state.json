@@ -5939,6 +5939,66 @@
    "usd": 15.78,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174416",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.59,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174418",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.01,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174421",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler sweat shirt hoodie zipper cardigan sweats shirts weat pants puffer down jackets knitted sweaterdown vestcrew neck sweatshirt NFC",
+   "link": "https://t.me/cnfansfranca/734944",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.74,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna world tracksuit / set",
+   "link": "https://t.me/cnfansfranca/734947",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174423",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.86,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -5994,7 +6054,17 @@
   "item:weidian:7926238618": 1797609015.6938274,
   "txt:zalerxfinds|price1.32€": 1797609015.6938274,
   "item:weidian:7925998160": 1797609015.6938274,
-  "txt:zalerxfinds|price14.73€": 1797609015.6938274
+  "txt:zalerxfinds|price14.73€": 1797609015.6938274,
+  "item:weidian:7889165405": 1797609298.4348552,
+  "txt:zalerxfinds|price12.68€": 1797609298.4348552,
+  "item:weidian:7889203229": 1797609298.4348552,
+  "txt:zalerxfinds|price9.34€": 1797609298.4348552,
+  "item:weidian:7933402754": 1797609298.4348552,
+  "txt:zalerxfinds|price14€": 1797609298.4348552,
+  "txt:moncler sweat shirt hoodie zipper cardigan sweats shirts weat pants puffer down jackets knitted sweaterdown vestcrew neck sweatshirt nfc|monclersweatshirthoodiezippercardigansweatsshirtsweatpantspu": 1797609298.4348552,
+  "txt:syna world tracksuit set|synaworldtracksuitset$15lienlovegobuycreeruncompteicipouravo": 1797609298.4348552,
+  "item:weidian:7933510158": 1797609298.4348552,
+  "txt:zalerxfinds|price12€": 1797609298.4348552
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -23631,24 +23701,24 @@
     "267101294",
     "267101286",
     "262636687",
+    "258609298",
+    "261987222",
     "261442539",
     "261450014",
     "260724461",
     "257760558",
     "260741777",
+    "260784606",
     "261985040",
+    "260732586",
     "261225586",
     "255173403",
     "261252255",
+    "255174417",
     "257431798",
     "261325629",
-    "260732586",
-    "266465246",
-    "261332347",
-    "266464703",
-    "257760689",
-    "264775960",
-    "264776360",
+    "262640598",
+    "255174435",
     "245819105",
     "248454043",
     "266244546",
@@ -23669,7 +23739,13 @@
     "248452086",
     "248454035",
     "245819785",
-    "245819019"
+    "245819019",
+    "266465246",
+    "261332347",
+    "266464703",
+    "257760689",
+    "264775960",
+    "264776360"
    ],
    "cats_done": [
     "1:1 Matty boy Anti promo",
@@ -30436,6 +30512,7 @@
     "234128341",
     "224796251",
     "224796217",
+    "267260442",
     "267251232",
     "267251038",
     "267250645",
@@ -33037,6 +33114,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267260090",
     "267256765",
     "267256162",
     "267255615",
@@ -33059,7 +33137,6 @@
     "267234709",
     "267118408",
     "267118106",
-    "267117951",
     "190833797",
     "183049891",
     "183049563",
@@ -33120,6 +33197,7 @@
     "262032883",
     "262032878",
     "262032869",
+    "267117951",
     "267117795",
     "267117615",
     "267117478",
@@ -40460,7 +40538,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 59,
+ "yupoo_cursor": 6,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40611,7 +40689,8 @@
     "enlaces_hacoo/38242",
     "enlaces_hacoo/38246",
     "enlaces_hacoo/38251",
-    "enlaces_hacoo/38255"
+    "enlaces_hacoo/38255",
+    "enlaces_hacoo/38256"
    ],
    "tg:oopbuy": [
     "oopbuy/305206",
@@ -41192,7 +41271,9 @@
     "repplug1/886817",
     "repplug1/886835",
     "repplug1/886836",
-    "repplug1/886837"
+    "repplug1/886837",
+    "repplug1/886826",
+    "repplug1/886827"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111244",
@@ -41382,7 +41463,9 @@
     "daubarfinds/192545",
     "daubarfinds/192551",
     "daubarfinds/192557",
-    "daubarfinds/192564"
+    "daubarfinds/192564",
+    "daubarfinds/192586",
+    "daubarfinds/192587"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/532832",
@@ -41409,7 +41492,8 @@
     "ItaliaUniversal/532853",
     "ItaliaUniversal/532854",
     "ItaliaUniversal/532855",
-    "ItaliaUniversal/532856"
+    "ItaliaUniversal/532856",
+    "ItaliaUniversal/532880"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/550598",
@@ -41519,7 +41603,8 @@
     "hypeallie/780359",
     "hypeallie/780363",
     "hypeallie/780371",
-    "hypeallie/780375"
+    "hypeallie/780375",
+    "hypeallie/780378"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5093",
@@ -41551,7 +41636,9 @@
     "USFANS_OOPBUY_LITBUY/171321",
     "USFANS_OOPBUY_LITBUY/171322",
     "USFANS_OOPBUY_LITBUY/171326",
-    "USFANS_OOPBUY_LITBUY/171330"
+    "USFANS_OOPBUY_LITBUY/171330",
+    "USFANS_OOPBUY_LITBUY/171334",
+    "USFANS_OOPBUY_LITBUY/171337"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156092",
@@ -41568,7 +41655,9 @@
     "CNFans_Official_Channel/156129",
     "CNFans_Official_Channel/156130",
     "CNFans_Official_Channel/156134",
-    "CNFans_Official_Channel/156138"
+    "CNFans_Official_Channel/156138",
+    "CNFans_Official_Channel/156142",
+    "CNFans_Official_Channel/156145"
    ],
    "tg:hacoofam": [
     "hacoofam/3739",
@@ -41686,7 +41775,16 @@
     "cnfansfranca/734924",
     "cnfansfranca/734925",
     "cnfansfranca/734926",
-    "cnfansfranca/734927"
+    "cnfansfranca/734927",
+    "cnfansfranca/734941",
+    "cnfansfranca/734942",
+    "cnfansfranca/734943",
+    "cnfansfranca/734944",
+    "cnfansfranca/734945",
+    "cnfansfranca/734946",
+    "cnfansfranca/734947",
+    "cnfansfranca/734948",
+    "cnfansfranca/734949"
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:267242119",
@@ -42056,7 +42154,8 @@
     "yupoo:onfind:267250248",
     "yupoo:onfind:267250645",
     "yupoo:onfind:267251038",
-    "yupoo:onfind:267251232"
+    "yupoo:onfind:267251232",
+    "yupoo:onfind:267260442"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34223",
@@ -42133,7 +42232,32 @@
     "hoobuy_links/174377",
     "hoobuy_links/174378",
     "hoobuy_links/174379",
-    "hoobuy_links/174380"
+    "hoobuy_links/174380",
+    "hoobuy_links/174412",
+    "hoobuy_links/174413",
+    "hoobuy_links/174414",
+    "hoobuy_links/174415",
+    "hoobuy_links/174416",
+    "hoobuy_links/174417",
+    "hoobuy_links/174418",
+    "hoobuy_links/174419",
+    "hoobuy_links/174420",
+    "hoobuy_links/174421",
+    "hoobuy_links/174422",
+    "hoobuy_links/174423",
+    "hoobuy_links/174424",
+    "hoobuy_links/174425"
+   ],
+   "tg:kakobuy": [
+    "kakobuy/121088"
+   ],
+   "yupoo:guangzhouyunying": [
+    "yupoo:guangzhouyunying:255174417",
+    "yupoo:guangzhouyunying:255174435",
+    "yupoo:guangzhouyunying:258609298",
+    "yupoo:guangzhouyunying:260784606",
+    "yupoo:guangzhouyunying:261987222",
+    "yupoo:guangzhouyunying:262640598"
    ]
   },
   "sent": [
@@ -42214,7 +42338,11 @@
    "tg:goodrepsfinds",
    "tg:alphafinds",
    "yupoo:minkang",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "tg:daubarfinds",
+   "tg:cnfansfranca",
+   "tg:italiauniversal",
+   "tg:hoobuy_links"
   ]
  }
 }
