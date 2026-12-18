@@ -969,6 +969,16 @@
    "usd": 8.68,
    "wish": false,
    "real": true
+  },
+  {
+   "title": ":New Era Cap",
+   "link": "https://t.me/dress_and_more/464476",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1023,7 +1033,9 @@
   "item:weidian:7469185186": 1797568228.1623492,
   "txt:nike slide 30 style|price¥50$6.94": 1797568228.1623492,
   "item:weidian:7468901196": 1797568228.1623492,
-  "txt:burberry t shirt 22 cp|price$8.68": 1797568228.1623492
+  "txt:burberry t shirt 22 cp|price$8.68": 1797568228.1623492,
+  "item:weidian:7765024256": 1797568819.0189285,
+  "txt:new era cap|price6usd": 1797568819.0189285
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -30870,6 +30882,12 @@
     "267151382",
     "267151380",
     "267151368",
+    "267151362",
+    "267151353",
+    "267151351",
+    "267151347",
+    "267151341",
+    "267151336",
     "267025276",
     "267025272",
     "267025264",
@@ -34819,6 +34837,6 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 35,
+ "yupoo_cursor": 226,
  "tandas": {}
 }
