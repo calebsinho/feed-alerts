@@ -6089,6 +6089,16 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV/Ralph Lauren /Nike /Bape / Socks / Athletic Socks / Knee-High Socks / Ankle Sock",
+   "link": "https://t.me/daubuyfinds/138154",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.47,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -6147,7 +6157,8 @@
   "item:weidian:7390475653": 1797610219.085682,
   "txt:dior t shirt 40 cp|price21$": 1797610219.085682,
   "item:weidian:7847344543": 1797610821.302645,
-  "txt:repshub  repshub official store product moncler lv stoneisland burberry gucci dior prada ami sweater hoodie offer price 5 usfans|repshubofficialstoreproductmonclerlvstoneislandburberrygucci": 1797610821.302645
+  "txt:repshub  repshub official store product moncler lv stoneisland burberry gucci dior prada ami sweater hoodie offer price 5 usfans|repshubofficialstoreproductmonclerlvstoneislandburberrygucci": 1797610821.302645,
+  "txt:lv ralph lauren nike bape socks athletic socks knee high socks ankle sock|price7.91€": 1797611372.1574013
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -40630,7 +40641,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 134,
+ "yupoo_cursor": 98,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40788,7 +40799,8 @@
     "enlaces_hacoo/38255",
     "enlaces_hacoo/38256",
     "enlaces_hacoo/38260",
-    "enlaces_hacoo/38262"
+    "enlaces_hacoo/38262",
+    "enlaces_hacoo/38263"
    ],
    "tg:oopbuy": [
     "oopbuy/305206",
@@ -41202,7 +41214,8 @@
     "kakobuy_officials/323371",
     "kakobuy_officials/323375",
     "kakobuy_officials/323379",
-    "kakobuy_officials/323383"
+    "kakobuy_officials/323383",
+    "kakobuy_officials/323386"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1311531",
@@ -41364,7 +41377,8 @@
     "pandabuyvip/422255",
     "pandabuyvip/422259",
     "pandabuyvip/422263",
-    "pandabuyvip/422267"
+    "pandabuyvip/422267",
+    "pandabuyvip/422270"
    ],
    "tg:repplug1": [
     "repplug1/886828",
@@ -41379,7 +41393,9 @@
     "repplug1/886826",
     "repplug1/886827",
     "repplug1/886841",
-    "repplug1/886842"
+    "repplug1/886842",
+    "repplug1/886843",
+    "repplug1/886844"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111244",
@@ -41396,7 +41412,8 @@
     "hipobuyfindsesp/111282",
     "hipobuyfindsesp/111283",
     "hipobuyfindsesp/111284",
-    "hipobuyfindsesp/111290"
+    "hipobuyfindsesp/111290",
+    "hipobuyfindsesp/111299"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41412,7 +41429,8 @@
     "daubuyfinds/138150",
     "daubuyfinds/138151",
     "daubuyfinds/138152",
-    "daubuyfinds/138153"
+    "daubuyfinds/138153",
+    "daubuyfinds/138154"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -41767,7 +41785,8 @@
     "USFANS_OOPBUY_LITBUY/171357",
     "USFANS_OOPBUY_LITBUY/171361",
     "USFANS_OOPBUY_LITBUY/171362",
-    "USFANS_OOPBUY_LITBUY/171363"
+    "USFANS_OOPBUY_LITBUY/171363",
+    "USFANS_OOPBUY_LITBUY/171367"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156092",
@@ -42511,7 +42530,8 @@
    "tg:cnfansfranca",
    "tg:italiauniversal",
    "tg:hoobuy_links",
-   "tg:cnfans_official_channel"
+   "tg:cnfans_official_channel",
+   "tg:usfans_oopbuy_litbuy"
   ]
  }
 }
