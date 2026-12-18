@@ -6299,21 +6299,31 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "【70Y】【 AD originals Adimatic blind box SALE】",
+   "link": "https://tmf001.x.yupoo.com/albums/267287678?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7935381604": 1797620440.6404574,
-  "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797620440.6404574,
   "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797621038.5450878,
   "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797621616.2408226,
   "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797621616.2408226,
   "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797621616.2408226,
   "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797623419.5126247,
   "item:weidian:7935383598": 1797624025.2938673,
-  "txt:120y em max 95 sale|120yemmax95sale": 1797624025.2938673
+  "txt:120y em max 95 sale|120yemmax95sale": 1797624025.2938673,
+  "item:weidian:7935381604": 1797624617.131199,
+  "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797624617.131199
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -35859,7 +35869,7 @@
     "197221414",
     "197221407",
     "197221400",
-    "267283682",
+    "267287678",
     "266978673",
     "266681871",
     "265292619",
@@ -35905,6 +35915,7 @@
     "260121990",
     "260121920",
     "260121719",
+    "267283682",
     "251231431",
     "267280690",
     "267279696"
@@ -40985,7 +40996,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 27,
+ "yupoo_cursor": 227,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -41020,7 +41031,8 @@
     "hacooesp/47456",
     "hacooesp/47457",
     "hacooesp/47458",
-    "hacooesp/47461"
+    "hacooesp/47461",
+    "hacooesp/47471"
    ],
    "tg:pandabuysng": [
     "pandabuysng/4959",
@@ -41106,7 +41118,8 @@
     "hacoouk/218616",
     "hacoouk/218626",
     "hacoouk/218636",
-    "hacoouk/218646"
+    "hacoouk/218646",
+    "hacoouk/218656"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
@@ -41831,7 +41844,8 @@
     "hipobuyfindsesp/111329",
     "hipobuyfindsesp/111338",
     "hipobuyfindsesp/111347",
-    "hipobuyfindsesp/111348"
+    "hipobuyfindsesp/111348",
+    "hipobuyfindsesp/111349"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138085",
@@ -41856,7 +41870,8 @@
     "daubuyfinds/138175",
     "daubuyfinds/138176",
     "daubuyfinds/138177",
-    "daubuyfinds/138183"
+    "daubuyfinds/138183",
+    "daubuyfinds/138184"
    ],
    "tg:agtfind": [
     "agtfind/998345",
@@ -42479,7 +42494,10 @@
     "haulvault/1480927",
     "haulvault/1480930",
     "haulvault/1480935",
-    "haulvault/1480938"
+    "haulvault/1480938",
+    "haulvault/1480939",
+    "haulvault/1480942",
+    "haulvault/1480947"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1310276",
@@ -42648,7 +42666,8 @@
     "DavidTheTester/2217",
     "DavidTheTester/2218",
     "DavidTheTester/2219",
-    "DavidTheTester/2220"
+    "DavidTheTester/2220",
+    "DavidTheTester/2221"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1303942",
@@ -42934,7 +42953,9 @@
     "lienrojii/12639"
    ],
    "tg:allreplica": [
-    "allreplica/12473"
+    "allreplica/12473",
+    "allreplica/12474",
+    "allreplica/12475"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170148",
@@ -42998,7 +43019,8 @@
    "yupoo:tmf001": [
     "yupoo:tmf001:267279696",
     "yupoo:tmf001:267280690",
-    "yupoo:tmf001:267283682"
+    "yupoo:tmf001:267283682",
+    "yupoo:tmf001:267287678"
    ],
    "yupoo:abcmart": [
     "yupoo:abcmart:267281145",
@@ -43141,7 +43163,8 @@
    "tg:pandaxhoobuy",
    "tg:repplug1",
    "tg:w2cfinds",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:haulvault"
   ]
  }
 }
