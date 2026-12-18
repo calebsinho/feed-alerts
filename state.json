@@ -909,22 +909,32 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Kaws Figure（20+ style）",
+   "link": "https://t.me/cnbuyvip/703307",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Stussy Hoodie/Sweatshirt",
+   "link": "https://t.me/cnbuyvip/703311",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.26,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "item:weidian:7459166193": 1797563414.634581,
-  "txt:essentials t shirt|price$9.90": 1797563414.634581,
-  "item:weidian:7635060502": 1797563414.634581,
-  "txt:saint laurent sweater|price8usd": 1797563414.634581,
-  "item:weidian:7835775322": 1797563414.634581,
-  "txt:louis vuitton damier checkered wallets|price$7.27": 1797563414.634581,
-  "item:weidian:7469203282": 1797563414.634581,
-  "txt:lacoste polo|price$9.92": 1797563414.634581,
-  "item:weidian:7635024830": 1797563414.634581,
-  "txt:moncler beanie|price6usd": 1797563414.634581,
   "item:weidian:7459203979": 1797564038.043279,
   "txt:adidas campus samba shoes|price$12.95": 1797564038.043279,
   "item:weidian:7469238678": 1797564038.043279,
@@ -977,7 +987,11 @@
   "item:weidian:7459168437": 1797566439.7334826,
   "txt:nike shoulder bag|price$9.59": 1797566439.7334826,
   "item:weidian:7632140477": 1797566439.7334826,
-  "txt:ralph lauren hoodie|price13usd": 1797566439.7334826
+  "txt:ralph lauren hoodie|price13usd": 1797566439.7334826,
+  "item:weidian:7469220844": 1797567019.6323993,
+  "txt:kaws figure 20 style|price¥45$6.25": 1797567019.6323993,
+  "item:weidian:7469228594": 1797567019.6323993,
+  "txt:stussy hoodie sweatshirt|price¥89$12.36": 1797567019.6323993
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -34760,7 +34774,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 156,
+ "yupoo_cursor": 120,
  "tandas": {
   "yupoo-designer 1:1 down jacket code:": [
    {
