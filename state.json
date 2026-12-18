@@ -929,6 +929,26 @@
    "usd": 13.26,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike x Nocta Tech Fleece Hoodie suits set",
+   "link": "https://t.me/ItaliaUniversal/532752",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna world tracksuit / set",
+   "link": "https://t.me/ItaliaUniversal/532753",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -991,7 +1011,11 @@
   "item:weidian:7469220844": 1797567019.6323993,
   "txt:kaws figure 20 style|price¥45$6.25": 1797567019.6323993,
   "item:weidian:7469228594": 1797567019.6323993,
-  "txt:stussy hoodie sweatshirt|price¥89$12.36": 1797567019.6323993
+  "txt:stussy hoodie sweatshirt|price¥89$12.36": 1797567019.6323993,
+  "item:weidian:7812882881": 1797567615.4062636,
+  "txt:nike x nocta tech fleece hoodie suits set|price9$": 1797567615.4062636,
+  "item:weidian:7855158013": 1797567615.4062636,
+  "txt:syna world tracksuit set|price11$": 1797567615.4062636
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -30825,6 +30849,9 @@
     "205523826",
     "211499801",
     "214072735",
+    "267151424",
+    "267151412",
+    "267151405",
     "267025276",
     "267025272",
     "267025264",
@@ -34774,7 +34801,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 120,
+ "yupoo_cursor": 81,
  "tandas": {
   "yupoo-designer 1:1 down jacket code:": [
    {
