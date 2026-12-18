@@ -6239,6 +6239,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Estilo Carhartt Gorro",
+   "link": "https://t.me/hacoolinkfinds/2461",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -6258,7 +6268,8 @@
   "txt:ac price 268cny|acprice268cnydiscountedproductsnorefundnoexchange": 1797619233.4808617,
   "txt:calvin klein briefs|price5$": 1797619818.7822957,
   "item:weidian:7935381604": 1797620440.6404574,
-  "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797620440.6404574
+  "txt:70y ad originals adimatic blind box sale|70yadoriginalsadimaticblindboxsale": 1797620440.6404574,
+  "txt:estilo carhartt gorro|estilocarharttgorrogorrocarhartt,carharttgorro,carharttinvie": 1797621038.5450878
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -7060,7 +7071,7 @@
      "【ON SALE - WILL UPDATE EVERYDAY】"
     ]
    ],
-   "cats_at": 1797534093.4337168,
+   "cats_at": 1797621095.3407595,
    "seen": [
     "239067494",
     "239551072",
@@ -12121,7 +12132,6 @@
    ],
    "cats_at": 1797578449.7103043,
    "seen": [
-    "253369434",
     "236521978",
     "237374804",
     "199968468",
@@ -12246,6 +12256,7 @@
     "253369240",
     "260535292",
     "260535639",
+    "253369434",
     "262707142",
     "239486045",
     "252350899",
@@ -35804,8 +35815,6 @@
     "197221414",
     "197221407",
     "197221400",
-    "267280690",
-    "267279696",
     "266978673",
     "266681871",
     "265292619",
@@ -35827,6 +35836,8 @@
     "253129272",
     "253129197",
     "251579771",
+    "251551360",
+    "251231431",
     "263443389",
     "263443330",
     "263443287",
@@ -35850,8 +35861,8 @@
     "260121990",
     "260121920",
     "260121719",
-    "251551360",
-    "251231431"
+    "267280690",
+    "267279696"
    ],
    "cats_done": [],
    "init": true,
@@ -40929,7 +40940,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 158,
+ "yupoo_cursor": 43,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -40939,7 +40950,14 @@
     "hacoolinkfinds/2454",
     "hacoolinkfinds/2455",
     "hacoolinkfinds/2456",
-    "hacoolinkfinds/2457"
+    "hacoolinkfinds/2457",
+    "hacoolinkfinds/2458",
+    "hacoolinkfinds/2459",
+    "hacoolinkfinds/2460",
+    "hacoolinkfinds/2461",
+    "hacoolinkfinds/2462",
+    "hacoolinkfinds/2463",
+    "hacoolinkfinds/2464"
    ],
    "tg:hacooesp": [
     "hacooesp/47446",
@@ -41041,7 +41059,8 @@
     "hacoouk/218605",
     "hacoouk/218615",
     "hacoouk/218616",
-    "hacoouk/218626"
+    "hacoouk/218626",
+    "hacoouk/218636"
    ],
    "tg:w2cfinds": [
     "w2cFinds/929989",
@@ -41066,7 +41085,10 @@
     "w2cFinds/930231",
     "w2cFinds/930235",
     "w2cFinds/930239",
-    "w2cFinds/930243"
+    "w2cFinds/930243",
+    "w2cFinds/930487",
+    "w2cFinds/930491",
+    "w2cFinds/930495"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259154",
@@ -41115,7 +41137,9 @@
     "enlaces_hacoo/38269",
     "enlaces_hacoo/38271",
     "enlaces_hacoo/38273",
-    "enlaces_hacoo/38275"
+    "enlaces_hacoo/38275",
+    "enlaces_hacoo/38277",
+    "enlaces_hacoo/38278"
    ],
    "tg:oopbuy": [
     "oopbuy/305206",
@@ -42024,7 +42048,11 @@
     "FashionRep/674857",
     "FashionRep/674861",
     "FashionRep/674864",
-    "FashionRep/674868"
+    "FashionRep/674868",
+    "FashionRep/674941",
+    "FashionRep/674945",
+    "FashionRep/674948",
+    "FashionRep/674952"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:266996812",
@@ -43029,7 +43057,9 @@
    "tg:allchinabuyfinds",
    "yupoo:jinlaifu888",
    "tg:pandaxhoobuy",
-   "tg:repplug1"
+   "tg:repplug1",
+   "tg:w2cfinds",
+   "tg:fashionrep"
   ]
  }
 }
