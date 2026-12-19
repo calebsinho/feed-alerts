@@ -1379,6 +1379,36 @@
    "usd": 7.12,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475005",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.54,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475007",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.23,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475014",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.81,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1419,7 +1449,10 @@
   "item:weidian:7845335253": 1797679216.3599205,
   "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797679216.3599205,
   "item:weidian:7284735980": 1797679517.360722,
-  "txt:on cloud socks|price7.12$": 1797679517.360722
+  "txt:on cloud socks|price7.12$": 1797679517.360722,
+  "txt:bullfinds|price8.92€": 1797679822.1818633,
+  "txt:bullfinds|price8.63€": 1797679822.1818633,
+  "txt:bullfinds|price11.05€": 1797679822.1818633
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -36730,7 +36763,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 127,
+ "yupoo_cursor": 91,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37999,7 +38032,8 @@
     "COSTPRICEBUY/170280",
     "COSTPRICEBUY/170284",
     "COSTPRICEBUY/170287",
-    "COSTPRICEBUY/170288"
+    "COSTPRICEBUY/170288",
+    "COSTPRICEBUY/170294"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2223",
@@ -38328,7 +38362,8 @@
     "daubuyfinds/138212",
     "daubuyfinds/138216",
     "daubuyfinds/138220",
-    "daubuyfinds/138221"
+    "daubuyfinds/138221",
+    "daubuyfinds/138222"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -38336,7 +38371,8 @@
     "hipobuyfindsesp/111386",
     "hipobuyfindsesp/111392",
     "hipobuyfindsesp/111401",
-    "hipobuyfindsesp/111402"
+    "hipobuyfindsesp/111402",
+    "hipobuyfindsesp/111407"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -38633,6 +38669,21 @@
     "yupoo:jinlaifu888:267374266",
     "yupoo:jinlaifu888:267374269",
     "yupoo:jinlaifu888:267374272"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/474998",
+    "bullfinds/475002",
+    "bullfinds/475003",
+    "bullfinds/475004",
+    "bullfinds/475005",
+    "bullfinds/475006",
+    "bullfinds/475007",
+    "bullfinds/475008",
+    "bullfinds/475009",
+    "bullfinds/475013",
+    "bullfinds/475014",
+    "bullfinds/475015",
+    "bullfinds/475016"
    ]
   },
   "sent": [
@@ -38676,7 +38727,8 @@
    "tg:hacoofam",
    "tg:hacoo_findss",
    "tg:w2cfinds",
-   "tg:pandabuyfind"
+   "tg:pandabuyfind",
+   "tg:bullfinds"
   ],
   "blocked": [
    "yupoo:chaosmade",
@@ -38725,7 +38777,8 @@
    "tg:allchinabuyfinds",
    "tg:haulvault",
    "tg:italiauniversal",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:costpricebuy"
   ]
  }
 }
