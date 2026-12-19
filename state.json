@@ -485,22 +485,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7653901474": 1797654028.3359585,
-  "txt:darticle nike air max 90 sneakers shoes|price€19": 1797654028.3359585,
-  "item:weidian:7812955093": 1797654028.3359585,
-  "txt:nike air max 90 sneakers shoes|price19$": 1797654028.3359585,
-  "item:weidian:7912206052": 1797654028.3359585,
-  "txt:jbl pulse6|price6$": 1797654028.3359585,
-  "item:weidian:7463324150": 1797654028.3359585,
-  "txt:moncler maya down jacket nfc|price¥195$27.08": 1797654028.3359585,
-  "item:weidian:7836124005": 1797654028.3359585,
-  "txt:nike performance cotton cushioned socks|price$5.06": 1797654028.3359585,
-  "item:weidian:7455766246": 1797654028.3359585,
-  "txt:ami t shirt 24 cp|price$9.46": 1797654028.3359585,
-  "item:weidian:7463324114": 1797654028.3359585,
-  "txt:dior swimsuit|price¥99$13.75": 1797654028.3359585,
-  "item:weidian:7455844094": 1797654621.2275922,
-  "txt:psd underwear 20 cp|price$6.26": 1797654621.2275922,
   "item:weidian:7463353898": 1797655157.2884593,
   "txt:lacoste underwear|price¥99$13.75": 1797655157.2884593,
   "item:weidian:7461469935": 1797655366.755177,
@@ -35423,7 +35407,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 155,
+ "yupoo_cursor": 119,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -35673,7 +35657,9 @@
     "RepCN/284029",
     "RepCN/284035",
     "RepCN/284041",
-    "RepCN/284047"
+    "RepCN/284047",
+    "RepCN/284053",
+    "RepCN/284059"
    ],
    "tg:dress_and_more": [
     "dress_and_more/466523",
@@ -35836,7 +35822,9 @@
     "oopbuy/306028",
     "oopbuy/306034",
     "oopbuy/306040",
-    "oopbuy/306046"
+    "oopbuy/306046",
+    "oopbuy/306052",
+    "oopbuy/306058"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1313065",
@@ -35943,7 +35931,9 @@
     "hoobuy/245867",
     "hoobuy/245873",
     "hoobuy/245879",
-    "hoobuy/245885"
+    "hoobuy/245885",
+    "hoobuy/245891",
+    "hoobuy/245897"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/470690",
@@ -35987,7 +35977,8 @@
     "kakobuy_officials/323651",
     "kakobuy_officials/323655",
     "kakobuy_officials/323659",
-    "kakobuy_officials/323664"
+    "kakobuy_officials/323664",
+    "kakobuy_officials/323669"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/422503",
@@ -36003,7 +35994,8 @@
     "pandabuyvip/422539",
     "pandabuyvip/422543",
     "pandabuyvip/422546",
-    "pandabuyvip/422549"
+    "pandabuyvip/422549",
+    "pandabuyvip/422555"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:267318140",
@@ -36138,7 +36130,10 @@
     "store_premium_replica/186693",
     "store_premium_replica/186701",
     "store_premium_replica/186711",
-    "store_premium_replica/186720"
+    "store_premium_replica/186720",
+    "store_premium_replica/186726",
+    "store_premium_replica/186733",
+    "store_premium_replica/186742"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267333457",
