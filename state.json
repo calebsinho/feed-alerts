@@ -495,14 +495,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7769712425": 1797657618.735525,
-  "txt:nike  article nike sports backpack multi purpose bag price 9 24 litbuy link kakobuy link hipobuy link lovegobuy link usfans l|price9.24$": 1797657618.735525,
-  "item:weidian:7822313827": 1797657618.735525,
-  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1797657618.735525,
-  "item:weidian:7833488866": 1797657618.735525,
-  "txt:adidas originals handball spezial moral training shoes|price15$": 1797657618.735525,
-  "item:weidian:7806748373": 1797657618.735525,
-  "txt:goyard shoulder bag|price9$": 1797657618.735525,
   "txt:下架 ih2378 222 男款羽绒服 s xxl 410|ih2378222sxxl410": 1797660621.3546598
  },
  "last_summary": "2026-12-18",
@@ -35415,7 +35407,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 199,
  "tandas": {
   "下架 ih2378-222 男款羽绒服 s-xxl": [
    {
@@ -36009,7 +36001,8 @@
     "kakobuy_officials/323673",
     "kakobuy_officials/323677",
     "kakobuy_officials/323681",
-    "kakobuy_officials/323684"
+    "kakobuy_officials/323684",
+    "kakobuy_officials/323688"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/422503",
@@ -36029,7 +36022,9 @@
     "pandabuyvip/422555",
     "pandabuyvip/422559",
     "pandabuyvip/422562",
-    "pandabuyvip/422566"
+    "pandabuyvip/422566",
+    "pandabuyvip/422570",
+    "pandabuyvip/422574"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:267318140",
@@ -36197,6 +36192,13 @@
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:219449446"
+   ],
+   "tg:usfanseu": [
+    "usfanseu/201873",
+    "usfanseu/201877",
+    "usfanseu/201881",
+    "usfanseu/201885",
+    "usfanseu/201889"
    ]
   },
   "sent": [
