@@ -15,16 +15,6 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Ver a dónde redirige CSSBuy (para saber el type de Taobao y Weidian)
-        continue-on-error: true
-        run: |
-          for u in item-micro-7413006284.html item-6655443322.html item-1688-1091437524529.html \
-                   "shop/goodsDetail?type=1688&id=1091437524529"; do
-            echo "== $u"
-            curl -s -L -o page.html -w '%{http_code} %{url_effective}\n' -A "Mozilla/5.0" "https://www.cssbuy.com/$u" || true
-            grep -o 'goodsDetail?type=[a-zA-Z0-9_]*' page.html | sort | uniq -c | head
-            grep -oi '"type"[^,]\{0,20\}' page.html | sort | uniq -c | head -5
-          done
       - name: Avisos de las últimas 6 h, contando links convertibles
         env:
           DRY_RUN: "1"
@@ -35,19 +25,20 @@ jobs:
           git log -1 --format='usando estado de %cI %h' $C
           git show $C:state.json > state.json
           git show $C:seen.json > seen.json
+          python -c "import json;s=json.load(open('state.json'));s.pop('flood',None);json.dump(s,open('state.json','w'))"
           python bot.py > salida.txt 2> errores.txt || true
           tail -3 salida.txt; tail -5 errores.txt
           python - <<'PY'
           txt = open("salida.txt").read()
-          avisos = [b for b in txt.split("\n----")[1:]]
+          avisos = txt.split("----\n")[1:]
           tg = [b for b in avisos if "Ver en Telegram" in b]
-          yp = [b for b in avisos if "Yupoo" in b and "Ver en Telegram" not in b]
+          yp = [b for b in avisos if "Ver álbum en Yupoo" in b]
           con = lambda bs: sum("🛒 CSSBuy" in b for b in bs)
           print(f"AVISOS {len(avisos)} · con link CSSBuy {con(avisos)}")
           print(f"TELEGRAM {len(tg)} · con link {con(tg)}")
           print(f"YUPOO {len(yp)} · con link {con(yp)}")
           for b in avisos:
               if "🛒 CSSBuy" in b:
-                  print("EJEMPLO ----" + b[:1500]); break
+                  print("EJEMPLO ----\n" + b[:1500]); break
           PY
           grep -o 'https://www.cssbuy.com/[^ "]*' salida.txt | head -5 || true
