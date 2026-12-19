@@ -1225,15 +1225,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7902363387": 1797673822.3089454,
-  "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1797673822.3089454,
-  "item:weidian:7724277566": 1797673822.3089454,
-  "txt:nike ski mask hip hop mask motorcycle mask corteiz mask nike gloves adidas nike ski mask gloves set|nikeskimaskhiphopmaskmotorcyclemaskcorteizmasknikeglovesadid": 1797673822.3089454,
-  "item:weidian:7742112679": 1797673822.3089454,
-  "txt:ck calvin klein dior kenzo under armour ua versace lacoste supreme burberry bb tommy hilfige th underwear briefs underpants boxer shorts|ckcalvinkleindiorkenzounderarmouruaversacelacostesupremeburb": 1797673822.3089454,
-  "item:weidian:7467900509": 1797673822.3089454,
-  "txt:louis vuitton dior lacoste burberry gucci goyard bags card holders handbags backpacks|price16.38$": 1797673822.3089454,
-  "txt:hermes bracelet louis vuitton lv bracelet|price8.90€": 1797673822.3089454,
   "item:weidian:7822331941": 1797674428.6467676,
   "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1797674428.6467676,
   "item:weidian:7809811740": 1797674428.6467676,
@@ -24613,6 +24604,7 @@
    ],
    "cats_at": 1797614016.788294,
    "seen": [
+    "239440914",
     "173520481",
     "181200473",
     "181231080",
@@ -24625,7 +24617,6 @@
     "184244238",
     "184244412",
     "181230657",
-    "239440914",
     "181229753",
     "239433486",
     "180053951",
@@ -28417,6 +28408,11 @@
     "201182912",
     "201182898",
     "209735844",
+    "267375076",
+    "267375010",
+    "267374980",
+    "267374961",
+    "267374935",
     "267374888",
     "267374836",
     "267374803",
@@ -33560,7 +33556,6 @@
    ],
    "cats_at": 1797613273.7473783,
    "seen": [
-    "226154713",
     "264346215",
     "261377507",
     "181104726",
@@ -33571,6 +33566,7 @@
     "257176275",
     "181117173",
     "215350238",
+    "226154713",
     "265663642",
     "264085522",
     "256703977",
@@ -36563,7 +36559,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 72,
+ "yupoo_cursor": 35,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37970,7 +37966,10 @@
     "hacooi/3517",
     "hacooi/3518",
     "hacooi/3519",
-    "hacooi/3520"
+    "hacooi/3520",
+    "hacooi/3521",
+    "hacooi/3522",
+    "hacooi/3523"
    ],
    "tg:generalfind": [
     "generalfind/230125",
