@@ -2579,25 +2579,63 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174475",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.97,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174476",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.83,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174487",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174493",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.17,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "item:weidian:7876272068": 1797700218.2359548,
-  "txt:rolex watch top quality submariner series diving watch stainless steel strap multiple color bezel dial automatic movement men women luxury wristwatch|price$12.9": 1797700218.2359548,
-  "item:weidian:7926918640": 1797700218.2359548,
-  "txt:off white out of office mcqueen shoes|price$18.52": 1797700218.2359548,
-  "item:weidian:7926795258": 1797700218.2359548,
-  "txt:chrome hearts hoodie|price$9.05": 1797700218.2359548,
-  "item:weidian:7926854914": 1797700218.2359548,
-  "txt:louis vuitton skate shoes lv trainer shoes sneakers|price$21.85": 1797700218.2359548,
-  "item:weidian:7721187407": 1797700218.2359548,
-  "txt:b g price 158cny|bgprice158cnydiscountedproductsnorefundnoexchange": 1797700218.2359548,
   "item:weidian:7531754405": 1797701420.167675,
   "txt:supreme suits|price14$": 1797701420.167675,
-  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797702624.6430068
+  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797702624.6430068,
+  "item:weidian:7930420357": 1797704430.4048223,
+  "txt:zalerxfinds|price14€": 1797704430.4048223,
+  "item:weidian:7933510158": 1797704430.4048223,
+  "txt:zalerxfinds|price12€": 1797704430.4048223,
+  "item:weidian:7857435255": 1797704430.4048223,
+  "txt:zalerxfinds|price19.35€": 1797704430.4048223,
+  "item:weidian:7860441292": 1797704430.4048223,
+  "txt:zalerxfinds|price8.58€": 1797704430.4048223
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30240,6 +30278,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267435712",
+    "267435431",
     "267435139",
     "267434821",
     "267434411",
@@ -30261,8 +30301,6 @@
     "267423013",
     "267422242",
     "267421432",
-    "267420658",
-    "267419760",
     "190833797",
     "183049891",
     "183049563",
@@ -30323,6 +30361,8 @@
     "262032883",
     "262032878",
     "262032869",
+    "267420658",
+    "267419760",
     "267418678",
     "267418126",
     "267417692",
@@ -38002,7 +38042,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 17,
+ "yupoo_cursor": 217,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40497,7 +40537,17 @@
     "findslovegobuyy97/42371",
     "findslovegobuyy97/42372",
     "findslovegobuyy97/42373",
-    "findslovegobuyy97/42374"
+    "findslovegobuyy97/42374",
+    "findslovegobuyy97/42375",
+    "findslovegobuyy97/42376",
+    "findslovegobuyy97/42377",
+    "findslovegobuyy97/42378",
+    "findslovegobuyy97/42379",
+    "findslovegobuyy97/42380",
+    "findslovegobuyy97/42381",
+    "findslovegobuyy97/42382",
+    "findslovegobuyy97/42383",
+    "findslovegobuyy97/42384"
    ],
    "tg:borgfind": [
     "Borgfind/1376",
@@ -40548,7 +40598,8 @@
     "oopbuysheets/349537",
     "oopbuysheets/349547",
     "oopbuysheets/349553",
-    "oopbuysheets/349563"
+    "oopbuysheets/349563",
+    "oopbuysheets/349565"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/412576",
@@ -40571,7 +40622,9 @@
     "Cncnfansnet/412634",
     "Cncnfansnet/412638",
     "Cncnfansnet/412641",
-    "Cncnfansnet/412645"
+    "Cncnfansnet/412645",
+    "Cncnfansnet/412648",
+    "Cncnfansnet/412651"
    ],
    "tg:cnfansvi": [
     "cnfansvi/453861",
@@ -40594,7 +40647,9 @@
     "cnfansvi/453920",
     "cnfansvi/453923",
     "cnfansvi/453927",
-    "cnfansvi/453930"
+    "cnfansvi/453930",
+    "cnfansvi/453934",
+    "cnfansvi/453937"
    ],
    "tg:smilingggg_face": [
     "smilingggg_Face/321531",
@@ -40635,6 +40690,26 @@
    "tg:iammmchannel": [
     "iammmchannel/15815",
     "iammmchannel/15816"
+   ],
+   "tg:hoobuy_links": [
+    "hoobuy_links/174475",
+    "hoobuy_links/174476",
+    "hoobuy_links/174477",
+    "hoobuy_links/174478",
+    "hoobuy_links/174479",
+    "hoobuy_links/174480",
+    "hoobuy_links/174483",
+    "hoobuy_links/174484",
+    "hoobuy_links/174485",
+    "hoobuy_links/174486",
+    "hoobuy_links/174487",
+    "hoobuy_links/174488",
+    "hoobuy_links/174489",
+    "hoobuy_links/174490",
+    "hoobuy_links/174491",
+    "hoobuy_links/174492",
+    "hoobuy_links/174493",
+    "hoobuy_links/174494"
    ]
   },
   "sent": [
@@ -40692,7 +40767,8 @@
    "tg:borgfinds",
    "tg:smilingggg_face",
    "tg:cncnfansnet",
-   "tg:hoobuyfinds5"
+   "tg:hoobuyfinds5",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "yupoo:chaosmade",
