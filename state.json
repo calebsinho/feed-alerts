@@ -479,6 +479,16 @@
    "usd": 9.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "下架 IH2378-222 男款羽绒服 S-XXL 410",
+   "link": "https://adidas666888.x.yupoo.com/albums/219449446?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -492,7 +502,8 @@
   "item:weidian:7833488866": 1797657618.735525,
   "txt:adidas originals handball spezial moral training shoes|price15$": 1797657618.735525,
   "item:weidian:7806748373": 1797657618.735525,
-  "txt:goyard shoulder bag|price9$": 1797657618.735525
+  "txt:goyard shoulder bag|price9$": 1797657618.735525,
+  "txt:下架 ih2378 222 男款羽绒服 s xxl 410|ih2378222sxxl410": 1797660621.3546598
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -2866,7 +2877,6 @@
     "124669886",
     "144939112",
     "144938938",
-    "267337716",
     "267179572",
     "267026124",
     "267025830",
@@ -2987,6 +2997,7 @@
     "266830247",
     "266830157",
     "266829984",
+    "267337716",
     "266829879",
     "266829744",
     "266829669",
@@ -8809,6 +8820,7 @@
    ],
    "cats_at": 1797612066.1716514,
    "seen": [
+    "219449446",
     "258432927",
     "229539671",
     "129710302",
@@ -8928,7 +8940,6 @@
     "234283302",
     "212670257",
     "177642086",
-    "171844712",
     "4392729",
     "4392728",
     "4392727",
@@ -9027,7 +9038,8 @@
     "242675823",
     "241750403",
     "241750324",
-    "241750247"
+    "241750247",
+    "171844712"
    ],
    "cats_done": [
     "下架断码不补货（可以接订单）"
@@ -31258,6 +31270,9 @@
     "267322755",
     "267322751",
     "267322721",
+    "267322717",
+    "267322712",
+    "267322748",
     "267310273",
     "267310259",
     "267310249",
@@ -31430,10 +31445,7 @@
     "267006492",
     "267006488",
     "267006483",
-    "266855508",
-    "266855500",
-    "266855491",
-    "266855484"
+    "266855508"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -35403,8 +35415,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 184,
- "tandas": {},
+ "yupoo_cursor": 78,
+ "tandas": {
+  "下架 ih2378-222 男款羽绒服 s-xxl": [
+   {
+    "start": 1797660621.3546598,
+    "first": "410",
+    "lo": null,
+    "hi": null,
+    "src": "adidas666888|下架断码不补货（可以接订单）"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-19",
   "src": {
@@ -35986,7 +36008,8 @@
     "kakobuy_officials/323669",
     "kakobuy_officials/323673",
     "kakobuy_officials/323677",
-    "kakobuy_officials/323681"
+    "kakobuy_officials/323681",
+    "kakobuy_officials/323684"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/422503",
@@ -36005,7 +36028,8 @@
     "pandabuyvip/422549",
     "pandabuyvip/422555",
     "pandabuyvip/422559",
-    "pandabuyvip/422562"
+    "pandabuyvip/422562",
+    "pandabuyvip/422566"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:267318140",
@@ -36129,7 +36153,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/218718",
-    "hacoouk/218728"
+    "hacoouk/218728",
+    "hacoouk/218738"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -36162,6 +36187,16 @@
    "yupoo:mook-official": [
     "yupoo:mook-official:267179572",
     "yupoo:mook-official:267337716"
+   ],
+   "tg:kakobuy": [
+    "kakobuy/121237",
+    "kakobuy/121241",
+    "kakobuy/121245",
+    "kakobuy/121249",
+    "kakobuy/121253"
+   ],
+   "yupoo:adidas666888": [
+    "yupoo:adidas666888:219449446"
    ]
   },
   "sent": [
@@ -36179,7 +36214,8 @@
    "tg:italiauniversal",
    "yupoo:copyaaa",
    "tg:daubarfinds",
-   "tg:globalfind"
+   "tg:globalfind",
+   "yupoo:adidas666888"
   ],
   "blocked": [
    "yupoo:chaosmade",
