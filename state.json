@@ -1975,7 +1975,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1797684142.543733,
   "item:weidian:7742112679": 1797684619.2359712,
   "txt:ck calvin klein dior kenzo under armour ua versace lacoste supreme burberry bb tommy hilfige th underwear briefs underpants boxer shorts|ckcalvinkleindiorkenzounderarmouruaversacelacostesupremeburb": 1797684619.2359712,
   "txt:ralph lauren t shirt hoodie shorts polo hoodies tracksuits|price12.64€": 1797685819.2743943,
@@ -21780,6 +21779,8 @@
     "258277659",
     "258141620",
     "257981881",
+    "267399979",
+    "267399717",
     "267064571",
     "267064370",
     "266850380",
@@ -21801,8 +21802,6 @@
     "266096588",
     "266096494",
     "265915835",
-    "265915535",
-    "265686113",
     "266730791",
     "266730643",
     "266728336",
@@ -21826,6 +21825,7 @@
     "265363831",
     "265363261",
     "265217685",
+    "267400564",
     "266849541",
     "266759880",
     "265817051",
@@ -21848,6 +21848,8 @@
     "263727659",
     "263221246",
     "263221034",
+    "265915535",
+    "265686113",
     "262493952"
    ],
    "cats_done": [
@@ -24091,6 +24093,10 @@
     "263098741",
     "266753314",
     "224812012",
+    "267401456",
+    "267401450",
+    "267401440",
+    "267401437",
     "267244144",
     "267244140",
     "267244136",
@@ -24110,10 +24116,6 @@
     "265015323",
     "265015321",
     "264900699",
-    "264900697",
-    "264900694",
-    "264807479",
-    "264807477",
     "250165591",
     "250165563",
     "250165533",
@@ -24137,6 +24139,10 @@
     "226477721",
     "226478161",
     "235049404",
+    "264900697",
+    "264900694",
+    "264807479",
+    "264807477",
     "264718155",
     "264615044",
     "264615036",
@@ -29637,6 +29643,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267401614",
     "267279801",
     "267278603",
     "267278237",
@@ -29659,7 +29666,6 @@
     "267264944",
     "267264016",
     "267263086",
-    "267262129",
     "190833797",
     "183049891",
     "183049563",
@@ -29720,6 +29726,7 @@
     "262032883",
     "262032878",
     "262032869",
+    "267262129",
     "267260866",
     "267260090",
     "267256765",
@@ -30973,6 +30980,7 @@
     "267098984",
     "267098861",
     "267098750",
+    "267098568",
     "266795429",
     "265973543",
     "265973510",
@@ -37353,7 +37361,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 102,
+ "yupoo_cursor": 66,
  "tandas": {
   "acne , chrome hearts, moncler, stone island, burberry london, kenzo, maison margiela, corteiz allstarz, and essentials fog (sweatshirts or long-sl": [
    {
@@ -38575,7 +38583,8 @@
     "pandabuysng/4973",
     "pandabuysng/4981",
     "pandabuysng/4984",
-    "pandabuysng/4989"
+    "pandabuysng/4989",
+    "pandabuysng/4997"
    ],
    "yupoo:premium888": [
     "yupoo:premium888:247133433",
@@ -38635,7 +38644,8 @@
     "enlaces_hacoo/38357",
     "enlaces_hacoo/38358",
     "enlaces_hacoo/38359",
-    "enlaces_hacoo/38360"
+    "enlaces_hacoo/38360",
+    "enlaces_hacoo/38361"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -39562,6 +39572,20 @@
    ],
    "yupoo:minnebackup": [
     "yupoo:minnebackup:267399184"
+   ],
+   "yupoo:iyuebaby": [
+    "yupoo:iyuebaby:267399717",
+    "yupoo:iyuebaby:267399979",
+    "yupoo:iyuebaby:267400564"
+   ],
+   "yupoo:lady-mia": [
+    "yupoo:lady-mia:267401437",
+    "yupoo:lady-mia:267401440",
+    "yupoo:lady-mia:267401450",
+    "yupoo:lady-mia:267401456"
+   ],
+   "yupoo:repsunofficial": [
+    "yupoo:repsunofficial:267401614"
    ]
   },
   "sent": [
