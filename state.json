@@ -949,6 +949,66 @@
    "usd": 6.74,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Arcteryx/Gucci/Nike/On/Dior/Louis Vuitton/Moncler Outerwear/Windproof Jacket",
+   "link": "https://t.me/ModernLuxury1/344025",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Sweater( 33 + styles)",
+   "link": "https://t.me/ModernLuxury1/344027",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren/  Moncler/  Canada Goose/ Burberry / The North Face / prada down Jacket / vest / coat",
+   "link": "https://t.me/ModernLuxury1/344030",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Audemars Piguet AP Royal Pop Royal Oak Richard Mille RM030 RM055 tonneau Omega x Swatch Rolex Submariner Cosmograph Daytona Cartier Watches",
+   "link": "https://t.me/ModernLuxury1/344033",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.75,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry",
+   "link": "https://t.me/ModernLuxury1/344036",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Dior Louis Vuitton LV   Hermès  GUCCI Bags (40 +styles)",
+   "link": "https://t.me/ModernLuxury1/344039",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -994,7 +1054,13 @@
   "txt:  item lv burberry ralph lauren dior gucci cb moncler saint laurent balenciaga sweater price 18 39 weidian link usfans li|price18.39$": 1797672641.0237367,
   "item:weidian:7936285780": 1797672641.0237367,
   "txt:bape lacoste lv louis vuitton ralph lauren socks nike socks|price8$": 1797672641.0237367,
-  "txt:chaqueta de cuero trendy|chaquetadecuerotrendyfundamovil,fundacuero,16pr,146.30€inter": 1797672641.0237367
+  "txt:chaqueta de cuero trendy|chaquetadecuerotrendyfundamovil,fundacuero,16pr,146.30€inter": 1797672641.0237367,
+  "txt:arcteryx gucci nike on dior louis vuitton moncler outerwear windproof jacket|pricecny¥12813$": 1797673217.9756691,
+  "txt:ralph lauren sweater 33 styles|pricecny¥9913$": 1797673217.9756691,
+  "txt:ralph lauren moncler canada goose burberry the north face prada down jacket vest coat|pricecny¥13017$": 1797673217.9756691,
+  "txt:audemars piguet ap royal pop royal oak richard mille rm030 rm055 tonneau omega x swatch rolex submariner cosmograph daytona cartier watches|pricecny¥9913$": 1797673217.9756691,
+  "txt:burberry|pricecny¥10810$": 1797673217.9756691,
+  "txt:goyard dior louis vuitton lv hermes gucci bags 40 styles|pricecny¥26810$": 1797673217.9756691
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -29640,6 +29706,7 @@
     "267100994",
     "267100793",
     "267100619",
+    "267100592",
     "267100401",
     "267100345",
     "267100083",
@@ -36033,7 +36100,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 139,
+ "yupoo_cursor": 103,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36757,7 +36824,17 @@
     "ItaliaUniversal/532931",
     "ItaliaUniversal/532932",
     "ItaliaUniversal/532933",
-    "ItaliaUniversal/532934"
+    "ItaliaUniversal/532934",
+    "ItaliaUniversal/532935",
+    "ItaliaUniversal/532936",
+    "ItaliaUniversal/532937",
+    "ItaliaUniversal/532938",
+    "ItaliaUniversal/532939",
+    "ItaliaUniversal/532940",
+    "ItaliaUniversal/532941",
+    "ItaliaUniversal/532942",
+    "ItaliaUniversal/532943",
+    "ItaliaUniversal/532944"
    ],
    "yupoo:copyaaa": [
     "yupoo:copyaaa:267321959",
@@ -37203,7 +37280,13 @@
     "COSTPRICEBUY/170192",
     "COSTPRICEBUY/170196",
     "COSTPRICEBUY/170200",
-    "COSTPRICEBUY/170204"
+    "COSTPRICEBUY/170204",
+    "COSTPRICEBUY/170217",
+    "COSTPRICEBUY/170220",
+    "COSTPRICEBUY/170223",
+    "COSTPRICEBUY/170227",
+    "COSTPRICEBUY/170231",
+    "COSTPRICEBUY/170235"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2223"
@@ -37521,7 +37604,33 @@
    "tg:hacooesp": [
     "hacooesp/47481",
     "hacooesp/47482",
-    "hacooesp/47483"
+    "hacooesp/47483",
+    "hacooesp/47484",
+    "hacooesp/47485",
+    "hacooesp/47489"
+   ],
+   "tg:modernluxury1": [
+    "ModernLuxury1/344022",
+    "ModernLuxury1/344023",
+    "ModernLuxury1/344024",
+    "ModernLuxury1/344025",
+    "ModernLuxury1/344026",
+    "ModernLuxury1/344027",
+    "ModernLuxury1/344030",
+    "ModernLuxury1/344031",
+    "ModernLuxury1/344032",
+    "ModernLuxury1/344033",
+    "ModernLuxury1/344034",
+    "ModernLuxury1/344035",
+    "ModernLuxury1/344036",
+    "ModernLuxury1/344037",
+    "ModernLuxury1/344038",
+    "ModernLuxury1/344039",
+    "ModernLuxury1/344040",
+    "ModernLuxury1/344041"
+   ],
+   "tg:allreplica": [
+    "allreplica/12477"
    ]
   },
   "sent": [
@@ -37558,7 +37667,8 @@
    "tg:repfound",
    "tg:cnfans_findsss",
    "tg:cnfans_csgg",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:modernluxury1"
   ],
   "blocked": [
    "yupoo:chaosmade",
