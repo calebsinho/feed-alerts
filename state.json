@@ -2585,34 +2585,6 @@
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "item:weidian:7930848082": 1797699637.8155558,
-  "txt:fendi hoodie|price$9.63": 1797699637.8155558,
-  "item:weidian:7930901802": 1797699637.8155558,
-  "txt:nike air force 1 tl shoes jordan 4 aj4 shoes|price$8.63": 1797699637.8155558,
-  "item:weidian:7927879605": 1797699637.8155558,
-  "txt:hermes louis vuitton burberry belt|price$9.32": 1797699637.8155558,
-  "item:weidian:7930834190": 1797699637.8155558,
-  "txt:under armour sports short sleeve set|price$8.21": 1797699637.8155558,
-  "item:weidian:7930862518": 1797699637.8155558,
-  "txt:acne studios 1996 cardigan hoodie sweatshirt long sleeves t shirt scarf 40 style|price$9.36": 1797699637.8155558,
-  "item:weidian:7927848349": 1797699637.8155558,
-  "txt:ralph lauren sweater|price$9.88": 1797699637.8155558,
-  "item:weidian:7927894023": 1797699637.8155558,
-  "txt:numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes|price$16.28": 1797699637.8155558,
-  "item:weidian:7927913875": 1797699637.8155558,
-  "txt:balenciaga sweatshirt hoodie|price$13.29": 1797699637.8155558,
-  "item:weidian:7927921845": 1797699637.8155558,
-  "txt:gucci burberry canada goose loewe miumiu cold weather gloves|price$9.86": 1797699637.8155558,
-  "item:weidian:7930854612": 1797699637.8155558,
-  "txt:travis scott air jordan 1 aj1 nike shoes basketball sneakers shoe|price$16.63": 1797699637.8155558,
-  "item:weidian:7927872153": 1797699637.8155558,
-  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1797699637.8155558,
-  "item:weidian:7703205149": 1797699637.8155558,
-  "txt:maison margiela tommy cash t shirt short sleeve tee polo shirt|price$6.24": 1797699637.8155558,
-  "item:weidian:7876446397": 1797699637.8155558,
-  "txt:gucci louis vuitton lv dior burberry coach lacoste goyard bags saddle messenger bag crossbody bag crossbody bag saddle bag shoulder bag flap bag|price$8": 1797699637.8155558,
-  "item:weidian:7894908574": 1797699637.8155558,
-  "txt:dior b22 chunky trainers hoka bondi 9 max cushion thick sole running trainers dc shoes court graffik y2k limited print skate trainers givenchy tyson s|price$21": 1797699637.8155558,
   "item:weidian:7876272068": 1797700218.2359548,
   "txt:rolex watch top quality submariner series diving watch stainless steel strap multiple color bezel dial automatic movement men women luxury wristwatch|price$12.9": 1797700218.2359548,
   "item:weidian:7926918640": 1797700218.2359548,
@@ -30268,6 +30240,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267435139",
+    "267434821",
+    "267434411",
     "267434101",
     "267433688",
     "267433375",
@@ -30288,9 +30263,6 @@
     "267421432",
     "267420658",
     "267419760",
-    "267418678",
-    "267418126",
-    "267417692",
     "190833797",
     "183049891",
     "183049563",
@@ -30351,6 +30323,9 @@
     "262032883",
     "262032878",
     "262032869",
+    "267418678",
+    "267418126",
+    "267417692",
     "267417253",
     "267416793",
     "267415920",
@@ -38027,7 +38002,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 53,
+ "yupoo_cursor": 17,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40572,7 +40547,8 @@
     "oopbuysheets/349532",
     "oopbuysheets/349537",
     "oopbuysheets/349547",
-    "oopbuysheets/349553"
+    "oopbuysheets/349553",
+    "oopbuysheets/349563"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/412576",
@@ -40593,7 +40569,9 @@
     "Cncnfansnet/412628",
     "Cncnfansnet/412631",
     "Cncnfansnet/412634",
-    "Cncnfansnet/412638"
+    "Cncnfansnet/412638",
+    "Cncnfansnet/412641",
+    "Cncnfansnet/412645"
    ],
    "tg:cnfansvi": [
     "cnfansvi/453861",
@@ -40614,7 +40592,9 @@
     "cnfansvi/453913",
     "cnfansvi/453917",
     "cnfansvi/453920",
-    "cnfansvi/453923"
+    "cnfansvi/453923",
+    "cnfansvi/453927",
+    "cnfansvi/453930"
    ],
    "tg:smilingggg_face": [
     "smilingggg_Face/321531",
@@ -40651,6 +40631,10 @@
     "cnfansuniversal/749132",
     "cnfansuniversal/749136",
     "cnfansuniversal/749140"
+   ],
+   "tg:iammmchannel": [
+    "iammmchannel/15815",
+    "iammmchannel/15816"
    ]
   },
   "sent": [
