@@ -609,6 +609,26 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike BRASIL football jacket Long sleeves T-shirt tee",
+   "link": "https://t.me/globalfind/612631",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.62,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/globalfind/612639",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.24,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -632,7 +652,11 @@
   "txt:corteiz suit|price9.88$": 1797665572.458743,
   "item:weidian:7544319259": 1797665572.458743,
   "txt:louis vuitton phone cases|price2.65$": 1797665572.458743,
-  "txt:1 1 sale |1sale": 1797665572.458743
+  "txt:1 1 sale |1sale": 1797665572.458743,
+  "item:weidian:7769710391": 1797666617.9361162,
+  "txt:nike brasil football jacket long sleeves t shirt tee|price9€": 1797666617.9361162,
+  "item:weidian:7769712425": 1797666617.9361162,
+  "txt:nike  article nike sports backpack multi purpose bag price 9 24 litbuy link kakobuy link hipobuy link lovegobuy link usfans l|price9.24$": 1797666617.9361162
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -1702,7 +1726,7 @@
      "热卖款与特价"
     ]
    ],
-   "cats_at": 1797579642.6728866,
+   "cats_at": 1797666638.0314896,
    "seen": [
     "262936171",
     "262935942",
@@ -1998,7 +2022,7 @@
      "ADWYSD🔥Black Friday Limited Time Discount"
     ]
    ],
-   "cats_at": 1797579642.6728866,
+   "cats_at": 1797666638.0314896,
    "seen": [
     "132628806",
     "132325583",
@@ -6000,7 +6024,7 @@
      "🔥🔥🔥HOT SALES PRODUCTS"
     ]
    ],
-   "cats_at": 1797579642.6728866,
+   "cats_at": 1797666638.0314896,
    "seen": [
     "267136327",
     "267136330",
@@ -29193,6 +29217,7 @@
     "134743803",
     "102701663",
     "267099475",
+    "267099320",
     "267099306",
     "267099284",
     "267099257",
@@ -35564,7 +35589,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 6,
+ "yupoo_cursor": 206,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36394,7 +36419,15 @@
     "globalfind/612605",
     "globalfind/612609",
     "globalfind/612613",
-    "globalfind/612617"
+    "globalfind/612617",
+    "globalfind/612622",
+    "globalfind/612630",
+    "globalfind/612631",
+    "globalfind/612632",
+    "globalfind/612633",
+    "globalfind/612636",
+    "globalfind/612639",
+    "globalfind/612643"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171422",
@@ -36503,7 +36536,8 @@
     "yupoo:steven-1989:267099257",
     "yupoo:steven-1989:267099284",
     "yupoo:steven-1989:267099475",
-    "yupoo:steven-1989:267099306"
+    "yupoo:steven-1989:267099306",
+    "yupoo:steven-1989:267099320"
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:266613264"
