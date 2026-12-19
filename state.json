@@ -2889,6 +2889,16 @@
    "usd": 6.4,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Camiseta Cómoda Stone Island",
+   "link": "https://t.me/hacoolinkfinds/2471",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.34,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2902,7 +2912,8 @@
   "txt:bullfinds|price5.22€": 1797720617.848584,
   "txt:bullfinds|price7.83€": 1797720617.848584,
   "txt:bullfinds|price9.00€": 1797720617.848584,
-  "txt:deepfinds|price5.99€": 1797721008.8139076
+  "txt:deepfinds|price5.99€": 1797721008.8139076,
+  "txt:camiseta comoda stone island|camisetacomodastoneislandcamisetahombre,camisetaalgodon,ston": 1797721226.7190185
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -38363,7 +38374,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 123,
+ "yupoo_cursor": 87,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
