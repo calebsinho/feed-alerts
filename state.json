@@ -2659,17 +2659,26 @@
    "usd": 18.38,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Camiseta Cómoda Stone Island",
+   "link": "https://t.me/hacoolinkfinds/2471",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.34,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "item:weidian:7886790204": 1797705618.8167799,
-  "txt:universal top find|price15$": 1797705618.8167799,
   "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797707665.3003106,
   "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797707665.3003106,
-  "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797708029.0589442
+  "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797708029.0589442,
+  "txt:camiseta comoda stone island|camisetacomodastoneislandcamisetahombre,camisetaalgodon,ston": 1797709232.4616208
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30314,6 +30323,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267442373",
+    "267442060",
+    "267441699",
     "267441330",
     "267440918",
     "267440654",
@@ -30334,9 +30346,6 @@
     "267434101",
     "267433688",
     "267433375",
-    "267433073",
-    "267432800",
-    "267432467",
     "190833797",
     "183049891",
     "183049563",
@@ -30397,6 +30406,9 @@
     "262032883",
     "262032878",
     "262032869",
+    "267433073",
+    "267432800",
+    "267432467",
     "267432201",
     "267431990",
     "267431485",
@@ -38090,7 +38102,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 42,
+ "yupoo_cursor": 186,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39984,7 +39996,13 @@
     "hacoolinkfinds/2467",
     "hacoolinkfinds/2468",
     "hacoolinkfinds/2469",
-    "hacoolinkfinds/2470"
+    "hacoolinkfinds/2470",
+    "hacoolinkfinds/2471",
+    "hacoolinkfinds/2472",
+    "hacoolinkfinds/2473",
+    "hacoolinkfinds/2474",
+    "hacoolinkfinds/2475",
+    "hacoolinkfinds/2476"
    ],
    "tg:cnfans_findsss": [
     "cnfans_findsss/88917",
@@ -40687,7 +40705,8 @@
     "oopbuysheets/349582",
     "oopbuysheets/349591",
     "oopbuysheets/349595",
-    "oopbuysheets/349600"
+    "oopbuysheets/349600",
+    "oopbuysheets/349602"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/412576",
@@ -40866,7 +40885,8 @@
    "tg:smilingggg_face",
    "tg:cncnfansnet",
    "tg:hoobuyfinds5",
-   "tg:hoobuy_links"
+   "tg:hoobuy_links",
+   "tg:hacoolinkfinds"
   ],
   "blocked": [
    "yupoo:chaosmade",
