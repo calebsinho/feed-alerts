@@ -79,6 +79,46 @@
    "usd": 7.29,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Syna World x Nike NIKE Nocta Polo Ralph Lauren Syna World Essentials ess Angel Palm CELINE Philip plein DENIM TEARS Hellstar Corteiz CELINE Moncler ho",
+   "link": "https://t.me/HappycnfansABC/1812756",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ARTÍCULO:Burberry& Ralph Lauren& Moncler& Canada Goose& prada down Jacket vest",
+   "link": "https://t.me/daubuyfinds/138195",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.54,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "CK/Under Armour/Burberry/Supreme/KENZO etc. underwear#",
+   "link": "https://t.me/dress_and_more/466546",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Therma-Fit Pro Therma-Fit Hood Football",
+   "link": "https://t.me/yupoochinabuy/880584",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.14,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -99,7 +139,14 @@
   "item:weidian:7457567080": 1797650222.8309238,
   "txt:gucci t shirt 37 cp|price$13.68": 1797650222.8309238,
   "item:weidian:7839128136": 1797650222.8309238,
-  "txt:hellstar back to paradise hoodie and pants set|price$7.29": 1797650222.8309238
+  "txt:hellstar back to paradise hoodie and pants set|price$7.29": 1797650222.8309238,
+  "item:weidian:7467900509": 1797650448.0556698,
+  "txt:syna world x nike nike nocta polo ralph lauren syna world essentials ess angel palm celine philip plein denim tears hellstar corteiz celine moncler ho|price10$": 1797650448.0556698,
+  "txt:articulo burberry ralph lauren moncler canada goose prada down jacket vest|price13.60€": 1797650448.0556698,
+  "item:weidian:7641921069": 1797650448.0556698,
+  "txt:ck under armour burberry supreme kenzo etc underwear|price4usd": 1797650448.0556698,
+  "item:weidian:7839086612": 1797650448.0556698,
+  "txt:therma fit pro therma fit hood football|price$7.14": 1797650448.0556698
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -1706,6 +1753,12 @@
    "seen": [
     "205622926",
     "120630597",
+    "267320376",
+    "267320341",
+    "267320307",
+    "267320257",
+    "267320214",
+    "267320182",
     "267320156",
     "267320097",
     "267320073",
@@ -34963,7 +35016,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 116,
+ "yupoo_cursor": 51,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -34972,7 +35025,8 @@
     "fashionrepfind/597281",
     "fashionrepfind/597285",
     "fashionrepfind/597289",
-    "fashionrepfind/597293"
+    "fashionrepfind/597293",
+    "fashionrepfind/597297"
    ],
    "tg:oopbuy_official": [
     "oopbuy_official/374044",
@@ -35016,7 +35070,8 @@
     "cnw2c/2258840",
     "cnw2c/2258843",
     "cnw2c/2258852",
-    "cnw2c/2258861"
+    "cnw2c/2258861",
+    "cnw2c/2258864"
    ],
    "tg:repcn": [
     "RepCN/283927",
@@ -35029,29 +35084,35 @@
     "dress_and_more/466530",
     "dress_and_more/466534",
     "dress_and_more/466538",
-    "dress_and_more/466542"
+    "dress_and_more/466542",
+    "dress_and_more/466546",
+    "dress_and_more/466550"
    ],
    "tg:cnbuysheets": [
     "cnbuysheets/827645",
     "cnbuysheets/827649",
     "cnbuysheets/827653",
-    "cnbuysheets/827657"
+    "cnbuysheets/827657",
+    "cnbuysheets/827661"
    ],
    "tg:cnfans_hoobuy_find": [
     "CNfans_Hoobuy_Find/729162",
     "CNfans_Hoobuy_Find/729167",
-    "CNfans_Hoobuy_Find/729170"
+    "CNfans_Hoobuy_Find/729170",
+    "CNfans_Hoobuy_Find/729174"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/436287",
     "CNfanskakobuyFind/436292",
-    "CNfanskakobuyFind/436297"
+    "CNfanskakobuyFind/436297",
+    "CNfanskakobuyFind/436301"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/880569",
     "yupoochinabuy/880573",
     "yupoochinabuy/880577",
-    "yupoochinabuy/880580"
+    "yupoochinabuy/880580",
+    "yupoochinabuy/880584"
    ],
    "tg:oopbuy": [
     "oopbuy/305926",
@@ -35066,18 +35127,21 @@
     "cnbuyfinds/1313081",
     "cnbuyfinds/1313085",
     "cnbuyfinds/1313090",
-    "cnbuyfinds/1313094"
+    "cnbuyfinds/1313094",
+    "cnbuyfinds/1313099"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/704554",
     "cnbuyvip/704558",
     "cnbuyvip/704562",
-    "cnbuyvip/704565"
+    "cnbuyvip/704565",
+    "cnbuyvip/704569"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/648269",
     "Dr_Stone_480pp1/648273",
-    "Dr_Stone_480pp1/648277"
+    "Dr_Stone_480pp1/648277",
+    "Dr_Stone_480pp1/648281"
    ],
    "tg:hoobuy": [
     "hoobuy/245765",
@@ -35087,13 +35151,16 @@
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/470690",
     "cnfansbuyfinds/470694",
-    "cnfansbuyfinds/470698"
+    "cnfansbuyfinds/470698",
+    "cnfansbuyfinds/470700"
    ],
    "tg:kakobuy_officials": [
-    "kakobuy_officials/323614"
+    "kakobuy_officials/323614",
+    "kakobuy_officials/323618"
    ],
    "tg:pandabuyvip": [
-    "pandabuyvip/422503"
+    "pandabuyvip/422503",
+    "pandabuyvip/422507"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:267318140",
@@ -35127,7 +35194,10 @@
    "tg:cnbuyvip",
    "tg:cnbuyfinds",
    "tg:yupoochinabuy",
-   "tg:hipobuyfindsesp"
+   "tg:hipobuyfindsesp",
+   "tg:happycnfansabc",
+   "tg:daubuyfinds",
+   "tg:dress_and_more"
   ],
   "blocked": [
    "yupoo:chaosmade"
