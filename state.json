@@ -2665,14 +2665,6 @@
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "item:weidian:7930420357": 1797704430.4048223,
-  "txt:zalerxfinds|price14€": 1797704430.4048223,
-  "item:weidian:7933510158": 1797704430.4048223,
-  "txt:zalerxfinds|price12€": 1797704430.4048223,
-  "item:weidian:7857435255": 1797704430.4048223,
-  "txt:zalerxfinds|price19.35€": 1797704430.4048223,
-  "item:weidian:7860441292": 1797704430.4048223,
-  "txt:zalerxfinds|price8.58€": 1797704430.4048223,
   "item:weidian:7886790204": 1797705618.8167799,
   "txt:universal top find|price15$": 1797705618.8167799,
   "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797707665.3003106,
@@ -30322,6 +30314,10 @@
     "166143191",
     "166142727",
     "166237495",
+    "267441330",
+    "267440918",
+    "267440654",
+    "267440350",
     "267440051",
     "267439802",
     "267439378",
@@ -30341,10 +30337,6 @@
     "267433073",
     "267432800",
     "267432467",
-    "267432201",
-    "267431990",
-    "267431485",
-    "267430622",
     "190833797",
     "183049891",
     "183049563",
@@ -30405,6 +30397,10 @@
     "262032883",
     "262032878",
     "262032869",
+    "267432201",
+    "267431990",
+    "267431485",
+    "267430622",
     "267430184",
     "267429600",
     "267429270",
@@ -38094,7 +38090,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 42,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39452,7 +39448,8 @@
     "hypeallie/780472",
     "hypeallie/780475",
     "hypeallie/780478",
-    "hypeallie/780481"
+    "hypeallie/780481",
+    "hypeallie/780484"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -40053,7 +40050,10 @@
     "canfansoopbuy/7414",
     "canfansoopbuy/7415",
     "canfansoopbuy/7416",
-    "canfansoopbuy/7417"
+    "canfansoopbuy/7417",
+    "canfansoopbuy/7418",
+    "canfansoopbuy/7419",
+    "canfansoopbuy/7420"
    ],
    "tg:hacooesp": [
     "hacooesp/47481",
@@ -40643,7 +40643,8 @@
     "Borgfind/1388",
     "Borgfind/1389",
     "Borgfind/1390",
-    "Borgfind/1391"
+    "Borgfind/1391",
+    "Borgfind/1392"
    ],
    "tg:borgfinds": [
     "borgfinds/927568",
