@@ -1715,18 +1715,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7854673492": 1797681021.2695847,
-  "txt:repshub  repshub official store product nike air lv trainer skate dior asics gel nyc amiri crystal prada sneakers shoes 11 supre|repshubofficialstoreproductnikeairlvtrainerskatediorasicsgel": 1797681021.2695847,
-  "item:weidian:7924304189": 1797681021.2695847,
-  "txt:  item burberry scarf gucci scarf lv louis vuittonscarf bandana wrap stole price 9 6 weidian link usfans link lovegobuy l|price9.6$": 1797681021.2695847,
-  "item:weidian:7921273095": 1797681021.2695847,
-  "txt:  item ferragamo belt price 9 9 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whats|price9.9$": 1797681021.2695847,
-  "item:weidian:7926422088": 1797681021.2695847,
-  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797681021.2695847,
-  "txt:ess essentials denim tears lacoste rl ralph lauren corteiz nike moncler running hoodies pants down jacket set suit|essessentialsdenimtearslacosterlralphlaurencorteiznikemoncle": 1797681432.5597446,
-  "txt:prada ray ban burberry miu miu chrome hearts lv cartier glasses sunglasses|pradaraybanburberrymiumiuchromeheartslvcartierglassessunglas": 1797681432.5597446,
-  "txt:ralph lauren moncler canada goose burberry the north face prada down jacket vest coat|ralphlaurenmonclercanadagooseburberrythenorthfacepradadownja": 1797681432.5597446,
-  "txt:the north face moncler ralph lauren canada goose burberry prada down jacket vest|thenorthfacemonclerralphlaurencanadagooseburberrypradadownja": 1797681432.5597446,
   "txt:louis vuitton|precio9.3€": 1797681628.5445793,
   "txt:rimowa phone case iphone phone case|precio2.84€": 1797681628.5445793,
   "item:weidian:7436888125": 1797681628.5445793,
@@ -30666,6 +30654,7 @@
     "102701663",
     "267354041",
     "267101273",
+    "267101204",
     "267101025",
     "267101011",
     "267100994",
@@ -30673,10 +30662,12 @@
     "267100643",
     "267100619",
     "267100592",
+    "267100573",
     "267100401",
     "267100345",
     "267100083",
     "267100027",
+    "267100005",
     "267099769",
     "267099749",
     "267099730",
@@ -37072,7 +37063,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 191,
+ "yupoo_cursor": 155,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39153,6 +39144,9 @@
     "goodrepsfinds/402610",
     "goodrepsfinds/402613",
     "goodrepsfinds/402614"
+   ],
+   "tg:kakobuyfinds": [
+    "kakobuyfinds/6807"
    ]
   },
   "sent": [
