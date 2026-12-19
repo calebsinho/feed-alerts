@@ -345,8 +345,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7453883057": 1797649221.2152941,
-  "txt:ralph lauren shorts|price$7.71": 1797649221.2152941,
   "item:weidian:7461692601": 1797649816.689475,
   "txt:the north face t shirt 30 cp|price$9.37": 1797649816.689475,
   "item:weidian:7629847947": 1797649816.689475,
@@ -35309,61 +35307,9 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 60,
+ "yupoo_cursor": 24,
  "tandas": {
-  "yupoo-best sale down jacket code:": [
-   {
-    "start": 1797651019.8291092,
-    "first": "1119",
-    "lo": null,
-    "hi": null,
-    "src": "copy-brand|》》Down Jacket SALE"
-   }
-  ],
-  "yupoo-top quality online store down jacket code:": [
-   {
-    "start": 1797651019.8291092,
-    "first": "1123",
-    "lo": null,
-    "hi": null,
-    "src": "copy-brand|》》Down Jacket SALE"
-   }
-  ],
-  "yupoo-luxury district down jacket code:": [
-   {
-    "start": 1797651019.8291092,
-    "first": "1121",
-    "lo": null,
-    "hi": null,
-    "src": "copy-brand|》》Down Jacket SALE"
-   }
-  ],
-  "yupoo-the highest quality down jacket code:": [
-   {
-    "start": 1797651019.8291092,
-    "first": "1122",
-    "lo": null,
-    "hi": null,
-    "src": "copy-brand|》》Down Jacket SALE"
-   }
-  ],
-  "yupoo-perfect quality down jacket code:": [
-   {
-    "start": 1797651019.8291092,
-    "first": "1124",
-    "lo": null,
-    "hi": null,
-    "src": "copy-brand|》》Down Jacket SALE"
-   }
-  ],
   "code:": [
-   {
-    "start": 1797651019.8291092,
-    "first": "1133",
-    "lo": null,
-    "hi": null,
-    "src": "copy-brand|》》Down Jacket SALE"
-   },
    {
     "start": 1797651618.2823763,
     "first": "1132",
@@ -35388,7 +35334,8 @@
     "fashionrepfind/597313",
     "fashionrepfind/597317",
     "fashionrepfind/597321",
-    "fashionrepfind/597325"
+    "fashionrepfind/597325",
+    "fashionrepfind/597329"
    ],
    "tg:oopbuy_official": [
     "oopbuy_official/374044",
@@ -35402,7 +35349,8 @@
     "oopbuy_official/374073",
     "oopbuy_official/374077",
     "oopbuy_official/374080",
-    "oopbuy_official/374083"
+    "oopbuy_official/374083",
+    "oopbuy_official/374087"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/633194",
@@ -35416,7 +35364,8 @@
     "Fashionrepsfind/633224",
     "Fashionrepsfind/633227",
     "Fashionrepsfind/633230",
-    "Fashionrepsfind/633234"
+    "Fashionrepsfind/633234",
+    "Fashionrepsfind/633237"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/711939",
@@ -35430,7 +35379,8 @@
     "obraz_gentleman/711970",
     "obraz_gentleman/711975",
     "obraz_gentleman/711980",
-    "obraz_gentleman/711984"
+    "obraz_gentleman/711984",
+    "obraz_gentleman/711988"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/825398",
@@ -35444,7 +35394,8 @@
     "SGtopluxury/825431",
     "SGtopluxury/825436",
     "SGtopluxury/825440",
-    "SGtopluxury/825444"
+    "SGtopluxury/825444",
+    "SGtopluxury/825448"
    ],
    "tg:joyagoobuy": [
     "joyagoobuy/499221",
@@ -35458,7 +35409,8 @@
     "joyagoobuy/499254",
     "joyagoobuy/499257",
     "joyagoobuy/499260",
-    "joyagoobuy/499265"
+    "joyagoobuy/499265",
+    "joyagoobuy/499270"
    ],
    "tg:cnfansbuyvip": [
     "cnfansbuyvip/608123",
@@ -35472,7 +35424,8 @@
     "cnfansbuyvip/608155",
     "cnfansbuyvip/608158",
     "cnfansbuyvip/608162",
-    "cnfansbuyvip/608166"
+    "cnfansbuyvip/608166",
+    "cnfansbuyvip/608170"
    ],
    "tg:cnw2c": [
     "cnw2c/2258822",
@@ -35629,7 +35582,8 @@
     "cnbuyfinds/1313155",
     "cnbuyfinds/1313159",
     "cnbuyfinds/1313162",
-    "cnbuyfinds/1313168"
+    "cnbuyfinds/1313168",
+    "cnbuyfinds/1313171"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/704554",
@@ -35645,7 +35599,8 @@
     "cnbuyvip/704593",
     "cnbuyvip/704597",
     "cnbuyvip/704600",
-    "cnbuyvip/704603"
+    "cnbuyvip/704603",
+    "cnbuyvip/704607"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/648269",
@@ -35683,7 +35638,8 @@
     "cnfansbuyfinds/470718",
     "cnfansbuyfinds/470721",
     "cnfansbuyfinds/470724",
-    "cnfansbuyfinds/470730"
+    "cnfansbuyfinds/470730",
+    "cnfansbuyfinds/470733"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/323614",
@@ -35698,7 +35654,8 @@
     "pandabuyvip/422507",
     "pandabuyvip/422511",
     "pandabuyvip/422515",
-    "pandabuyvip/422518"
+    "pandabuyvip/422518",
+    "pandabuyvip/422521"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:267318140",
@@ -35821,7 +35778,8 @@
   "blocked": [
    "yupoo:chaosmade",
    "yupoo:copy-brand",
-   "yupoo:copyaaa"
+   "yupoo:copyaaa",
+   "tg:cnbuyfinds"
   ]
  }
 }
