@@ -9,6 +9,36 @@
    "usd": 7.71,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "The north face T-shirt  (30 CP)",
+   "link": "https://t.me/cnbuyvip/704554",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.37,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1313073",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.77,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Jordan Jumpman Basketball Shorts",
+   "link": "https://t.me/yupoochinabuy/880573",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.2,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -16,7 +46,13 @@
  "paused": false,
  "recent": {
   "item:weidian:7453883057": 1797649221.2152941,
-  "txt:ralph lauren shorts|price$7.71": 1797649221.2152941
+  "txt:ralph lauren shorts|price$7.71": 1797649221.2152941,
+  "item:weidian:7461692601": 1797649816.689475,
+  "txt:the north face t shirt 30 cp|price$9.37": 1797649816.689475,
+  "item:weidian:7629847947": 1797649816.689475,
+  "txt:best spreadshee|price$8.77": 1797649816.689475,
+  "item:weidian:7836060709": 1797649816.689475,
+  "txt:jordan jumpman basketball shorts|price$12.20": 1797649816.689475
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -1623,6 +1659,31 @@
    "seen": [
     "205622926",
     "120630597",
+    "267319220",
+    "267319189",
+    "267319132",
+    "267319100",
+    "267319063",
+    "267319035",
+    "267319009",
+    "267318958",
+    "267318928",
+    "267318905",
+    "267318845",
+    "267318693",
+    "267318649",
+    "267318624",
+    "267318601",
+    "267318514",
+    "267318481",
+    "267318462",
+    "267318402",
+    "267318371",
+    "267318348",
+    "267318299",
+    "267318273",
+    "267318247",
+    "267318140",
     "267048261",
     "267047951",
     "267047914",
@@ -22640,6 +22701,12 @@
     "258384838",
     "258384792",
     "258235937",
+    "267319381",
+    "267319339",
+    "267319299",
+    "267319118",
+    "267319083",
+    "267319041",
     "267313382",
     "267140246",
     "267140198",
@@ -34826,13 +34893,137 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 233,
+ "yupoo_cursor": 197,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
-  "src": {},
+  "src": {
+   "tg:fashionrepfind": [
+    "fashionrepfind/597281",
+    "fashionrepfind/597285"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/374044",
+    "oopbuy_official/374047"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/633194",
+    "Fashionrepsfind/633199"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/711939",
+    "obraz_gentleman/711942"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/825398",
+    "SGtopluxury/825401"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/499221",
+    "joyagoobuy/499225"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/608123",
+    "cnfansbuyvip/608127"
+   ],
+   "tg:cnw2c": [
+    "cnw2c/2258822",
+    "cnw2c/2258831",
+    "cnw2c/2258840"
+   ],
+   "tg:repcn": [
+    "RepCN/283927",
+    "RepCN/283933"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/466523",
+    "dress_and_more/466527",
+    "dress_and_more/466530",
+    "dress_and_more/466534"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/827645",
+    "cnbuysheets/827649"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/729162",
+    "CNfans_Hoobuy_Find/729167"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/436287",
+    "CNfanskakobuyFind/436292"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/880569",
+    "yupoochinabuy/880573"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/305926",
+    "oopbuy/305932"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1313065",
+    "cnbuyfinds/1313069",
+    "cnbuyfinds/1313073",
+    "cnbuyfinds/1313078",
+    "cnbuyfinds/1313081"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/704554",
+    "cnbuyvip/704558"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/648269",
+    "Dr_Stone_480pp1/648273"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/245765"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/470690",
+    "cnfansbuyfinds/470694"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/323614"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/422503"
+   ],
+   "yupoo:chaosmade": [
+    "yupoo:chaosmade:267318140",
+    "yupoo:chaosmade:267318247",
+    "yupoo:chaosmade:267318273",
+    "yupoo:chaosmade:267318299",
+    "yupoo:chaosmade:267318348",
+    "yupoo:chaosmade:267318371",
+    "yupoo:chaosmade:267318402",
+    "yupoo:chaosmade:267318462",
+    "yupoo:chaosmade:267318481",
+    "yupoo:chaosmade:267318514",
+    "yupoo:chaosmade:267318601",
+    "yupoo:chaosmade:267318624",
+    "yupoo:chaosmade:267318649",
+    "yupoo:chaosmade:267318693",
+    "yupoo:chaosmade:267318845",
+    "yupoo:chaosmade:267318905"
+   ],
+   "yupoo:liulang666": [
+    "yupoo:liulang666:267319041",
+    "yupoo:liulang666:267319083",
+    "yupoo:liulang666:267319118",
+    "yupoo:liulang666:267319299",
+    "yupoo:liulang666:267319339",
+    "yupoo:liulang666:267319381"
+   ]
+  },
   "sent": [
-   "tg:cnbuysheets"
+   "tg:cnbuysheets",
+   "tg:cnbuyvip",
+   "tg:cnbuyfinds",
+   "tg:yupoochinabuy"
+  ],
+  "blocked": [
+   "yupoo:chaosmade"
   ]
  }
 }
