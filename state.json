@@ -2759,6 +2759,46 @@
    "usd": 4.06,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174475",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.97,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174476",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.83,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174487",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174493",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.17,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2766,7 +2806,15 @@
  "paused": false,
  "recent": {
   "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797714025.1403832,
-  "txt:groupe de discussion|groupedediscussiongoyardbackpacktravelbagcardholdershoulderb": 1797715216.6241918
+  "txt:groupe de discussion|groupedediscussiongoyardbackpacktravelbagcardholdershoulderb": 1797715216.6241918,
+  "item:weidian:7930420357": 1797716417.7680051,
+  "txt:zalerxfinds|price14€": 1797716417.7680051,
+  "item:weidian:7933510158": 1797716417.7680051,
+  "txt:zalerxfinds|price12€": 1797716417.7680051,
+  "item:weidian:7857435255": 1797716417.7680051,
+  "txt:zalerxfinds|price19.35€": 1797716417.7680051,
+  "item:weidian:7860441292": 1797716417.7680051,
+  "txt:zalerxfinds|price8.58€": 1797716417.7680051
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -38192,7 +38240,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 47,
+ "yupoo_cursor": 11,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
