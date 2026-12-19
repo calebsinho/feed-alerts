@@ -489,13 +489,25 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Bonnet Louis Vuitton LV hat（40 styles ）",
+   "link": "https://t.me/lovegobuyf/551109",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.46,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:下架 ih2378 222 男款羽绒服 s xxl 410|ih2378222sxxl410": 1797660621.3546598
+  "txt:下架 ih2378 222 男款羽绒服 s xxl 410|ih2378222sxxl410": 1797660621.3546598,
+  "item:weidian:7920993049": 1797661819.5306623,
+  "txt:bonnet louis vuitton lv hat 40 styles|bonnetlouisvuittonlvhat40styles5.11€linklovegobuyinscription": 1797661819.5306623
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -35407,7 +35419,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 199,
+ "yupoo_cursor": 163,
  "tandas": {
   "下架 ih2378-222 男款羽绒服 s-xxl": [
    {
@@ -36002,7 +36014,8 @@
     "kakobuy_officials/323677",
     "kakobuy_officials/323681",
     "kakobuy_officials/323684",
-    "kakobuy_officials/323688"
+    "kakobuy_officials/323688",
+    "kakobuy_officials/323692"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/422503",
@@ -36198,7 +36211,41 @@
     "usfanseu/201877",
     "usfanseu/201881",
     "usfanseu/201885",
-    "usfanseu/201889"
+    "usfanseu/201889",
+    "usfanseu/201945",
+    "usfanseu/201949",
+    "usfanseu/201953",
+    "usfanseu/201957",
+    "usfanseu/201961"
+   ],
+   "tg:lovegobuyf": [
+    "lovegobuyf/551108",
+    "lovegobuyf/551109",
+    "lovegobuyf/551110",
+    "lovegobuyf/551111",
+    "lovegobuyf/551112",
+    "lovegobuyf/551113",
+    "lovegobuyf/551114",
+    "lovegobuyf/551115",
+    "lovegobuyf/551116",
+    "lovegobuyf/551117",
+    "lovegobuyf/551118",
+    "lovegobuyf/551119",
+    "lovegobuyf/551120",
+    "lovegobuyf/551121",
+    "lovegobuyf/551122",
+    "lovegobuyf/551123",
+    "lovegobuyf/551124",
+    "lovegobuyf/551125",
+    "lovegobuyf/551126",
+    "lovegobuyf/551127"
+   ],
+   "tg:globalfind": [
+    "globalfind/612596",
+    "globalfind/612605",
+    "globalfind/612609",
+    "globalfind/612613",
+    "globalfind/612617"
    ]
   },
   "sent": [
@@ -36217,7 +36264,8 @@
    "yupoo:copyaaa",
    "tg:daubarfinds",
    "tg:globalfind",
-   "yupoo:adidas666888"
+   "yupoo:adidas666888",
+   "tg:lovegobuyf"
   ],
   "blocked": [
    "yupoo:chaosmade",
