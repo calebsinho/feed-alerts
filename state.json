@@ -2749,13 +2749,24 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/42386",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.06,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797714025.1403832
+  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797714025.1403832,
+  "txt:groupe de discussion|groupedediscussiongoyardbackpacktravelbagcardholdershoulderb": 1797715216.6241918
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -38181,7 +38192,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 226,
+ "yupoo_cursor": 190,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40734,7 +40745,10 @@
     "findslovegobuyy97/42381",
     "findslovegobuyy97/42382",
     "findslovegobuyy97/42383",
-    "findslovegobuyy97/42384"
+    "findslovegobuyy97/42384",
+    "findslovegobuyy97/42385",
+    "findslovegobuyy97/42386",
+    "findslovegobuyy97/42387"
    ],
    "tg:borgfind": [
     "Borgfind/1376",
@@ -41013,7 +41027,8 @@
    "tg:cncnfansnet",
    "tg:hoobuyfinds5",
    "tg:hoobuy_links",
-   "tg:hacoolinkfinds"
+   "tg:hacoolinkfinds",
+   "tg:findslovegobuyy97"
   ],
   "blocked": [
    "yupoo:chaosmade",
@@ -41094,7 +41109,8 @@
    "tg:enlaces_hacoo",
    "tg:cncnfansnet",
    "tg:cnfansvi",
-   "tg:oopbuysheets"
+   "tg:oopbuysheets",
+   "tg:findslovegobuyy97"
   ]
  }
 }
