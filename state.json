@@ -639,14 +639,32 @@
    "usd": 14.43,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton/Dior/SL/Saint Laurent/MC/Moncler Sweater Jumper Pullover Cardigan Polo neck Crewneck sweater",
+   "link": "https://t.me/hoobuyfindsw/819978",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIRI",
+   "link": "https://t.me/hoobuyfindsw/819982",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7921117861": 1797664218.6436477,
-  "txt:69 sale989 no refund|¥69sale989norefundsale": 1797664218.6436477,
   "item:weidian:7646731866": 1797664818.3218813,
   "txt:corteiz vest|price$9.62": 1797664818.3218813,
   "item:weidian:7851044529": 1797665418.2314692,
@@ -668,7 +686,11 @@
   "item:weidian:7769712425": 1797666617.9361162,
   "txt:nike  article nike sports backpack multi purpose bag price 9 24 litbuy link kakobuy link hipobuy link lovegobuy link usfans l|price9.24$": 1797666617.9361162,
   "item:weidian:7920993049": 1797667223.223215,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1797667223.223215
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1797667223.223215,
+  "item:weidian:7893428143": 1797668211.521318,
+  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|price$20": 1797668211.521318,
+  "item:weidian:7870115256": 1797668211.521318,
+  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1797668211.521318
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -11680,15 +11702,15 @@
    ],
    "cats_at": 1797612666.1267715,
    "seen": [
-    "79163650",
-    "82180601",
-    "79711280",
     "94603349",
     "78777254",
     "83390316",
     "83363308",
     "81347788",
     "77417880",
+    "79163650",
+    "82180601",
+    "79711280",
     "84556237",
     "84555417",
     "84555331",
@@ -35265,6 +35287,10 @@
    ],
    "cats_at": 1797613846.097541,
    "seen": [
+    "267079724",
+    "267092137",
+    "267093513",
+    "267094076",
     "266988363",
     "266988819",
     "266990888",
@@ -35623,7 +35649,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 108,
+ "yupoo_cursor": 68,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36639,6 +36665,19 @@
     "yupoo:funny1:267352905",
     "yupoo:funny1:267353529",
     "yupoo:funny1:267353631"
+   ],
+   "tg:pelefinds": [
+    "pelefinds/4583",
+    "pelefinds/4587",
+    "pelefinds/4591",
+    "pelefinds/4595",
+    "pelefinds/4599"
+   ],
+   "yupoo:zhumin123": [
+    "yupoo:zhumin123:267079724",
+    "yupoo:zhumin123:267092137",
+    "yupoo:zhumin123:267093513",
+    "yupoo:zhumin123:267094076"
    ]
   },
   "sent": [
