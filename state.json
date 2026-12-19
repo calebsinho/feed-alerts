@@ -2669,6 +2669,76 @@
    "usd": 9.34,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RL/Ralph Lauren/Nike/Moncler/ESS/Essential/Lacpste/Alo/Alo Yoga Pants Trousers Sweatpants Joggers Chinos Wide-leg pants",
+   "link": "https://t.me/borgfinds/927570",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada Goose & Moncler & Ralph Lauren & Burberry Prada down jacket vest",
+   "link": "https://t.me/borgfinds/927573",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Mind 001 x Nocta /Nike Air More Uptempo Slide",
+   "link": "https://t.me/borgfinds/927576",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/borgfinds/927577",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike mind 001 002  slipper Slip-Ons shoes",
+   "link": "https://t.me/borgfinds/927580",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RL",
+   "link": "https://t.me/borgfinds/927581",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Prada/Dior/Hermes/GG/Golden Goose/ASICS Shoes【high quality",
+   "link": "https://t.me/borgfinds/927582",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2678,7 +2748,21 @@
   "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797707665.3003106,
   "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797707665.3003106,
   "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797708029.0589442,
-  "txt:camiseta comoda stone island|camisetacomodastoneislandcamisetahombre,camisetaalgodon,ston": 1797709232.4616208
+  "txt:camiseta comoda stone island|camisetacomodastoneislandcamisetahombre,camisetaalgodon,ston": 1797709232.4616208,
+  "item:weidian:7872601652": 1797709802.1906316,
+  "txt:rl ralph lauren nike moncler ess essential lacpste alo alo yoga pants trousers sweatpants joggers chinos wide leg pants|price9$": 1797709802.1906316,
+  "item:weidian:7909243385": 1797709802.1906316,
+  "txt:canada goose moncler ralph lauren burberry prada down jacket vest|price21$": 1797709802.1906316,
+  "item:weidian:7935106914": 1797709802.1906316,
+  "txt:nike mind 001 x nocta nike air more uptempo slide|price9$": 1797709802.1906316,
+  "item:weidian:7935166372": 1797709802.1906316,
+  "txt:nike  article nike air jordan 5 retro aj5 low top sneakers shoes price 23 joyagoo link register now for exclusive offer joyag|price23$": 1797709802.1906316,
+  "item:weidian:7782492838": 1797709802.1906316,
+  "txt:nike mind 001 002 slipper slip ons shoes|price9$": 1797709802.1906316,
+  "item:weidian:7797660196": 1797709802.1906316,
+  "txt:rl  article rl ralph lauren nike stone island cp company lacoste burberry under armour celine hoodie zippered cardigan 40 s|price9$": 1797709802.1906316,
+  "item:weidian:7854426222": 1797709802.1906316,
+  "txt:prada dior hermes gg golden goose asics shoes high quality|price21$": 1797709802.1906316
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -7145,6 +7229,7 @@
     "199156950",
     "244872484",
     "161451571",
+    "267442776",
     "267099941",
     "266599584",
     "266470366",
@@ -38102,7 +38187,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 186,
+ "yupoo_cursor": 150,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40706,7 +40791,8 @@
     "oopbuysheets/349591",
     "oopbuysheets/349595",
     "oopbuysheets/349600",
-    "oopbuysheets/349602"
+    "oopbuysheets/349602",
+    "oopbuysheets/349608"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/412576",
@@ -40827,6 +40913,9 @@
    "yupoo:666factory": [
     "yupoo:666factory:266564004",
     "yupoo:666factory:267432287"
+   ],
+   "yupoo:hotdog-official": [
+    "yupoo:hotdog-official:267442776"
    ]
   },
   "sent": [
