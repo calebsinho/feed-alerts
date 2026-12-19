@@ -2809,6 +2809,26 @@
    "usd": 14.76,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Camiseta Deportiva Under Armour",
+   "link": "https://t.me/hacoofam/3762",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.09,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chica Blanca Mini Gato",
+   "link": "https://t.me/hacoofam/3764",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.53,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2823,7 +2843,9 @@
   "txt:zalerxfinds|price19.35€": 1797716417.7680051,
   "item:weidian:7860441292": 1797716417.7680051,
   "txt:zalerxfinds|price8.58€": 1797716417.7680051,
-  "txt:universal top find|price13.8€": 1797717017.6869783
+  "txt:universal top find|price13.8€": 1797717017.6869783,
+  "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797720017.443094,
+  "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797720017.443094
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -25343,6 +25365,19 @@
     "180846542",
     "180846534",
     "180846532",
+    "267453388",
+    "267453367",
+    "267453349",
+    "267453019",
+    "267452612",
+    "267452670",
+    "267452653",
+    "267452803",
+    "267452786",
+    "267452741",
+    "267452908",
+    "267452890",
+    "267452872",
     "267452560",
     "267452051",
     "267452036",
@@ -25366,14 +25401,6 @@
     "264530270",
     "264530262",
     "264530239",
-    "267452890",
-    "267452872",
-    "267452803",
-    "267452786",
-    "267452741",
-    "267452670",
-    "267452653",
-    "267452612",
     "264531978",
     "264531941",
     "264530254",
@@ -38274,7 +38301,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 231,
+ "yupoo_cursor": 195,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
