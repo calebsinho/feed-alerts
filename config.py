@@ -353,6 +353,8 @@ MAX_PRICE_USD = None
 AGENTS = ["cssbuy", "kakobuy"]
 # Tu código de promoción de CSSBuy: va en el botón de CSSBuy de cada aviso.
 CSSBUY_PROMO = "4b87fd84ddc14263"
+# Tu link de invitación de CSSBuy: botón "Registrarse en CSSBuy" al final de cada aviso.
+CSSBUY_INVITE = "https://cssb.uy/2Ot4"
 
 # ------------------------------------------------------------- 📋 resumen diario
 SUMMARY_HOUR = 22      # hora (de Argentina) a partir de la cual se manda el resumen
