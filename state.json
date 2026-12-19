@@ -1509,6 +1509,46 @@
    "usd": 6.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ess Essentials Denim Tears Lacoste RL Ralph Lauren Corteiz Nike Moncler Running Hoodies pants down jacket Set Suit",
+   "link": "https://t.me/cnfansfranca/735318",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Prada/Ray-Ban/Burberry/MIU MIU /Chrome Hearts/LV **/Cartier glasses/sunglasses",
+   "link": "https://t.me/cnfansfranca/735321",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren/  Moncler/  Canada Goose/ Burberry / The North Face / prada down Jacket / vest / coat",
+   "link": "https://t.me/cnfansfranca/735324",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "THE NORTH FACE & Moncler& Ralph Lauren& Canada Goose& Burberry  & Prada Down jacket vest",
+   "link": "https://t.me/cnfansfranca/735325",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1560,7 +1600,11 @@
   "item:weidian:7921273095": 1797681021.2695847,
   "txt:  item ferragamo belt price 9 9 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whats|price9.9$": 1797681021.2695847,
   "item:weidian:7926422088": 1797681021.2695847,
-  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797681021.2695847
+  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797681021.2695847,
+  "txt:ess essentials denim tears lacoste rl ralph lauren corteiz nike moncler running hoodies pants down jacket set suit|essessentialsdenimtearslacosterlralphlaurencorteiznikemoncle": 1797681432.5597446,
+  "txt:prada ray ban burberry miu miu chrome hearts lv cartier glasses sunglasses|pradaraybanburberrymiumiuchromeheartslvcartierglassessunglas": 1797681432.5597446,
+  "txt:ralph lauren moncler canada goose burberry the north face prada down jacket vest coat|ralphlaurenmonclercanadagooseburberrythenorthfacepradadownja": 1797681432.5597446,
+  "txt:the north face moncler ralph lauren canada goose burberry prada down jacket vest|thenorthfacemonclerralphlaurencanadagooseburberrypradadownja": 1797681432.5597446
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30483,6 +30527,7 @@
     "267100083",
     "267099769",
     "267099749",
+    "267099730",
     "267099594",
     "267099530",
     "267099495",
@@ -36873,7 +36918,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 7,
+ "yupoo_cursor": 207,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38084,7 +38129,8 @@
     "enlaces_hacoo/38337",
     "enlaces_hacoo/38343",
     "enlaces_hacoo/38349",
-    "enlaces_hacoo/38352"
+    "enlaces_hacoo/38352",
+    "enlaces_hacoo/38357"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -38492,7 +38538,8 @@
     "daubuyfinds/138216",
     "daubuyfinds/138220",
     "daubuyfinds/138221",
-    "daubuyfinds/138222"
+    "daubuyfinds/138222",
+    "daubuyfinds/138231"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -38501,7 +38548,8 @@
     "hipobuyfindsesp/111392",
     "hipobuyfindsesp/111401",
     "hipobuyfindsesp/111402",
-    "hipobuyfindsesp/111407"
+    "hipobuyfindsesp/111407",
+    "hipobuyfindsesp/111414"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -38583,7 +38631,13 @@
     "cnfans_findsss/88936",
     "cnfans_findsss/88937",
     "cnfans_findsss/88938",
-    "cnfans_findsss/88939"
+    "cnfans_findsss/88939",
+    "cnfans_findsss/88955",
+    "cnfans_findsss/88959",
+    "cnfans_findsss/88965",
+    "cnfans_findsss/88969",
+    "cnfans_findsss/88973",
+    "cnfans_findsss/88974"
    ],
    "tg:cnfans_csgg": [
     "cnfans_CSGG/97041",
@@ -38836,6 +38890,28 @@
     "cnfansfinds9/249898",
     "cnfansfinds9/249899",
     "cnfansfinds9/249900"
+   ],
+   "tg:cnfansfranca": [
+    "cnfansfranca/735306",
+    "cnfansfranca/735307",
+    "cnfansfranca/735308",
+    "cnfansfranca/735309",
+    "cnfansfranca/735310",
+    "cnfansfranca/735311",
+    "cnfansfranca/735312",
+    "cnfansfranca/735313",
+    "cnfansfranca/735314",
+    "cnfansfranca/735315",
+    "cnfansfranca/735316",
+    "cnfansfranca/735317",
+    "cnfansfranca/735318",
+    "cnfansfranca/735319",
+    "cnfansfranca/735320",
+    "cnfansfranca/735321",
+    "cnfansfranca/735322",
+    "cnfansfranca/735323",
+    "cnfansfranca/735324",
+    "cnfansfranca/735325"
    ]
   },
   "sent": [
@@ -38881,7 +38957,8 @@
    "tg:w2cfinds",
    "tg:pandabuyfind",
    "tg:bullfinds",
-   "tg:cnfansfinds9"
+   "tg:cnfansfinds9",
+   "tg:cnfansfranca"
   ],
   "blocked": [
    "yupoo:chaosmade",
@@ -38933,7 +39010,8 @@
    "tg:usfans",
    "tg:costpricebuy",
    "tg:hacooi",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:cnfans_findsss"
   ]
  }
 }
