@@ -1709,20 +1709,22 @@
    "usd": 4.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren T-shirt / Hoodie/Shorts/POLO/Hoodies/Tracksuits",
+   "link": "https://t.me/daubuyfinds/138240",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.51,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:louis vuitton|precio9.3€": 1797681628.5445793,
-  "txt:rimowa phone case iphone phone case|precio2.84€": 1797681628.5445793,
-  "item:weidian:7436888125": 1797681628.5445793,
-  "txt:dior cardholder|price$4.16": 1797681628.5445793,
-  "txt:black l black l discounted products no refund no exchange |blackldiscountedproductsnorefundnoexchange": 1797681628.5445793,
-  "txt:black xl|blackxldiscountedproductsnorefundnoexchange": 1797681628.5445793,
-  "txt:grey l grey l discounted products no refund no exchange |greyldiscountedproductsnorefundnoexchange": 1797682216.8108137,
-  "txt:grey xl grey xl discounted products no refund no exchange |greyxldiscountedproductsnorefundnoexchange": 1797682216.8108137,
   "item:weidian:7936285780": 1797683955.8360665,
   "txt:bape lacoste lv louis vuitton ralph lauren socks nike socks|price8$": 1797683955.8360665,
   "txt:chaqueta de cuero trendy|chaquetadecuerotrendyfundamovil,fundacuero,16pr,146.30€inter": 1797683955.8360665,
@@ -1738,7 +1740,8 @@
   "txt:dar dar ticle purple brand jeans 40 styles price 15 hipobuy link usfans link kakobuy link 25 descuento aqui |price€15": 1797683955.8360665,
   "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1797684142.543733,
   "item:weidian:7742112679": 1797684619.2359712,
-  "txt:ck calvin klein dior kenzo under armour ua versace lacoste supreme burberry bb tommy hilfige th underwear briefs underpants boxer shorts|ckcalvinkleindiorkenzounderarmouruaversacelacostesupremeburb": 1797684619.2359712
+  "txt:ck calvin klein dior kenzo under armour ua versace lacoste supreme burberry bb tommy hilfige th underwear briefs underpants boxer shorts|ckcalvinkleindiorkenzounderarmouruaversacelacostesupremeburb": 1797684619.2359712,
+  "txt:ralph lauren t shirt hoodie shorts polo hoodies tracksuits|price12.64€": 1797685819.2743943
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30681,6 +30684,7 @@
     "267099306",
     "267099284",
     "267099257",
+    "267099143",
     "267098861",
     "267098750",
     "266795429",
@@ -37063,7 +37067,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 155,
+ "yupoo_cursor": 119,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37885,7 +37889,8 @@
     "hacoouk/218838",
     "hacoouk/218848",
     "hacoouk/218858",
-    "hacoouk/218868"
+    "hacoouk/218868",
+    "hacoouk/218878"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -38291,7 +38296,8 @@
     "enlaces_hacoo/38349",
     "enlaces_hacoo/38352",
     "enlaces_hacoo/38357",
-    "enlaces_hacoo/38358"
+    "enlaces_hacoo/38358",
+    "enlaces_hacoo/38359"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -38716,7 +38722,8 @@
     "daubuyfinds/138222",
     "daubuyfinds/138231",
     "daubuyfinds/138238",
-    "daubuyfinds/138239"
+    "daubuyfinds/138239",
+    "daubuyfinds/138240"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -38728,7 +38735,8 @@
     "hipobuyfindsesp/111407",
     "hipobuyfindsesp/111414",
     "hipobuyfindsesp/111419",
-    "hipobuyfindsesp/111420"
+    "hipobuyfindsesp/111420",
+    "hipobuyfindsesp/111429"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -38742,7 +38750,10 @@
     "repplug1/887082",
     "repplug1/887083",
     "repplug1/887084",
-    "repplug1/887085"
+    "repplug1/887085",
+    "repplug1/887086",
+    "repplug1/887087",
+    "repplug1/887088"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -39128,7 +39139,13 @@
     "usfansfindofficial/347876",
     "usfansfindofficial/347879",
     "usfansfindofficial/347882",
-    "usfansfindofficial/347885"
+    "usfansfindofficial/347885",
+    "usfansfindofficial/347886",
+    "usfansfindofficial/347889",
+    "usfansfindofficial/347892",
+    "usfansfindofficial/347895",
+    "usfansfindofficial/347898",
+    "usfansfindofficial/347901"
    ],
    "tg:goodrepsfinds": [
     "goodrepsfinds/402597",
