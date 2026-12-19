@@ -29,16 +29,12 @@ jobs:
         env:
           DRY_RUN: "1"
         run: |
-          git fetch -q --depth 1 origin main
-          git show origin/main:state.json > state.json
-          echo '[]' > seen.json
-          python - <<'PY'
-          import json
-          st = json.load(open("state.json"))
-          for k in ("flood", "tandas", "tanda"):
-              st.pop(k, None)
-          json.dump(st, open("state.json", "w"))
-          PY
+          # estado de main de hace ~6 h: todo lo que llegó desde entonces cuenta como nuevo
+          git fetch -q --shallow-since="8 hours ago" origin main
+          C=$(git rev-list -1 --before="6 hours ago" origin/main)
+          git log -1 --format='usando estado de %cI %h' $C
+          git show $C:state.json > state.json
+          git show $C:seen.json > seen.json
           python bot.py > salida.txt 2> errores.txt || true
           tail -3 salida.txt; tail -5 errores.txt
           python - <<'PY'
