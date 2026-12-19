@@ -1599,6 +1599,26 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "grey L",
+   "link": "https://thethunder.x.yupoo.com/albums/267383739?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "grey XL",
+   "link": "https://thethunder.x.yupoo.com/albums/267383863?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1657,7 +1677,9 @@
   "item:weidian:7436888125": 1797681628.5445793,
   "txt:dior cardholder|price$4.16": 1797681628.5445793,
   "txt:black l black l discounted products no refund no exchange |blackldiscountedproductsnorefundnoexchange": 1797681628.5445793,
-  "txt:black xl|blackxldiscountedproductsnorefundnoexchange": 1797681628.5445793
+  "txt:black xl|blackxldiscountedproductsnorefundnoexchange": 1797681628.5445793,
+  "txt:grey l grey l discounted products no refund no exchange |greyldiscountedproductsnorefundnoexchange": 1797682216.8108137,
+  "txt:grey xl grey xl discounted products no refund no exchange |greyxldiscountedproductsnorefundnoexchange": 1797682216.8108137
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -7614,6 +7636,8 @@
    ],
    "cats_at": 1797665437.6072612,
    "seen": [
+    "267383863",
+    "267383739",
     "267383564",
     "267383276",
     "199968468",
@@ -30580,6 +30604,7 @@
     "267100401",
     "267100345",
     "267100083",
+    "267100027",
     "267099769",
     "267099749",
     "267099730",
@@ -36973,7 +36998,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 171,
+ "yupoo_cursor": 135,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37793,7 +37818,8 @@
     "hacoouk/218818",
     "hacoouk/218828",
     "hacoouk/218838",
-    "hacoouk/218848"
+    "hacoouk/218848",
+    "hacoouk/218858"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -38309,7 +38335,10 @@
     "compartiendolinkshacoo/34269",
     "compartiendolinkshacoo/34270",
     "compartiendolinkshacoo/34271",
-    "compartiendolinkshacoo/34272"
+    "compartiendolinkshacoo/34272",
+    "compartiendolinkshacoo/34273",
+    "compartiendolinkshacoo/34274",
+    "compartiendolinkshacoo/34275"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1291693",
@@ -38616,7 +38645,9 @@
     "repplug1/887080",
     "repplug1/887081",
     "repplug1/887082",
-    "repplug1/887083"
+    "repplug1/887083",
+    "repplug1/887084",
+    "repplug1/887085"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -38742,7 +38773,15 @@
     "ModernLuxury1/344038",
     "ModernLuxury1/344039",
     "ModernLuxury1/344040",
-    "ModernLuxury1/344041"
+    "ModernLuxury1/344041",
+    "ModernLuxury1/344042",
+    "ModernLuxury1/344043",
+    "ModernLuxury1/344044",
+    "ModernLuxury1/344045",
+    "ModernLuxury1/344046",
+    "ModernLuxury1/344047",
+    "ModernLuxury1/344048",
+    "ModernLuxury1/344049"
    ],
    "tg:allreplica": [
     "allreplica/12477",
@@ -38778,7 +38817,9 @@
     "yupoo:thethunder:266791114",
     "yupoo:thethunder:267282508",
     "yupoo:thethunder:267383276",
-    "yupoo:thethunder:267383564"
+    "yupoo:thethunder:267383564",
+    "yupoo:thethunder:267383739",
+    "yupoo:thethunder:267383863"
    ],
    "yupoo:akdingji": [
     "yupoo:akdingji:266993485",
@@ -38983,7 +39024,29 @@
     "usfansfindofficial/347583",
     "usfansfindofficial/347586",
     "usfansfindofficial/347589",
-    "usfansfindofficial/347592"
+    "usfansfindofficial/347592",
+    "usfansfindofficial/347861",
+    "usfansfindofficial/347864",
+    "usfansfindofficial/347867",
+    "usfansfindofficial/347870",
+    "usfansfindofficial/347873",
+    "usfansfindofficial/347876",
+    "usfansfindofficial/347879"
+   ],
+   "tg:goodrepsfinds": [
+    "goodrepsfinds/402597",
+    "goodrepsfinds/402598",
+    "goodrepsfinds/402599",
+    "goodrepsfinds/402600",
+    "goodrepsfinds/402601",
+    "goodrepsfinds/402602",
+    "goodrepsfinds/402606",
+    "goodrepsfinds/402607",
+    "goodrepsfinds/402608",
+    "goodrepsfinds/402609",
+    "goodrepsfinds/402610",
+    "goodrepsfinds/402613",
+    "goodrepsfinds/402614"
    ]
   },
   "sent": [
@@ -39085,7 +39148,8 @@
    "tg:costpricebuy",
    "tg:hacooi",
    "tg:alphafinds",
-   "tg:cnfans_findsss"
+   "tg:cnfans_findsss",
+   "tg:modernluxury1"
   ]
  }
 }
