@@ -839,6 +839,26 @@
    "usd": 9.9,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171434",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "下架LD3791 男款梭织外套 XS-XL 175",
+   "link": "https://as688.x.yupoo.com/albums/258549762?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -885,7 +905,10 @@
   "item:weidian:7899490085": 1797670234.624631,
   "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz|price12.5$": 1797670234.624631,
   "item:weidian:7932897212": 1797670234.624631,
-  "txt:cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie ralph lauren jackets|articlecpcompanycorteizmonclerstoneislandsweatshirtzipupswea": 1797670234.624631
+  "txt:cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie ralph lauren jackets|articlecpcompanycorteizmonclerstoneislandsweatshirtzipupswea": 1797670234.624631,
+  "item:weidian:7854673492": 1797670642.2267065,
+  "txt:repshub  repshub official store product nike air lv trainer skate dior asics gel nyc amiri crystal prada sneakers shoes 11 supre|repshubofficialstoreproductnikeairlvtrainerskatediorasicsgel": 1797670642.2267065,
+  "txt:下架ld3791 男款梭织外套 xs xl 175|ld3791xsxl175": 1797670642.2267065
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -6718,9 +6741,9 @@
    ],
    "cats_at": 1797665437.6072612,
    "seen": [
-    "233566421",
     "190026339",
     "238335939",
+    "233566421",
     "229897160",
     "229550071",
     "229266790",
@@ -10868,6 +10891,7 @@
    ],
    "cats_at": 1797612066.1716514,
    "seen": [
+    "258549762",
     "189636585",
     "129740322",
     "73493072",
@@ -10987,7 +11011,6 @@
     "242715664",
     "212888280",
     "212888322",
-    "205692423",
     "69136086",
     "69135975",
     "67401661",
@@ -11073,6 +11096,7 @@
     "139816107",
     "196160117",
     "194123311",
+    "205692423",
     "260444619",
     "260444514"
    ],
@@ -35873,7 +35897,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 21,
+ "yupoo_cursor": 152,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -35882,6 +35906,15 @@
     "lo": 1977,
     "hi": 1977,
     "src": null
+   }
+  ],
+  "下架ld3791 男款梭织外套 xs-xl": [
+   {
+    "start": 1797670642.2267065,
+    "first": "175",
+    "lo": null,
+    "hi": null,
+    "src": "as688|👉下架断码不补货（可接订单）🔥💎😍👍💓🎉☘️💮💝🎀💯💋💥✨👏"
    }
   ]
  },
@@ -36773,14 +36806,24 @@
     "USFANS_OOPBUY_LITBUY/171423",
     "USFANS_OOPBUY_LITBUY/171426",
     "USFANS_OOPBUY_LITBUY/171427",
-    "USFANS_OOPBUY_LITBUY/171428"
+    "USFANS_OOPBUY_LITBUY/171428",
+    "USFANS_OOPBUY_LITBUY/171432",
+    "USFANS_OOPBUY_LITBUY/171433",
+    "USFANS_OOPBUY_LITBUY/171434",
+    "USFANS_OOPBUY_LITBUY/171435",
+    "USFANS_OOPBUY_LITBUY/171438"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156234",
     "CNFans_Official_Channel/156235",
     "CNFans_Official_Channel/156238",
     "CNFans_Official_Channel/156239",
-    "CNFans_Official_Channel/156240"
+    "CNFans_Official_Channel/156240",
+    "CNFans_Official_Channel/156244",
+    "CNFans_Official_Channel/156245",
+    "CNFans_Official_Channel/156246",
+    "CNFans_Official_Channel/156247",
+    "CNFans_Official_Channel/156250"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267341210",
@@ -36890,7 +36933,8 @@
    ],
    "yupoo:as688": [
     "yupoo:as688:267346113",
-    "yupoo:as688:267346271"
+    "yupoo:as688:267346271",
+    "yupoo:as688:258549762"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/247586",
@@ -36936,7 +36980,8 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38305",
     "enlaces_hacoo/38310",
-    "enlaces_hacoo/38316"
+    "enlaces_hacoo/38316",
+    "enlaces_hacoo/38324"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -36971,7 +37016,8 @@
     "yupoo:zhumin123:267090687"
    ],
    "tg:hypeallie": [
-    "hypeallie/780418"
+    "hypeallie/780418",
+    "hypeallie/780422"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -37005,7 +37051,11 @@
     "PandaBuy_buy_finds_italia/1304654",
     "PandaBuy_buy_finds_italia/1304655",
     "PandaBuy_buy_finds_italia/1304656",
-    "PandaBuy_buy_finds_italia/1304657"
+    "PandaBuy_buy_finds_italia/1304657",
+    "PandaBuy_buy_finds_italia/1304664",
+    "PandaBuy_buy_finds_italia/1304665",
+    "PandaBuy_buy_finds_italia/1304671",
+    "PandaBuy_buy_finds_italia/1304676"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34255",
@@ -37023,7 +37073,9 @@
     "compartiendolinkshacoo/34267",
     "compartiendolinkshacoo/34268",
     "compartiendolinkshacoo/34269",
-    "compartiendolinkshacoo/34270"
+    "compartiendolinkshacoo/34270",
+    "compartiendolinkshacoo/34271",
+    "compartiendolinkshacoo/34272"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1291693",
@@ -37046,7 +37098,12 @@
     "HOOBUY_BUY_TOP_FINDS/1291784",
     "HOOBUY_BUY_TOP_FINDS/1291785",
     "HOOBUY_BUY_TOP_FINDS/1291786",
-    "HOOBUY_BUY_TOP_FINDS/1291787"
+    "HOOBUY_BUY_TOP_FINDS/1291787",
+    "HOOBUY_BUY_TOP_FINDS/1291793",
+    "HOOBUY_BUY_TOP_FINDS/1291796",
+    "HOOBUY_BUY_TOP_FINDS/1291797",
+    "HOOBUY_BUY_TOP_FINDS/1291800",
+    "HOOBUY_BUY_TOP_FINDS/1291806"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1812770",
@@ -37165,6 +37222,20 @@
     "tiagoxfinds/76402",
     "tiagoxfinds/76406",
     "tiagoxfinds/76410"
+   ],
+   "tg:repfound": [
+    "repfound/67905",
+    "repfound/67906"
+   ],
+   "tg:usfans": [
+    "usfans/126600",
+    "usfans/126601",
+    "usfans/126602",
+    "usfans/126603",
+    "usfans/126604",
+    "usfans/126605",
+    "usfans/126606",
+    "usfans/126607"
    ]
   },
   "sent": [
@@ -37193,7 +37264,9 @@
    "tg:costpricebuy",
    "tg:universalfind",
    "tg:hoobuy_find",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:usfans_oopbuy_litbuy",
+   "yupoo:as688"
   ],
   "blocked": [
    "yupoo:chaosmade",
@@ -37223,7 +37296,9 @@
    "tg:kakobuy_officials",
    "tg:pandabuyvip",
    "tg:lovegobuyf",
-   "yupoo:funny1"
+   "yupoo:funny1",
+   "tg:hoobuy_buy_top_finds",
+   "tg:pandabuy_buy_finds_italia"
   ]
  }
 }
