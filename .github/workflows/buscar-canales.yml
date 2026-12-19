@@ -2,17 +2,17 @@ name: Buscar canales nuevos (solo rama, solo lectura)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["buscar_canales.py", ".github/workflows/buscar-canales.yml"]
+    paths: ["buscar_fuentes.py", "buscar_canales.py", ".github/workflows/buscar-canales.yml"]
 permissions:
   contents: read
 jobs:
   buscar:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests
-      - run: python buscar_canales.py cnfans_drops joyagoobuy cnfansvi cncnfansnet cnfansfindsss cnfansr oopbuysheets
+      - run: pip install -r requirements.txt
+      - run: python buscar_fuentes.py
