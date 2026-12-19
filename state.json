@@ -1369,13 +1369,22 @@
    "usd": 2.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "on cloud socks",
+   "link": "https://t.me/COSTPRICEBUY/170288",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.12,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:hot wheels|hotwheels1€enlacedirectoregistratedesdeesteenlaceyobten500€e": 1797675620.87974,
   "item:weidian:7241919176": 1797676828.9664867,
   "txt:gucci cap|price$10": 1797676828.9664867,
   "txt:articulo syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted|price8.00€": 1797676828.9664867,
@@ -1408,7 +1417,9 @@
   "item:weidian:7831663508": 1797679216.3599205,
   "txt:nike af1 air force 1 shoes sneakers|price$7": 1797679216.3599205,
   "item:weidian:7845335253": 1797679216.3599205,
-  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797679216.3599205
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797679216.3599205,
+  "item:weidian:7284735980": 1797679517.360722,
+  "txt:on cloud socks|price7.12$": 1797679517.360722
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -36719,7 +36730,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 163,
+ "yupoo_cursor": 127,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37980,7 +37991,15 @@
     "COSTPRICEBUY/170254",
     "COSTPRICEBUY/170257",
     "COSTPRICEBUY/170260",
-    "COSTPRICEBUY/170264"
+    "COSTPRICEBUY/170264",
+    "COSTPRICEBUY/170268",
+    "COSTPRICEBUY/170272",
+    "COSTPRICEBUY/170276",
+    "COSTPRICEBUY/170277",
+    "COSTPRICEBUY/170280",
+    "COSTPRICEBUY/170284",
+    "COSTPRICEBUY/170287",
+    "COSTPRICEBUY/170288"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2223",
