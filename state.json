@@ -1979,15 +1979,32 @@
    "usd": 8.19,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/192831",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.62,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/192832",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 24.59,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:chaqueta stussy clasica|chaquetastussyclasicastucamis,stutee,camisstussy,teestussy7.": 1797686419.2950916,
-  "item:cssbuy:7290064110": 1797686419.2950916,
-  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1797686419.2950916,
   "item:weidian:7529397327": 1797686616.341366,
   "txt:ralph lauren sweatshirt|price$12.06": 1797686616.341366,
   "item:weidian:7824566853": 1797687040.161082,
@@ -2032,7 +2049,11 @@
   "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1797687617.9651647,
   "txt:lv louis vuitton arc teryx burberry ch chrome hearts dior the north face moncler canada goose balenciaga corteiz syna world prada polo ralph lauren|lvlouisvuittonarcteryxburberrychchromeheartsdiorthenorthface": 1797687617.9651647,
   "txt:golden goose super star ggdb valentino garavani rockstud untitled maison margiela german army trainer gat sneakers dirty shoes|goldengoosesuperstarggdbvalentinogaravanirockstuduntitledmai": 1797687617.9651647,
-  "txt:burberry lv cartier miumiu prada supreme sunglasses|price7.66€": 1797688805.3849924
+  "txt:burberry lv cartier miumiu prada supreme sunglasses|price7.66€": 1797688805.3849924,
+  "item:weidian:7935106914": 1797690033.4932914,
+  "txt:dar dar ticle nike mind 001 x nocta nike air more uptempo slide shoes price 9 hipobuy link usfans link kakobuy link 25 descu|price€9": 1797690033.4932914,
+  "item:weidian:7935166372": 1797690033.4932914,
+  "txt:dar dar ticle nike air jordan 5 retro aj5 low top sneakers shoes price 23 hipobuy link usfans link kakobuy link 25 descuento|price€23": 1797690033.4932914
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -21767,6 +21788,7 @@
     "243098612",
     "243098449",
     "243098374",
+    "267404679",
     "267402486",
     "266648330",
     "266647602",
@@ -21789,7 +21811,7 @@
     "262907849",
     "261317211",
     "258277659",
-    "258141620",
+    "267405085",
     "267399979",
     "267399717",
     "267064571",
@@ -21812,7 +21834,6 @@
     "266099192",
     "266096588",
     "266096494",
-    "265915835",
     "266730791",
     "266730643",
     "266728336",
@@ -21859,6 +21880,8 @@
     "263727659",
     "263221246",
     "263221034",
+    "258141620",
+    "265915835",
     "257981881",
     "265915535",
     "265686113",
@@ -37377,7 +37400,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 88,
+ "yupoo_cursor": 177,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39016,7 +39039,12 @@
     "daubarfinds/192824",
     "daubarfinds/192825",
     "daubarfinds/192826",
-    "daubarfinds/192827"
+    "daubarfinds/192827",
+    "daubarfinds/192828",
+    "daubarfinds/192829",
+    "daubarfinds/192830",
+    "daubarfinds/192831",
+    "daubarfinds/192832"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76394",
@@ -39589,7 +39617,9 @@
     "yupoo:iyuebaby:267399717",
     "yupoo:iyuebaby:267399979",
     "yupoo:iyuebaby:267400564",
-    "yupoo:iyuebaby:267402486"
+    "yupoo:iyuebaby:267402486",
+    "yupoo:iyuebaby:267404679",
+    "yupoo:iyuebaby:267405085"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267401437",
@@ -39629,6 +39659,11 @@
     "yupoo:football:267401980",
     "yupoo:football:267402044",
     "yupoo:football:267402561"
+   ],
+   "tg:haaco90": [
+    "Haaco90/1245",
+    "Haaco90/1246",
+    "Haaco90/1248"
    ]
   },
   "sent": [
