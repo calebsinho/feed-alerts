@@ -2569,6 +2569,16 @@
    "usd": 14.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54717",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2644,7 +2654,8 @@
   "item:weidian:7721187407": 1797700218.2359548,
   "txt:b g price 158cny|bgprice158cnydiscountedproductsnorefundnoexchange": 1797700218.2359548,
   "item:weidian:7531754405": 1797701420.167675,
-  "txt:supreme suits|price14$": 1797701420.167675
+  "txt:supreme suits|price14$": 1797701420.167675,
+  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797702624.6430068
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -38040,7 +38051,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 9,
+ "yupoo_cursor": 125,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40488,7 +40499,12 @@
     "hoobuyfinds5/54696",
     "hoobuyfinds5/54699",
     "hoobuyfinds5/54702",
-    "hoobuyfinds5/54706"
+    "hoobuyfinds5/54706",
+    "hoobuyfinds5/54709",
+    "hoobuyfinds5/54714",
+    "hoobuyfinds5/54717",
+    "hoobuyfinds5/54720",
+    "hoobuyfinds5/54723"
    ],
    "tg:hacoolinks": [
     "hacoolinks/80575",
@@ -40594,7 +40610,9 @@
     "Cncnfansnet/412613",
     "Cncnfansnet/412617",
     "Cncnfansnet/412620",
-    "Cncnfansnet/412624"
+    "Cncnfansnet/412624",
+    "Cncnfansnet/412628",
+    "Cncnfansnet/412631"
    ],
    "tg:cnfansvi": [
     "cnfansvi/453861",
@@ -40611,7 +40629,9 @@
     "cnfansvi/453898",
     "cnfansvi/453902",
     "cnfansvi/453906",
-    "cnfansvi/453909"
+    "cnfansvi/453909",
+    "cnfansvi/453913",
+    "cnfansvi/453917"
    ],
    "tg:smilingggg_face": [
     "smilingggg_Face/321531",
@@ -40696,7 +40716,8 @@
    "tg:cnfanssfind",
    "tg:borgfinds",
    "tg:smilingggg_face",
-   "tg:cncnfansnet"
+   "tg:cncnfansnet",
+   "tg:hoobuyfinds5"
   ],
   "blocked": [
    "yupoo:chaosmade",
