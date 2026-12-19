@@ -2189,14 +2189,22 @@
    "usd": 13.11,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/401304",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893006,
  "paused": false,
  "recent": {
-  "item:weidian:7845335253": 1797690797.0490282,
-  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797690797.0490282,
   "txt:bullfinds|price8.92€": 1797692423.6090968,
   "txt:bullfinds|price8.63€": 1797692423.6090968,
   "txt:bullfinds|price11.05€": 1797692423.6090968,
@@ -2217,7 +2225,9 @@
   "item:weidian:7933306637": 1797693620.3635676,
   "txt:58 8 108 8 women s bag surprise mystery box random color final sale no returns or exchanges|¥58.8108.8womensbagsurprisemysteryboxrandomcolor.finalsale,n": 1797693620.3635676,
   "item:weidian:7936498378": 1797693620.3635676,
-  "txt:88 backpack travel bag surprise mystery box random color final sale no returns or exchanges|¥88backpacktravelbagsurprisemysteryboxrandomcolor.finalsale,": 1797693620.3635676
+  "txt:88 backpack travel bag surprise mystery box random color final sale no returns or exchanges|¥88backpacktravelbagsurprisemysteryboxrandomcolor.finalsale,": 1797693620.3635676,
+  "item:weidian:7886790204": 1797694729.1005337,
+  "txt:universal top find|price9$": 1797694729.1005337
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -37588,7 +37598,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 131,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38428,7 +38438,8 @@
     "hacoouk/218898",
     "hacoouk/218899",
     "hacoouk/218909",
-    "hacoouk/218912"
+    "hacoouk/218912",
+    "hacoouk/218922"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -39259,7 +39270,8 @@
     "daubarfinds/192831",
     "daubarfinds/192832",
     "daubarfinds/192833",
-    "daubarfinds/192834"
+    "daubarfinds/192834",
+    "daubarfinds/192841"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76394",
@@ -39339,7 +39351,8 @@
     "daubuyfinds/138300",
     "daubuyfinds/138303",
     "daubuyfinds/138307",
-    "daubuyfinds/138311"
+    "daubuyfinds/138311",
+    "daubuyfinds/138312"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -39363,7 +39376,8 @@
     "hipobuyfindsesp/111492",
     "hipobuyfindsesp/111495",
     "hipobuyfindsesp/111499",
-    "hipobuyfindsesp/111503"
+    "hipobuyfindsesp/111503",
+    "hipobuyfindsesp/111504"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -39541,7 +39555,8 @@
     "allreplica/12477",
     "allreplica/12478",
     "allreplica/12479",
-    "allreplica/12480"
+    "allreplica/12480",
+    "allreplica/12481"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513363",
@@ -39936,6 +39951,16 @@
    "yupoo:pandazone": [
     "yupoo:pandazone:267411618",
     "yupoo:pandazone:267412177"
+   ],
+   "tg:designer_outlet_uk_stock": [
+    "Designer_Outlet_UK_Stock/177108"
+   ],
+   "tg:cnfanssfind": [
+    "cnfanssfind/401300",
+    "cnfanssfind/401304",
+    "cnfanssfind/401308",
+    "cnfanssfind/401312",
+    "cnfanssfind/401316"
    ]
   },
   "sent": [
@@ -39988,7 +40013,8 @@
    "tg:bestusfansfind",
    "tg:generalfind",
    "yupoo:madebykungfu",
-   "yupoo:pandazone"
+   "yupoo:pandazone",
+   "tg:cnfanssfind"
   ],
   "blocked": [
    "yupoo:chaosmade",
