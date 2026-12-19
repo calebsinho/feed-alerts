@@ -6389,13 +6389,25 @@
    "usd": 9.11,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyofficial/247544",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.24,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893004,
  "paused": false,
  "recent": {
-  "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797638798.674227
+  "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797638798.674227,
+  "item:weidian:7769712425": 1797641434.002233,
+  "txt:nike  article nike sports backpack multi purpose bag price 9 24 litbuy link kakobuy link hipobuy link lovegobuy link usfans l|price9.24$": 1797641434.002233
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -41149,7 +41161,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 81,
+ "yupoo_cursor": 207,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
@@ -42145,7 +42157,14 @@
     "hoobuyofficial/247488",
     "hoobuyofficial/247495",
     "hoobuyofficial/247500",
-    "hoobuyofficial/247505"
+    "hoobuyofficial/247505",
+    "hoobuyofficial/247538",
+    "hoobuyofficial/247541",
+    "hoobuyofficial/247544",
+    "hoobuyofficial/247548",
+    "hoobuyofficial/247549",
+    "hoobuyofficial/247551",
+    "hoobuyofficial/247556"
    ],
    "tg:hacooi": [
     "hacooi/3396",
@@ -43337,7 +43356,8 @@
    "tg:hoobuyfinds5",
    "tg:hacoofam",
    "tg:canfansoopbuy",
-   "tg:cnfansuniversal"
+   "tg:cnfansuniversal",
+   "tg:hoobuyofficial"
   ],
   "blocked": [
    "yupoo:hotclubjersey",
@@ -43399,7 +43419,8 @@
    "tg:hipobuyfindsesp",
    "tg:daubuyfinds",
    "yupoo:artisanfootball",
-   "tg:compartiendolinkshacoo"
+   "tg:compartiendolinkshacoo",
+   "tg:hoobuyofficial"
   ]
  }
 }
