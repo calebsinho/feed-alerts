@@ -351,6 +351,8 @@ MAX_PRICE_USD = None
 # ------------------------------------------------------------- 🛒 botones de agentes
 # Qué agentes aparecen como botón cuando hay un link de Weidian, Taobao o 1688.
 AGENTS = ["cssbuy", "kakobuy"]
+# Tu código de promoción de CSSBuy: va en el botón de CSSBuy de cada aviso.
+CSSBUY_PROMO = "4b87fd84ddc14263"
 
 # ------------------------------------------------------------- 📋 resumen diario
 SUMMARY_HOUR = 22      # hora (de Argentina) a partir de la cual se manda el resumen

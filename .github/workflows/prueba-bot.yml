@@ -1,0 +1,57 @@
+name: Probar bot (DRY_RUN, solo rama)
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["bot.py", "yupoo.py", "config.py", ".github/workflows/prueba-bot.yml"]
+permissions:
+  contents: read
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Ver a dónde redirige CSSBuy (para saber el type de Taobao y Weidian)
+        continue-on-error: true
+        run: |
+          for u in item-micro-7413006284.html item-6655443322.html item-1688-1091437524529.html \
+                   "shop/goodsDetail?type=1688&id=1091437524529"; do
+            echo "== $u"
+            curl -s -L -o page.html -w '%{http_code} %{url_effective}\n' -A "Mozilla/5.0" "https://www.cssbuy.com/$u" || true
+            grep -o 'goodsDetail?type=[a-zA-Z0-9_]*' page.html | sort | uniq -c | head
+            grep -oi '"type"[^,]\{0,20\}' page.html | sort | uniq -c | head -5
+          done
+      - name: Avisos de las últimas 6 h, contando links convertibles
+        env:
+          DRY_RUN: "1"
+        run: |
+          git fetch -q --depth 1 origin main
+          git show origin/main:state.json > state.json
+          echo '[]' > seen.json
+          python - <<'PY'
+          import json
+          st = json.load(open("state.json"))
+          for k in ("flood", "tandas", "tanda"):
+              st.pop(k, None)
+          json.dump(st, open("state.json", "w"))
+          PY
+          python bot.py > salida.txt 2> errores.txt || true
+          tail -3 salida.txt; tail -5 errores.txt
+          python - <<'PY'
+          txt = open("salida.txt").read()
+          avisos = [b for b in txt.split("\n----")[1:]]
+          tg = [b for b in avisos if "Ver en Telegram" in b]
+          yp = [b for b in avisos if "Yupoo" in b and "Ver en Telegram" not in b]
+          con = lambda bs: sum("🛒 CSSBuy" in b for b in bs)
+          print(f"AVISOS {len(avisos)} · con link CSSBuy {con(avisos)}")
+          print(f"TELEGRAM {len(tg)} · con link {con(tg)}")
+          print(f"YUPOO {len(yp)} · con link {con(yp)}")
+          for b in avisos:
+              if "🛒 CSSBuy" in b:
+                  print("EJEMPLO ----" + b[:1500]); break
+          PY
+          grep -o 'https://www.cssbuy.com/[^ "]*' salida.txt | head -5 || true
