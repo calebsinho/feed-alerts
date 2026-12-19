@@ -2119,6 +2119,36 @@
    "usd": 10.66,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67958",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.6,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67974",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67975",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2143,7 +2173,13 @@
   "txt:deepfinds|price3.11€": 1797692423.6090968,
   "txt:deepfinds|price11€": 1797692423.6090968,
   "txt:deepfinds|price11.5€": 1797692423.6090968,
-  "txt:deepfinds|price9.97€": 1797692423.6090968
+  "txt:deepfinds|price9.97€": 1797692423.6090968,
+  "item:weidian:7924304189": 1797693018.1586497,
+  "txt:  item burberry scarf gucci scarf lv louis vuittonscarf bandana wrap stole price 9 6 weidian link usfans link lovegobuy l|price9.6$": 1797693018.1586497,
+  "item:weidian:7921273095": 1797693018.1586497,
+  "txt:  item ferragamo belt price 9 9 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whats|price9.9$": 1797693018.1586497,
+  "item:weidian:7926422088": 1797693018.1586497,
+  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797693018.1586497
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -18048,6 +18084,8 @@
     "257882687",
     "257882560",
     "257882556",
+    "267409286",
+    "267409216",
     "267409374",
     "267408994",
     "267245955",
@@ -37504,7 +37542,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 185,
+ "yupoo_cursor": 117,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39171,7 +39209,8 @@
     "daubarfinds/192829",
     "daubarfinds/192830",
     "daubarfinds/192831",
-    "daubarfinds/192832"
+    "daubarfinds/192832",
+    "daubarfinds/192833"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76394",
@@ -39818,7 +39857,9 @@
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:267408994",
-    "yupoo:elderlydogs:267409374"
+    "yupoo:elderlydogs:267409374",
+    "yupoo:elderlydogs:267409216",
+    "yupoo:elderlydogs:267409286"
    ]
   },
   "sent": [
