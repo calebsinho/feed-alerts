@@ -2149,6 +2149,46 @@
    "usd": 6.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Adidas",
+   "link": "https://t.me/daubuyfinds/138295",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.11,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RALPH LAUREN High Quality DownJacket/Burberry jacket with detachable sleeves/Canada goose/C.P Down jacket/Moncler Down jacket/Puffer Jacket/vest/NFC",
+   "link": "https://t.me/daubuyfinds/138311",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.32,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "￥58.8-108.8 Women's Bag Surprise Mystery Box Random color. Final sale, no returns or exchanges.",
+   "link": "https://pandazone.x.yupoo.com/albums/267411618?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.76,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "￥88 Backpack & Travel Bag Surprise Mystery Box｜Random color. Final sale, no returns or exchanges.",
+   "link": "https://pandazone.x.yupoo.com/albums/267412177?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.11,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2179,7 +2219,13 @@
   "item:weidian:7921273095": 1797693018.1586497,
   "txt:  item ferragamo belt price 9 9 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whats|price9.9$": 1797693018.1586497,
   "item:weidian:7926422088": 1797693018.1586497,
-  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797693018.1586497
+  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797693018.1586497,
+  "txt:adidas article adidas yeezy 350 price 16 enlace hipobuy enlaces importantes 25 descuento hipobuy |price16€": 1797693620.3635676,
+  "txt:ralph lauren high quality downjacket burberry jacket with detachable sleeves canada goose c p down jacket moncler down jacket puffer jacket vest nfc|price19€": 1797693620.3635676,
+  "item:weidian:7933306637": 1797693620.3635676,
+  "txt:58 8 108 8 women s bag surprise mystery box random color final sale no returns or exchanges|¥58.8108.8womensbagsurprisemysteryboxrandomcolor.finalsale,n": 1797693620.3635676,
+  "item:weidian:7936498378": 1797693620.3635676,
+  "txt:88 backpack travel bag surprise mystery box random color final sale no returns or exchanges|¥88backpacktravelbagsurprisemysteryboxrandomcolor.finalsale,": 1797693620.3635676
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -27859,6 +27905,8 @@
     "241129832",
     "266002566",
     "266002888",
+    "267412177",
+    "267411618",
     "266580784",
     "263958373",
     "263433223",
@@ -27880,8 +27928,6 @@
     "255716989",
     "255716840",
     "251660828",
-    "249784170",
-    "249784444",
     "260520430",
     "260520403",
     "260520369",
@@ -27928,6 +27974,8 @@
     "260517026",
     "260516929",
     "260462376",
+    "249784170",
+    "249784444",
     "263254322",
     "263254225",
     "263254136",
@@ -29810,6 +29858,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267412732",
+    "267412231",
+    "267411761",
     "267411299",
     "267411143",
     "267410395",
@@ -29830,9 +29881,6 @@
     "267275349",
     "267274857",
     "267274496",
-    "267274089",
-    "267273582",
-    "267272913",
     "190833797",
     "183049891",
     "183049563",
@@ -29893,6 +29941,9 @@
     "262032883",
     "262032878",
     "262032869",
+    "267274089",
+    "267273582",
+    "267272913",
     "267271985",
     "267271349",
     "267270394",
@@ -37542,7 +37593,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 117,
+ "yupoo_cursor": 81,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39283,7 +39334,14 @@
     "daubuyfinds/138246",
     "daubuyfinds/138253",
     "daubuyfinds/138254",
-    "daubuyfinds/138260"
+    "daubuyfinds/138260",
+    "daubuyfinds/138291",
+    "daubuyfinds/138295",
+    "daubuyfinds/138299",
+    "daubuyfinds/138300",
+    "daubuyfinds/138303",
+    "daubuyfinds/138307",
+    "daubuyfinds/138311"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -39300,7 +39358,14 @@
     "hipobuyfindsesp/111435",
     "hipobuyfindsesp/111442",
     "hipobuyfindsesp/111451",
-    "hipobuyfindsesp/111460"
+    "hipobuyfindsesp/111460",
+    "hipobuyfindsesp/111483",
+    "hipobuyfindsesp/111487",
+    "hipobuyfindsesp/111491",
+    "hipobuyfindsesp/111492",
+    "hipobuyfindsesp/111495",
+    "hipobuyfindsesp/111499",
+    "hipobuyfindsesp/111503"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -39813,7 +39878,10 @@
     "yupoo:repsunofficial:267409822",
     "yupoo:repsunofficial:267410395",
     "yupoo:repsunofficial:267411143",
-    "yupoo:repsunofficial:267411299"
+    "yupoo:repsunofficial:267411299",
+    "yupoo:repsunofficial:267411761",
+    "yupoo:repsunofficial:267412231",
+    "yupoo:repsunofficial:267412732"
    ],
    "tg:repreviews0": [
     "repreviews0/108691",
@@ -39860,6 +39928,10 @@
     "yupoo:elderlydogs:267409374",
     "yupoo:elderlydogs:267409216",
     "yupoo:elderlydogs:267409286"
+   ],
+   "yupoo:pandazone": [
+    "yupoo:pandazone:267411618",
+    "yupoo:pandazone:267412177"
    ]
   },
   "sent": [
@@ -39911,7 +39983,8 @@
    "yupoo:thethunder",
    "tg:bestusfansfind",
    "tg:generalfind",
-   "yupoo:madebykungfu"
+   "yupoo:madebykungfu",
+   "yupoo:pandazone"
   ],
   "blocked": [
    "yupoo:chaosmade",
