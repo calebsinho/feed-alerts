@@ -2829,23 +2829,69 @@
    "usd": 6.53,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Cómodas Botas UGG",
+   "link": "https://t.me/canfansoopbuy/7417",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475103",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.69,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475106",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.58,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475107",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.37,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475110",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.62,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "item:weidian:7930420357": 1797716417.7680051,
-  "txt:zalerxfinds|price14€": 1797716417.7680051,
-  "item:weidian:7933510158": 1797716417.7680051,
-  "txt:zalerxfinds|price12€": 1797716417.7680051,
-  "item:weidian:7857435255": 1797716417.7680051,
-  "txt:zalerxfinds|price19.35€": 1797716417.7680051,
-  "item:weidian:7860441292": 1797716417.7680051,
-  "txt:zalerxfinds|price8.58€": 1797716417.7680051,
-  "txt:universal top find|price13.8€": 1797717017.6869783,
   "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797720017.443094,
-  "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797720017.443094
+  "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797720017.443094,
+  "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797720617.848584,
+  "txt:bullfinds|price4.39€": 1797720617.848584,
+  "txt:bullfinds|price5.22€": 1797720617.848584,
+  "txt:bullfinds|price7.83€": 1797720617.848584,
+  "txt:bullfinds|price9.00€": 1797720617.848584
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -25365,6 +25411,11 @@
     "180846542",
     "180846534",
     "180846532",
+    "267453524",
+    "267453503",
+    "267453462",
+    "267453427",
+    "267453409",
     "267453388",
     "267453367",
     "267453349",
@@ -38301,7 +38352,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 195,
+ "yupoo_cursor": 159,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40533,7 +40584,20 @@
     "bullfinds/475013",
     "bullfinds/475014",
     "bullfinds/475015",
-    "bullfinds/475016"
+    "bullfinds/475016",
+    "bullfinds/475100",
+    "bullfinds/475101",
+    "bullfinds/475102",
+    "bullfinds/475103",
+    "bullfinds/475104",
+    "bullfinds/475105",
+    "bullfinds/475106",
+    "bullfinds/475107",
+    "bullfinds/475108",
+    "bullfinds/475109",
+    "bullfinds/475110",
+    "bullfinds/475111",
+    "bullfinds/475112"
    ],
    "tg:cnfansfinds9": [
     "cnfansfinds9/249881",
@@ -41259,7 +41323,8 @@
    "tg:oopbuysheets",
    "tg:findslovegobuyy97",
    "yupoo:li-jersey",
-   "tg:hypeallie"
+   "tg:hypeallie",
+   "tg:bullfinds"
   ]
  }
 }
