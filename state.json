@@ -2905,11 +2905,6 @@
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797720617.848584,
-  "txt:bullfinds|price4.39€": 1797720617.848584,
-  "txt:bullfinds|price5.22€": 1797720617.848584,
-  "txt:bullfinds|price7.83€": 1797720617.848584,
-  "txt:bullfinds|price9.00€": 1797720617.848584,
   "txt:deepfinds|price5.99€": 1797721008.8139076,
   "txt:camiseta comoda stone island|camisetacomodastoneislandcamisetahombre,camisetaalgodon,ston": 1797721226.7190185
  },
@@ -38374,7 +38369,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 107,
+ "yupoo_cursor": 71,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40987,7 +40982,8 @@
     "Borgfind/1397",
     "Borgfind/1398",
     "Borgfind/1399",
-    "Borgfind/1400"
+    "Borgfind/1400",
+    "Borgfind/1401"
    ],
    "tg:borgfinds": [
     "borgfinds/927568",
@@ -41364,7 +41360,8 @@
    "yupoo:li-jersey",
    "tg:hypeallie",
    "tg:bullfinds",
-   "tg:cnfansfinds9"
+   "tg:cnfansfinds9",
+   "tg:borgfind"
   ]
  }
 }
