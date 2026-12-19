@@ -873,6 +873,9 @@ def buttons(post, info):
     label = (f"{yupoo.EMOJI} Ver álbum en Yupoo" if post.get("yupoo") else
              "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit")
     rows.append([{"text": label, "url": post_link(post)}])
+    invite = getattr(config, "CSSBUY_INVITE", "")
+    if invite:  # quien se registra con este link queda a tu nombre en CSSBuy
+        rows.append([{"text": "📝 Registrarse en CSSBuy", "url": invite}])
     return {"inline_keyboard": rows}
 
 
