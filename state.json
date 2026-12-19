@@ -2739,12 +2739,24 @@
    "usd": 21.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54717",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1797714025.1403832
+ },
  "last_summary": "2026-12-18",
  "yupoo": {
   "775180006": {
@@ -38169,7 +38181,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 26,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -39530,7 +39542,8 @@
     "hypeallie/780481",
     "hypeallie/780484",
     "hypeallie/780487",
-    "hypeallie/780488"
+    "hypeallie/780488",
+    "hypeallie/780489"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -40200,7 +40213,8 @@
     "allreplica/12481",
     "allreplica/12482",
     "allreplica/12483",
-    "allreplica/12484"
+    "allreplica/12484",
+    "allreplica/12485"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513363",
@@ -40741,7 +40755,8 @@
     "Borgfind/1391",
     "Borgfind/1392",
     "Borgfind/1393",
-    "Borgfind/1394"
+    "Borgfind/1394",
+    "Borgfind/1395"
    ],
    "tg:borgfinds": [
     "borgfinds/927568",
