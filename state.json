@@ -2215,15 +2215,6 @@
  "tg_offset": 830893006,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price8.92€": 1797692423.6090968,
-  "txt:bullfinds|price8.63€": 1797692423.6090968,
-  "txt:bullfinds|price11.05€": 1797692423.6090968,
-  "txt:deepfinds|price12.86€": 1797692423.6090968,
-  "txt:deepfinds|price8.35€": 1797692423.6090968,
-  "txt:deepfinds|price3.11€": 1797692423.6090968,
-  "txt:deepfinds|price11€": 1797692423.6090968,
-  "txt:deepfinds|price11.5€": 1797692423.6090968,
-  "txt:deepfinds|price9.97€": 1797692423.6090968,
   "item:weidian:7924304189": 1797693018.1586497,
   "txt:  item burberry scarf gucci scarf lv louis vuittonscarf bandana wrap stole price 9 6 weidian link usfans link lovegobuy l|price9.6$": 1797693018.1586497,
   "item:weidian:7921273095": 1797693018.1586497,
@@ -29875,6 +29866,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267418678",
+    "267418126",
+    "267417692",
     "267417253",
     "267416793",
     "267415920",
@@ -29895,9 +29889,6 @@
     "267279801",
     "267278603",
     "267278237",
-    "267277776",
-    "267277495",
-    "267277175",
     "190833797",
     "183049891",
     "183049563",
@@ -29958,6 +29949,9 @@
     "262032883",
     "262032878",
     "262032869",
+    "267277776",
+    "267277495",
+    "267277175",
     "267276760",
     "267275349",
     "267274857",
@@ -37614,7 +37608,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 34,
+ "yupoo_cursor": 217,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38909,7 +38903,8 @@
     "enlaces_hacoo/38365",
     "enlaces_hacoo/38366",
     "enlaces_hacoo/38367",
-    "enlaces_hacoo/38368"
+    "enlaces_hacoo/38368",
+    "enlaces_hacoo/38369"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -39301,7 +39296,8 @@
     "daubarfinds/192833",
     "daubarfinds/192834",
     "daubarfinds/192841",
-    "daubarfinds/192842"
+    "daubarfinds/192842",
+    "daubarfinds/192848"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76394",
@@ -39382,7 +39378,8 @@
     "daubuyfinds/138303",
     "daubuyfinds/138307",
     "daubuyfinds/138311",
-    "daubuyfinds/138312"
+    "daubuyfinds/138312",
+    "daubuyfinds/138317"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -39407,7 +39404,8 @@
     "hipobuyfindsesp/111495",
     "hipobuyfindsesp/111499",
     "hipobuyfindsesp/111503",
-    "hipobuyfindsesp/111504"
+    "hipobuyfindsesp/111504",
+    "hipobuyfindsesp/111510"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -39985,7 +39983,9 @@
     "Haaco90/1255",
     "Haaco90/1256",
     "Haaco90/1258",
-    "Haaco90/1259"
+    "Haaco90/1259",
+    "Haaco90/1260",
+    "Haaco90/1265"
    ],
    "yupoo:madebykungfu": [
     "yupoo:madebykungfu:224931968"
@@ -40017,6 +40017,23 @@
     "cnfanssfind/401368",
     "cnfanssfind/401372",
     "cnfanssfind/401376"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54693",
+    "hoobuyfinds5/54696",
+    "hoobuyfinds5/54699",
+    "hoobuyfinds5/54702",
+    "hoobuyfinds5/54706"
+   ],
+   "tg:hacoolinks": [
+    "hacoolinks/80575",
+    "hacoolinks/80576",
+    "hacoolinks/80577",
+    "hacoolinks/80578",
+    "hacoolinks/80579",
+    "hacoolinks/80580",
+    "hacoolinks/80581",
+    "hacoolinks/80582"
    ]
   },
   "sent": [
