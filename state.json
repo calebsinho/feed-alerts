@@ -1689,18 +1689,22 @@
    "usd": 16.04,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Kenzo\\Dior\\Supreme\\versace\\Calvin Klein\\ARMANI underwear",
+   "link": "https://t.me/daubuyfinds/138239",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.12,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:deepfinds|price12.86€": 1797680420.1372674,
-  "txt:deepfinds|price8.35€": 1797680420.1372674,
-  "txt:deepfinds|price3.11€": 1797680420.1372674,
-  "txt:deepfinds|price11€": 1797680420.1372674,
-  "txt:deepfinds|price11.5€": 1797680420.1372674,
-  "txt:deepfinds|price9.97€": 1797680420.1372674,
   "item:weidian:7854673492": 1797681021.2695847,
   "txt:repshub  repshub official store product nike air lv trainer skate dior asics gel nyc amiri crystal prada sneakers shoes 11 supre|repshubofficialstoreproductnikeairlvtrainerskatediorasicsgel": 1797681021.2695847,
   "item:weidian:7924304189": 1797681021.2695847,
@@ -1733,7 +1737,8 @@
   "item:weidian:7882129876": 1797683955.8360665,
   "txt:dar dar ticle nike tech fleece tracksuit set hoodie crew neck joggers collection price 8 hipobuy link usfans link kakobuy li|price€8": 1797683955.8360665,
   "item:weidian:7874869925": 1797683955.8360665,
-  "txt:dar dar ticle purple brand jeans 40 styles price 15 hipobuy link usfans link kakobuy link 25 descuento aqui |price€15": 1797683955.8360665
+  "txt:dar dar ticle purple brand jeans 40 styles price 15 hipobuy link usfans link kakobuy link 25 descuento aqui |price€15": 1797683955.8360665,
+  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1797684142.543733
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -37055,7 +37060,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 27,
+ "yupoo_cursor": 227,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38705,7 +38710,8 @@
     "daubuyfinds/138221",
     "daubuyfinds/138222",
     "daubuyfinds/138231",
-    "daubuyfinds/138238"
+    "daubuyfinds/138238",
+    "daubuyfinds/138239"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -38716,7 +38722,8 @@
     "hipobuyfindsesp/111402",
     "hipobuyfindsesp/111407",
     "hipobuyfindsesp/111414",
-    "hipobuyfindsesp/111419"
+    "hipobuyfindsesp/111419",
+    "hipobuyfindsesp/111420"
    ],
    "tg:repplug1": [
     "repplug1/887068",
