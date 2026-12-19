@@ -2559,6 +2559,16 @@
    "usd": 23.55,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Supreme  Suits",
+   "link": "https://t.me/Cncnfansnet/412617",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2633,7 +2643,9 @@
   "item:weidian:7926854914": 1797700218.2359548,
   "txt:louis vuitton skate shoes lv trainer shoes sneakers|price$21.85": 1797700218.2359548,
   "item:weidian:7721187407": 1797700218.2359548,
-  "txt:b g price 158cny|bgprice158cnydiscountedproductsnorefundnoexchange": 1797700218.2359548
+  "txt:b g price 158cny|bgprice158cnydiscountedproductsnorefundnoexchange": 1797700218.2359548,
+  "item:weidian:7531754405": 1797701420.167675,
+  "txt:supreme suits|price14$": 1797701420.167675
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30276,6 +30288,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267430622",
+    "267430184",
     "267429600",
     "267429270",
     "267428897",
@@ -30297,8 +30311,6 @@
     "267411761",
     "267411299",
     "267411143",
-    "267410395",
-    "267409822",
     "190833797",
     "183049891",
     "183049563",
@@ -30359,6 +30371,8 @@
     "262032883",
     "262032878",
     "262032869",
+    "267410395",
+    "267409822",
     "267409359",
     "267408943",
     "267404154",
@@ -38024,53 +38038,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 81,
+ "yupoo_cursor": 45,
  "tandas": {
-  "apple airpods 2 3 4 airpods pro 1 2 3 airpods max": [
-   {
-    "start": 1797699289.3876588,
-    "first": "2",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
-  "fifa world cup dri-fit adv heat.rdy climacool+ usmca national football team jersey": [
-   {
-    "start": 1797699289.3876588,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ],
-  "moncler new pure cotton short-sleeve t-shirt": [
-   {
-    "start": 1797699289.3876588,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ],
-  "fifa world cup canada/mexico/united states national football team jersey (soccer fans version)": [
-   {
-    "start": 1797699289.3876588,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ],
-  "nike neymar and messi's same style football backboard shin guards shin pads": [
-   {
-    "start": 1797699289.3876588,
-    "first": "7",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
   "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
    {
     "start": 1797699637.8155558,
@@ -39311,7 +39280,8 @@
     "pandabuysng/4981",
     "pandabuysng/4984",
     "pandabuysng/4989",
-    "pandabuysng/4997"
+    "pandabuysng/4997",
+    "pandabuysng/5002"
    ],
    "yupoo:premium888": [
     "yupoo:premium888:247133433",
@@ -39432,7 +39402,8 @@
     "hypeallie/780461",
     "hypeallie/780464",
     "hypeallie/780466",
-    "hypeallie/780469"
+    "hypeallie/780469",
+    "hypeallie/780472"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -40626,7 +40597,8 @@
     "Cncnfansnet/412603",
     "Cncnfansnet/412606",
     "Cncnfansnet/412609",
-    "Cncnfansnet/412613"
+    "Cncnfansnet/412613",
+    "Cncnfansnet/412617"
    ],
    "tg:cnfansvi": [
     "cnfansvi/453861",
@@ -40639,7 +40611,9 @@
     "cnfansvi/453886",
     "cnfansvi/453889",
     "cnfansvi/453892",
-    "cnfansvi/453895"
+    "cnfansvi/453895",
+    "cnfansvi/453898",
+    "cnfansvi/453902"
    ],
    "tg:smilingggg_face": [
     "smilingggg_Face/321531",
@@ -40723,7 +40697,8 @@
    "yupoo:pandazone",
    "tg:cnfanssfind",
    "tg:borgfinds",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:cncnfansnet"
   ],
   "blocked": [
    "yupoo:chaosmade",
