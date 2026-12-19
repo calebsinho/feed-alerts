@@ -2619,6 +2619,16 @@
    "usd": 9.17,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/401360",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2633,7 +2643,9 @@
   "item:weidian:7857435255": 1797704430.4048223,
   "txt:zalerxfinds|price19.35€": 1797704430.4048223,
   "item:weidian:7860441292": 1797704430.4048223,
-  "txt:zalerxfinds|price8.58€": 1797704430.4048223
+  "txt:zalerxfinds|price8.58€": 1797704430.4048223,
+  "item:weidian:7886790204": 1797705618.8167799,
+  "txt:universal top find|price15$": 1797705618.8167799
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -38043,7 +38055,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 145,
+ "yupoo_cursor": 109,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40479,7 +40491,16 @@
     "yupoo:pandazone:267412177"
    ],
    "tg:designer_outlet_uk_stock": [
-    "Designer_Outlet_UK_Stock/177108"
+    "Designer_Outlet_UK_Stock/177108",
+    "Designer_Outlet_UK_Stock/177138",
+    "Designer_Outlet_UK_Stock/177142",
+    "Designer_Outlet_UK_Stock/177146",
+    "Designer_Outlet_UK_Stock/177147",
+    "Designer_Outlet_UK_Stock/177150",
+    "Designer_Outlet_UK_Stock/177151",
+    "Designer_Outlet_UK_Stock/177152",
+    "Designer_Outlet_UK_Stock/177153",
+    "Designer_Outlet_UK_Stock/177160"
    ],
    "tg:cnfanssfind": [
     "cnfanssfind/401300",
@@ -40664,7 +40685,8 @@
     "cnfansvi/453934",
     "cnfansvi/453937",
     "cnfansvi/453940",
-    "cnfansvi/453944"
+    "cnfansvi/453944",
+    "cnfansvi/453946"
    ],
    "tg:smilingggg_face": [
     "smilingggg_Face/321531",
@@ -40862,7 +40884,8 @@
    "tg:smilingggg_face",
    "tg:bestusfansfind",
    "tg:enlaces_hacoo",
-   "tg:cncnfansnet"
+   "tg:cncnfansnet",
+   "tg:cnfansvi"
   ]
  }
 }
