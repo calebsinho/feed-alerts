@@ -439,6 +439,46 @@
    "usd": 14.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/globalfind/612537",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.24,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/ItaliaUniversal/532910",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/ItaliaUniversal/532913",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/ItaliaUniversal/532919",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -464,7 +504,15 @@
   "item:weidian:7463353898": 1797655157.2884593,
   "txt:lacoste underwear|price¥99$13.75": 1797655157.2884593,
   "item:weidian:7461469935": 1797655366.755177,
-  "txt:underwear dior|price¥99$13.75": 1797655366.755177
+  "txt:underwear dior|price¥99$13.75": 1797655366.755177,
+  "item:weidian:7769712425": 1797657618.735525,
+  "txt:nike  article nike sports backpack multi purpose bag price 9 24 litbuy link kakobuy link hipobuy link lovegobuy link usfans l|price9.24$": 1797657618.735525,
+  "item:weidian:7822313827": 1797657618.735525,
+  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1797657618.735525,
+  "item:weidian:7833488866": 1797657618.735525,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1797657618.735525,
+  "item:weidian:7806748373": 1797657618.735525,
+  "txt:goyard shoulder bag|price9$": 1797657618.735525
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -1013,6 +1061,8 @@
    ],
    "cats_at": 1797578449.7103043,
    "seen": [
+    "267333477",
+    "267333457",
     "186317501",
     "186318933",
     "186244027",
@@ -35373,7 +35423,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 193,
+ "yupoo_cursor": 155,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -35785,7 +35835,8 @@
     "oopbuy/306022",
     "oopbuy/306028",
     "oopbuy/306034",
-    "oopbuy/306040"
+    "oopbuy/306040",
+    "oopbuy/306046"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1313065",
@@ -35935,7 +35986,8 @@
     "kakobuy_officials/323647",
     "kakobuy_officials/323651",
     "kakobuy_officials/323655",
-    "kakobuy_officials/323659"
+    "kakobuy_officials/323659",
+    "kakobuy_officials/323664"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/422503",
@@ -35950,7 +36002,8 @@
     "pandabuyvip/422536",
     "pandabuyvip/422539",
     "pandabuyvip/422543",
-    "pandabuyvip/422546"
+    "pandabuyvip/422546",
+    "pandabuyvip/422549"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:267318140",
@@ -36082,7 +36135,14 @@
     "store_premium_replica/186665",
     "store_premium_replica/186681",
     "store_premium_replica/186689",
-    "store_premium_replica/186693"
+    "store_premium_replica/186693",
+    "store_premium_replica/186701",
+    "store_premium_replica/186711",
+    "store_premium_replica/186720"
+   ],
+   "yupoo:loganhere": [
+    "yupoo:loganhere:267333457",
+    "yupoo:loganhere:267333477"
    ]
   },
   "sent": [
@@ -36099,7 +36159,8 @@
    "tg:hoobuyfindsw",
    "tg:italiauniversal",
    "yupoo:copyaaa",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:globalfind"
   ],
   "blocked": [
    "yupoo:chaosmade",
