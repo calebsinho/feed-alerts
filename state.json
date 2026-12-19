@@ -1749,6 +1749,46 @@
    "usd": 12.06,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171453",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton/Dior/SL/Saint Laurent/MC/Moncler Sweater Jumper Pullover Cardigan Polo neck Crewneck sweater",
+   "link": "https://t.me/cssbuyfinds/513390",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171464",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIRI",
+   "link": "https://t.me/cssbuyfinds/513394",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1776,7 +1816,15 @@
   "item:cssbuy:7290064110": 1797686419.2950916,
   "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1797686419.2950916,
   "item:weidian:7529397327": 1797686616.341366,
-  "txt:ralph lauren sweatshirt|price$12.06": 1797686616.341366
+  "txt:ralph lauren sweatshirt|price$12.06": 1797686616.341366,
+  "item:weidian:7824566853": 1797687040.161082,
+  "txt:repshub  repshub official store product nike t shirt quick drying pants vest sun protection shirt hoodie suit offer price 8 usfa|repshubofficialstoreproductniketshirtquickdryingpantsvestsun": 1797687040.161082,
+  "item:weidian:7893538529": 1797687040.161082,
+  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|louisvuittondiorslsaintlaurentmcmonclersweaterjumperpullover": 1797687040.161082,
+  "item:weidian:7851610401": 1797687040.161082,
+  "txt:repshub  repshub official store product saint laurent dior louis vuitton cole buxton burberry off white moncler prada burberry s|repshubofficialstoreproductsaintlaurentdiorlouisvuittoncoleb": 1797687040.161082,
+  "item:weidian:7870318740": 1797687040.161082,
+  "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1797687040.161082
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -37103,7 +37151,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 47,
+ "yupoo_cursor": 138,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38070,7 +38118,12 @@
     "USFANS_OOPBUY_LITBUY/171443",
     "USFANS_OOPBUY_LITBUY/171447",
     "USFANS_OOPBUY_LITBUY/171451",
-    "USFANS_OOPBUY_LITBUY/171452"
+    "USFANS_OOPBUY_LITBUY/171452",
+    "USFANS_OOPBUY_LITBUY/171453",
+    "USFANS_OOPBUY_LITBUY/171456",
+    "USFANS_OOPBUY_LITBUY/171460",
+    "USFANS_OOPBUY_LITBUY/171464",
+    "USFANS_OOPBUY_LITBUY/171465"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156234",
@@ -38087,7 +38140,12 @@
     "CNFans_Official_Channel/156255",
     "CNFans_Official_Channel/156259",
     "CNFans_Official_Channel/156263",
-    "CNFans_Official_Channel/156264"
+    "CNFans_Official_Channel/156264",
+    "CNFans_Official_Channel/156265",
+    "CNFans_Official_Channel/156268",
+    "CNFans_Official_Channel/156272",
+    "CNFans_Official_Channel/156276",
+    "CNFans_Official_Channel/156277"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267341210",
@@ -38384,7 +38442,8 @@
     "hypeallie/780431",
     "hypeallie/780435",
     "hypeallie/780437",
-    "hypeallie/780447"
+    "hypeallie/780447",
+    "hypeallie/780449"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -38958,7 +39017,12 @@
     "cssbuyfinds/513386",
     "cssbuyfinds/513387",
     "cssbuyfinds/513388",
-    "cssbuyfinds/513389"
+    "cssbuyfinds/513389",
+    "cssbuyfinds/513390",
+    "cssbuyfinds/513391",
+    "cssbuyfinds/513392",
+    "cssbuyfinds/513393",
+    "cssbuyfinds/513394"
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:266390317",
