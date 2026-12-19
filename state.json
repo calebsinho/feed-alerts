@@ -1549,15 +1549,62 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton",
+   "link": "https://t.me/CnFansFindsForYouu/86678",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.94,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Rimowa Phone Case/IPhone Phone case",
+   "link": "https://t.me/CnFansFindsForYouu/86686",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.04,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Cardholder",
+   "link": "https://t.me/usfansfindofficial/347574",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.16,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "black L",
+   "link": "https://thethunder.x.yupoo.com/albums/267383276?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "black XL",
+   "link": "https://thethunder.x.yupoo.com/albums/267383564?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "txt:community hauls|communityhaulshauls1hellstarshorts€21.462stussytee€7.973engl": 1797678023.2675357,
-  "txt:community hauls|communityhaulshauls1dieseltshirt€24.362trapstartshirt€23.193": 1797678023.2675357,
-  "txt:community hauls|communityhaulshauls1suptshirt€24.362nikenoctasuit€43.503ders": 1797678023.2675357,
   "item:weidian:7931429688": 1797678619.0860043,
   "txt:lv chanel gucci bag|price15$": 1797678619.0860043,
   "item:weidian:7824849291": 1797678619.0860043,
@@ -1604,7 +1651,13 @@
   "txt:ess essentials denim tears lacoste rl ralph lauren corteiz nike moncler running hoodies pants down jacket set suit|essessentialsdenimtearslacosterlralphlaurencorteiznikemoncle": 1797681432.5597446,
   "txt:prada ray ban burberry miu miu chrome hearts lv cartier glasses sunglasses|pradaraybanburberrymiumiuchromeheartslvcartierglassessunglas": 1797681432.5597446,
   "txt:ralph lauren moncler canada goose burberry the north face prada down jacket vest coat|ralphlaurenmonclercanadagooseburberrythenorthfacepradadownja": 1797681432.5597446,
-  "txt:the north face moncler ralph lauren canada goose burberry prada down jacket vest|thenorthfacemonclerralphlaurencanadagooseburberrypradadownja": 1797681432.5597446
+  "txt:the north face moncler ralph lauren canada goose burberry prada down jacket vest|thenorthfacemonclerralphlaurencanadagooseburberrypradadownja": 1797681432.5597446,
+  "txt:louis vuitton|precio9.3€": 1797681628.5445793,
+  "txt:rimowa phone case iphone phone case|precio2.84€": 1797681628.5445793,
+  "item:weidian:7436888125": 1797681628.5445793,
+  "txt:dior cardholder|price$4.16": 1797681628.5445793,
+  "txt:black l black l discounted products no refund no exchange |blackldiscountedproductsnorefundnoexchange": 1797681628.5445793,
+  "txt:black xl|blackxldiscountedproductsnorefundnoexchange": 1797681628.5445793
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -7561,6 +7614,8 @@
    ],
    "cats_at": 1797665437.6072612,
    "seen": [
+    "267383564",
+    "267383276",
     "199968468",
     "134680946",
     "206206512",
@@ -36918,7 +36973,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 171,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38721,7 +38776,9 @@
     "yupoo:thethunder:266790109",
     "yupoo:thethunder:266790912",
     "yupoo:thethunder:266791114",
-    "yupoo:thethunder:267282508"
+    "yupoo:thethunder:267282508",
+    "yupoo:thethunder:267383276",
+    "yupoo:thethunder:267383564"
    ],
    "yupoo:akdingji": [
     "yupoo:akdingji:266993485",
@@ -38912,6 +38969,21 @@
     "cnfansfranca/735323",
     "cnfansfranca/735324",
     "cnfansfranca/735325"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12651",
+    "lienrojii/12657",
+    "lienrojii/12663",
+    "lienrojii/12668"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/347574",
+    "usfansfindofficial/347577",
+    "usfansfindofficial/347580",
+    "usfansfindofficial/347583",
+    "usfansfindofficial/347586",
+    "usfansfindofficial/347589",
+    "usfansfindofficial/347592"
    ]
   },
   "sent": [
@@ -38958,7 +39030,9 @@
    "tg:pandabuyfind",
    "tg:bullfinds",
    "tg:cnfansfinds9",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:usfansfindofficial",
+   "yupoo:thethunder"
   ],
   "blocked": [
    "yupoo:chaosmade",
