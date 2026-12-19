@@ -659,6 +659,16 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Goyard",
+   "link": "https://t.me/ItaliaUniversal/532924",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -690,7 +700,9 @@
   "item:weidian:7893428143": 1797668211.521318,
   "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|price$20": 1797668211.521318,
   "item:weidian:7870115256": 1797668211.521318,
-  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1797668211.521318
+  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1797668211.521318,
+  "item:weidian:7831921944": 1797668417.4154992,
+  "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1797668417.4154992
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -2869,7 +2881,6 @@
     "265374005",
     "265373976",
     "265373968",
-    "265373904",
     "265373901",
     "216821287",
     "216821266",
@@ -3005,6 +3016,7 @@
     "266596451",
     "266596436",
     "266596429",
+    "265373904",
     "265376368",
     "265375880"
    ],
@@ -17954,6 +17966,11 @@
     "147608904",
     "147608727",
     "147608534",
+    "267355152",
+    "267355079",
+    "267354928",
+    "267354318",
+    "267354255",
     "267353917",
     "267353829",
     "267353774",
@@ -35287,6 +35304,7 @@
    ],
    "cats_at": 1797613846.097541,
    "seen": [
+    "267090687",
     "267079724",
     "267092137",
     "267093513",
@@ -35309,8 +35327,6 @@
     "266137237",
     "266062943",
     "266047444",
-    "266063912",
-    "266039939",
     "265092274",
     "265088861",
     "265072282",
@@ -35358,7 +35374,9 @@
     "132854608",
     "140750404",
     "188703857",
-    "187137004"
+    "187137004",
+    "266063912",
+    "266039939"
    ],
    "cats_done": [],
    "init": true,
@@ -35522,6 +35540,7 @@
     "170248415",
     "13062648",
     "267352058",
+    "267355090",
     "267208846",
     "267008479",
     "266997849",
@@ -35649,7 +35668,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 68,
+ "yupoo_cursor": 32,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36643,7 +36662,8 @@
     "yupoo:tianjin-no1:267348780"
    ],
    "yupoo:zuqiuliu": [
-    "yupoo:zuqiuliu:267352058"
+    "yupoo:zuqiuliu:267352058",
+    "yupoo:zuqiuliu:267355090"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38305"
@@ -36677,7 +36697,11 @@
     "yupoo:zhumin123:267079724",
     "yupoo:zhumin123:267092137",
     "yupoo:zhumin123:267093513",
-    "yupoo:zhumin123:267094076"
+    "yupoo:zhumin123:267094076",
+    "yupoo:zhumin123:267090687"
+   ],
+   "tg:hypeallie": [
+    "hypeallie/780418"
    ]
   },
   "sent": [
