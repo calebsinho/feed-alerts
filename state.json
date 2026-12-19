@@ -1179,25 +1179,42 @@
    "usd": 1.07,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gucci cap",
+   "link": "https://t.me/COSTPRICEBUY/170260",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ARTÍCULO:SYL Saint Laurent DIOR GUCCI LV Louis Vuitton CB Burberry Balenciaga Off-White Moncler Prada Ralph Lauren Stone Island corteiz Hoodie Knitted",
+   "link": "https://t.me/daubuyfinds/138220",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.55,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Kenzo\\Dior\\Supreme\\versace\\Calvin Klein\\ARMANI underwear",
+   "link": "https://t.me/hipobuyfindsesp/111401",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.12,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7925582320": 1797672641.0237367,
-  "txt:  item chrome hearts belt price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy w|price8.8$": 1797672641.0237367,
-  "item:weidian:7922493113": 1797672641.0237367,
-  "txt:  item lv burberry ralph lauren dior gucci cb moncler saint laurent balenciaga sweater price 18 39 weidian link usfans li|price18.39$": 1797672641.0237367,
-  "item:weidian:7936285780": 1797672641.0237367,
-  "txt:bape lacoste lv louis vuitton ralph lauren socks nike socks|price8$": 1797672641.0237367,
-  "txt:chaqueta de cuero trendy|chaquetadecuerotrendyfundamovil,fundacuero,16pr,146.30€inter": 1797672641.0237367,
-  "txt:arcteryx gucci nike on dior louis vuitton moncler outerwear windproof jacket|pricecny¥12813$": 1797673217.9756691,
-  "txt:ralph lauren sweater 33 styles|pricecny¥9913$": 1797673217.9756691,
-  "txt:ralph lauren moncler canada goose burberry the north face prada down jacket vest coat|pricecny¥13017$": 1797673217.9756691,
-  "txt:audemars piguet ap royal pop royal oak richard mille rm030 rm055 tonneau omega x swatch rolex submariner cosmograph daytona cartier watches|pricecny¥9913$": 1797673217.9756691,
-  "txt:burberry|pricecny¥10810$": 1797673217.9756691,
-  "txt:goyard dior louis vuitton lv hermes gucci bags 40 styles|pricecny¥26810$": 1797673217.9756691,
   "item:weidian:7902363387": 1797673822.3089454,
   "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1797673822.3089454,
   "item:weidian:7724277566": 1797673822.3089454,
@@ -1225,7 +1242,11 @@
   "txt:下架 fv5717 010 男女同款长裤 s xxl 105|fv5717010sxxl105": 1797675017.6042836,
   "txt:下架 fv5717 492 男女同款长裤 s xxl 105|fv5717492sxxl105": 1797675017.6042836,
   "txt:下架 ib2978 010 羽绒马甲 m xxl 280|ib2978010mxxl280": 1797675017.6042836,
-  "txt:hot wheels|hotwheels1€enlacedirectoregistratedesdeesteenlaceyobten500€e": 1797675620.87974
+  "txt:hot wheels|hotwheels1€enlacedirectoregistratedesdeesteenlaceyobten500€e": 1797675620.87974,
+  "item:weidian:7241919176": 1797676828.9664867,
+  "txt:gucci cap|price$10": 1797676828.9664867,
+  "txt:articulo syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted|price8.00€": 1797676828.9664867,
+  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1797676828.9664867
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -36505,36 +36526,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 26,
- "tandas": {
-  "下架 fv5717-010 男女同款长裤 s-xxl": [
-   {
-    "start": 1797675017.6042836,
-    "first": "105",
-    "lo": null,
-    "hi": null,
-    "src": "adidas666888|下架断码不补货（可以接订单）"
-   }
-  ],
-  "下架 fv5717-492 男女同款长裤 s-xxl": [
-   {
-    "start": 1797675017.6042836,
-    "first": "105",
-    "lo": null,
-    "hi": null,
-    "src": "adidas666888|下架断码不补货（可以接订单）"
-   }
-  ],
-  "下架 ib2978-010 羽绒马甲 m-xxl": [
-   {
-    "start": 1797675017.6042836,
-    "first": "280",
-    "lo": null,
-    "hi": null,
-    "src": "adidas666888|下架断码不补货（可以接订单）"
-   }
-  ]
- },
+ "yupoo_cursor": 108,
+ "tandas": {},
  "flood": {
   "day": "2026-12-19",
   "src": {
@@ -37341,7 +37334,8 @@
     "hacoouk/218788",
     "hacoouk/218798",
     "hacoouk/218808",
-    "hacoouk/218818"
+    "hacoouk/218818",
+    "hacoouk/218828"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -37755,7 +37749,13 @@
     "COSTPRICEBUY/170223",
     "COSTPRICEBUY/170227",
     "COSTPRICEBUY/170231",
-    "COSTPRICEBUY/170235"
+    "COSTPRICEBUY/170235",
+    "COSTPRICEBUY/170247",
+    "COSTPRICEBUY/170250",
+    "COSTPRICEBUY/170254",
+    "COSTPRICEBUY/170257",
+    "COSTPRICEBUY/170260",
+    "COSTPRICEBUY/170264"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2223",
@@ -38013,19 +38013,24 @@
     "daubuyfinds/138202",
     "daubuyfinds/138203",
     "daubuyfinds/138212",
-    "daubuyfinds/138216"
+    "daubuyfinds/138216",
+    "daubuyfinds/138220"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
     "hipobuyfindsesp/111380",
     "hipobuyfindsesp/111386",
-    "hipobuyfindsesp/111392"
+    "hipobuyfindsesp/111392",
+    "hipobuyfindsesp/111401"
    ],
    "tg:repplug1": [
     "repplug1/887068",
     "repplug1/887075",
     "repplug1/887076",
-    "repplug1/887077"
+    "repplug1/887077",
+    "repplug1/887078",
+    "repplug1/887079",
+    "repplug1/887080"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -38156,7 +38161,10 @@
     "cssbuyfinds/513373",
     "cssbuyfinds/513376",
     "cssbuyfinds/513379",
-    "cssbuyfinds/513382"
+    "cssbuyfinds/513382",
+    "cssbuyfinds/513385",
+    "cssbuyfinds/513386",
+    "cssbuyfinds/513387"
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:266390317",
@@ -38258,7 +38266,9 @@
     "hacoolinkssesp/7957",
     "hacoolinkssesp/7958",
     "hacoolinkssesp/7959",
-    "hacoolinkssesp/7960"
+    "hacoolinkssesp/7960",
+    "hacoolinkssesp/7961",
+    "hacoolinkssesp/7962"
    ]
   },
   "sent": [
