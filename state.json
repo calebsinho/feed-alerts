@@ -6379,6 +6379,16 @@
    "usd": 5.53,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Trendy Camiseta Stussy",
+   "link": "https://t.me/canfansoopbuy/7403",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.11,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -6389,7 +6399,8 @@
   "txt:universal top find|price18$": 1797636020.360857,
   "txt:caluroso gorro carhartt|calurosogorrocarharttgorrotrabajo,gorrolana,carharttgorro,so": 1797637218.686801,
   "txt:carcasa stussy anticaida|carcasastussyanticaidacarcasastussy,15pr14,fundastussy,carca": 1797637218.686801,
-  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797637218.686801
+  "txt:chic polo ralph lauren|chicpoloralphlaurenrlcrochet,ralphcrochet,crochetpolo,rlart5": 1797637218.686801,
+  "txt:trendy camiseta stussy|trendycamisetastussycamisetastussy,stussytee,camisetahombre,": 1797638798.674227
  },
  "last_summary": "2026-12-17",
  "yupoo": {
@@ -41143,7 +41154,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 112,
+ "yupoo_cursor": 225,
  "tandas": {},
  "flood": {
   "day": "2026-12-18",
