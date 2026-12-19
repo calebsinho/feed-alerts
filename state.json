@@ -2879,6 +2879,16 @@
    "usd": 9.62,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250020",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.4,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2891,7 +2901,8 @@
   "txt:bullfinds|price4.39€": 1797720617.848584,
   "txt:bullfinds|price5.22€": 1797720617.848584,
   "txt:bullfinds|price7.83€": 1797720617.848584,
-  "txt:bullfinds|price9.00€": 1797720617.848584
+  "txt:bullfinds|price9.00€": 1797720617.848584,
+  "txt:deepfinds|price5.99€": 1797721008.8139076
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -38352,7 +38363,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 159,
+ "yupoo_cursor": 123,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40619,7 +40630,13 @@
     "cnfansfinds9/249897",
     "cnfansfinds9/249898",
     "cnfansfinds9/249899",
-    "cnfansfinds9/249900"
+    "cnfansfinds9/249900",
+    "cnfansfinds9/250018",
+    "cnfansfinds9/250019",
+    "cnfansfinds9/250020",
+    "cnfansfinds9/250021",
+    "cnfansfinds9/250022",
+    "cnfansfinds9/250023"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/735306",
@@ -40953,7 +40970,8 @@
     "Borgfind/1395",
     "Borgfind/1396",
     "Borgfind/1397",
-    "Borgfind/1398"
+    "Borgfind/1398",
+    "Borgfind/1399"
    ],
    "tg:borgfinds": [
     "borgfinds/927568",
@@ -41324,7 +41342,8 @@
    "tg:findslovegobuyy97",
    "yupoo:li-jersey",
    "tg:hypeallie",
-   "tg:bullfinds"
+   "tg:bullfinds",
+   "tg:cnfansfinds9"
   ]
  }
 }
