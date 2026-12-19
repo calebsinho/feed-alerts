@@ -868,9 +868,9 @@ def buttons(post, info):
     if item is None:
         text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
         item = find_item(unquote(unquote(text)))
-    if item:
-        links = agent_links(item)
-        rows.append([{"text": t, "url": u} for t, u in links])
+    if item:  # con link de producto: solo el botón de CSSBuy con tu código
+        return {"inline_keyboard": [[{"text": "🛒 Comprar en CSSBuy",
+                                      "url": cssbuy_link(item[0], item[1])}]]}
     label = (f"{yupoo.EMOJI} Ver álbum en Yupoo" if post.get("yupoo") else
              "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit")
     rows.append([{"text": label, "url": post_link(post)}])
