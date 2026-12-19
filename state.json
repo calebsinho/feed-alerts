@@ -2649,6 +2649,16 @@
    "usd": 6.53,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Cómodas Botas UGG",
+   "link": "https://t.me/canfansoopbuy/7417",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.38,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2666,7 +2676,8 @@
   "item:weidian:7886790204": 1797705618.8167799,
   "txt:universal top find|price15$": 1797705618.8167799,
   "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797707665.3003106,
-  "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797707665.3003106
+  "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797707665.3003106,
+  "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797708029.0589442
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -10379,6 +10390,8 @@
     "123113250",
     "123113213",
     "123113181",
+    "267432287",
+    "266564004",
     "266563347",
     "266561681",
     "266561670",
@@ -10400,8 +10413,6 @@
     "258592501",
     "258592497",
     "258592487",
-    "258592482",
-    "256231751",
     "138763886",
     "233593964",
     "233593975",
@@ -10470,7 +10481,9 @@
     "256233325",
     "256231788",
     "256231780",
-    "256231785"
+    "256231785",
+    "258592482",
+    "256231751"
    ],
    "cats_done": [
     "discount"
@@ -38081,7 +38094,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 187,
+ "yupoo_cursor": 78,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40039,7 +40052,8 @@
     "canfansoopbuy/7413",
     "canfansoopbuy/7414",
     "canfansoopbuy/7415",
-    "canfansoopbuy/7416"
+    "canfansoopbuy/7416",
+    "canfansoopbuy/7417"
    ],
    "tg:hacooesp": [
     "hacooesp/47481",
@@ -40053,7 +40067,9 @@
     "hacooesp/47496",
     "hacooesp/47497",
     "hacooesp/47498",
-    "hacooesp/47504"
+    "hacooesp/47504",
+    "hacooesp/47505",
+    "hacooesp/47506"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/344022",
@@ -40669,7 +40685,8 @@
     "oopbuysheets/349579",
     "oopbuysheets/349582",
     "oopbuysheets/349591",
-    "oopbuysheets/349595"
+    "oopbuysheets/349595",
+    "oopbuysheets/349600"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/412576",
@@ -40786,6 +40803,10 @@
     "hoobuy_links/174492",
     "hoobuy_links/174493",
     "hoobuy_links/174494"
+   ],
+   "yupoo:666factory": [
+    "yupoo:666factory:266564004",
+    "yupoo:666factory:267432287"
    ]
   },
   "sent": [
