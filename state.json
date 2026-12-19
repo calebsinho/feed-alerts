@@ -1625,8 +1625,6 @@
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7284735980": 1797679517.360722,
-  "txt:on cloud socks|price7.12$": 1797679517.360722,
   "txt:bullfinds|price8.92€": 1797679822.1818633,
   "txt:bullfinds|price8.63€": 1797679822.1818633,
   "txt:bullfinds|price11.05€": 1797679822.1818633,
@@ -30595,6 +30593,7 @@
     "267099306",
     "267099284",
     "267099257",
+    "267098750",
     "266795429",
     "265973543",
     "265973510",
@@ -36975,7 +36974,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 99,
+ "yupoo_cursor": 63,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37796,7 +37795,8 @@
     "hacoouk/218828",
     "hacoouk/218838",
     "hacoouk/218848",
-    "hacoouk/218858"
+    "hacoouk/218858",
+    "hacoouk/218868"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -38127,7 +38127,11 @@
     "hoobuyofficial/247591",
     "hoobuyofficial/247595",
     "hoobuyofficial/247599",
-    "hoobuyofficial/247605"
+    "hoobuyofficial/247605",
+    "hoobuyofficial/247606",
+    "hoobuyofficial/247607",
+    "hoobuyofficial/247608",
+    "hoobuyofficial/247609"
    ],
    "tg:pandabuysng": [
     "pandabuysng/4973",
