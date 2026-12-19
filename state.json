@@ -1719,6 +1719,26 @@
    "usd": 13.51,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chaqueta Stussy Clásica",
+   "link": "https://t.me/hacoofam/3753",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler Maya With NFC",
+   "link": "https://t.me/cssbuyfinds/513376",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 31.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1741,7 +1761,10 @@
   "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1797684142.543733,
   "item:weidian:7742112679": 1797684619.2359712,
   "txt:ck calvin klein dior kenzo under armour ua versace lacoste supreme burberry bb tommy hilfige th underwear briefs underpants boxer shorts|ckcalvinkleindiorkenzounderarmouruaversacelacostesupremeburb": 1797684619.2359712,
-  "txt:ralph lauren t shirt hoodie shorts polo hoodies tracksuits|price12.64€": 1797685819.2743943
+  "txt:ralph lauren t shirt hoodie shorts polo hoodies tracksuits|price12.64€": 1797685819.2743943,
+  "txt:chaqueta stussy clasica|chaquetastussyclasicastucamis,stutee,camisstussy,teestussy7.": 1797686419.2950916,
+  "item:cssbuy:7290064110": 1797686419.2950916,
+  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1797686419.2950916
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30685,6 +30708,7 @@
     "267099284",
     "267099257",
     "267099143",
+    "267098984",
     "267098861",
     "267098750",
     "266795429",
@@ -37067,7 +37091,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 119,
+ "yupoo_cursor": 83,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38011,7 +38035,13 @@
     "globalfind/612671",
     "globalfind/612672",
     "globalfind/612673",
-    "globalfind/612674"
+    "globalfind/612674",
+    "globalfind/612739",
+    "globalfind/612743",
+    "globalfind/612749",
+    "globalfind/612753",
+    "globalfind/612754",
+    "globalfind/612755"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171422",
@@ -39268,7 +39298,8 @@
    "tg:cnfans_findsss",
    "tg:modernluxury1",
    "tg:happycnfansabc",
-   "tg:cnfansofficial"
+   "tg:cnfansofficial",
+   "tg:globalfind"
   ]
  }
 }
