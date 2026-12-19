@@ -1409,6 +1409,66 @@
    "usd": 11.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249883",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249885",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.93,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249888",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.33,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249892",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.76,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249895",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.3,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249899",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.66,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1452,7 +1512,13 @@
   "txt:on cloud socks|price7.12$": 1797679517.360722,
   "txt:bullfinds|price8.92€": 1797679822.1818633,
   "txt:bullfinds|price8.63€": 1797679822.1818633,
-  "txt:bullfinds|price11.05€": 1797679822.1818633
+  "txt:bullfinds|price11.05€": 1797679822.1818633,
+  "txt:deepfinds|price12.86€": 1797680420.1372674,
+  "txt:deepfinds|price8.35€": 1797680420.1372674,
+  "txt:deepfinds|price3.11€": 1797680420.1372674,
+  "txt:deepfinds|price11€": 1797680420.1372674,
+  "txt:deepfinds|price11.5€": 1797680420.1372674,
+  "txt:deepfinds|price9.97€": 1797680420.1372674
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30378,6 +30444,7 @@
     "267099530",
     "267099495",
     "267099475",
+    "267099454",
     "267099338",
     "267099320",
     "267099306",
@@ -36763,7 +36830,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 91,
+ "yupoo_cursor": 43,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37582,7 +37649,8 @@
     "hacoouk/218808",
     "hacoouk/218818",
     "hacoouk/218828",
-    "hacoouk/218838"
+    "hacoouk/218838",
+    "hacoouk/218848"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -38245,7 +38313,11 @@
     "hacooi/3529",
     "hacooi/3530",
     "hacooi/3531",
-    "hacooi/3532"
+    "hacooi/3532",
+    "hacooi/3533",
+    "hacooi/3534",
+    "hacooi/3535",
+    "hacooi/3536"
    ],
    "tg:generalfind": [
     "generalfind/230125",
@@ -38684,6 +38756,28 @@
     "bullfinds/475014",
     "bullfinds/475015",
     "bullfinds/475016"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/249881",
+    "cnfansfinds9/249882",
+    "cnfansfinds9/249883",
+    "cnfansfinds9/249884",
+    "cnfansfinds9/249885",
+    "cnfansfinds9/249886",
+    "cnfansfinds9/249887",
+    "cnfansfinds9/249888",
+    "cnfansfinds9/249889",
+    "cnfansfinds9/249890",
+    "cnfansfinds9/249891",
+    "cnfansfinds9/249892",
+    "cnfansfinds9/249893",
+    "cnfansfinds9/249894",
+    "cnfansfinds9/249895",
+    "cnfansfinds9/249896",
+    "cnfansfinds9/249897",
+    "cnfansfinds9/249898",
+    "cnfansfinds9/249899",
+    "cnfansfinds9/249900"
    ]
   },
   "sent": [
@@ -38728,7 +38822,8 @@
    "tg:hacoo_findss",
    "tg:w2cfinds",
    "tg:pandabuyfind",
-   "tg:bullfinds"
+   "tg:bullfinds",
+   "tg:cnfansfinds9"
   ],
   "blocked": [
    "yupoo:chaosmade",
@@ -38778,7 +38873,8 @@
    "tg:haulvault",
    "tg:italiauniversal",
    "tg:usfans",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:hacooi"
   ]
  }
 }
