@@ -2905,8 +2905,6 @@
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "txt:camiseta deportiva under armour|camisetadeportivaunderarmouruacamiseta,camisetadeportiva,uas": 1797720017.443094,
-  "txt:chica blanca mini gato|chicablancaminigatocamisetacorta,ninosropa,blanca,casual6.11": 1797720017.443094,
   "txt:comodas botas ugg|comodasbotasuggbotasugg,zapatillasugg,ugginvierno,uggpeludas": 1797720617.848584,
   "txt:bullfinds|price4.39€": 1797720617.848584,
   "txt:bullfinds|price5.22€": 1797720617.848584,
@@ -20266,6 +20264,8 @@
     "172850187",
     "172850178",
     "172850174",
+    "267457061",
+    "267456984",
     "167664845",
     "167664831",
     "167664822",
@@ -20287,8 +20287,6 @@
     "167664440",
     "167664435",
     "167664427",
-    "167664418",
-    "167664412",
     "265320989",
     "265316438",
     "253417202",
@@ -20311,7 +20309,9 @@
     "224579938",
     "224579891",
     "210198832",
-    "209789230"
+    "209789230",
+    "167664418",
+    "167664412"
    ],
    "cats_done": [
     "Hot sale U-G-G Boot"
@@ -28140,11 +28140,11 @@
    "cats_at": 1797699071.702188,
    "seen": [
     "253044301",
+    "251459317",
+    "251261244",
     "167666627",
     "167666619",
     "167666634",
-    "251459317",
-    "251261244",
     "167666614",
     "167666610",
     "167666605",
@@ -38374,7 +38374,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 143,
+ "yupoo_cursor": 107,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -41213,6 +41213,10 @@
     "yupoo:li-jersey:267451940",
     "yupoo:li-jersey:267452036",
     "yupoo:li-jersey:267452051"
+   ],
+   "yupoo:footlockers": [
+    "yupoo:footlockers:267456984",
+    "yupoo:footlockers:267457061"
    ]
   },
   "sent": [
