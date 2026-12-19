@@ -1469,18 +1469,52 @@
    "usd": 10.66,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171434",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67958",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.6,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67974",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/67975",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7241919176": 1797676828.9664867,
-  "txt:gucci cap|price$10": 1797676828.9664867,
-  "txt:articulo syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted|price8.00€": 1797676828.9664867,
-  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1797676828.9664867,
-  "item:weidian:7288769803": 1797677417.1092963,
-  "txt:dior saint laurent goyard stussy carhartt wallet|price6.29$": 1797677417.1092963,
   "txt:community hauls|communityhaulshauls1hellstarshorts€21.462stussytee€7.973engl": 1797678023.2675357,
   "txt:community hauls|communityhaulshauls1dieseltshirt€24.362trapstartshirt€23.193": 1797678023.2675357,
   "txt:community hauls|communityhaulshauls1suptshirt€24.362nikenoctasuit€43.503ders": 1797678023.2675357,
@@ -1518,7 +1552,15 @@
   "txt:deepfinds|price3.11€": 1797680420.1372674,
   "txt:deepfinds|price11€": 1797680420.1372674,
   "txt:deepfinds|price11.5€": 1797680420.1372674,
-  "txt:deepfinds|price9.97€": 1797680420.1372674
+  "txt:deepfinds|price9.97€": 1797680420.1372674,
+  "item:weidian:7854673492": 1797681021.2695847,
+  "txt:repshub  repshub official store product nike air lv trainer skate dior asics gel nyc amiri crystal prada sneakers shoes 11 supre|repshubofficialstoreproductnikeairlvtrainerskatediorasicsgel": 1797681021.2695847,
+  "item:weidian:7924304189": 1797681021.2695847,
+  "txt:  item burberry scarf gucci scarf lv louis vuittonscarf bandana wrap stole price 9 6 weidian link usfans link lovegobuy l|price9.6$": 1797681021.2695847,
+  "item:weidian:7921273095": 1797681021.2695847,
+  "txt:  item ferragamo belt price 9 9 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whats|price9.9$": 1797681021.2695847,
+  "item:weidian:7926422088": 1797681021.2695847,
+  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797681021.2695847
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30441,6 +30483,7 @@
     "267100083",
     "267099769",
     "267099749",
+    "267099594",
     "267099530",
     "267099495",
     "267099475",
@@ -36830,7 +36873,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 43,
+ "yupoo_cursor": 7,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -37852,7 +37895,13 @@
     "AlphaFinds/442749",
     "AlphaFinds/442750",
     "AlphaFinds/442751",
-    "AlphaFinds/442752"
+    "AlphaFinds/442752",
+    "AlphaFinds/442753",
+    "AlphaFinds/442754",
+    "AlphaFinds/442755",
+    "AlphaFinds/442756",
+    "AlphaFinds/442757",
+    "AlphaFinds/442758"
    ],
    "tg:w2cfinds": [
     "w2cFinds/930547",
@@ -38398,7 +38447,15 @@
     "repfound/67912",
     "repfound/67913",
     "repfound/67914",
-    "repfound/67915"
+    "repfound/67915",
+    "repfound/67954",
+    "repfound/67958",
+    "repfound/67964",
+    "repfound/67968",
+    "repfound/67972",
+    "repfound/67973",
+    "repfound/67974",
+    "repfound/67975"
    ],
    "tg:usfans": [
     "usfans/126600",
@@ -38455,7 +38512,8 @@
     "repplug1/887079",
     "repplug1/887080",
     "repplug1/887081",
-    "repplug1/887082"
+    "repplug1/887082",
+    "repplug1/887083"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -38874,7 +38932,8 @@
    "tg:italiauniversal",
    "tg:usfans",
    "tg:costpricebuy",
-   "tg:hacooi"
+   "tg:hacooi",
+   "tg:alphafinds"
   ]
  }
 }
