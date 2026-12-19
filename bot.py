@@ -559,7 +559,15 @@ ITEM_PATTERNS = [
     ("weidian", re.compile(r"weidian\.com/[^\s)\]]*?itemid=(\d+)", re.I)),
     ("taobao", re.compile(r"(?:taobao|tmall)\.com/[^\s)\]]*?[?&]id=(\d+)", re.I)),
     ("1688", re.compile(r"1688\.com/offer/(\d+)", re.I)),
-    ("cssbuy", re.compile(r"cssbuy\.com/item-(?:micro-|1688-)?(\d+)", re.I)),
+    ("weidian", re.compile(r"cssbuy\.com/item-micro-(\d+)", re.I)),
+    ("1688", re.compile(r"cssbuy\.com/item-1688-(\d+)", re.I)),
+    ("taobao", re.compile(r"cssbuy\.com/item-(\d+)", re.I)),
+    ("1688", re.compile(r"goodsDetail\?[^\s\"']*?type=1688&(?:amp;)?id=(\d+)", re.I)),
+    ("weidian", re.compile(r"goodsDetail\?[^\s\"']*?item-micro-(\d+)", re.I)),
+    ("1688", re.compile(r"goodsDetail\?[^\s\"']*?item-1688-(\d+)", re.I)),
+    ("taobao", re.compile(r"goodsDetail\?[^\s\"']*?item-(\d+)", re.I)),
+    ("weidian", re.compile(r"goodsDetail\?[^\s\"']*?type=(?:micro|weidian)&(?:amp;)?id=(\d+)", re.I)),
+    ("taobao", re.compile(r"goodsDetail\?[^\s\"']*?type=(?:taobao|tmall)&(?:amp;)?id=(\d+)", re.I)),
     ("weidian", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=weidian", re.I)),
     ("taobao", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=taobao", re.I)),
     ("1688", re.compile(r"[?&]id=(\d+)&(?:amp;)?platform=(?:ali_)?1688", re.I)),
@@ -622,6 +630,16 @@ def resolve_item(text):
     return None
 
 
+def cssbuy_link(shop, iid):
+    """Link de CSSBuy con tu código de promoción (te da comisión por cada compra)."""
+    code = getattr(config, "CSSBUY_PROMO", "")
+    if shop == "1688":  # igual al "Copy promotion link" de CSSBuy
+        url = f"https://www.cssbuy.com/shop/goodsDetail?type=1688&id={iid}"
+        return url + (f"&promotionCode={code}" if code else "")
+    path = f"item-micro-{iid}" if shop == "weidian" else f"item-{iid}"
+    return f"https://www.cssbuy.com/{path}.html" + (f"?promotionCode={code}" if code else "")
+
+
 def agent_links(item):
     """Botones para abrir el producto en tus agentes."""
     shop, iid, raw = item
@@ -630,14 +648,10 @@ def agent_links(item):
         "taobao": f"https://item.taobao.com/item.htm?id={iid}",
         "1688": f"https://detail.1688.com/offer/{iid}.html",
     }
-    if shop == "cssbuy":  # link de CSSBuy: asumimos que es de Weidian
-        shop = "weidian"
     out = []
     for agent in config.AGENTS:
         if agent == "cssbuy":
-            path = {"weidian": f"item-micro-{iid}", "taobao": f"item-{iid}",
-                    "1688": f"item-1688-{iid}"}[shop]
-            out.append(("🛒 CSSBuy", f"https://www.cssbuy.com/{path}.html"))
+            out.append(("🛒 CSSBuy", cssbuy_link(shop, iid)))
         elif agent == "kakobuy":
             out.append(("🛒 KakoBuy", "https://www.kakobuy.com/item/details?url="
                         + requests.utils.quote(orig[shop], safe="")))
@@ -854,9 +868,9 @@ def buttons(post, info):
     if item is None:
         text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
         item = find_item(unquote(unquote(text)))
-    if item:
-        links = agent_links(item)
-        rows.append([{"text": t, "url": u} for t, u in links])
+    if item:  # con link de producto: solo el botón de CSSBuy con tu código
+        return {"inline_keyboard": [[{"text": "🛒 Comprar en CSSBuy",
+                                      "url": cssbuy_link(item[0], item[1])}]]}
     label = (f"{yupoo.EMOJI} Ver álbum en Yupoo" if post.get("yupoo") else
              "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit")
     rows.append([{"text": label, "url": post_link(post)}])
@@ -920,7 +934,7 @@ def send_telegram(text, markup=None, photo=None, photo_bytes=None):
               + (f"\n[foto yupoo] {len(photo_bytes)} bytes" if photo_bytes else "") + "\n" + text)
         if markup:
             for row in markup["inline_keyboard"]:
-                print("  [" + "] [".join(b["text"] for b in row) + "]")
+                print("  [" + "] [".join(f'{b["text"]} {b["url"]}' for b in row) + "]")
         return
     chat = env("TELEGRAM_CHAT_ID")
     extra = {"reply_markup": json.dumps(markup)} if markup else {}
