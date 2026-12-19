@@ -579,14 +579,42 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "corteiz suit",
+   "link": "https://t.me/Cnfansofficial/200583",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "louis vuitton phone cases",
+   "link": "https://t.me/Cnfansofficial/200593",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.65,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "1",
+   "link": "https://tianjin-no1.x.yupoo.com/albums/267348780?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1797661819.5306623,
-  "txt:bonnet louis vuitton lv hat 40 styles|bonnetlouisvuittonlvhat40styles5.11€linklovegobuyinscription": 1797661819.5306623,
   "item:weidian:7921117861": 1797664218.6436477,
   "txt:69 sale989 no refund|¥69sale989norefundsale": 1797664218.6436477,
   "item:weidian:7646731866": 1797664818.3218813,
@@ -599,7 +627,12 @@
   "txt:ralph lauren nike prada moncler casablance burberry t shirt tee short sleeved shirts polo graphic tee|price$7.23": 1797665418.2314692,
   "txt:tj217 50|tj21750specialoffer": 1797665418.2314692,
   "txt:tj240 80 l码|tj24080lspecialoffer": 1797665418.2314692,
-  "txt:tj251 80|tj25180specialoffer": 1797665418.2314692
+  "txt:tj251 80|tj25180specialoffer": 1797665418.2314692,
+  "item:weidian:7537558591": 1797665572.458743,
+  "txt:corteiz suit|price9.88$": 1797665572.458743,
+  "item:weidian:7544319259": 1797665572.458743,
+  "txt:louis vuitton phone cases|price2.65$": 1797665572.458743,
+  "txt:1 1 sale |1sale": 1797665572.458743
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -30163,6 +30196,7 @@
    ],
    "cats_at": 1797612066.1716514,
    "seen": [
+    "267348780",
     "267231091",
     "267201239",
     "267090734",
@@ -30282,11 +30316,7 @@
     "215476871",
     "191991853",
     "217645044",
-    "217216613",
     "245016625",
-    "267314609",
-    "267314566",
-    "267314529",
     "247152266",
     "216211527",
     "211278005",
@@ -30328,7 +30358,6 @@
     "266889837",
     "266889829",
     "266889819",
-    "230327545",
     "267142411",
     "267142370",
     "267141473",
@@ -30352,6 +30381,11 @@
     "265591754",
     "265589608",
     "265589432",
+    "217216613",
+    "267314609",
+    "267314566",
+    "267314529",
+    "230327545",
     "266889809",
     "216893440",
     "265587298",
@@ -35529,7 +35563,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 42,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36490,6 +36524,18 @@
     "yupoo:premium888:247133433",
     "yupoo:premium888:249685518",
     "yupoo:premium888:252452903"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/200583",
+    "Cnfansofficial/200587",
+    "Cnfansofficial/200591",
+    "Cnfansofficial/200592",
+    "Cnfansofficial/200593",
+    "Cnfansofficial/200596",
+    "Cnfansofficial/200600"
+   ],
+   "yupoo:tianjin-no1": [
+    "yupoo:tianjin-no1:267348780"
    ]
   },
   "sent": [
@@ -36512,7 +36558,9 @@
    "tg:lovegobuyf",
    "yupoo:martinreps",
    "tg:fashionrep",
-   "yupoo:premium888"
+   "yupoo:premium888",
+   "tg:cnfansofficial",
+   "yupoo:tianjin-no1"
   ],
   "blocked": [
    "yupoo:chaosmade",
