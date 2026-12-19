@@ -2019,20 +2019,22 @@
    "usd": 63.93,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171451",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7824566853": 1797687040.161082,
-  "txt:repshub  repshub official store product nike t shirt quick drying pants vest sun protection shirt hoodie suit offer price 8 usfa|repshubofficialstoreproductniketshirtquickdryingpantsvestsun": 1797687040.161082,
-  "item:weidian:7893538529": 1797687040.161082,
-  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|louisvuittondiorslsaintlaurentmcmonclersweaterjumperpullover": 1797687040.161082,
-  "item:weidian:7851610401": 1797687040.161082,
-  "txt:repshub  repshub official store product saint laurent dior louis vuitton cole buxton burberry off white moncler prada burberry s|repshubofficialstoreproductsaintlaurentdiorlouisvuittoncoleb": 1797687040.161082,
-  "item:weidian:7870318740": 1797687040.161082,
-  "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1797687040.161082,
   "item:weidian:7916193065": 1797687617.9651647,
   "txt:gallery dept hoodie sweatshirt|price$9.68": 1797687617.9651647,
   "item:weidian:7916267957": 1797687617.9651647,
@@ -2075,7 +2077,9 @@
   "item:weidian:7865923804": 1797690624.0082934,
   "txt:ralph lauren high quality down jacket burberry jacket with detachable sleeves canada goose moncler down jacket puffer jacket vest nfc|price21.72$": 1797690624.0082934,
   "item:weidian:7684816475": 1797690624.0082934,
-  "txt:miu knitted striped zipper jacket 429|miuknittedstripedzipperjacket429¥newrelease15th10off": 1797690624.0082934
+  "txt:miu knitted striped zipper jacket 429|miuknittedstripedzipperjacket429¥newrelease15th10off": 1797690624.0082934,
+  "item:weidian:7845335253": 1797690797.0490282,
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797690797.0490282
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -31041,6 +31045,7 @@
     "267099143",
     "267098984",
     "267098861",
+    "267098802",
     "267098767",
     "267098750",
     "267098669",
@@ -37426,7 +37431,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 141,
+ "yupoo_cursor": 105,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38264,7 +38269,8 @@
     "hacoouk/218878",
     "hacoouk/218888",
     "hacoouk/218898",
-    "hacoouk/218899"
+    "hacoouk/218899",
+    "hacoouk/218909"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
