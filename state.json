@@ -29875,6 +29875,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267417253",
+    "267416793",
     "267415920",
     "267415016",
     "267412732",
@@ -29896,8 +29898,6 @@
     "267277776",
     "267277495",
     "267277175",
-    "267276760",
-    "267275349",
     "190833797",
     "183049891",
     "183049563",
@@ -29958,6 +29958,8 @@
     "262032883",
     "262032878",
     "262032869",
+    "267276760",
+    "267275349",
     "267274857",
     "267274496",
     "267274089",
@@ -37612,7 +37614,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
+ "yupoo_cursor": 34,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38603,7 +38605,11 @@
     "USFANS_OOPBUY_LITBUY/171460",
     "USFANS_OOPBUY_LITBUY/171464",
     "USFANS_OOPBUY_LITBUY/171465",
-    "USFANS_OOPBUY_LITBUY/171468"
+    "USFANS_OOPBUY_LITBUY/171468",
+    "USFANS_OOPBUY_LITBUY/171472",
+    "USFANS_OOPBUY_LITBUY/171476",
+    "USFANS_OOPBUY_LITBUY/171480",
+    "USFANS_OOPBUY_LITBUY/171481"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156234",
@@ -38625,7 +38631,12 @@
     "CNFans_Official_Channel/156268",
     "CNFans_Official_Channel/156272",
     "CNFans_Official_Channel/156276",
-    "CNFans_Official_Channel/156277"
+    "CNFans_Official_Channel/156277",
+    "CNFans_Official_Channel/156280",
+    "CNFans_Official_Channel/156284",
+    "CNFans_Official_Channel/156288",
+    "CNFans_Official_Channel/156292",
+    "CNFans_Official_Channel/156293"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267341210",
@@ -38983,7 +38994,8 @@
     "DavidTheTester/2227",
     "DavidTheTester/2228",
     "DavidTheTester/2229",
-    "DavidTheTester/2230"
+    "DavidTheTester/2230",
+    "DavidTheTester/2231"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1304578",
@@ -39288,7 +39300,8 @@
     "daubarfinds/192832",
     "daubarfinds/192833",
     "daubarfinds/192834",
-    "daubarfinds/192841"
+    "daubarfinds/192841",
+    "daubarfinds/192842"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76394",
@@ -39416,7 +39429,8 @@
     "repplug1/887095",
     "repplug1/887096",
     "repplug1/887103",
-    "repplug1/887104"
+    "repplug1/887104",
+    "repplug1/887105"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -39574,7 +39588,8 @@
     "allreplica/12479",
     "allreplica/12480",
     "allreplica/12481",
-    "allreplica/12482"
+    "allreplica/12482",
+    "allreplica/12483"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513363",
@@ -39929,7 +39944,8 @@
     "yupoo:repsunofficial:267412231",
     "yupoo:repsunofficial:267412732",
     "yupoo:repsunofficial:267415016",
-    "yupoo:repsunofficial:267415920"
+    "yupoo:repsunofficial:267415920",
+    "yupoo:repsunofficial:267416793"
    ],
    "tg:repreviews0": [
     "repreviews0/108691",
@@ -39968,7 +39984,8 @@
     "Haaco90/1254",
     "Haaco90/1255",
     "Haaco90/1256",
-    "Haaco90/1258"
+    "Haaco90/1258",
+    "Haaco90/1259"
    ],
    "yupoo:madebykungfu": [
     "yupoo:madebykungfu:224931968"
@@ -40120,7 +40137,8 @@
    "tg:universalfind",
    "tg:cssbuyfinds",
    "tg:generalfind",
-   "tg:goodrepsfinds"
+   "tg:goodrepsfinds",
+   "yupoo:repsunofficial"
   ]
  }
 }
