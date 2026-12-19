@@ -2225,8 +2225,6 @@
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "item:weidian:7886790204": 1797694729.1005337,
-  "txt:universal top find|price9$": 1797694729.1005337,
   "item:weidian:7891406997": 1797694944.6283312,
   "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1797694944.6283312,
   "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 cdg play denim tears cel|price11.93€": 1797697823.2647414
@@ -37616,7 +37614,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 115,
+ "yupoo_cursor": 78,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38458,7 +38456,8 @@
     "hacoouk/218909",
     "hacoouk/218912",
     "hacoouk/218922",
-    "hacoouk/218932"
+    "hacoouk/218932",
+    "hacoouk/218942"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -38612,7 +38611,8 @@
     "USFANS_OOPBUY_LITBUY/171472",
     "USFANS_OOPBUY_LITBUY/171476",
     "USFANS_OOPBUY_LITBUY/171480",
-    "USFANS_OOPBUY_LITBUY/171481"
+    "USFANS_OOPBUY_LITBUY/171481",
+    "USFANS_OOPBUY_LITBUY/171484"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156234",
@@ -38639,7 +38639,8 @@
     "CNFans_Official_Channel/156284",
     "CNFans_Official_Channel/156288",
     "CNFans_Official_Channel/156292",
-    "CNFans_Official_Channel/156293"
+    "CNFans_Official_Channel/156293",
+    "CNFans_Official_Channel/156296"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267341210",
@@ -39571,7 +39572,8 @@
     "hacooesp/47489",
     "hacooesp/47490",
     "hacooesp/47495",
-    "hacooesp/47496"
+    "hacooesp/47496",
+    "hacooesp/47497"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/344022",
@@ -40192,7 +40194,9 @@
    "tg:goodrepsfinds",
    "yupoo:repsunofficial",
    "tg:repplug1",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfans_official_channel"
   ]
  }
 }
