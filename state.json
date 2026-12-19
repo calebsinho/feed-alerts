@@ -2815,7 +2815,6 @@
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "txt:groupe de discussion|groupedediscussiongoyardbackpacktravelbagcardholdershoulderb": 1797715216.6241918,
   "item:weidian:7930420357": 1797716417.7680051,
   "txt:zalerxfinds|price14€": 1797716417.7680051,
   "item:weidian:7933510158": 1797716417.7680051,
@@ -25344,6 +25343,9 @@
     "180846542",
     "180846534",
     "180846532",
+    "267452051",
+    "267452036",
+    "267451940",
     "267451930",
     "267451868",
     "267451831",
@@ -38263,7 +38265,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 103,
+ "yupoo_cursor": 67,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -40259,7 +40261,9 @@
     "hacooesp/47498",
     "hacooesp/47504",
     "hacooesp/47505",
-    "hacooesp/47506"
+    "hacooesp/47506",
+    "hacooesp/47507",
+    "hacooesp/47508"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/344022",
@@ -41068,7 +41072,10 @@
     "yupoo:li-jersey:267451767",
     "yupoo:li-jersey:267451831",
     "yupoo:li-jersey:267451868",
-    "yupoo:li-jersey:267451930"
+    "yupoo:li-jersey:267451930",
+    "yupoo:li-jersey:267451940",
+    "yupoo:li-jersey:267452036",
+    "yupoo:li-jersey:267452051"
    ]
   },
   "sent": [
@@ -41212,7 +41219,8 @@
    "tg:cncnfansnet",
    "tg:cnfansvi",
    "tg:oopbuysheets",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "yupoo:li-jersey"
   ]
  }
 }
