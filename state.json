@@ -2215,12 +2215,6 @@
  "tg_offset": 830893006,
  "paused": false,
  "recent": {
-  "item:weidian:7924304189": 1797693018.1586497,
-  "txt:  item burberry scarf gucci scarf lv louis vuittonscarf bandana wrap stole price 9 6 weidian link usfans link lovegobuy l|price9.6$": 1797693018.1586497,
-  "item:weidian:7921273095": 1797693018.1586497,
-  "txt:  item ferragamo belt price 9 9 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whats|price9.9$": 1797693018.1586497,
-  "item:weidian:7926422088": 1797693018.1586497,
-  "txt:  item lacoste bracelet price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price6.5$": 1797693018.1586497,
   "txt:adidas article adidas yeezy 350 price 16 enlace hipobuy enlaces importantes 25 descuento hipobuy |price16€": 1797693620.3635676,
   "txt:ralph lauren high quality downjacket burberry jacket with detachable sleeves canada goose c p down jacket moncler down jacket puffer jacket vest nfc|price19€": 1797693620.3635676,
   "item:weidian:7933306637": 1797693620.3635676,
@@ -37608,7 +37602,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 217,
+ "yupoo_cursor": 76,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38449,7 +38443,8 @@
     "hacoouk/218899",
     "hacoouk/218909",
     "hacoouk/218912",
-    "hacoouk/218922"
+    "hacoouk/218922",
+    "hacoouk/218932"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26107"
@@ -39428,7 +39423,12 @@
     "repplug1/887096",
     "repplug1/887103",
     "repplug1/887104",
-    "repplug1/887105"
+    "repplug1/887105",
+    "repplug1/887106",
+    "repplug1/887107",
+    "repplug1/887108",
+    "repplug1/887109",
+    "repplug1/887110"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -39550,7 +39550,9 @@
     "hacooesp/47484",
     "hacooesp/47485",
     "hacooesp/47489",
-    "hacooesp/47490"
+    "hacooesp/47490",
+    "hacooesp/47495",
+    "hacooesp/47496"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/344022",
@@ -40033,7 +40035,13 @@
     "hacoolinks/80579",
     "hacoolinks/80580",
     "hacoolinks/80581",
-    "hacoolinks/80582"
+    "hacoolinks/80582",
+    "hacoolinks/80583",
+    "hacoolinks/80584",
+    "hacoolinks/80585",
+    "hacoolinks/80586",
+    "hacoolinks/80587",
+    "hacoolinks/80588"
    ]
   },
   "sent": [
@@ -40155,7 +40163,8 @@
    "tg:cssbuyfinds",
    "tg:generalfind",
    "tg:goodrepsfinds",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "tg:repplug1"
   ]
  }
 }
