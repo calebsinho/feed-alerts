@@ -1999,14 +1999,32 @@
    "usd": 24.59,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RALPH LAUREN high quality down jacket/Burberry jacket with detachable sleeves/Canada goose/Moncler Down jacket/Puffer Jacket/vest/NFC",
+   "link": "https://t.me/generalfind/230309",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Miu Knitted Striped Zipper Jacket（429¥）",
+   "link": "https://madebykungfu.x.yupoo.com/albums/224931968?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 63.93,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893005,
  "paused": false,
  "recent": {
-  "item:weidian:7529397327": 1797686616.341366,
-  "txt:ralph lauren sweatshirt|price$12.06": 1797686616.341366,
   "item:weidian:7824566853": 1797687040.161082,
   "txt:repshub  repshub official store product nike t shirt quick drying pants vest sun protection shirt hoodie suit offer price 8 usfa|repshubofficialstoreproductniketshirtquickdryingpantsvestsun": 1797687040.161082,
   "item:weidian:7893538529": 1797687040.161082,
@@ -2053,7 +2071,11 @@
   "item:weidian:7935106914": 1797690033.4932914,
   "txt:dar dar ticle nike mind 001 x nocta nike air more uptempo slide shoes price 9 hipobuy link usfans link kakobuy link 25 descu|price€9": 1797690033.4932914,
   "item:weidian:7935166372": 1797690033.4932914,
-  "txt:dar dar ticle nike air jordan 5 retro aj5 low top sneakers shoes price 23 hipobuy link usfans link kakobuy link 25 descuento|price€23": 1797690033.4932914
+  "txt:dar dar ticle nike air jordan 5 retro aj5 low top sneakers shoes price 23 hipobuy link usfans link kakobuy link 25 descuento|price€23": 1797690033.4932914,
+  "item:weidian:7865923804": 1797690624.0082934,
+  "txt:ralph lauren high quality down jacket burberry jacket with detachable sleeves canada goose moncler down jacket puffer jacket vest nfc|price21.72$": 1797690624.0082934,
+  "item:weidian:7684816475": 1797690624.0082934,
+  "txt:miu knitted striped zipper jacket 429|miuknittedstripedzipperjacket429¥newrelease15th10off": 1797690624.0082934
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -5202,6 +5224,7 @@
    ],
    "cats_at": 1797665437.6072612,
    "seen": [
+    "224931968",
     "266900297",
     "266796458",
     "266796487",
@@ -29679,6 +29702,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267404154",
     "267403234",
     "267402641",
     "267401614",
@@ -29701,7 +29725,6 @@
     "267269780",
     "267269079",
     "267265553",
-    "267264944",
     "190833797",
     "183049891",
     "183049563",
@@ -29762,6 +29785,7 @@
     "262032883",
     "262032878",
     "262032869",
+    "267264944",
     "267264016",
     "267263086",
     "267262129",
@@ -31017,7 +31041,9 @@
     "267099143",
     "267098984",
     "267098861",
+    "267098767",
     "267098750",
+    "267098669",
     "267098593",
     "267098568",
     "266795429",
@@ -37400,7 +37426,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 177,
+ "yupoo_cursor": 141,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38668,7 +38694,8 @@
     "enlaces_hacoo/38359",
     "enlaces_hacoo/38360",
     "enlaces_hacoo/38361",
-    "enlaces_hacoo/38362"
+    "enlaces_hacoo/38362",
+    "enlaces_hacoo/38363"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -38711,7 +38738,8 @@
     "hypeallie/780437",
     "hypeallie/780447",
     "hypeallie/780449",
-    "hypeallie/780451"
+    "hypeallie/780451",
+    "hypeallie/780454"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -38994,7 +39022,14 @@
     "generalfind/230161",
     "generalfind/230162",
     "generalfind/230165",
-    "generalfind/230166"
+    "generalfind/230166",
+    "generalfind/230307",
+    "generalfind/230308",
+    "generalfind/230309",
+    "generalfind/230310",
+    "generalfind/230311",
+    "generalfind/230312",
+    "generalfind/230313"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/256472",
@@ -39115,7 +39150,8 @@
     "daubuyfinds/138239",
     "daubuyfinds/138240",
     "daubuyfinds/138246",
-    "daubuyfinds/138253"
+    "daubuyfinds/138253",
+    "daubuyfinds/138254"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111379",
@@ -39130,7 +39166,8 @@
     "hipobuyfindsesp/111420",
     "hipobuyfindsesp/111429",
     "hipobuyfindsesp/111435",
-    "hipobuyfindsesp/111442"
+    "hipobuyfindsesp/111442",
+    "hipobuyfindsesp/111451"
    ],
    "tg:repplug1": [
     "repplug1/887068",
@@ -39149,7 +39186,8 @@
     "repplug1/887087",
     "repplug1/887088",
     "repplug1/887094",
-    "repplug1/887095"
+    "repplug1/887095",
+    "repplug1/887096"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/259539",
@@ -39329,7 +39367,9 @@
     "cssbuyfinds/513391",
     "cssbuyfinds/513392",
     "cssbuyfinds/513393",
-    "cssbuyfinds/513394"
+    "cssbuyfinds/513394",
+    "cssbuyfinds/513412",
+    "cssbuyfinds/513416"
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:266390317",
@@ -39631,7 +39671,8 @@
    "yupoo:repsunofficial": [
     "yupoo:repsunofficial:267401614",
     "yupoo:repsunofficial:267402641",
-    "yupoo:repsunofficial:267403234"
+    "yupoo:repsunofficial:267403234",
+    "yupoo:repsunofficial:267404154"
    ],
    "tg:repreviews0": [
     "repreviews0/108691",
@@ -39663,7 +39704,12 @@
    "tg:haaco90": [
     "Haaco90/1245",
     "Haaco90/1246",
-    "Haaco90/1248"
+    "Haaco90/1248",
+    "Haaco90/1249",
+    "Haaco90/1251"
+   ],
+   "yupoo:madebykungfu": [
+    "yupoo:madebykungfu:224931968"
    ]
   },
   "sent": [
@@ -39713,7 +39759,9 @@
    "tg:cnfansfranca",
    "tg:usfansfindofficial",
    "yupoo:thethunder",
-   "tg:bestusfansfind"
+   "tg:bestusfansfind",
+   "tg:generalfind",
+   "yupoo:madebykungfu"
   ],
   "blocked": [
    "yupoo:chaosmade",
@@ -39777,7 +39825,9 @@
    "tg:cnfansfranca",
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
-   "tg:universalfind"
+   "tg:universalfind",
+   "tg:cssbuyfinds",
+   "tg:generalfind"
   ]
  }
 }
