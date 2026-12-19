@@ -205,3 +205,13 @@ qcspot_channel
 # Aliexpress/Dhgate luxury Hidden links, Premium Gold Replica, RepBBS,
 # Cnfans Fever, Finds HACOO, Finds Pandabuy, MonFinds | FR
 # Bots y chats (no son canales): reps_spreadsheet_bot, cnfans_community_chat
+
+# --- Sumados 2026-12-19 (encontrados por buscar_canales.py: activos y con links de tienda)
+cnfansvi
+cncnfansnet
+oopbuysheets
+smilingggg_face
+borgfinds
+borgfind
+thecnfindz
+findslovegobuyy97

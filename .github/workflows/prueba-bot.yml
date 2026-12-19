@@ -2,7 +2,7 @@ name: Probar bot (DRY_RUN, solo rama)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["bot.py", "yupoo.py", "config.py", ".github/workflows/prueba-bot.yml"]
+    paths: ["bot.py", "yupoo.py", "config.py", "canales.txt", "yupoo.txt", ".github/workflows/prueba-bot.yml"]
 permissions:
   contents: read
 jobs:
@@ -26,7 +26,7 @@ jobs:
           git show $C:state.json > state.json
           git show $C:seen.json > seen.json
           python -c "import json;s=json.load(open('state.json'));s.pop('flood',None);json.dump(s,open('state.json','w'))"
-          python bot.py > salida.txt 2> errores.txt || true
+          T0=$(date +%s); python bot.py > salida.txt 2> errores.txt || true; echo "TIEMPO_BOT $(( $(date +%s) - T0 )) s"
           tail -3 salida.txt; tail -5 errores.txt
           python - <<'PY'
           txt = open("salida.txt").read()
