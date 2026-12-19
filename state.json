@@ -2029,13 +2029,102 @@
    "usd": 2.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475005",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.54,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475007",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.23,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475014",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.81,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249883",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249885",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.93,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249888",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.33,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249892",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.76,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249895",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.3,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/249899",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.66,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893006,
  "paused": false,
  "recent": {
-  "txt:burberry lv cartier miumiu prada supreme sunglasses|price7.66€": 1797688805.3849924,
   "item:weidian:7935106914": 1797690033.4932914,
   "txt:dar dar ticle nike mind 001 x nocta nike air more uptempo slide shoes price 9 hipobuy link usfans link kakobuy link 25 descu|price€9": 1797690033.4932914,
   "item:weidian:7935166372": 1797690033.4932914,
@@ -2045,7 +2134,16 @@
   "item:weidian:7684816475": 1797690624.0082934,
   "txt:miu knitted striped zipper jacket 429|miuknittedstripedzipperjacket429¥newrelease15th10off": 1797690624.0082934,
   "item:weidian:7845335253": 1797690797.0490282,
-  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797690797.0490282
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797690797.0490282,
+  "txt:bullfinds|price8.92€": 1797692423.6090968,
+  "txt:bullfinds|price8.63€": 1797692423.6090968,
+  "txt:bullfinds|price11.05€": 1797692423.6090968,
+  "txt:deepfinds|price12.86€": 1797692423.6090968,
+  "txt:deepfinds|price8.35€": 1797692423.6090968,
+  "txt:deepfinds|price3.11€": 1797692423.6090968,
+  "txt:deepfinds|price11€": 1797692423.6090968,
+  "txt:deepfinds|price11.5€": 1797692423.6090968,
+  "txt:deepfinds|price9.97€": 1797692423.6090968
  },
  "last_summary": "2026-12-18",
  "yupoo": {
@@ -29672,6 +29770,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267410395",
+    "267409822",
+    "267409359",
     "267408943",
     "267404154",
     "267403234",
@@ -29692,9 +29793,6 @@
     "267272913",
     "267271985",
     "267271349",
-    "267270394",
-    "267269780",
-    "267269079",
     "190833797",
     "183049891",
     "183049563",
@@ -29755,6 +29853,9 @@
     "262032883",
     "262032878",
     "262032869",
+    "267270394",
+    "267269780",
+    "267269079",
     "267265553",
     "267264944",
     "267264016",
@@ -37399,7 +37500,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 33,
+ "yupoo_cursor": 223,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -38678,7 +38779,8 @@
     "enlaces_hacoo/38361",
     "enlaces_hacoo/38362",
     "enlaces_hacoo/38363",
-    "enlaces_hacoo/38364"
+    "enlaces_hacoo/38364",
+    "enlaces_hacoo/38365"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267351354",
@@ -38722,7 +38824,8 @@
     "hypeallie/780447",
     "hypeallie/780449",
     "hypeallie/780451",
-    "hypeallie/780454"
+    "hypeallie/780454",
+    "hypeallie/780457"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170188",
@@ -39658,7 +39761,10 @@
     "yupoo:repsunofficial:267402641",
     "yupoo:repsunofficial:267403234",
     "yupoo:repsunofficial:267404154",
-    "yupoo:repsunofficial:267408943"
+    "yupoo:repsunofficial:267408943",
+    "yupoo:repsunofficial:267409359",
+    "yupoo:repsunofficial:267409822",
+    "yupoo:repsunofficial:267410395"
    ],
    "tg:repreviews0": [
     "repreviews0/108691",
