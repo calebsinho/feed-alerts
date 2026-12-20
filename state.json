@@ -1799,22 +1799,42 @@
    "usd": 8.8,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "essentials socks",
+   "link": "https://t.me/COSTPRICEBUY/170448",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.86,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "goyard phone case",
+   "link": "https://t.me/COSTPRICEBUY/170451",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.12,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Moncler Beanie ( 39 + styles)",
+   "link": "https://t.me/BestUSFansFIND/14541",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7520474217": 1797766690.552579,
-  "txt:burberry sunglasses|price8.00$": 1797766690.552579,
-  "item:weidian:7809811740": 1797766690.552579,
-  "txt:goyard shoulder bag|price$9": 1797766690.552579,
-  "item:weidian:7822331941": 1797766690.552579,
-  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1797766690.552579,
-  "item:weidian:7831754114": 1797766690.552579,
-  "txt:nike af1 air force 1 shoes sneakers|price$7": 1797766690.552579,
-  "item:weidian:7811075875": 1797766690.552579,
-  "txt:air jordan 5|price$23": 1797766690.552579,
   "txt:ralph lauren moncler louis vuitton dior|precio14.13€": 1797766848.0967362,
   "txt:purple brand jeans|precio12.41€": 1797766848.0967362,
   "txt:nike af1 air force 1 x supreme|precio10.84€": 1797766848.0967362,
@@ -1846,7 +1866,13 @@
   "txt:repshub  repshub official store product nike ua under armour asics down jacket vest suit40 style high quality offer price 8 usfa|repshubofficialstoreproductnikeuaunderarmourasicsdownjacketv": 1797769219.9487154,
   "txt:lacoste bracelet|price6.32€": 1797769219.9487154,
   "item:weidian:7937132468": 1797769824.1765466,
-  "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797769824.1765466
+  "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797769824.1765466,
+  "item:weidian:7247632987": 1797770418.4828794,
+  "txt:essentials socks|price1.86$": 1797770418.4828794,
+  "item:weidian:7536870209": 1797770418.4828794,
+  "txt:goyard phone case|price4.12$": 1797770418.4828794,
+  "item:weidian:7927083917": 1797770418.4828794,
+  "txt:moncler beanie 39 styles|price$8.63": 1797770418.4828794
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -11222,9 +11248,12 @@
     "252291780",
     "252325182",
     "252324636",
+    "252311113",
     "261348258",
     "254784637",
-    "252311113",
+    "264546151",
+    "265202802",
+    "234308241",
     "230525346",
     "252321361",
     "253686081",
@@ -38235,7 +38264,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 134,
+ "yupoo_cursor": 95,
  "tandas": {
   "airpods pro": [
    {
@@ -39461,7 +39490,8 @@
     "pandabuysng/5005",
     "pandabuysng/5010",
     "pandabuysng/5013",
-    "pandabuysng/5016"
+    "pandabuysng/5016",
+    "pandabuysng/5021"
    ],
    "yupoo:oujia-factory-supplier": [
     "yupoo:oujia-factory-supplier:267489890",
@@ -39505,7 +39535,10 @@
     "yupoo:tianjin-no1:267501691"
    ],
    "yupoo:alaskareps": [
-    "yupoo:alaskareps:253686081"
+    "yupoo:alaskareps:253686081",
+    "yupoo:alaskareps:234308241",
+    "yupoo:alaskareps:264546151",
+    "yupoo:alaskareps:265202802"
    ],
    "yupoo:as688": [
     "yupoo:as688:179251211",
@@ -39723,7 +39756,13 @@
     "COSTPRICEBUY/170410",
     "COSTPRICEBUY/170414",
     "COSTPRICEBUY/170417",
-    "COSTPRICEBUY/170421"
+    "COSTPRICEBUY/170421",
+    "COSTPRICEBUY/170433",
+    "COSTPRICEBUY/170436",
+    "COSTPRICEBUY/170440",
+    "COSTPRICEBUY/170444",
+    "COSTPRICEBUY/170448",
+    "COSTPRICEBUY/170451"
    ],
    "tg:haulvault": [
     "haulvault/1481546",
@@ -40005,7 +40044,9 @@
     "HappycnfansABC/1813441",
     "HappycnfansABC/1813443",
     "HappycnfansABC/1813444",
-    "HappycnfansABC/1813446"
+    "HappycnfansABC/1813446",
+    "HappycnfansABC/1813447",
+    "HappycnfansABC/1813448"
    ],
    "yupoo:minkang": [
     "yupoo:minkang:267501346",
@@ -40241,7 +40282,13 @@
     "AlphaFinds/443251",
     "AlphaFinds/443252",
     "AlphaFinds/443253",
-    "AlphaFinds/443254"
+    "AlphaFinds/443254",
+    "AlphaFinds/443255",
+    "AlphaFinds/443256",
+    "AlphaFinds/443257",
+    "AlphaFinds/443258",
+    "AlphaFinds/443259",
+    "AlphaFinds/443260"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/735725",
@@ -40341,7 +40388,30 @@
     "premium_replica/27644",
     "premium_replica/27645",
     "premium_replica/27646",
-    "premium_replica/27647"
+    "premium_replica/27647",
+    "premium_replica/27648"
+   ],
+   "tg:bestusfansfind": [
+    "BestUSFansFIND/14536",
+    "BestUSFansFIND/14537",
+    "BestUSFansFIND/14538",
+    "BestUSFansFIND/14539",
+    "BestUSFansFIND/14540",
+    "BestUSFansFIND/14541",
+    "BestUSFansFIND/14542",
+    "BestUSFansFIND/14543",
+    "BestUSFansFIND/14544",
+    "BestUSFansFIND/14545",
+    "BestUSFansFIND/14546",
+    "BestUSFansFIND/14547",
+    "BestUSFansFIND/14548",
+    "BestUSFansFIND/14549",
+    "BestUSFansFIND/14550",
+    "BestUSFansFIND/14551",
+    "BestUSFansFIND/14552",
+    "BestUSFansFIND/14553",
+    "BestUSFansFIND/14554",
+    "BestUSFansFIND/14555"
    ]
   },
   "sent": [
@@ -40393,7 +40463,8 @@
    "tg:cnfansofficial",
    "tg:hacoo_findss",
    "tg:usfansfindofficial",
-   "tg:daubuyfinds"
+   "tg:daubuyfinds",
+   "tg:bestusfansfind"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -40447,7 +40518,9 @@
    "tg:usfans",
    "tg:hacooesp",
    "tg:haulvault",
-   "tg:hacoo_findss"
+   "tg:hacoo_findss",
+   "tg:happycnfansabc",
+   "tg:alphafinds"
   ]
  }
 }
