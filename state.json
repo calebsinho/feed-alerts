@@ -2539,6 +2539,16 @@
    "usd": 5.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89011",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2564,7 +2574,9 @@
   "item:weidian:7237383905": 1797789008.9112911,
   "txt:stone island bag|price6.88$": 1797789008.9112911,
   "item:weidian:7536905847": 1797789008.9112911,
-  "txt:supreme underwear|price5.50$": 1797789008.9112911
+  "txt:supreme underwear|price5.50$": 1797789008.9112911,
+  "item:weidian:7925643670": 1797789635.067897,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797789635.067897
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -39105,7 +39117,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 30,
+ "yupoo_cursor": 160,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -41690,7 +41702,12 @@
     "brand_copies_replicas_repliki/8211",
     "brand_copies_replicas_repliki/8220",
     "brand_copies_replicas_repliki/8223",
-    "brand_copies_replicas_repliki/8232"
+    "brand_copies_replicas_repliki/8232",
+    "brand_copies_replicas_repliki/8249",
+    "brand_copies_replicas_repliki/8253",
+    "brand_copies_replicas_repliki/8254",
+    "brand_copies_replicas_repliki/8260",
+    "brand_copies_replicas_repliki/8267"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54726",
@@ -41715,7 +41732,11 @@
     "iammmchannel/15835",
     "iammmchannel/15837",
     "iammmchannel/15839",
-    "iammmchannel/15841"
+    "iammmchannel/15841",
+    "iammmchannel/15843",
+    "iammmchannel/15845",
+    "iammmchannel/15847",
+    "iammmchannel/15849"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/174539",
