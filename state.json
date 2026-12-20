@@ -2369,6 +2369,16 @@
    "usd": 6.8,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89011",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2418,7 +2428,9 @@
   "txt:goyard phone case|price4.12$": 1797780017.3912318,
   "item:weidian:7927083917": 1797780017.3912318,
   "txt:moncler beanie 39 styles|price$8.63": 1797780017.3912318,
-  "txt:volkswagen audi bmw mini bentley ferrari benz maserati porsche maybach amg cadillac land rover jaguar toyota lexus smart key fob replacement shell key|price$6.8": 1797780017.3912318
+  "txt:volkswagen audi bmw mini bentley ferrari benz maserati porsche maybach amg cadillac land rover jaguar toyota lexus smart key fob replacement shell key|price$6.8": 1797780017.3912318,
+  "item:weidian:7925643670": 1797780620.337535,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797780620.337535
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38886,7 +38898,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 76,
+ "yupoo_cursor": 229,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39633,7 +39645,8 @@
     "hypeallie/780615",
     "hypeallie/780619",
     "hypeallie/780624",
-    "hypeallie/780629"
+    "hypeallie/780629",
+    "hypeallie/780635"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -41325,7 +41338,8 @@
     "smilingggg_Face/321638",
     "smilingggg_Face/321639",
     "smilingggg_Face/321640",
-    "smilingggg_Face/321641"
+    "smilingggg_Face/321641",
+    "smilingggg_Face/321642"
    ],
    "tg:onlyreeps": [
     "onlyreeps/56890",
@@ -41474,7 +41488,8 @@
    "tg:cnfansssfinds",
    "tg:globalfind",
    "tg:universalfind",
-   "tg:cssbuyfinds"
+   "tg:cssbuyfinds",
+   "tg:smilingggg_face"
   ]
  }
 }
