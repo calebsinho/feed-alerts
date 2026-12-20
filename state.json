@@ -509,18 +509,22 @@
    "usd": 3.21,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "下架 HJ4046-320 男款梭织短裤 S-XXL 75",
+   "link": "https://adidas666888.x.yupoo.com/albums/197055118?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7840511765": 1797741021.6398094,
-  "txt:prada milano dal1913 beanie|price$4.46": 1797741021.6398094,
-  "item:weidian:7451723082": 1797741021.6398094,
-  "txt:nike shoulder bag|price$8.72": 1797741021.6398094,
-  "item:weidian:7843440924": 1797741021.6398094,
-  "txt:polo ralph lauren cable knit beanie|price$3.57": 1797741021.6398094,
   "item:weidian:7822313827": 1797741617.0438952,
   "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1797741617.0438952,
   "item:weidian:7833488866": 1797741617.0438952,
@@ -537,7 +541,8 @@
   "txt:groupe de discussion|groupedediscussionaj1airjordan1lowxtravisscottshoes18$lovego": 1797743429.514142,
   "txt:groupe de discussion|groupedediscussiondiorknittedcardigan18$lovegobuylinklitbuyl": 1797743429.514142,
   "txt:groupe de discussion|groupedediscussionnewbalance53058$lovegobuylinklitbuylinkhip": 1797743429.514142,
-  "txt:groupe de discussion|groupedediscussionnikeairmax90shoes3.21$lovegobuylinklitbuyl": 1797743429.514142
+  "txt:groupe de discussion|groupedediscussionnikeairmax90shoes3.21$lovegobuylinklitbuyl": 1797743429.514142,
+  "txt:下架 hj4046 320 男款梭织短裤 s xxl 75|hj4046320sxxl75": 1797744621.962316
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -9093,6 +9098,7 @@
    ],
    "cats_at": 1797699330.4959774,
    "seen": [
+    "197055118",
     "213747312",
     "179381465",
     "179247705",
@@ -9212,7 +9218,6 @@
     "118955176",
     "107263717",
     "253601201",
-    "104101607",
     "4392729",
     "4392728",
     "4392727",
@@ -9312,6 +9317,7 @@
     "241750403",
     "241750324",
     "241750247",
+    "104101607",
     "234283302",
     "212670257",
     "177642086",
@@ -36562,8 +36568,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 8,
- "tandas": {},
+ "yupoo_cursor": 208,
+ "tandas": {
+  "下架 hj4046-320 男款梭织短裤 s-xxl": [
+   {
+    "start": 1797744621.962316,
+    "first": "75",
+    "lo": null,
+    "hi": null,
+    "src": "adidas666888|下架断码不补货（可以接订单）"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -36757,7 +36773,8 @@
     "RepCN/285275",
     "RepCN/285280",
     "RepCN/285286",
-    "RepCN/285292"
+    "RepCN/285292",
+    "RepCN/285298"
    ],
    "tg:oopbuysheets": [
     "oopbuysheets/349818",
@@ -36773,7 +36790,9 @@
     "oopbuysheets/349865",
     "oopbuysheets/349870",
     "oopbuysheets/349876",
-    "oopbuysheets/349880"
+    "oopbuysheets/349880",
+    "oopbuysheets/349884",
+    "oopbuysheets/349888"
    ],
    "tg:oopbuy": [
     "oopbuy/307180",
@@ -36797,7 +36816,8 @@
     "oopbuy/307274",
     "oopbuy/307279",
     "oopbuy/307285",
-    "oopbuy/307291"
+    "oopbuy/307291",
+    "oopbuy/307297"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/713127",
@@ -36933,7 +36953,8 @@
     "hoobuy/247113",
     "hoobuy/247118",
     "hoobuy/247124",
-    "hoobuy/247130"
+    "hoobuy/247130",
+    "hoobuy/247136"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/437073",
@@ -37173,7 +37194,8 @@
     "kakobuy_officials/324168",
     "kakobuy_officials/324171",
     "kakobuy_officials/324174",
-    "kakobuy_officials/324178"
+    "kakobuy_officials/324178",
+    "kakobuy_officials/324181"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/423075",
@@ -37190,7 +37212,8 @@
     "pandabuyvip/423120",
     "pandabuyvip/423124",
     "pandabuyvip/423128",
-    "pandabuyvip/423130"
+    "pandabuyvip/423130",
+    "pandabuyvip/423133"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267468955",
@@ -37232,13 +37255,17 @@
     "cnw2c/2263867",
     "cnw2c/2263888",
     "cnw2c/2263897",
-    "cnw2c/2263902"
+    "cnw2c/2263902",
+    "cnw2c/2263960",
+    "cnw2c/2263969",
+    "cnw2c/2263978"
    ],
    "tg:hypeallie": [
     "hypeallie/780532",
     "hypeallie/780535",
     "hypeallie/780538",
-    "hypeallie/780541"
+    "hypeallie/780541",
+    "hypeallie/780545"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -37337,6 +37364,9 @@
     "JEWELRY_REPLICA/5109",
     "JEWELRY_REPLICA/5110",
     "JEWELRY_REPLICA/5111"
+   ],
+   "yupoo:adidas666888": [
+    "yupoo:adidas666888:197055118"
    ]
   },
   "sent": [
@@ -37356,7 +37386,8 @@
    "tg:cnbuysheets",
    "tg:daubarfinds",
    "tg:italiauniversal",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "yupoo:adidas666888"
   ],
   "blocked": [
    "tg:cnbuyfinds",
