@@ -1529,6 +1529,36 @@
    "usd": 22.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Adidas Yeezy 350",
+   "link": "https://t.me/AlphaFinds/443247",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard/LV Louis Vuitton/Burberry/DIOR/Gucci/Prada/LACOSTE/Diesel/Dior messenger bag/waist bag/shoulder bag/Crossbody bag",
+   "link": "https://t.me/hipobuyfindsesp/111603",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.43,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Polo Bear Hoodie",
+   "link": "https://t.me/cnfansfranca/735727",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1570,7 +1600,11 @@
   "txt:ua under armor bape bape x miami jersey dior prada burberry off white moncler nike stussy hellstar eyeball vlone chrome hearts|price5.69$": 1797765019.0829046,
   "txt:ua under armour aj air jordan nike bape a bathing ape ad adidas sup supreme ay alo yoga ess essential gym bag duffel bag sports bag waist pack backpac|price$11.86": 1797765019.0829046,
   "item:weidian:7919924953": 1797765629.345331,
-  "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797765629.345331
+  "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797765629.345331,
+  "item:weidian:7785684598": 1797766220.2077878,
+  "txt:adidas yeezy 350|price$17.38": 1797766220.2077878,
+  "txt:goyard lv louis vuitton burberry dior gucci prada lacoste diesel dior messenger bag waist bag shoulder bag crossbody bag|price13.5€": 1797766220.2077878,
+  "txt:ralph lauren polo bear hoodie|ralphlaurenpolobearhoodie$11lienlovegobuycreeruncompteicipou": 1797766220.2077878
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -10352,6 +10386,8 @@
     "4392725",
     "4392724",
     "4392723",
+    "267519464",
+    "267519441",
     "266716392",
     "266716370",
     "266716342",
@@ -10373,8 +10409,6 @@
     "138635519",
     "138635532",
     "261661016",
-    "261140690",
-    "260451618",
     "104112115",
     "237663199",
     "125132292",
@@ -10444,6 +10478,8 @@
     "241750403",
     "241750324",
     "241750247",
+    "261140690",
+    "260451618",
     "104101607",
     "234283302",
     "212670257",
@@ -37917,8 +37953,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
- "tandas": {},
+ "yupoo_cursor": 148,
+ "tandas": {
+  "adidas yeezy": [
+   {
+    "start": 1797766220.2077878,
+    "first": "350",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -38656,7 +38702,8 @@
     "hypeallie/780586",
     "hypeallie/780591",
     "hypeallie/780592",
-    "hypeallie/780594"
+    "hypeallie/780594",
+    "hypeallie/780595"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -38849,7 +38896,9 @@
     "JEWELRY_REPLICA/5111"
    ],
    "yupoo:adidas666888": [
-    "yupoo:adidas666888:197055118"
+    "yupoo:adidas666888:197055118",
+    "yupoo:adidas666888:267519441",
+    "yupoo:adidas666888:267519464"
    ],
    "tg:usfanseu": [
     "usfanseu/202011",
@@ -39229,7 +39278,8 @@
     "enlaces_hacoo/38466",
     "enlaces_hacoo/38475",
     "enlaces_hacoo/38476",
-    "enlaces_hacoo/38481"
+    "enlaces_hacoo/38481",
+    "enlaces_hacoo/38485"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -39404,7 +39454,8 @@
     "hipobuyfindsesp/111588",
     "hipobuyfindsesp/111593",
     "hipobuyfindsesp/111598",
-    "hipobuyfindsesp/111599"
+    "hipobuyfindsesp/111599",
+    "hipobuyfindsesp/111603"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
@@ -39412,7 +39463,8 @@
     "daubuyfinds/138405",
     "daubuyfinds/138406",
     "daubuyfinds/138412",
-    "daubuyfinds/138418"
+    "daubuyfinds/138418",
+    "daubuyfinds/138428"
    ],
    "tg:allreplica": [
     "allreplica/12486",
@@ -39788,7 +39840,10 @@
     "repfound/67990",
     "repfound/67991",
     "repfound/67992",
-    "repfound/67993"
+    "repfound/67993",
+    "repfound/67994",
+    "repfound/67995",
+    "repfound/67996"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/140",
@@ -39810,6 +39865,50 @@
     "kakobuysfindss/138",
     "kakobuysfindss/139",
     "kakobuysfindss/140"
+   ],
+   "tg:alphafinds": [
+    "AlphaFinds/443235",
+    "AlphaFinds/443236",
+    "AlphaFinds/443237",
+    "AlphaFinds/443238",
+    "AlphaFinds/443239",
+    "AlphaFinds/443240",
+    "AlphaFinds/443241",
+    "AlphaFinds/443242",
+    "AlphaFinds/443243",
+    "AlphaFinds/443244",
+    "AlphaFinds/443245",
+    "AlphaFinds/443246",
+    "AlphaFinds/443247",
+    "AlphaFinds/443248",
+    "AlphaFinds/443249",
+    "AlphaFinds/443250",
+    "AlphaFinds/443251",
+    "AlphaFinds/443252",
+    "AlphaFinds/443253",
+    "AlphaFinds/443254"
+   ],
+   "tg:cnfansfranca": [
+    "cnfansfranca/735725",
+    "cnfansfranca/735726",
+    "cnfansfranca/735727",
+    "cnfansfranca/735728",
+    "cnfansfranca/735729",
+    "cnfansfranca/735730",
+    "cnfansfranca/735731",
+    "cnfansfranca/735732",
+    "cnfansfranca/735733",
+    "cnfansfranca/735734",
+    "cnfansfranca/735735",
+    "cnfansfranca/735736",
+    "cnfansfranca/735737",
+    "cnfansfranca/735738",
+    "cnfansfranca/735739",
+    "cnfansfranca/735740",
+    "cnfansfranca/735741",
+    "cnfansfranca/735742",
+    "cnfansfranca/735743",
+    "cnfansfranca/735744"
    ]
   },
   "sent": [
@@ -39855,7 +39954,9 @@
    "yupoo:crestbuy",
    "tg:haulvault",
    "tg:hacooesp",
-   "tg:repfound"
+   "tg:repfound",
+   "tg:alphafinds",
+   "tg:cnfansfranca"
   ],
   "blocked": [
    "tg:cnbuyfinds",
