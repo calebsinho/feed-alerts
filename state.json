@@ -2449,18 +2449,28 @@
    "usd": 22.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Canada Goose/RL Ralph Lauren/Lacoste/Moncler/ST Stone Island knitted hat/cap",
+   "link": "https://t.me/hoobuyofficial/247816",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.97,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7889623439": 1797783618.4005418,
-  "txt:darticle|price€17.95": 1797783618.4005418,
   "item:weidian:7847344543": 1797785418.4926915,
   "txt:repshub  repshub official store product moncler lv stoneisland burberry gucci dior prada ami sweater hoodie offer price 5 usfans|repshubofficialstoreproductmonclerlvstoneislandburberrygucci": 1797785418.4926915,
   "item:weidian:7919924953": 1797786056.2242842,
-  "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797786056.2242842
+  "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797786056.2242842,
+  "item:weidian:7870552729": 1797787818.5773714,
+  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1797787818.5773714
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -2551,7 +2561,9 @@
     "134052359",
     "130023680",
     "267564326",
+    "248847400",
     "266801988",
+    "262361443",
     "266528378",
     "266481455",
     "266155120",
@@ -2561,9 +2573,7 @@
     "219531747",
     "263431950",
     "263149994",
-    "262361443",
     "261234701",
-    "248847400",
     "261234655",
     "261102494",
     "260922300",
@@ -33219,16 +33229,12 @@
   "tmf001": {
    "cats": [
     [
-     "589931",
-     "【Y3】 Special Offer AJ1 OG Low Help"
+     "852296",
+     "【PK 1.0】 SAMBA SALE"
     ],
     [
      "4904866",
      "Clothes Sale"
-    ],
-    [
-     "852296",
-     "【PK 1.0】 SAMBA SALE"
     ],
     [
      "4923480",
@@ -33237,10 +33243,24 @@
     [
      "1058198",
      "【LW】特价合集"
+    ],
+    [
+     "589931",
+     "【Y3】 Special Offer AJ1 OG Low Help"
     ]
    ],
-   "cats_at": 1797701047.6133916,
+   "cats_at": 1797787871.5267417,
    "seen": [
+    "233857141",
+    "267564432",
+    "267564431",
+    "267564427",
+    "267564426",
+    "267564425",
+    "267564424",
+    "267564334",
+    "267564335",
+    "267564333",
     "267562250",
     "267562245",
     "267562244",
@@ -33252,6 +33272,9 @@
     "267562150",
     "267562147",
     "267562146",
+    "267564248",
+    "267564244",
+    "267564243",
     "267562060",
     "267562048",
     "267562046",
@@ -33317,7 +33340,9 @@
     "267280690",
     "267279696"
    ],
-   "cats_done": [],
+   "cats_done": [
+    "【PK 1.0】 SAMBA SALE"
+   ],
    "init": true,
    "seen_all": true
   },
@@ -34820,7 +34845,7 @@
      "AI*R JORDA*N 1 M*ID REA*L P*ICS"
     ]
    ],
-   "cats_at": 1797701047.6133916,
+   "cats_at": 1797787871.5267417,
    "seen": [
     "165908408",
     "165908372",
@@ -38957,7 +38982,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 186,
+ "yupoo_cursor": 147,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -40274,7 +40299,8 @@
     "pandabuysng/5016",
     "pandabuysng/5021",
     "pandabuysng/5022",
-    "pandabuysng/5024"
+    "pandabuysng/5024",
+    "pandabuysng/5030"
    ],
    "yupoo:oujia-factory-supplier": [
     "yupoo:oujia-factory-supplier:267489890",
@@ -41109,7 +41135,8 @@
     "SaramartHacooLinks/13664"
    ],
    "tg:hacoolinkssesp": [
-    "hacoolinkssesp/7963"
+    "hacoolinkssesp/7963",
+    "hacoolinkssesp/7964"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267515291"
@@ -41523,7 +41550,8 @@
     "yupoo:tmf001:267562243",
     "yupoo:tmf001:267562244",
     "yupoo:tmf001:267562245",
-    "yupoo:tmf001:267562250"
+    "yupoo:tmf001:267562250",
+    "yupoo:tmf001:267564243"
    ],
    "tg:brand_copies_replicas_repliki": [
     "brand_copies_replicas_repliki/8185",
@@ -41540,6 +41568,9 @@
    ],
    "yupoo:775180006": [
     "yupoo:775180006:267564326"
+   ],
+   "tg:iammmchannel": [
+    "iammmchannel/15817"
    ]
   },
   "sent": [
@@ -41599,7 +41630,8 @@
    "tg:kakobuyfindd",
    "tg:universalfind",
    "tg:smilingggg_face",
-   "tg:cnfanssfind"
+   "tg:cnfanssfind",
+   "tg:hoobuyofficial"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -41676,7 +41708,8 @@
    "tg:hipobuyfindsesp",
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfans_official_channel",
-   "tg:repplug1"
+   "tg:repplug1",
+   "yupoo:tmf001"
   ]
  }
 }
