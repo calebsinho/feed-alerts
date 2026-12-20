@@ -1835,10 +1835,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:ralph lauren moncler louis vuitton dior|precio14.13€": 1797766848.0967362,
-  "txt:purple brand jeans|precio12.41€": 1797766848.0967362,
-  "txt:nike af1 air force 1 x supreme|precio10.84€": 1797766848.0967362,
-  "txt:comodo sombrero carhartt|comodosombrerocarharttsombrerotrabajo,sombrerolana,carhartts": 1797767417.6672707,
   "item:weidian:7634948223": 1797768027.157405,
   "txt:lv beanie knitted hat moncler three piece set|price4$": 1797768027.157405,
   "item:weidian:7650755011": 1797768027.157405,
@@ -38264,18 +38260,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
- "tandas": {
-  "airpods pro": [
-   {
-    "start": 1797768830.6825225,
-    "first": "2",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 18,
+ "tandas": {},
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -39819,7 +39805,8 @@
     "hipobuyfindsesp/111599",
     "hipobuyfindsesp/111603",
     "hipobuyfindsesp/111613",
-    "hipobuyfindsesp/111614"
+    "hipobuyfindsesp/111614",
+    "hipobuyfindsesp/111615"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
@@ -39830,7 +39817,8 @@
     "daubuyfinds/138418",
     "daubuyfinds/138428",
     "daubuyfinds/138429",
-    "daubuyfinds/138430"
+    "daubuyfinds/138430",
+    "daubuyfinds/138435"
    ],
    "tg:allreplica": [
     "allreplica/12486",
