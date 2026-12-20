@@ -2049,15 +2049,22 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Canada Goose/RL Ralph Lauren/Lacoste/Moncler/ST Stone Island knitted hat/cap",
+   "link": "https://t.me/globalfind/613179",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.97,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7549208611": 1797772215.7996879,
-  "txt:canada goose beanie|price8$": 1797772215.7996879,
-  "txt:dsquared 2 ami paris ami de coeur polo ralph lauren bear maison margiela stussy stussy crew neck sweater half zip stand up collar knit sweater|dsquared2amiparisamidecoeurpoloralphlaurenbearmaisonmargiela": 1797772215.7996879,
   "item:weidian:7700365683": 1797772819.0227757,
   "txt:darticle|price€9": 1797772819.0227757,
   "item:weidian:7937169654": 1797772819.0227757,
@@ -2088,7 +2095,9 @@
   "item:weidian:7874653213": 1797774619.1134627,
   "txt:gucci baseball cap jacquard letter print baseball cap alo mesh yoga baseball cap embroidered sports sun hat lightweight gym cap|price9€": 1797774619.1134627,
   "item:weidian:7932134511": 1797774619.1134627,
-  "txt:polo ralph lauren rl nike fog essentials ess denim tears corteiz crtz under armour ua moncler hoodie set hooded tracksuit casual sweatpants set windru|price13$": 1797774619.1134627
+  "txt:polo ralph lauren rl nike fog essentials ess denim tears corteiz crtz under armour ua moncler hoodie set hooded tracksuit casual sweatpants set windru|price13$": 1797774619.1134627,
+  "item:weidian:7870552729": 1797775816.57045,
+  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1797775816.57045
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -10506,6 +10515,7 @@
     "179775289",
     "179775268",
     "187552905",
+    "267544034",
     "267281807",
     "267281627",
     "267281372",
@@ -10528,7 +10538,6 @@
     "266031777",
     "266031636",
     "266031443",
-    "265877603",
     "228926831",
     "228731456",
     "227355851",
@@ -10578,6 +10587,7 @@
     "191808711",
     "191808703",
     "191808699",
+    "265877603",
     "265855852",
     "265855489",
     "265855143",
@@ -30140,6 +30150,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267543063",
+    "267542550",
     "267540964",
     "267539673",
     "267538887",
@@ -30161,8 +30173,6 @@
     "267436143",
     "267435712",
     "267435431",
-    "267435139",
-    "267434821",
     "190833797",
     "183049891",
     "183049563",
@@ -30223,6 +30233,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267435139",
+    "267434821",
     "267434411",
     "267434101",
     "267433688",
@@ -38515,7 +38527,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
+ "yupoo_cursor": 56,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39440,7 +39452,8 @@
     "hacoouk/219167",
     "hacoouk/219177",
     "hacoouk/219187",
-    "hacoouk/219197"
+    "hacoouk/219197",
+    "hacoouk/219207"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -39528,7 +39541,12 @@
     "globalfind/613136",
     "globalfind/613137",
     "globalfind/613138",
-    "globalfind/613144"
+    "globalfind/613144",
+    "globalfind/613179",
+    "globalfind/613185",
+    "globalfind/613189",
+    "globalfind/613193",
+    "globalfind/613198"
    ],
    "yupoo:spjy": [
     "yupoo:spjy:265606515"
@@ -39792,7 +39810,8 @@
     "pandabuysng/5010",
     "pandabuysng/5013",
     "pandabuysng/5016",
-    "pandabuysng/5021"
+    "pandabuysng/5021",
+    "pandabuysng/5022"
    ],
    "yupoo:oujia-factory-supplier": [
     "yupoo:oujia-factory-supplier:267489890",
@@ -40808,6 +40827,15 @@
     "yupoo:jinlaifu888:267539870",
     "yupoo:jinlaifu888:267539880",
     "yupoo:jinlaifu888:267539885"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12680",
+    "lienrojii/12686",
+    "lienrojii/12691",
+    "lienrojii/12696"
+   ],
+   "yupoo:abcmart": [
+    "yupoo:abcmart:267544034"
    ]
   },
   "sent": [
@@ -40862,7 +40890,8 @@
    "tg:daubuyfinds",
    "tg:bestusfansfind",
    "tg:cnfans_findsss",
-   "tg:borgfinds"
+   "tg:borgfinds",
+   "tg:globalfind"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -40927,7 +40956,8 @@
    "tg:borgfinds",
    "yupoo:jinlaifu888",
    "tg:hoobuyfindsw",
-   "tg:cnfansssfinds"
+   "tg:cnfansssfinds",
+   "tg:globalfind"
   ]
  }
 }
