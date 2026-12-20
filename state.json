@@ -2219,18 +2219,22 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LV wallet /Goyard wallet / Goyard Travel Bag/Backpack",
+   "link": "https://t.me/cssbuyfinds/513486",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.23,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7286969159": 1797774619.1134627,
-  "txt:ralph lauren socks|price$2": 1797774619.1134627,
-  "item:weidian:7874653213": 1797774619.1134627,
-  "txt:gucci baseball cap jacquard letter print baseball cap alo mesh yoga baseball cap embroidered sports sun hat lightweight gym cap|price9€": 1797774619.1134627,
-  "item:weidian:7932134511": 1797774619.1134627,
-  "txt:polo ralph lauren rl nike fog essentials ess denim tears corteiz crtz under armour ua moncler hoodie set hooded tracksuit casual sweatpants set windru|price13$": 1797774619.1134627,
   "item:weidian:7870552729": 1797775816.57045,
   "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1797775816.57045,
   "item:weidian:7919924953": 1797776421.0313506,
@@ -2258,7 +2262,9 @@
   "item:weidian:7634948223": 1797777850.6823864,
   "txt:lv beanie knitted hat moncler three piece set|price4$": 1797777850.6823864,
   "item:weidian:7650755011": 1797777850.6823864,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797777850.6823864
+  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797777850.6823864,
+  "item:weidian:7704478398": 1797778221.1539714,
+  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1797778221.1539714
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -24542,6 +24548,9 @@
     "263098741",
     "266753314",
     "224812012",
+    "267543366",
+    "267543360",
+    "267543356",
     "267401456",
     "267401450",
     "267401440",
@@ -24562,9 +24571,6 @@
     "265269704",
     "265269702",
     "265269698",
-    "265015323",
-    "265015321",
-    "264900699",
     "250165591",
     "250165563",
     "250165533",
@@ -24588,6 +24594,9 @@
     "226477721",
     "226478161",
     "235049404",
+    "265015323",
+    "265015321",
+    "264900699",
     "266755599",
     "264900697",
     "264900694",
@@ -38695,7 +38704,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 50,
+ "yupoo_cursor": 189,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -40352,7 +40361,8 @@
     "hipobuyfindsesp/111616",
     "hipobuyfindsesp/111622",
     "hipobuyfindsesp/111628",
-    "hipobuyfindsesp/111634"
+    "hipobuyfindsesp/111634",
+    "hipobuyfindsesp/111644"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
@@ -40368,7 +40378,8 @@
     "daubuyfinds/138436",
     "daubuyfinds/138437",
     "daubuyfinds/138438",
-    "daubuyfinds/138444"
+    "daubuyfinds/138444",
+    "daubuyfinds/138450"
    ],
    "tg:allreplica": [
     "allreplica/12486",
@@ -40528,7 +40539,9 @@
     "cssbuyfinds/513468",
     "cssbuyfinds/513469",
     "cssbuyfinds/513470",
-    "cssbuyfinds/513471"
+    "cssbuyfinds/513471",
+    "cssbuyfinds/513486",
+    "cssbuyfinds/513492"
    ],
    "tg:usfans": [
     "usfans/127271",
@@ -41059,7 +41072,13 @@
     "Haaco90/1282",
     "Haaco90/1283",
     "Haaco90/1284",
-    "Haaco90/1285"
+    "Haaco90/1285",
+    "Haaco90/1286"
+   ],
+   "yupoo:lady-mia": [
+    "yupoo:lady-mia:267543356",
+    "yupoo:lady-mia:267543360",
+    "yupoo:lady-mia:267543366"
    ]
   },
   "sent": [
@@ -41184,7 +41203,8 @@
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
    "tg:globalfind",
-   "tg:universalfind"
+   "tg:universalfind",
+   "tg:cssbuyfinds"
   ]
  }
 }
