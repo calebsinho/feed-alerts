@@ -2419,25 +2419,22 @@
    "usd": 10.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193103",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.19,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7937132468": 1797779435.2250786,
-  "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797779435.2250786,
-  "txt:louis vuitton lv chanel givenchy hermes hermes versace dior gucci prada ysl face towel bath towel bathrobe set|price$12.8": 1797779435.2250786,
-  "txt:psd underwear men s boxer briefs shorts underpants undies underclothing briefs versatile 80 styles|price$6.8": 1797779435.2250786,
-  "txt:gta san andreas ps2 round disc rug maison margiela chrome hearts takashi murakami sunflower bape disc rug|price$5.8": 1797779435.2250786,
-  "txt:nike nocta l art ralph lauren bape chrome hearts carhartt wip nba basketball athletic quarter crew knee high socks|price$6.8": 1797779435.2250786,
-  "item:weidian:7247632987": 1797780017.3912318,
-  "txt:essentials socks|price1.86$": 1797780017.3912318,
-  "item:weidian:7536870209": 1797780017.3912318,
-  "txt:goyard phone case|price4.12$": 1797780017.3912318,
-  "item:weidian:7927083917": 1797780017.3912318,
-  "txt:moncler beanie 39 styles|price$8.63": 1797780017.3912318,
-  "txt:volkswagen audi bmw mini bentley ferrari benz maserati porsche maybach amg cadillac land rover jaguar toyota lexus smart key fob replacement shell key|price$6.8": 1797780017.3912318,
   "item:weidian:7925643670": 1797780620.337535,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797780620.337535,
   "item:weidian:7937169654": 1797782421.5544107,
@@ -2446,7 +2443,9 @@
   "txt:universal top find|price15$": 1797782421.5544107,
   "item:weidian:7896349979": 1797782421.5544107,
   "txt:darticle nike under armour longshort quick drying kit jacket suit set|price8.92€": 1797782421.5544107,
-  "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz h|price10.11€": 1797782635.6748555
+  "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz h|price10.11€": 1797782635.6748555,
+  "item:weidian:7889623439": 1797783618.4005418,
+  "txt:darticle|price€17.95": 1797783618.4005418
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38921,7 +38920,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 5,
+ "yupoo_cursor": 201,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz h": [
    {
@@ -40205,7 +40204,8 @@
     "daubarfinds/193094",
     "daubarfinds/193095",
     "daubarfinds/193096",
-    "daubarfinds/193097"
+    "daubarfinds/193097",
+    "daubarfinds/193103"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/551685",
@@ -40401,7 +40401,8 @@
     "enlaces_hacoo/38499",
     "enlaces_hacoo/38501",
     "enlaces_hacoo/38502",
-    "enlaces_hacoo/38503"
+    "enlaces_hacoo/38503",
+    "enlaces_hacoo/38504"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -40670,7 +40671,8 @@
     "repplug1/887335",
     "repplug1/887336",
     "repplug1/887337",
-    "repplug1/887338"
+    "repplug1/887338",
+    "repplug1/887344"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
@@ -41428,7 +41430,15 @@
     "hacoolinks/80591",
     "hacoolinks/80592",
     "hacoolinks/80593",
-    "hacoolinks/80594"
+    "hacoolinks/80594",
+    "hacoolinks/80595",
+    "hacoolinks/80596",
+    "hacoolinks/80597",
+    "hacoolinks/80598",
+    "hacoolinks/80599",
+    "hacoolinks/80600",
+    "hacoolinks/80601",
+    "hacoolinks/80602"
    ]
   },
   "sent": [
@@ -41558,7 +41568,8 @@
    "tg:universalfind",
    "tg:cssbuyfinds",
    "tg:smilingggg_face",
-   "tg:hypeallie"
+   "tg:hypeallie",
+   "tg:enlaces_hacoo"
   ]
  }
 }
