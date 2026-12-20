@@ -679,18 +679,72 @@
    "usd": 8.02,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Lacoste",
+   "link": "https://t.me/FashionRep/676004",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Saint",
+   "link": "https://t.me/ItaliaUniversal/533134",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Under Armour Breathable High-Elasticity Sports Training (40 Styles)",
+   "link": "https://t.me/ItaliaUniversal/533135",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry  various brands perfume  100ml",
+   "link": "https://t.me/ItaliaUniversal/533140",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193053",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.62,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/lovegobuyf/551692",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.02,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7936960074": 1797748223.2696853,
-  "txt:groupe de discussion|groupedediscussionburberrypradaguccilacostediesellvlouisvuit": 1797748223.2696853,
-  "item:weidian:7933386239": 1797748223.2696853,
-  "txt:groupe de discussion|groupedediscussionlouisvuittonchaneldiorsaintlaurentgucciloe": 1797748223.2696853,
-  "item:weidian:7933340603": 1797748223.2696853,
-  "txt:groupe de discussion|groupedediscussionhellstarroundneckshortsleevedtopandshortpa": 1797748223.2696853,
   "item:weidian:7929329835": 1797748818.1578372,
   "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797748818.1578372,
   "item:weidian:7929273227": 1797748818.1578372,
@@ -708,7 +762,19 @@
   "item:weidian:7399095625": 1797749418.480816,
   "txt:ck underwear|price4€": 1797749418.480816,
   "item:weidian:7401365374": 1797749418.480816,
-  "txt:ralph lauren cap|price7.5€": 1797749418.480816
+  "txt:ralph lauren cap|price7.5€": 1797749418.480816,
+  "item:weidian:7689101141": 1797751834.161073,
+  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1797751834.161073,
+  "item:weidian:7827251883": 1797751834.161073,
+  "txt:saint  article saint laurent lv mi stone island ralph lauren sweater price 15 weidian link usfans link hoobuy link kakobuy lin|price15$": 1797751834.161073,
+  "item:weidian:7804294016": 1797751834.161073,
+  "txt:nike under armour breathable high elasticity sports training 40 styles|price9$": 1797751834.161073,
+  "item:weidian:7812955091": 1797751834.161073,
+  "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1797751834.161073,
+  "item:weidian:7700365683": 1797751834.161073,
+  "txt:darticle|price€9": 1797751834.161073,
+  "item:weidian:7920993049": 1797751834.161073,
+  "txt:nike  nike under armour running quick drying pants suit 8 44 link lovegobuy inscription 95 livraison lovegobuy |nikeunderarmourrunningquickdryingpantssuit8.44€linklovegobuy": 1797751834.161073
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -36755,8 +36821,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
- "tandas": {},
+ "yupoo_cursor": 151,
+ "tandas": {
+  "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
+   {
+    "start": 1797751834.161073,
+    "first": "100",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -37486,7 +37562,8 @@
     "hypeallie/780545",
     "hypeallie/780548",
     "hypeallie/780551",
-    "hypeallie/780557"
+    "hypeallie/780557",
+    "hypeallie/780563"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -37534,7 +37611,14 @@
     "ItaliaUniversal/533130",
     "ItaliaUniversal/533131",
     "ItaliaUniversal/533132",
-    "ItaliaUniversal/533133"
+    "ItaliaUniversal/533133",
+    "ItaliaUniversal/533134",
+    "ItaliaUniversal/533135",
+    "ItaliaUniversal/533136",
+    "ItaliaUniversal/533137",
+    "ItaliaUniversal/533138",
+    "ItaliaUniversal/533139",
+    "ItaliaUniversal/533140"
    ],
    "tg:borgfind": [
     "Borgfind/1406",
@@ -37629,7 +37713,17 @@
     "globalfind/612988",
     "globalfind/612993",
     "globalfind/612999",
-    "globalfind/613005"
+    "globalfind/613005",
+    "globalfind/613074",
+    "globalfind/613078",
+    "globalfind/613079",
+    "globalfind/613082",
+    "globalfind/613083",
+    "globalfind/613084",
+    "globalfind/613087",
+    "globalfind/613088",
+    "globalfind/613089",
+    "globalfind/613090"
    ],
    "yupoo:spjy": [
     "yupoo:spjy:265606515"
@@ -37771,7 +37865,43 @@
     "FashionRep/675944",
     "FashionRep/675948",
     "FashionRep/675952",
-    "FashionRep/675956"
+    "FashionRep/675956",
+    "FashionRep/676000",
+    "FashionRep/676004",
+    "FashionRep/676008",
+    "FashionRep/676012",
+    "FashionRep/676016"
+   ],
+   "tg:daubarfinds": [
+    "daubarfinds/193049",
+    "daubarfinds/193050",
+    "daubarfinds/193051",
+    "daubarfinds/193052",
+    "daubarfinds/193053",
+    "daubarfinds/193054",
+    "daubarfinds/193055",
+    "daubarfinds/193056",
+    "daubarfinds/193057",
+    "daubarfinds/193058"
+   ],
+   "tg:lovegobuyf": [
+    "lovegobuyf/551685",
+    "lovegobuyf/551692",
+    "lovegobuyf/551693",
+    "lovegobuyf/551696",
+    "lovegobuyf/551697",
+    "lovegobuyf/551698",
+    "lovegobuyf/551699",
+    "lovegobuyf/551700",
+    "lovegobuyf/551701",
+    "lovegobuyf/551702",
+    "lovegobuyf/551703",
+    "lovegobuyf/551704",
+    "lovegobuyf/551705",
+    "lovegobuyf/551706",
+    "lovegobuyf/551707",
+    "lovegobuyf/551708",
+    "lovegobuyf/551709"
    ]
   },
   "sent": [
@@ -37796,7 +37926,9 @@
    "tg:goodrepsfinds",
    "tg:modernluxury1",
    "tg:happycnfansabc",
-   "tg:cnfans_csgg"
+   "tg:cnfans_csgg",
+   "tg:fashionrep",
+   "tg:lovegobuyf"
   ],
   "blocked": [
    "tg:cnbuyfinds",
