@@ -1479,18 +1479,22 @@
    "usd": 9.47,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/260082",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.16,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7907521115": 1797760973.5182662,
-  "txt:repshub  repshub official store product lv louis vuitton ralph lauren scarf stone island moncler canada goose arc teryx beanie k|repshubofficialstoreproductlvlouisvuitton,ralphlaurenscarf,s": 1797760973.5182662,
-  "item:weidian:7891405035": 1797760973.5182662,
-  "txt:repshub  repshub official store product pokmon pokemon trading card booster box offer price 5 usfans link kakobuy link oopbuy li|repshubofficialstoreproductpokmonpokemontradingcardboosterbo": 1797760973.5182662,
-  "item:weidian:7688630945": 1797760973.5182662,
-  "txt:gucci wallet|price$8.85": 1797760973.5182662,
   "item:weidian:7515294179": 1797761416.9063876,
   "txt:ralph lauren sweatshirt|price$15": 1797761416.9063876,
   "txt:nike ralph lauren socks high version high quality|price2.39€": 1797762018.549185,
@@ -1521,7 +1525,9 @@
   "item:weidian:7868510965": 1797764421.5955088,
   "txt:chanel beanie louis vuitton lv neo petit damier heritage snug beanie burberry thomas burberry monogram beanie lacoste rib knit beanie polo ral|price5$": 1797764421.5955088,
   "item:weidian:7655551401": 1797764421.5955088,
-  "txt:ysl saint laurent|price9.47$": 1797764421.5955088
+  "txt:ysl saint laurent|price9.47$": 1797764421.5955088,
+  "item:weidian:7872924559": 1797764772.801331,
+  "txt:best spread sheet|price16.16$": 1797764772.801331
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -36300,6 +36306,7 @@
     "99136353",
     "152083510",
     "152083505",
+    "267515291",
     "267203005",
     "266886846",
     "266766752",
@@ -36322,7 +36329,6 @@
     "264345920",
     "264344578",
     "263919192",
-    "263917989",
     "101441230",
     "97914589",
     "97914474",
@@ -36369,6 +36375,7 @@
     "98138623",
     "98138568",
     "98138506",
+    "263917989",
     "263724164"
    ],
    "cats_done": [
@@ -37867,18 +37874,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 189,
- "tandas": {
-  "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
-   {
-    "start": 1797762621.630002,
-    "first": "100",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 150,
+ "tandas": {},
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -38756,7 +38753,8 @@
     "hacoouk/219107",
     "hacoouk/219117",
     "hacoouk/219127",
-    "hacoouk/219137"
+    "hacoouk/219137",
+    "hacoouk/219147"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -39197,7 +39195,20 @@
     "Universalfind/826708",
     "Universalfind/826711",
     "Universalfind/826715",
-    "Universalfind/826719"
+    "Universalfind/826719",
+    "Universalfind/826767",
+    "Universalfind/826771",
+    "Universalfind/826775",
+    "Universalfind/826779",
+    "Universalfind/826780",
+    "Universalfind/826781",
+    "Universalfind/826782",
+    "Universalfind/826783",
+    "Universalfind/826784",
+    "Universalfind/826785",
+    "Universalfind/826786",
+    "Universalfind/826787",
+    "Universalfind/826788"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/379764",
@@ -39209,7 +39220,23 @@
     "hoobuy_find/379770",
     "hoobuy_find/379771",
     "hoobuy_find/379772",
-    "hoobuy_find/379773"
+    "hoobuy_find/379773",
+    "hoobuy_find/379784",
+    "hoobuy_find/379785",
+    "hoobuy_find/379786",
+    "hoobuy_find/379787",
+    "hoobuy_find/379788",
+    "hoobuy_find/379789",
+    "hoobuy_find/379790",
+    "hoobuy_find/379791",
+    "hoobuy_find/379792",
+    "hoobuy_find/379793",
+    "hoobuy_find/379794",
+    "hoobuy_find/379795",
+    "hoobuy_find/379796",
+    "hoobuy_find/379797",
+    "hoobuy_find/379798",
+    "hoobuy_find/379799"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/256885",
@@ -39241,7 +39268,20 @@
     "generalfind/230572",
     "generalfind/230573",
     "generalfind/230574",
-    "generalfind/230575"
+    "generalfind/230575",
+    "generalfind/230601",
+    "generalfind/230605",
+    "generalfind/230608",
+    "generalfind/230611",
+    "generalfind/230612",
+    "generalfind/230613",
+    "generalfind/230614",
+    "generalfind/230615",
+    "generalfind/230616",
+    "generalfind/230617",
+    "generalfind/230618",
+    "generalfind/230619",
+    "generalfind/230620"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:267492962",
@@ -39308,14 +39348,16 @@
     "hipobuyfindsesp/111581",
     "hipobuyfindsesp/111588",
     "hipobuyfindsesp/111593",
-    "hipobuyfindsesp/111598"
+    "hipobuyfindsesp/111598",
+    "hipobuyfindsesp/111599"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
     "daubuyfinds/138395",
     "daubuyfinds/138405",
     "daubuyfinds/138406",
-    "daubuyfinds/138412"
+    "daubuyfinds/138412",
+    "daubuyfinds/138418"
    ],
    "tg:allreplica": [
     "allreplica/12486",
@@ -39346,7 +39388,14 @@
     "pandaxhoobuy/260075",
     "pandaxhoobuy/260076",
     "pandaxhoobuy/260077",
-    "pandaxhoobuy/260078"
+    "pandaxhoobuy/260078",
+    "pandaxhoobuy/260079",
+    "pandaxhoobuy/260080",
+    "pandaxhoobuy/260081",
+    "pandaxhoobuy/260082",
+    "pandaxhoobuy/260083",
+    "pandaxhoobuy/260084",
+    "pandaxhoobuy/260085"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86688",
@@ -39383,7 +39432,9 @@
     "hacooesp/47516",
     "hacooesp/47517",
     "hacooesp/47518",
-    "hacooesp/47523"
+    "hacooesp/47523",
+    "hacooesp/47532",
+    "hacooesp/47533"
    ],
    "yupoo:justinluxury": [
     "yupoo:justinluxury:267498766",
@@ -39636,10 +39687,14 @@
     "SaramartHacooLinks/13658",
     "SaramartHacooLinks/13659",
     "SaramartHacooLinks/13660",
-    "SaramartHacooLinks/13661"
+    "SaramartHacooLinks/13661",
+    "SaramartHacooLinks/13662"
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/7963"
+   ],
+   "yupoo:yupoolyp": [
+    "yupoo:yupoolyp:267515291"
    ]
   },
   "sent": [
@@ -39728,7 +39783,9 @@
    "tg:hoobuy_buy_top_finds",
    "tg:italiauniversal",
    "tg:w2cfinds",
-   "tg:pandabuyfind"
+   "tg:pandabuyfind",
+   "tg:pandaxhoobuy",
+   "tg:hoobuy_find"
   ]
  }
 }
