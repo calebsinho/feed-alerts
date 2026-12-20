@@ -1289,6 +1289,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171597",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171598",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gucci wallet",
+   "link": "https://t.me/FashionRep/676170",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.85,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1339,7 +1369,13 @@
   "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1797759624.8428483,
   "item:weidian:7888585998": 1797759624.8428483,
   "txt:prada gucci gallery dept sweatshirt trousers ring hat|price$8.47": 1797759624.8428483,
-  "txt:margiela shoes mm6 size 36 45 new colorways|margielashoesmm6,size3645newcolorwayshotsales": 1797760215.73695
+  "txt:margiela shoes mm6 size 36 45 new colorways|margielashoesmm6,size3645newcolorwayshotsales": 1797760215.73695,
+  "item:weidian:7907521115": 1797760973.5182662,
+  "txt:repshub  repshub official store product lv louis vuitton ralph lauren scarf stone island moncler canada goose arc teryx beanie k|repshubofficialstoreproductlvlouisvuitton,ralphlaurenscarf,s": 1797760973.5182662,
+  "item:weidian:7891405035": 1797760973.5182662,
+  "txt:repshub  repshub official store product pokmon pokemon trading card booster box offer price 5 usfans link kakobuy link oopbuy li|repshubofficialstoreproductpokmonpokemontradingcardboosterbo": 1797760973.5182662,
+  "item:weidian:7688630945": 1797760973.5182662,
+  "txt:gucci wallet|price$8.85": 1797760973.5182662
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5077,21 +5113,29 @@
     "192203024",
     "192203448",
     "192203718",
-    "267507260",
-    "267507248",
-    "267507235",
-    "267507220",
-    "267507210",
-    "267507197",
-    "267507180",
-    "267507166",
-    "267507145",
-    "267507130",
-    "267507112",
-    "267507089",
-    "267498838",
-    "267498822",
-    "267498804",
+    "267507728",
+    "267507704",
+    "267507690",
+    "267507662",
+    "267507641",
+    "267507618",
+    "267507599",
+    "267507579",
+    "267507563",
+    "267507551",
+    "267507541",
+    "267507530",
+    "267507519",
+    "267507509",
+    "267507500",
+    "267507490",
+    "267507473",
+    "267507458",
+    "267507439",
+    "267507426",
+    "267507405",
+    "267507391",
+    "267507376",
     "192722663",
     "192721816",
     "192721421",
@@ -5155,6 +5199,21 @@
     "255974117",
     "223112242",
     "255973313",
+    "267507260",
+    "267507248",
+    "267507235",
+    "267507220",
+    "267507210",
+    "267507197",
+    "267507180",
+    "267507166",
+    "267507145",
+    "267507130",
+    "267507112",
+    "267507089",
+    "267498838",
+    "267498822",
+    "267498804",
     "267498785",
     "267498766",
     "267229337",
@@ -37609,7 +37668,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 133,
+ "yupoo_cursor": 94,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -38477,7 +38536,8 @@
     "hacoouk/219087",
     "hacoouk/219097",
     "hacoouk/219107",
-    "hacoouk/219117"
+    "hacoouk/219117",
+    "hacoouk/219127"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -38739,7 +38799,14 @@
     "FashionRep/676004",
     "FashionRep/676008",
     "FashionRep/676012",
-    "FashionRep/676016"
+    "FashionRep/676016",
+    "FashionRep/676158",
+    "FashionRep/676161",
+    "FashionRep/676164",
+    "FashionRep/676167",
+    "FashionRep/676170",
+    "FashionRep/676173",
+    "FashionRep/676176"
    ],
    "tg:daubarfinds": [
     "daubarfinds/193049",
@@ -38841,7 +38908,10 @@
     "USFANS_OOPBUY_LITBUY/171588",
     "USFANS_OOPBUY_LITBUY/171589",
     "USFANS_OOPBUY_LITBUY/171590",
-    "USFANS_OOPBUY_LITBUY/171594"
+    "USFANS_OOPBUY_LITBUY/171594",
+    "USFANS_OOPBUY_LITBUY/171597",
+    "USFANS_OOPBUY_LITBUY/171598",
+    "USFANS_OOPBUY_LITBUY/171599"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156395",
@@ -38849,7 +38919,11 @@
     "CNFans_Official_Channel/156399",
     "CNFans_Official_Channel/156400",
     "CNFans_Official_Channel/156401",
-    "CNFans_Official_Channel/156402"
+    "CNFans_Official_Channel/156402",
+    "CNFans_Official_Channel/156406",
+    "CNFans_Official_Channel/156409",
+    "CNFans_Official_Channel/156410",
+    "CNFans_Official_Channel/156411"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1311026",
@@ -39013,7 +39087,17 @@
     "pandaxhoobuy/260057",
     "pandaxhoobuy/260058",
     "pandaxhoobuy/260059",
-    "pandaxhoobuy/260063"
+    "pandaxhoobuy/260063",
+    "pandaxhoobuy/260069",
+    "pandaxhoobuy/260070",
+    "pandaxhoobuy/260071",
+    "pandaxhoobuy/260072",
+    "pandaxhoobuy/260073",
+    "pandaxhoobuy/260074",
+    "pandaxhoobuy/260075",
+    "pandaxhoobuy/260076",
+    "pandaxhoobuy/260077",
+    "pandaxhoobuy/260078"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86688",
@@ -39198,7 +39282,15 @@
     "hacooi/3706",
     "hacooi/3707",
     "hacooi/3708",
-    "hacooi/3709"
+    "hacooi/3709",
+    "hacooi/3710",
+    "hacooi/3711",
+    "hacooi/3712",
+    "hacooi/3713",
+    "hacooi/3714",
+    "hacooi/3715",
+    "hacooi/3716",
+    "hacooi/3717"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1305464",
@@ -39208,7 +39300,13 @@
     "PandaBuy_buy_finds_italia/1305475",
     "PandaBuy_buy_finds_italia/1305478",
     "PandaBuy_buy_finds_italia/1305479",
-    "PandaBuy_buy_finds_italia/1305485"
+    "PandaBuy_buy_finds_italia/1305485",
+    "PandaBuy_buy_finds_italia/1305489",
+    "PandaBuy_buy_finds_italia/1305490",
+    "PandaBuy_buy_finds_italia/1305497",
+    "PandaBuy_buy_finds_italia/1305498",
+    "PandaBuy_buy_finds_italia/1305499",
+    "PandaBuy_buy_finds_italia/1305505"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1292585",
@@ -39216,7 +39314,11 @@
     "HOOBUY_BUY_TOP_FINDS/1292589",
     "HOOBUY_BUY_TOP_FINDS/1292594",
     "HOOBUY_BUY_TOP_FINDS/1292598",
-    "HOOBUY_BUY_TOP_FINDS/1292604"
+    "HOOBUY_BUY_TOP_FINDS/1292604",
+    "HOOBUY_BUY_TOP_FINDS/1292615",
+    "HOOBUY_BUY_TOP_FINDS/1292620",
+    "HOOBUY_BUY_TOP_FINDS/1292621",
+    "HOOBUY_BUY_TOP_FINDS/1292627"
    ]
   },
   "sent": [
