@@ -1689,14 +1689,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior Perfume",
+   "link": "https://t.me/usfansfindofficial/348167",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.34,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7872924559": 1797764772.801331,
-  "txt:best spread sheet|price16.16$": 1797764772.801331,
   "txt:bape 8  bape 8 |bape8€": 1797765019.0829046,
   "item:weidian:7895114451": 1797765019.0829046,
   "txt:ua under armor bape bape x miami jersey dior prada burberry off white moncler nike stussy hellstar eyeball vlone chrome hearts|price5.69$": 1797765019.0829046,
@@ -1727,7 +1735,9 @@
   "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797768027.157405,
   "txt:camisetas nike|camisetasnike€7.12enlacedirectoregistratedesdeesteenlaceyobt": 1797768027.157405,
   "item:weidian:7937136354": 1797768027.157405,
-  "txt:60y cs batch n k dunk surprise boxes special offers|60ycsbatchnkdunksurpriseboxesspecialoffers": 1797768027.157405
+  "txt:60y cs batch n k dunk surprise boxes special offers|60ycsbatchnkdunksurpriseboxesspecialoffers": 1797768027.157405,
+  "item:weidian:7928055664": 1797768588.2439952,
+  "txt:dior perfume|price$12.34": 1797768588.2439952
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38084,18 +38094,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 231,
- "tandas": {
-  "air jordan": [
-   {
-    "start": 1797766690.552579,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 104,
+ "tandas": {},
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -38933,7 +38933,8 @@
     "Borgfind/1409",
     "Borgfind/1410",
     "Borgfind/1411",
-    "Borgfind/1412"
+    "Borgfind/1412",
+    "Borgfind/1413"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2081",
@@ -38942,7 +38943,8 @@
     "cnfans_repscommunity/2084",
     "cnfans_repscommunity/2085",
     "cnfans_repscommunity/2086",
-    "cnfans_repscommunity/2087"
+    "cnfans_repscommunity/2087",
+    "cnfans_repscommunity/2088"
    ],
    "tg:borgfinds": [
     "borgfinds/927590",
@@ -38961,7 +38963,8 @@
     "borgfinds/927603",
     "borgfinds/927604",
     "borgfinds/927605",
-    "borgfinds/927606"
+    "borgfinds/927606",
+    "borgfinds/927607"
    ],
    "tg:hacoouk": [
     "hacoouk/219028",
@@ -38977,7 +38980,8 @@
     "hacoouk/219127",
     "hacoouk/219137",
     "hacoouk/219147",
-    "hacoouk/219157"
+    "hacoouk/219157",
+    "hacoouk/219167"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -39058,7 +39062,14 @@
     "globalfind/613087",
     "globalfind/613088",
     "globalfind/613089",
-    "globalfind/613090"
+    "globalfind/613090",
+    "globalfind/613125",
+    "globalfind/613130",
+    "globalfind/613135",
+    "globalfind/613136",
+    "globalfind/613137",
+    "globalfind/613138",
+    "globalfind/613144"
    ],
    "yupoo:spjy": [
     "yupoo:spjy:265606515"
@@ -39296,7 +39307,8 @@
    "tg:pandabuysng": [
     "pandabuysng/5005",
     "pandabuysng/5010",
-    "pandabuysng/5013"
+    "pandabuysng/5013",
+    "pandabuysng/5016"
    ],
    "yupoo:oujia-factory-supplier": [
     "yupoo:oujia-factory-supplier:267489890",
@@ -39625,7 +39637,9 @@
     "repplug1/887309",
     "repplug1/887310",
     "repplug1/887311",
-    "repplug1/887321"
+    "repplug1/887321",
+    "repplug1/887327",
+    "repplug1/887328"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
@@ -40122,7 +40136,14 @@
     "usfansfindofficial/347920",
     "usfansfindofficial/347921",
     "usfansfindofficial/347922",
-    "usfansfindofficial/347923"
+    "usfansfindofficial/347923",
+    "usfansfindofficial/348155",
+    "usfansfindofficial/348158",
+    "usfansfindofficial/348161",
+    "usfansfindofficial/348164",
+    "usfansfindofficial/348167",
+    "usfansfindofficial/348170",
+    "usfansfindofficial/348173"
    ]
   },
   "sent": [
@@ -40172,7 +40193,8 @@
    "tg:alphafinds",
    "tg:cnfansfranca",
    "tg:cnfansofficial",
-   "tg:hacoo_findss"
+   "tg:hacoo_findss",
+   "tg:usfansfindofficial"
   ],
   "blocked": [
    "tg:cnbuyfinds",
