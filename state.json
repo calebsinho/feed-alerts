@@ -2769,6 +2769,16 @@
    "usd": 6.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749624",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.9,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2789,7 +2799,9 @@
   "item:weidian:7925643670": 1797807620.8210135,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797807620.8210135,
   "item:weidian:7937169654": 1797807620.8210135,
-  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797807620.8210135
+  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797807620.8210135,
+  "item:weidian:7889054053": 1797808818.9239447,
+  "txt:universal top find|price17.9$": 1797808818.9239447
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -39346,7 +39358,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 173,
+ "yupoo_cursor": 134,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -41977,7 +41989,16 @@
     "cnfansuniversal/749526",
     "cnfansuniversal/749530",
     "cnfansuniversal/749535",
-    "cnfansuniversal/749540"
+    "cnfansuniversal/749540",
+    "cnfansuniversal/749624",
+    "cnfansuniversal/749628",
+    "cnfansuniversal/749632",
+    "cnfansuniversal/749636",
+    "cnfansuniversal/749640",
+    "cnfansuniversal/749641",
+    "cnfansuniversal/749642",
+    "cnfansuniversal/749643",
+    "cnfansuniversal/749644"
    ],
    "yupoo:tmf001": [
     "yupoo:tmf001:267562045",
@@ -42221,7 +42242,8 @@
    "yupoo:hotdog-official",
    "tg:davidthetester",
    "tg:hacoofam",
-   "tg:mensinspo"
+   "tg:mensinspo",
+   "tg:cnfansuniversal"
   ],
   "blocked": [
    "tg:cnbuyfinds",
