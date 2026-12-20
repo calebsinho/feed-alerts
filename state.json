@@ -1489,14 +1489,42 @@
    "usd": 16.16,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BAPE —-> 8€",
+   "link": "https://t.me/hacooesp/47546",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.55,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "UA Under Armor / BAPE / Bape x Miami Jersey / Dior /Prada  / Burberry / Off-White / Moncler / Nike / Stussy /Hellstar Eyeball  / Vlone / Chrome Hearts",
+   "link": "https://t.me/allchinabuyfinds/256918",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UA/Under Armour/AJ/Air Jordan/Nike/BAPE/A Bathing Ape/AD/adidas/SUP/Supreme/AY/Alo Yoga/ESS/Essential Gym bag Duffel bag Sports bag Waist pack Backpac",
+   "link": "https://t.me/usfans/127295",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.86,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7515294179": 1797761416.9063876,
-  "txt:ralph lauren sweatshirt|price$15": 1797761416.9063876,
   "txt:nike ralph lauren socks high version high quality|price2.39€": 1797762018.549185,
   "item:weidian:7827251883": 1797762621.630002,
   "txt:saint  article saint laurent lv mi stone island ralph lauren sweater price 15 weidian link usfans link hoobuy link kakobuy lin|price15$": 1797762621.630002,
@@ -1527,7 +1555,11 @@
   "item:weidian:7655551401": 1797764421.5955088,
   "txt:ysl saint laurent|price9.47$": 1797764421.5955088,
   "item:weidian:7872924559": 1797764772.801331,
-  "txt:best spread sheet|price16.16$": 1797764772.801331
+  "txt:best spread sheet|price16.16$": 1797764772.801331,
+  "txt:bape 8  bape 8 |bape8€": 1797765019.0829046,
+  "item:weidian:7895114451": 1797765019.0829046,
+  "txt:ua under armor bape bape x miami jersey dior prada burberry off white moncler nike stussy hellstar eyeball vlone chrome hearts|price5.69$": 1797765019.0829046,
+  "txt:ua under armour aj air jordan nike bape a bathing ape ad adidas sup supreme ay alo yoga ess essential gym bag duffel bag sports bag waist pack backpac|price$11.86": 1797765019.0829046
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -37874,7 +37906,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 150,
+ "yupoo_cursor": 77,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39185,7 +39217,8 @@
     "enlaces_hacoo/38459",
     "enlaces_hacoo/38466",
     "enlaces_hacoo/38475",
-    "enlaces_hacoo/38476"
+    "enlaces_hacoo/38476",
+    "enlaces_hacoo/38481"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -39258,7 +39291,13 @@
     "allchinabuyfinds/256901",
     "allchinabuyfinds/256902",
     "allchinabuyfinds/256903",
-    "allchinabuyfinds/256904"
+    "allchinabuyfinds/256904",
+    "allchinabuyfinds/256916",
+    "allchinabuyfinds/256917",
+    "allchinabuyfinds/256918",
+    "allchinabuyfinds/256919",
+    "allchinabuyfinds/256920",
+    "allchinabuyfinds/256921"
    ],
    "tg:generalfind": [
     "generalfind/230568",
@@ -39281,7 +39320,12 @@
     "generalfind/230617",
     "generalfind/230618",
     "generalfind/230619",
-    "generalfind/230620"
+    "generalfind/230620",
+    "generalfind/230621",
+    "generalfind/230622",
+    "generalfind/230623",
+    "generalfind/230624",
+    "generalfind/230625"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:267492962",
@@ -39434,7 +39478,22 @@
     "hacooesp/47518",
     "hacooesp/47523",
     "hacooesp/47532",
-    "hacooesp/47533"
+    "hacooesp/47533",
+    "hacooesp/47534",
+    "hacooesp/47535",
+    "hacooesp/47536",
+    "hacooesp/47537",
+    "hacooesp/47538",
+    "hacooesp/47539",
+    "hacooesp/47540",
+    "hacooesp/47541",
+    "hacooesp/47542",
+    "hacooesp/47543",
+    "hacooesp/47546",
+    "hacooesp/47547",
+    "hacooesp/47550",
+    "hacooesp/47551",
+    "hacooesp/47552"
    ],
    "yupoo:justinluxury": [
     "yupoo:justinluxury:267498766",
@@ -39499,7 +39558,16 @@
     "usfans/127284",
     "usfans/127285",
     "usfans/127286",
-    "usfans/127290"
+    "usfans/127290",
+    "usfans/127291",
+    "usfans/127292",
+    "usfans/127293",
+    "usfans/127294",
+    "usfans/127295",
+    "usfans/127299",
+    "usfans/127300",
+    "usfans/127301",
+    "usfans/127302"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76526",
@@ -39688,7 +39756,9 @@
     "SaramartHacooLinks/13659",
     "SaramartHacooLinks/13660",
     "SaramartHacooLinks/13661",
-    "SaramartHacooLinks/13662"
+    "SaramartHacooLinks/13662",
+    "SaramartHacooLinks/13663",
+    "SaramartHacooLinks/13664"
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/7963"
@@ -39738,7 +39808,8 @@
    "yupoo:yolo66",
    "yupoo:tianjin-no1",
    "yupoo:crestbuy",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:hacooesp"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -39785,7 +39856,11 @@
    "tg:w2cfinds",
    "tg:pandabuyfind",
    "tg:pandaxhoobuy",
-   "tg:hoobuy_find"
+   "tg:hoobuy_find",
+   "tg:generalfind",
+   "tg:allchinabuyfinds",
+   "tg:saramarthacoolinks",
+   "tg:usfans"
   ]
  }
 }
