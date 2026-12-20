@@ -1739,6 +1739,56 @@
    "usd": 6.75,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402643",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402644",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171607",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171608",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Lacoste Bracelet",
+   "link": "https://t.me/daubuyfinds/138430",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1781,7 +1831,16 @@
   "item:weidian:7887059745": 1797768830.6825225,
   "txt:ralph lauren sweater|price$12.34": 1797768830.6825225,
   "item:weidian:7486130345": 1797768830.6825225,
-  "txt:airpods pro 2|price$6.75": 1797768830.6825225
+  "txt:airpods pro 2|price$6.75": 1797768830.6825225,
+  "item:weidian:7929329835": 1797769219.9487154,
+  "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797769219.9487154,
+  "item:weidian:7929273227": 1797769219.9487154,
+  "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1797769219.9487154,
+  "item:weidian:7910563164": 1797769219.9487154,
+  "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 8 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797769219.9487154,
+  "item:weidian:7851810039": 1797769219.9487154,
+  "txt:repshub  repshub official store product nike ua under armour asics down jacket vest suit40 style high quality offer price 8 usfa|repshubofficialstoreproductnikeuaunderarmourasicsdownjacketv": 1797769219.9487154,
+  "txt:lacoste bracelet|price6.32€": 1797769219.9487154
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5519,6 +5578,29 @@
     "192203024",
     "192203448",
     "192203718",
+    "267526150",
+    "267526120",
+    "267526101",
+    "267526074",
+    "267526053",
+    "267526032",
+    "267526004",
+    "267525984",
+    "267525968",
+    "267525953",
+    "267525931",
+    "267525922",
+    "267525904",
+    "267525886",
+    "267525862",
+    "267525848",
+    "267525831",
+    "267525814",
+    "267525803",
+    "267525786",
+    "267525775",
+    "267525757",
+    "267525741",
     "267511448",
     "267511432",
     "267511414",
@@ -5530,18 +5612,18 @@
     "267511301",
     "267511281",
     "267511264",
-    "267511241",
     "267511228",
     "267511204",
     "267511189",
     "267511133",
     "267511118",
-    "267511098",
     "267511072",
     "267511046",
     "267511039",
-    "267511025",
     "267510986",
+    "267510920",
+    "267510877",
+    "267510859",
     "267509211",
     "267509181",
     "267509151",
@@ -5611,6 +5693,9 @@
     "256209969",
     "256209937",
     "256209890",
+    "267511241",
+    "267511098",
+    "267511025",
     "193603561",
     "240705208",
     "240704738",
@@ -38138,7 +38223,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 212,
+ "yupoo_cursor": 173,
  "tandas": {
   "airpods pro": [
    {
@@ -39422,7 +39507,12 @@
     "USFANS_OOPBUY_LITBUY/171594",
     "USFANS_OOPBUY_LITBUY/171597",
     "USFANS_OOPBUY_LITBUY/171598",
-    "USFANS_OOPBUY_LITBUY/171599"
+    "USFANS_OOPBUY_LITBUY/171599",
+    "USFANS_OOPBUY_LITBUY/171600",
+    "USFANS_OOPBUY_LITBUY/171603",
+    "USFANS_OOPBUY_LITBUY/171607",
+    "USFANS_OOPBUY_LITBUY/171608",
+    "USFANS_OOPBUY_LITBUY/171609"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156395",
@@ -39434,7 +39524,12 @@
     "CNFans_Official_Channel/156406",
     "CNFans_Official_Channel/156409",
     "CNFans_Official_Channel/156410",
-    "CNFans_Official_Channel/156411"
+    "CNFans_Official_Channel/156411",
+    "CNFans_Official_Channel/156412",
+    "CNFans_Official_Channel/156415",
+    "CNFans_Official_Channel/156419",
+    "CNFans_Official_Channel/156420",
+    "CNFans_Official_Channel/156421"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1311026",
@@ -39670,7 +39765,8 @@
     "hipobuyfindsesp/111598",
     "hipobuyfindsesp/111599",
     "hipobuyfindsesp/111603",
-    "hipobuyfindsesp/111613"
+    "hipobuyfindsesp/111613",
+    "hipobuyfindsesp/111614"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
@@ -39680,7 +39776,8 @@
     "daubuyfinds/138412",
     "daubuyfinds/138418",
     "daubuyfinds/138428",
-    "daubuyfinds/138429"
+    "daubuyfinds/138429",
+    "daubuyfinds/138430"
    ],
    "tg:allreplica": [
     "allreplica/12486",
@@ -40255,7 +40352,8 @@
    "tg:cnfansfranca",
    "tg:cnfansofficial",
    "tg:hacoo_findss",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:daubuyfinds"
   ],
   "blocked": [
    "tg:cnbuyfinds",
