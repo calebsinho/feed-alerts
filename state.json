@@ -1219,6 +1219,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Purple Brand Jeans  ( 66 Styles）",
+   "link": "https://t.me/HappycnfansABC/1813359",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【60Y】【CS SL 72 SALE】",
+   "link": "https://tianjin-no1.x.yupoo.com/albums/267500962?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【60Y】【CS DUNK SALE】",
+   "link": "https://tianjin-no1.x.yupoo.com/albums/267501691?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1259,7 +1289,12 @@
   "txt:180y gt batch blcg 10xl 34 46 白黑灰 9110|180ygtbatchblcg10xl34469110factoryspecialofferpromotion": 1797758643.3064296,
   "txt:370y max batch nocta hot step 2 39 47 5 橙色 dz7293|370ymaxbatchnoctahotstep23947.5dz7293factoryspecialofferprom": 1797758643.3064296,
   "item:weidian:7937075848": 1797758643.3064296,
-  "txt:160y pb max batch n k air max shox tl special offers series collection|160ypbmaxbatchnkairmaxshoxtlspecialoffersseriescollection": 1797758643.3064296
+  "txt:160y pb max batch n k air max shox tl special offers series collection|160ypbmaxbatchnkairmaxshoxtlspecialoffersseriescollection": 1797758643.3064296,
+  "item:weidian:7467900509": 1797759021.2735758,
+  "txt:purple brand jeans 66 styles|price17$": 1797759021.2735758,
+  "item:weidian:7933915451": 1797759021.2735758,
+  "txt:60y cs sl 72 sale|60ycssl72salesale": 1797759021.2735758,
+  "txt:60y cs dunk sale|60ycsdunksalesale": 1797759021.2735758
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -13286,6 +13321,8 @@
     "265700159",
     "265602712",
     "265602694",
+    "267502906",
+    "267502900",
     "267502062",
     "267502049",
     "267502036",
@@ -13307,8 +13344,8 @@
     "267361764",
     "267361750",
     "267361737",
-    "267361722",
-    "267361462",
+    "267502698",
+    "267502683",
     "267502403",
     "267502384",
     "267502370",
@@ -13330,8 +13367,6 @@
     "207932091",
     "207932043",
     "207931871",
-    "207931844",
-    "207931814",
     "260049004",
     "260048964",
     "222076431",
@@ -13355,6 +13390,10 @@
     "218006800",
     "218006744",
     "218006671",
+    "267361722",
+    "267361462",
+    "207931844",
+    "207931814",
     "267361446",
     "267361423",
     "207931134",
@@ -31526,6 +31565,8 @@
    ],
    "cats_at": 1797699330.4959774,
    "seen": [
+    "267501691",
+    "267500962",
     "267357689",
     "267355714",
     "267354159",
@@ -31644,8 +31685,6 @@
     "220394929",
     "220290155",
     "219583976",
-    "219505975",
-    "219330698",
     "245016625",
     "247152266",
     "216211527",
@@ -31711,6 +31750,8 @@
     "265591754",
     "265589608",
     "265589432",
+    "219505975",
+    "219330698",
     "266889819",
     "219043890",
     "215476871",
@@ -37461,7 +37502,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 164,
+ "yupoo_cursor": 125,
  "tandas": {
   "air jordan": [
    {
@@ -38269,7 +38310,8 @@
     "hypeallie/780563",
     "hypeallie/780569",
     "hypeallie/780575",
-    "hypeallie/780580"
+    "hypeallie/780580",
+    "hypeallie/780586"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -38741,7 +38783,9 @@
     "yupoo:repsunofficial:267485034"
    ],
    "yupoo:tianjin-no1": [
-    "yupoo:tianjin-no1:267486592"
+    "yupoo:tianjin-no1:267486592",
+    "yupoo:tianjin-no1:267500962",
+    "yupoo:tianjin-no1:267501691"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:253686081"
@@ -38791,7 +38835,8 @@
     "enlaces_hacoo/38415",
     "enlaces_hacoo/38420",
     "enlaces_hacoo/38427",
-    "enlaces_hacoo/38430"
+    "enlaces_hacoo/38430",
+    "enlaces_hacoo/38433"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -38885,10 +38930,12 @@
     "yupoo:onfind:267500923"
    ],
    "tg:hipobuyfindsesp": [
-    "hipobuyfindsesp/111580"
+    "hipobuyfindsesp/111580",
+    "hipobuyfindsesp/111581"
    ],
    "tg:daubuyfinds": [
-    "daubuyfinds/138389"
+    "daubuyfinds/138389",
+    "daubuyfinds/138395"
    ],
    "tg:allreplica": [
     "allreplica/12486"
@@ -39009,6 +39056,17 @@
     "yupoo:yolo66:197522827",
     "yupoo:yolo66:197522829",
     "yupoo:yolo66:266417100"
+   ],
+   "tg:happycnfansabc": [
+    "HappycnfansABC/1813353",
+    "HappycnfansABC/1813354",
+    "HappycnfansABC/1813355",
+    "HappycnfansABC/1813356",
+    "HappycnfansABC/1813357",
+    "HappycnfansABC/1813358",
+    "HappycnfansABC/1813359",
+    "HappycnfansABC/1813360",
+    "HappycnfansABC/1813361"
    ]
   },
   "sent": [
@@ -39049,7 +39107,8 @@
    "tg:canfansoopbuy",
    "tg:cssbuyfinds",
    "tg:usfans",
-   "yupoo:yolo66"
+   "yupoo:yolo66",
+   "yupoo:tianjin-no1"
   ],
   "blocked": [
    "tg:cnbuyfinds",
