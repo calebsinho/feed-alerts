@@ -15,6 +15,13 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - name: Probar el traductor
+        run: |
+          python -c "
+          import time, bot
+          for t in ['特价 夏季短袖T恤 652506', '清仓区', 'Распродажа кроссовок', 'Nike Dunk Low']:
+              t0 = time.time(); print(repr(t), '->', repr(bot.to_english(t)), f'{time.time()-t0:.2f} s')
+          "
       - name: Avisos de las últimas 6 h, contando links convertibles
         env:
           DRY_RUN: "1"
