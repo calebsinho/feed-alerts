@@ -17,11 +17,12 @@ import { useThree } from "@react-three/fiber";
 import { Bloom, EffectComposer } from "@react-three/postprocessing";
 import * as THREE from "three";
 import { FUENTE, useFuente } from "./Find";
+import { Persona, TipoPersona } from "./Personas";
 
 // Estante que se arma bloque a bloque: bordes de neón, se pinta, se apaga, se prende
 // y aparece el producto arriba. Estilo 3D de dibujo animado con brillo (bloom).
 export type Estilo = "ciudad" | "pieza" | "tienda" | "liminal" | "atardecer";
-export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string };
+export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string; persona?: TipoPersona };
 
 // Cada ambiente: fondo, niebla, piso y color de neón por defecto. El estante siempre es grafito.
 const AMBIENTES: Record<Estilo, { fondo: string; niebla: [number, number]; piso: string; acento: string; luz: number; grilla?: [string, string] }> = {
@@ -77,14 +78,17 @@ const useTextura = (archivo: string) => {
   return tex;
 };
 
-const Camara: React.FC = () => {
+const Camara: React.FC<{ conPersona?: boolean }> = ({ conPersona }) => {
   const f = useCurrentFrame();
   const { camera } = useThree();
   const a = interpolate(f, [0, 120], [-0.55, 0.35], { easing: Easing.inOut(Easing.sin) });
   const r = interpolate(f, [0, 120], [11.5, 9.8]);
   const h = interpolate(f, [0, 120], [2.9, 2.2]);
   camera.position.set(Math.sin(a) * r, h + Math.sin(f / 17) * 0.05, Math.cos(a) * r);
-  camera.lookAt(0, 3.0 + Math.sin(f / 23) * 0.03, 0);
+  const dx = conPersona ? 1.3 : 0;
+  if (conPersona) camera.position.multiplyScalar(1.18);
+  camera.position.x += dx;
+  camera.lookAt(dx, 3.0 + Math.sin(f / 23) * 0.03, 0);
   return null;
 };
 
@@ -289,7 +293,8 @@ const Escena: React.FC<BloquesProps> = (p) => {
       <ambientLight intensity={(0.35 * prendido + 0.05) * amb.luz} color={estilo === "tienda" ? "#fff4e6" : "#8a7cff"} />
       <pointLight position={[3, 5, 4]} intensity={60 * prendido * amb.luz} color={estilo === "tienda" ? "#fff1dc" : "#ffd9f2"} />
       <pointLight position={[-4, 3, 2]} intensity={40 * prendido * amb.luz} color={estilo === "tienda" ? "#ffe2c2" : "#9fb8ff"} />
-      <Camara />
+      <Camara conPersona={!!p.persona} />
+      {p.persona && <Persona tipo={p.persona} acento={acento} pos={[2.9, 0, 1.2]} />}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.05, 0]}>
         <planeGeometry args={[60, 60]} />
         <meshStandardMaterial color={amb.piso} roughness={estilo === "liminal" ? 0.25 : 0.8} />
