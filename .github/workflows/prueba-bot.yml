@@ -33,12 +33,16 @@ jobs:
           avisos = txt.split("----\n")[1:]
           tg = [b for b in avisos if "Ver en Telegram" in b]
           yp = [b for b in avisos if "Ver álbum en Yupoo" in b]
-          con = lambda bs: sum("🛒 CSSBuy" in b for b in bs)
+          con = lambda bs: sum("🛒 " in b for b in bs)
           print(f"AVISOS {len(avisos)} · con link CSSBuy {con(avisos)}")
           print(f"TELEGRAM {len(tg)} · con link {con(tg)}")
           print(f"YUPOO {len(yp)} · con link {con(yp)}")
+          print(f"TRADUCIDOS {sum('🇬🇧' in b for b in avisos)} · YUPOO_CON_SECCION_TRADUCIDA {sum('section' in b and '(' in b.split('section')[1][:40] for b in avisos)}")
           for b in avisos:
-              if "🛒 CSSBuy" in b:
+              if "🇬🇧" in b:
+                  print("EJEMPLO_TRAD ----\n" + b[:1500]); break
+          for b in avisos:
+              if "🛒 " in b:
                   print("EJEMPLO ----\n" + b[:1500]); break
           PY
           grep -o 'https://www.cssbuy.com/[^ "]*' salida.txt | head -5 || true

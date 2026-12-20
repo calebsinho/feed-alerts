@@ -376,6 +376,25 @@ EMOJI_MEANING = {
     "😀": "confianza media (60-69%)",
     "🙂": "confianza baja (menos de 60%)",
 }
+# Lo mismo en inglés (para los avisos bilingües).
+EMOJI_MEANING_EN = {
+    "🐛": "price error",
+    "🌊": "flooded or glitchy",
+    "💸": "low price",
+    "🏷️": "clearance",
+    "🔥": "steal",
+    "🇨🇳": "post in Chinese",
+    "⏰": "urgent or restock",
+    "🎯": "on your wishlist",
+    "⭐️": "very high trust (80%+)",
+    "😁": "high trust (70-79%)",
+    "😀": "medium trust (60-69%)",
+    "🙂": "low trust (under 60%)",
+}
+
+# Idioma de los avisos: "es" (español), "en" (inglés) o "es+en" (los dos: "español / english").
+# Los títulos en chino u otro alfabeto se traducen al inglés (traductor web de Google, sin clave).
+LANG = "es+en"
 
 # ------------------------------------------------------------- texto de relleno
 # Líneas publicitarias que los canales repiten en TODOS los posts

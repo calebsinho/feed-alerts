@@ -434,7 +434,11 @@ def post_link(post):
 
 def post_source(post):
     if post.get("yupoo"):
-        sec = f" · sección {post['sale_cat']}" if post.get("sale_cat") else ""
+        cat = post.get("sale_cat") or ""
+        cat_en = to_english(cat)
+        if cat_en:
+            cat = f"{cat} ({cat_en})"
+        sec = f" · {tr('sección', 'section')} {cat}" if cat else ""
         return f"{yupoo.EMOJI} Yupoo: {post['yupoo']}{sec}"
     if post.get("source"):
         return f"📢 t.me/{post['source']}"
@@ -815,8 +819,59 @@ def legend(emojis):
     parts = []
     for e, meaning in config.EMOJI_MEANING.items():
         if e in emojis and not e in ("⭐️", "😁", "😀", "🙂"):
-            parts.append(f"{e} {meaning}")
+            parts.append(f"{e} {tr(meaning, config.EMOJI_MEANING_EN.get(e, meaning))}")
     return " · ".join(parts)
+
+
+# ------------------------------------------------------------ idioma de los avisos
+
+def tr(es, en):
+    """Texto según config.LANG: "es", "en" o "es+en" (los dos, 'español / english')."""
+    lang = getattr(config, "LANG", "es")
+    return en if lang == "en" else f"{es} / {en}" if lang == "es+en" else es
+
+
+NON_LATIN_RE = re.compile(r"[\u0400-\u04ff\u0e00-\u0e7f\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+_TR_CACHE = {}
+_TR_BUDGET = [30]  # máximo de traducciones por corrida, para no tardar de más
+
+
+def to_english(text):
+    """Traduce al inglés un texto en chino, ruso, coreano... con el traductor web de
+    Google (sin clave). Si falla o no hace falta, devuelve None y el aviso sale igual."""
+    text = (text or "").strip()
+    if (getattr(config, "LANG", "es") == "es" or not text or not NON_LATIN_RE.search(text)):
+        return None
+    if text in _TR_CACHE:
+        return _TR_CACHE[text]
+    if _TR_BUDGET[0] <= 0:
+        return None
+    _TR_BUDGET[0] -= 1
+    out = None
+    try:
+        r = requests.get("https://translate.googleapis.com/translate_a/single",
+                         params={"client": "gtx", "sl": "auto", "tl": "en", "dt": "t", "q": text[:500]},
+                         headers={"User-Agent": BROWSER_UA}, timeout=5)
+        if r.ok:
+            out = "".join(part[0] for part in r.json()[0] if part and part[0]).strip() or None
+    except (requests.RequestException, ValueError, IndexError, TypeError) as e:
+        print(f"[traducir] falló: {e.__class__.__name__}", file=sys.stderr)
+    _TR_CACHE[text] = out
+    return out
+
+
+WHY_EN = [("canal grande", "big channel"), ("vistas", "views"), ("sub de compra-venta", "buy/sell sub"),
+          ("sub grande", "big sub"), ("link de tienda conocida", "known store link"),
+          ("link raro", "odd link"), ("cuenta veterana", "veteran account"),
+          ("cuenta de", "account age"), ("días", "days")]
+
+
+def why_text(why):
+    es = " · ".join(why)
+    en = es
+    for a, b in WHY_EN:
+        en = en.replace(a, b)
+    return tr(es, en) if en != es else es
 
 
 def format_message(post, info):
@@ -824,12 +879,16 @@ def format_message(post, info):
     sub = html.escape(post_source(post))
     lines = []
     if info.get("wish"):
-        lines.append(f"🎯 <b>LISTA DE DESEOS</b> · {html.escape(', '.join(info['wish']))}")
+        lines.append(f"🎯 <b>{tr('LISTA DE DESEOS', 'WISHLIST')}</b> · {html.escape(', '.join(info['wish']))}")
     if info.get("real"):
-        lines.append("✅ <b>OFERTA REAL</b>")
+        lines.append(f"✅ <b>{tr('OFERTA REAL', 'REAL DEAL')}</b>")
     else:
-        lines.append("🤔 <b>Posible precio normal</b> (barato, pero no dice que esté rebajado)")
+        lines.append(f"🤔 <b>{tr('Posible precio normal', 'Maybe regular price')}</b> "
+                     f"({tr('barato, pero no dice que esté rebajado', 'cheap, but not marked as on sale')})")
     lines.append(f"{info['emojis']} <b>{title}</b>")
+    title_en = to_english(post.get("title", ""))
+    if title_en:
+        lines.append(f"🇬🇧 <i>{html.escape(title_en)}</i>")
     lg = legend(info["emojis"])
     if lg:
         lines.append(f"<i>{lg}</i>")
@@ -838,8 +897,8 @@ def format_message(post, info):
     if cmp_:
         before, now, cur = cmp_
         pct = round((1 - now / before) * 100)
-        lines.append(f"💰 Antes: <s>{html.escape(_fmt(cur, before))}</s> → "
-                     f"Ahora: <b>{html.escape(_fmt(cur, now))}</b> (-{pct}%)")
+        lines.append(f"💰 {tr('Antes', 'Before')}: <s>{html.escape(_fmt(cur, before))}</s> → "
+                     f"{tr('Ahora', 'Now')}: <b>{html.escape(_fmt(cur, now))}</b> (-{pct}%)")
     elif info["prices"]:
         shown = ", ".join(price_label(p) for p in info["prices"])
         lines.append(f"💰 {html.escape(shown)}")
@@ -849,14 +908,16 @@ def format_message(post, info):
         vs = ""
         if usd is not None and ref:
             diff = round((1 - usd / ref) * 100)
-            vs = (f" → <b>{diff}% menos</b>" if diff > 0 else
-                  f" → {-diff}% más caro" if diff < 0 else " → igual al normal")
-        lines.append(f"📊 Normal en reps: ~US${_num(ref)} ({html.escape(name)}){vs}")
+            vs = (f" → <b>{diff}% {tr('menos', 'less')}</b>" if diff > 0 else
+                  f" → {-diff}% {tr('más caro', 'more')}" if diff < 0 else
+                  f" → {tr('igual al normal', 'same as usual')}")
+        lines.append(f"📊 {tr('Normal en reps', 'Usual rep price')}: ~US${_num(ref)} ({html.escape(name)}){vs}")
     t_emoji, t_pct, t_why = info.get("trust") or trust(post)
     t_name = config.EMOJI_MEANING.get(t_emoji, "").split(" (")[0].replace("confianza ", "")
-    lines.append(f"{t_emoji} Confianza {t_pct}% ({t_name})")
+    t_name_en = config.EMOJI_MEANING_EN.get(t_emoji, "").split(" (")[0].replace(" trust", "")
+    lines.append(f"{t_emoji} {tr('Confianza', 'Trust')} {t_pct}% ({tr(t_name, t_name_en)})")
     if t_why:
-        lines.append("   ↳ " + html.escape(" · ".join(t_why)))
+        lines.append("   ↳ " + html.escape(why_text(t_why)))
     if info["keywords"]:
         lines.append("🔎 " + html.escape(", ".join(info["keywords"])))
     return "\n".join(lines)
@@ -869,13 +930,15 @@ def buttons(post, info):
         text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
         item = find_item(unquote(unquote(text)))
     if item:  # con link de producto: el botón de CSSBuy con tu código va arriba
-        rows.append([{"text": "🛒 Comprar en CSSBuy", "url": cssbuy_link(item[0], item[1])}])
-    label = (f"{yupoo.EMOJI} Ver álbum en Yupoo" if post.get("yupoo") else
-             "🔗 Ver en Telegram" if post.get("source") else "🔗 Ver post en Reddit")
+        rows.append([{"text": "🛒 " + tr("Comprar en CSSBuy", "Buy on CSSBuy"),
+                      "url": cssbuy_link(item[0], item[1])}])
+    label = (f"{yupoo.EMOJI} " + tr("Ver álbum en Yupoo", "View Yupoo album") if post.get("yupoo") else
+             "🔗 " + tr("Ver en Telegram", "View on Telegram") if post.get("source") else
+             "🔗 " + tr("Ver post en Reddit", "View on Reddit"))
     rows.append([{"text": label, "url": post_link(post)}])
     invite = getattr(config, "CSSBUY_INVITE", "")
     if invite:  # quien se registra con este link queda a tu nombre en CSSBuy
-        rows.append([{"text": "📝 Registrarse en CSSBuy", "url": invite}])
+        rows.append([{"text": "📝 " + tr("Registrarse en CSSBuy", "Sign up on CSSBuy"), "url": invite}])
     return {"inline_keyboard": rows}
 
 
@@ -1393,7 +1456,8 @@ def main():
         photo_bytes = None if photo else yupoo_photo(p)
         msg = format_message(p, info)
         if first_of_day(st, p, now):
-            msg = "1️⃣ <b>Primer post del día</b> de esta fuente\n" + msg
+            msg = (f"1️⃣ <b>{tr('Primer post del día', 'First post today')}</b> "
+                   f"{tr('de esta fuente', 'from this source')}\n" + msg)
         send_telegram(msg, buttons(p, info), photo, photo_bytes)
         sent += 1
 
