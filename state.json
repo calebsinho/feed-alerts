@@ -2609,6 +2609,26 @@
    "usd": 6.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Cómodo Gorro The North Face",
+   "link": "https://t.me/hacoofam/3772",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.75,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Camiseta Carhartt Desgastada",
+   "link": "https://t.me/hacoofam/3773",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.11,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2619,7 +2639,9 @@
   "item:weidian:7925643670": 1797795617.8021867,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797795617.8021867,
   "item:weidian:7937169654": 1797795617.8021867,
-  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797795617.8021867
+  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797795617.8021867,
+  "txt:comodo gorro the north face|comodogorrothenorthfacetnfgorro,gorrolana,thenorthfacegorro,": 1797797438.3439434,
+  "txt:camiseta carhartt desgastada|camisetacarharttdesgastadacamisetacarhartt,carhartttshirt,ca": 1797797438.3439434
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -39176,7 +39198,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 191,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -41323,7 +41345,14 @@
     "hacoofam/3768",
     "hacoofam/3769",
     "hacoofam/3770",
-    "hacoofam/3771"
+    "hacoofam/3771",
+    "hacoofam/3772",
+    "hacoofam/3773",
+    "hacoofam/3774",
+    "hacoofam/3775",
+    "hacoofam/3776",
+    "hacoofam/3777",
+    "hacoofam/3778"
    ],
    "tg:saramarthacoolinks": [
     "SaramartHacooLinks/13638",
@@ -41975,7 +42004,8 @@
    "tg:cnfanssfind",
    "tg:hoobuyofficial",
    "yupoo:hotdog-official",
-   "tg:davidthetester"
+   "tg:davidthetester",
+   "tg:hacoofam"
   ],
   "blocked": [
    "tg:cnbuyfinds",
