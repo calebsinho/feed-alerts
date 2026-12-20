@@ -106,7 +106,7 @@ const Maniqui: React.FC = () => {
 };
 
 // Silueta negra con contorno de neón (malla del lado de atrás, un poco más grande).
-const Silueta: React.FC<{ acento: string }> = ({ acento }) => {
+const Silueta: React.FC<{ acento: string; ojos?: boolean }> = ({ acento, ojos }) => {
   const { resp, brazo } = usePose();
   const borde = new THREE.Color(acento).multiplyScalar(2.2);
   const parte = (geo: React.ReactNode, pos: [number, number, number], rot: [number, number, number] = [0, 0, 0], k: string) => (
@@ -124,6 +124,13 @@ const Silueta: React.FC<{ acento: string }> = ({ acento }) => {
   return (
     <group position={[0, resp, 0]}>
       {parte(<sphereGeometry args={[0.28, 24, 24]} />, [0, 2.8, 0], undefined, "c")}
+      {ojos &&
+        [0.1, -0.1].map((x) => (
+          <mesh key={x} position={[x, 2.84, 0.25]} scale={[1, 1.5, 0.6]}>
+            <sphereGeometry args={[0.045, 16, 16]} />
+            <meshBasicMaterial color={new THREE.Color("#ffffff").multiplyScalar(2.5)} toneMapped={false} />
+          </mesh>
+        ))}
       {parte(<capsuleGeometry args={[0.32, 0.6, 8, 16]} />, [0, 1.95, 0], undefined, "t")}
       {parte(<capsuleGeometry args={[0.09, 0.75, 8, 12]} />, [-0.48, 2.05, 0], [0, 0, brazo], "bd")}
       {parte(<capsuleGeometry args={[0.09, 0.75, 8, 12]} />, [0.46, 1.9, 0], [0, 0, -0.12], "bi")}
@@ -173,14 +180,14 @@ const Caricatura: React.FC = () => {
   );
 };
 
-export const Persona: React.FC<{ tipo: TipoPersona; acento: string; pos: [number, number, number] }> = ({ tipo, acento, pos }) => {
+export const Persona: React.FC<{ tipo: TipoPersona; acento: string; pos: [number, number, number]; ojos?: boolean }> = ({ tipo, acento, pos, ojos }) => {
   const { giro } = usePose();
   return (
     <group position={pos} rotation={[0, -0.35 + giro, 0]}>
       {tipo === "bloques" && <Bloques acento={acento} />}
       {tipo === "lowpoly" && <LowPoly />}
       {tipo === "maniqui" && <Maniqui />}
-      {tipo === "silueta" && <Silueta acento={acento} />}
+      {tipo === "silueta" && <Silueta acento={acento} ojos={ojos} />}
       {tipo === "caricatura" && <Caricatura />}
     </group>
   );

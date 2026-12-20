@@ -22,7 +22,7 @@ import { Persona, TipoPersona } from "./Personas";
 // Estante que se arma bloque a bloque: bordes de neón, se pinta, se apaga, se prende
 // y aparece el producto arriba. Estilo 3D de dibujo animado con brillo (bloom).
 export type Estilo = "ciudad" | "pieza" | "tienda" | "liminal" | "atardecer";
-export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string; persona?: TipoPersona };
+export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string; persona?: TipoPersona; personaColor?: string; personaOjos?: boolean };
 
 // Cada ambiente: fondo, niebla, piso y color de neón por defecto. El estante siempre es grafito.
 const AMBIENTES: Record<Estilo, { fondo: string; niebla: [number, number]; piso: string; acento: string; luz: number; grilla?: [string, string] }> = {
@@ -294,7 +294,7 @@ const Escena: React.FC<BloquesProps> = (p) => {
       <pointLight position={[3, 5, 4]} intensity={60 * prendido * amb.luz} color={estilo === "tienda" ? "#fff1dc" : "#ffd9f2"} />
       <pointLight position={[-4, 3, 2]} intensity={40 * prendido * amb.luz} color={estilo === "tienda" ? "#ffe2c2" : "#9fb8ff"} />
       <Camara conPersona={!!p.persona} />
-      {p.persona && <Persona tipo={p.persona} acento={acento} pos={[2.9, 0, 1.2]} />}
+      {p.persona && <Persona tipo={p.persona} acento={p.personaColor ?? acento} ojos={p.personaOjos} pos={[2.9, 0, 1.2]} />}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.05, 0]}>
         <planeGeometry args={[60, 60]} />
         <meshStandardMaterial color={amb.piso} roughness={estilo === "liminal" ? 0.25 : 0.8} />
