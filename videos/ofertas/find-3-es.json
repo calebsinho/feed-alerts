@@ -1,0 +1,49 @@
+{
+  "idioma": "es",
+  "find_n": 3,
+  "hook": "¿Cuánto pagarías por unas Jordan 4 Black Cat?",
+  "hook_b": "Las Black Cat que todos quieren",
+  "precio_antes": "220",
+  "precio_ahora": "19.43",
+  "moneda": "US$",
+  "producto": "Jordan 4 Black Cat",
+  "modelo": "Jordan 4 Black Cat",
+  "mostrar_modelo": true,
+  "fotoArchivo": "producto-3.png",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2.91,
+      "tipo": "3d",
+      "texto": "Todo negro, el clásico",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 2.91,
+      "hasta_s": 6.17,
+      "tipo": "3d",
+      "texto": "Talles 36 al 46",
+      "camara": "girar",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 6.17,
+      "hasta_s": 10.46,
+      "tipo": "precio",
+      "texto": "Acá salen",
+      "camara": "alejar",
+      "sfx": "caja"
+    },
+    {
+      "desde_s": 10.46,
+      "hasta_s": 13.47,
+      "tipo": "cta",
+      "texto": "Todas las ofertas en el canal: link en el perfil",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
+  ],
+  "cta": "Todas las ofertas en el canal: link en el perfil",
+  "color_acento": "#b6ff3b"
+}
