@@ -1875,13 +1875,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7634948223": 1797768027.157405,
-  "txt:lv beanie knitted hat moncler three piece set|price4$": 1797768027.157405,
-  "item:weidian:7650755011": 1797768027.157405,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797768027.157405,
-  "txt:camisetas nike|camisetasnike€7.12enlacedirectoregistratedesdeesteenlaceyobt": 1797768027.157405,
-  "item:weidian:7937136354": 1797768027.157405,
-  "txt:60y cs batch n k dunk surprise boxes special offers|60ycsbatchnkdunksurpriseboxesspecialoffers": 1797768027.157405,
   "item:weidian:7928055664": 1797768588.2439952,
   "txt:dior perfume|price$12.34": 1797768588.2439952,
   "item:weidian:7813513892": 1797768830.6825225,
@@ -38308,7 +38301,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 218,
+ "yupoo_cursor": 147,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39068,7 +39061,15 @@
     "hoobuyofficial/247747",
     "hoobuyofficial/247748",
     "hoobuyofficial/247755",
-    "hoobuyofficial/247756"
+    "hoobuyofficial/247756",
+    "hoobuyofficial/247762",
+    "hoobuyofficial/247766",
+    "hoobuyofficial/247770",
+    "hoobuyofficial/247771",
+    "hoobuyofficial/247776",
+    "hoobuyofficial/247781",
+    "hoobuyofficial/247782",
+    "hoobuyofficial/247783"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820024",
@@ -39198,7 +39199,8 @@
     "hacoouk/219147",
     "hacoouk/219157",
     "hacoouk/219167",
-    "hacoouk/219177"
+    "hacoouk/219177",
+    "hacoouk/219187"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -39658,7 +39660,8 @@
     "enlaces_hacoo/38476",
     "enlaces_hacoo/38481",
     "enlaces_hacoo/38485",
-    "enlaces_hacoo/38491"
+    "enlaces_hacoo/38491",
+    "enlaces_hacoo/38492"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -40414,7 +40417,9 @@
     "usfansfindofficial/348194",
     "usfansfindofficial/348197",
     "usfansfindofficial/348200",
-    "usfansfindofficial/348203"
+    "usfansfindofficial/348203",
+    "usfansfindofficial/348206",
+    "usfansfindofficial/348209"
    ],
    "tg:cnfans_findsss": [
     "cnfans_findsss/88984",
@@ -40459,6 +40464,31 @@
     "BestUSFansFIND/14553",
     "BestUSFansFIND/14554",
     "BestUSFansFIND/14555"
+   ],
+   "tg:repreviews0": [
+    "repreviews0/108711",
+    "repreviews0/108712",
+    "repreviews0/108713",
+    "repreviews0/108714",
+    "repreviews0/108715",
+    "repreviews0/108716",
+    "repreviews0/108717",
+    "repreviews0/108718",
+    "repreviews0/108719",
+    "repreviews0/108720",
+    "repreviews0/108721",
+    "repreviews0/108722",
+    "repreviews0/108723",
+    "repreviews0/108724",
+    "repreviews0/108725",
+    "repreviews0/108726",
+    "repreviews0/108727",
+    "repreviews0/108728",
+    "repreviews0/108729"
+   ],
+   "tg:kakobuyfinds": [
+    "kakobuyfinds/6815",
+    "kakobuyfinds/6819"
    ]
   },
   "sent": [
@@ -40569,7 +40599,8 @@
    "tg:hacoo_findss",
    "tg:happycnfansabc",
    "tg:alphafinds",
-   "tg:repfound"
+   "tg:repfound",
+   "tg:usfansfindofficial"
   ]
  }
 }
