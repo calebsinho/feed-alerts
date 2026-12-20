@@ -979,6 +979,56 @@
    "usd": 6.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/260049",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren/Moncler/Louis Vuitton/Dior/",
+   "link": "https://t.me/CnFansFindsForYouu/86688",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.1,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Purple Brand Jeans",
+   "link": "https://t.me/CnFansFindsForYouu/86690",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AF1/Air Force 1 x Supreme",
+   "link": "https://t.me/CnFansFindsForYouu/86696",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.59,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cómodo Sombrero Carhartt",
+   "link": "https://t.me/canfansoopbuy/7421",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.65,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1020,7 +1070,13 @@
   "item:weidian:7937071642": 1797754836.600618,
   "txt:130y pb max batch n k air max plus special offers series collection|130ypbmaxbatchnkairmaxplusspecialoffersseriescollection": 1797754836.600618,
   "item:weidian:7540376947": 1797756017.6941833,
-  "txt:patagonia bag|price6.00$": 1797756017.6941833
+  "txt:patagonia bag|price6.00$": 1797756017.6941833,
+  "item:weidian:7872924559": 1797757823.228812,
+  "txt:best spread sheet|price5$": 1797757823.228812,
+  "txt:ralph lauren moncler louis vuitton dior|precio14.13€": 1797757823.228812,
+  "txt:purple brand jeans|precio12.41€": 1797757823.228812,
+  "txt:nike af1 air force 1 x supreme|precio10.84€": 1797757823.228812,
+  "txt:comodo sombrero carhartt|comodosombrerocarharttsombrerotrabajo,sombrerolana,carhartts": 1797757823.228812
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -4758,6 +4814,11 @@
     "192203024",
     "192203448",
     "192203718",
+    "267498838",
+    "267498822",
+    "267498804",
+    "267498785",
+    "267498766",
     "267229337",
     "267229327",
     "267229315",
@@ -4877,7 +4938,7 @@
      "🔥🔥 ON SALES"
     ]
    ],
-   "cats_at": 1797670873.473202,
+   "cats_at": 1797757846.712468,
    "seen": [
     "264288792",
     "197808145",
@@ -26098,6 +26159,12 @@
     "234128341",
     "224796251",
     "224796217",
+    "267500923",
+    "267500754",
+    "267500570",
+    "267500215",
+    "267500105",
+    "267499975",
     "267497577",
     "267497107",
     "267496907",
@@ -37190,7 +37257,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 111,
+ "yupoo_cursor": 46,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -38021,7 +38088,8 @@
     "hacoouk/219067",
     "hacoouk/219077",
     "hacoouk/219087",
-    "hacoouk/219097"
+    "hacoouk/219097",
+    "hacoouk/219107"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -38238,7 +38306,13 @@
     "w2cFinds/931865",
     "w2cFinds/931868",
     "w2cFinds/931871",
-    "w2cFinds/931874"
+    "w2cFinds/931874",
+    "w2cFinds/931923",
+    "w2cFinds/931927",
+    "w2cFinds/931930",
+    "w2cFinds/931933",
+    "w2cFinds/931937",
+    "w2cFinds/931941"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:267485864",
@@ -38401,7 +38475,8 @@
     "enlaces_hacoo/38410",
     "enlaces_hacoo/38415",
     "enlaces_hacoo/38420",
-    "enlaces_hacoo/38427"
+    "enlaces_hacoo/38427",
+    "enlaces_hacoo/38430"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -38485,7 +38560,13 @@
     "yupoo:onfind:267496705",
     "yupoo:onfind:267496907",
     "yupoo:onfind:267497107",
-    "yupoo:onfind:267497577"
+    "yupoo:onfind:267497577",
+    "yupoo:onfind:267499975",
+    "yupoo:onfind:267500105",
+    "yupoo:onfind:267500215",
+    "yupoo:onfind:267500570",
+    "yupoo:onfind:267500754",
+    "yupoo:onfind:267500923"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111580"
@@ -38495,6 +38576,63 @@
    ],
    "tg:allreplica": [
     "allreplica/12486"
+   ],
+   "tg:repplug1": [
+    "repplug1/887308"
+   ],
+   "tg:pandaxhoobuy": [
+    "pandaxhoobuy/260049",
+    "pandaxhoobuy/260050",
+    "pandaxhoobuy/260054",
+    "pandaxhoobuy/260055",
+    "pandaxhoobuy/260056",
+    "pandaxhoobuy/260057",
+    "pandaxhoobuy/260058",
+    "pandaxhoobuy/260059",
+    "pandaxhoobuy/260063"
+   ],
+   "tg:cnfansfindsforyouu": [
+    "CnFansFindsForYouu/86688",
+    "CnFansFindsForYouu/86689",
+    "CnFansFindsForYouu/86690",
+    "CnFansFindsForYouu/86691",
+    "CnFansFindsForYouu/86692",
+    "CnFansFindsForYouu/86693",
+    "CnFansFindsForYouu/86694",
+    "CnFansFindsForYouu/86695",
+    "CnFansFindsForYouu/86696",
+    "CnFansFindsForYouu/86697"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7421",
+    "canfansoopbuy/7422",
+    "canfansoopbuy/7423",
+    "canfansoopbuy/7424",
+    "canfansoopbuy/7425",
+    "canfansoopbuy/7426"
+   ],
+   "tg:pelefinds": [
+    "pelefinds/4625",
+    "pelefinds/4629",
+    "pelefinds/4633",
+    "pelefinds/4637",
+    "pelefinds/4641"
+   ],
+   "tg:hacooesp": [
+    "hacooesp/47512",
+    "hacooesp/47513",
+    "hacooesp/47514",
+    "hacooesp/47515",
+    "hacooesp/47516",
+    "hacooesp/47517",
+    "hacooesp/47518"
+   ],
+   "yupoo:justinluxury": [
+    "yupoo:justinluxury:267498766",
+    "yupoo:justinluxury:267498785",
+    "yupoo:justinluxury:267498804",
+    "yupoo:justinluxury:267498822",
+    "yupoo:justinluxury:267498838"
    ]
   },
   "sent": [
@@ -38529,7 +38667,10 @@
    "tg:allchinabuyfinds",
    "tg:generalfind",
    "yupoo:7eeshop",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:pandaxhoobuy",
+   "tg:cnfansfindsforyouu",
+   "tg:canfansoopbuy"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -38564,7 +38705,8 @@
    "tg:kakobuy_officials",
    "tg:lovegobuyf",
    "yupoo:oujia-factory-supplier",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "yupoo:onfind"
   ]
  }
 }
