@@ -1,9 +1,22 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749309",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.75,
+   "wish": false,
+   "real": true
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:universal top find|price13.8€": 1797732743.0977561
+ },
  "last_summary": "2026-12-19",
  "yupoo": {
   "775180006": {
@@ -35466,7 +35479,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 67,
+ "yupoo_cursor": 176,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
