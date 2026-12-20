@@ -529,15 +529,50 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/42446",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.73,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/42454",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.56,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/42456",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.8,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:下架 hj4046 320 男款梭织短裤 s xxl 75|hj4046320sxxl75": 1797744621.962316,
   "item:weidian:7620535193": 1797745817.6963444,
-  "txt:balenciaga black logo slide sandals stylish comfortable|price12$": 1797745817.6963444
+  "txt:balenciaga black logo slide sandals stylish comfortable|price12$": 1797745817.6963444,
+  "item:weidian:7936960074": 1797748223.2696853,
+  "txt:groupe de discussion|groupedediscussionburberrypradaguccilacostediesellvlouisvuit": 1797748223.2696853,
+  "item:weidian:7933386239": 1797748223.2696853,
+  "txt:groupe de discussion|groupedediscussionlouisvuittonchaneldiorsaintlaurentgucciloe": 1797748223.2696853,
+  "item:weidian:7933340603": 1797748223.2696853,
+  "txt:groupe de discussion|groupedediscussionhellstarroundneckshortsleevedtopandshortpa": 1797748223.2696853
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5419,6 +5454,8 @@
     "261303321",
     "261302948",
     "261302619",
+    "267482562",
+    "267482289",
     "267346724",
     "267345785",
     "267342509",
@@ -5440,8 +5477,6 @@
     "267028079",
     "267027876",
     "267027559",
-    "266756854",
-    "266756352",
     "225751209",
     "250885710",
     "220548263",
@@ -5501,6 +5536,8 @@
     "261048167",
     "261047869",
     "261047540",
+    "266756854",
+    "266756352",
     "266756176",
     "266755790",
     "266755417",
@@ -36565,7 +36602,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 196,
+ "yupoo_cursor": 157,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -36787,7 +36824,8 @@
     "oopbuysheets/349903",
     "oopbuysheets/349912",
     "oopbuysheets/349916",
-    "oopbuysheets/349926"
+    "oopbuysheets/349926",
+    "oopbuysheets/349931"
    ],
    "tg:oopbuy": [
     "oopbuy/307180",
@@ -37201,7 +37239,8 @@
     "kakobuy_officials/324187",
     "kakobuy_officials/324190",
     "kakobuy_officials/324193",
-    "kakobuy_officials/324196"
+    "kakobuy_officials/324196",
+    "kakobuy_officials/324199"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/423075",
@@ -37224,7 +37263,8 @@
     "pandabuyvip/423139",
     "pandabuyvip/423143",
     "pandabuyvip/423148",
-    "pandabuyvip/423151"
+    "pandabuyvip/423151",
+    "pandabuyvip/423155"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267468955",
@@ -37278,7 +37318,8 @@
     "hypeallie/780538",
     "hypeallie/780541",
     "hypeallie/780545",
-    "hypeallie/780548"
+    "hypeallie/780548",
+    "hypeallie/780551"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -37360,7 +37401,22 @@
     "findslovegobuyy97/42435",
     "findslovegobuyy97/42436",
     "findslovegobuyy97/42437",
-    "findslovegobuyy97/42438"
+    "findslovegobuyy97/42438",
+    "findslovegobuyy97/42441",
+    "findslovegobuyy97/42442",
+    "findslovegobuyy97/42443",
+    "findslovegobuyy97/42446",
+    "findslovegobuyy97/42447",
+    "findslovegobuyy97/42448",
+    "findslovegobuyy97/42449",
+    "findslovegobuyy97/42450",
+    "findslovegobuyy97/42451",
+    "findslovegobuyy97/42452",
+    "findslovegobuyy97/42453",
+    "findslovegobuyy97/42454",
+    "findslovegobuyy97/42455",
+    "findslovegobuyy97/42456",
+    "findslovegobuyy97/42457"
    ],
    "yupoo:441847652": [
     "yupoo:441847652:267474602",
@@ -37408,6 +37464,10 @@
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:267461170"
+   ],
+   "yupoo:lol2021": [
+    "yupoo:lol2021:267482289",
+    "yupoo:lol2021:267482562"
    ]
   },
   "sent": [
@@ -37453,7 +37513,8 @@
    "tg:cnw2c",
    "tg:repcn",
    "tg:oopbuy",
-   "tg:hoobuy"
+   "tg:hoobuy",
+   "tg:findslovegobuyy97"
   ]
  }
 }
