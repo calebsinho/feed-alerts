@@ -1559,20 +1559,62 @@
    "usd": 11.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Burberry sunglasses",
+   "link": "https://t.me/Cnfansofficial/200766",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/haulvault/1481621",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/haulvault/1481622",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/haulvault/1481624",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "air Jordan 5",
+   "link": "https://t.me/haulvault/1481628",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7827251883": 1797762621.630002,
-  "txt:saint  article saint laurent lv mi stone island ralph lauren sweater price 15 weidian link usfans link hoobuy link kakobuy lin|price15$": 1797762621.630002,
-  "item:weidian:7804294016": 1797762621.630002,
-  "txt:nike under armour breathable high elasticity sports training 40 styles|price9$": 1797762621.630002,
-  "item:weidian:7812955091": 1797762621.630002,
-  "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1797762621.630002,
-  "item:weidian:7700365683": 1797762621.630002,
-  "txt:darticle|price€9": 1797762621.630002,
   "item:weidian:7845250839": 1797763228.739229,
   "txt:repshub  repshub official store product new era 59 fifty baseball cap peaked flat brimmed hat offer price 6 usfans link kakobuy |repshubofficialstoreproductnewera59fiftybaseballcappeakedfla": 1797763228.739229,
   "item:weidian:7891281399": 1797763228.739229,
@@ -1604,7 +1646,17 @@
   "item:weidian:7785684598": 1797766220.2077878,
   "txt:adidas yeezy 350|price$17.38": 1797766220.2077878,
   "txt:goyard lv louis vuitton burberry dior gucci prada lacoste diesel dior messenger bag waist bag shoulder bag crossbody bag|price13.5€": 1797766220.2077878,
-  "txt:ralph lauren polo bear hoodie|ralphlaurenpolobearhoodie$11lienlovegobuycreeruncompteicipou": 1797766220.2077878
+  "txt:ralph lauren polo bear hoodie|ralphlaurenpolobearhoodie$11lienlovegobuycreeruncompteicipou": 1797766220.2077878,
+  "item:weidian:7520474217": 1797766690.552579,
+  "txt:burberry sunglasses|price8.00$": 1797766690.552579,
+  "item:weidian:7809811740": 1797766690.552579,
+  "txt:goyard shoulder bag|price$9": 1797766690.552579,
+  "item:weidian:7822331941": 1797766690.552579,
+  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1797766690.552579,
+  "item:weidian:7831754114": 1797766690.552579,
+  "txt:nike af1 air force 1 shoes sneakers|price$7": 1797766690.552579,
+  "item:weidian:7811075875": 1797766690.552579,
+  "txt:air jordan 5|price$23": 1797766690.552579
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -37953,12 +38005,21 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 148,
+ "yupoo_cursor": 109,
  "tandas": {
   "adidas yeezy": [
    {
     "start": 1797766220.2077878,
     "first": "350",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "air jordan": [
+   {
+    "start": 1797766690.552579,
+    "first": "5",
     "lo": null,
     "hi": null,
     "src": null
@@ -38844,7 +38905,8 @@
     "hacoouk/219117",
     "hacoouk/219127",
     "hacoouk/219137",
-    "hacoouk/219147"
+    "hacoouk/219147",
+    "hacoouk/219157"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -39428,7 +39490,18 @@
     "haulvault/1481604",
     "haulvault/1481608",
     "haulvault/1481613",
-    "haulvault/1481618"
+    "haulvault/1481618",
+    "haulvault/1481621",
+    "haulvault/1481622",
+    "haulvault/1481623",
+    "haulvault/1481624",
+    "haulvault/1481625",
+    "haulvault/1481626",
+    "haulvault/1481627",
+    "haulvault/1481628",
+    "haulvault/1481629",
+    "haulvault/1481630",
+    "haulvault/1481631"
    ],
    "yupoo:onfind": [
     "yupoo:onfind:267495259",
@@ -39658,7 +39731,22 @@
     "HappycnfansABC/1813358",
     "HappycnfansABC/1813359",
     "HappycnfansABC/1813360",
-    "HappycnfansABC/1813361"
+    "HappycnfansABC/1813361",
+    "HappycnfansABC/1813427",
+    "HappycnfansABC/1813428",
+    "HappycnfansABC/1813429",
+    "HappycnfansABC/1813430",
+    "HappycnfansABC/1813431",
+    "HappycnfansABC/1813432",
+    "HappycnfansABC/1813433",
+    "HappycnfansABC/1813434",
+    "HappycnfansABC/1813437",
+    "HappycnfansABC/1813438",
+    "HappycnfansABC/1813439",
+    "HappycnfansABC/1813441",
+    "HappycnfansABC/1813443",
+    "HappycnfansABC/1813444",
+    "HappycnfansABC/1813446"
    ],
    "yupoo:minkang": [
     "yupoo:minkang:267501346",
@@ -39909,6 +39997,14 @@
     "cnfansfranca/735742",
     "cnfansfranca/735743",
     "cnfansfranca/735744"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/200766",
+    "Cnfansofficial/200770",
+    "Cnfansofficial/200773",
+    "Cnfansofficial/200777",
+    "Cnfansofficial/200781",
+    "Cnfansofficial/200785"
    ]
   },
   "sent": [
@@ -39956,7 +40052,8 @@
    "tg:hacooesp",
    "tg:repfound",
    "tg:alphafinds",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:cnfansofficial"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -40008,7 +40105,8 @@
    "tg:allchinabuyfinds",
    "tg:saramarthacoolinks",
    "tg:usfans",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "tg:haulvault"
   ]
  }
 }
