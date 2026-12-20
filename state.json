@@ -2229,6 +2229,56 @@
    "usd": 8.23,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Lacoste Bracelet",
+   "link": "https://t.me/daubuyfinds/138430",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior sweater",
+   "link": "https://t.me/Cnfansofficial/200831",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.91,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Van Cleef & Arpels Bracelet",
+   "link": "https://t.me/Cnfansofficial/200834",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "stone island bag",
+   "link": "https://t.me/Cnfansofficial/200838",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "supreme underwear",
+   "link": "https://t.me/Cnfansofficial/200841",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2264,7 +2314,16 @@
   "item:weidian:7650755011": 1797777850.6823864,
   "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797777850.6823864,
   "item:weidian:7704478398": 1797778221.1539714,
-  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1797778221.1539714
+  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1797778221.1539714,
+  "txt:lacoste bracelet|price6.32€": 1797778821.6180017,
+  "item:weidian:7528316311": 1797778821.6180017,
+  "txt:dior sweater|price16.91$": 1797778821.6180017,
+  "item:weidian:7257916072": 1797778821.6180017,
+  "txt:van cleef arpels bracelet|price$7": 1797778821.6180017,
+  "item:weidian:7237383905": 1797778821.6180017,
+  "txt:stone island bag|price6.88$": 1797778821.6180017,
+  "item:weidian:7536905847": 1797778821.6180017,
+  "txt:supreme underwear|price5.50$": 1797778821.6180017
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -11596,6 +11655,7 @@
     "265181306",
     "265179096",
     "267146795",
+    "267146783",
     "267146775",
     "267146768",
     "267146757",
@@ -38704,7 +38764,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 189,
+ "yupoo_cursor": 86,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39450,7 +39510,8 @@
     "hypeallie/780610",
     "hypeallie/780615",
     "hypeallie/780619",
-    "hypeallie/780624"
+    "hypeallie/780624",
+    "hypeallie/780629"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -40001,7 +40062,8 @@
     "pandabuysng/5013",
     "pandabuysng/5016",
     "pandabuysng/5021",
-    "pandabuysng/5022"
+    "pandabuysng/5022",
+    "pandabuysng/5024"
    ],
    "yupoo:oujia-factory-supplier": [
     "yupoo:oujia-factory-supplier:267489890",
@@ -40055,7 +40117,8 @@
     "yupoo:alaskareps:267146757",
     "yupoo:alaskareps:267146768",
     "yupoo:alaskareps:267146775",
-    "yupoo:alaskareps:267146795"
+    "yupoo:alaskareps:267146795",
+    "yupoo:alaskareps:267146783"
    ],
    "yupoo:as688": [
     "yupoo:as688:179251211",
@@ -40385,7 +40448,8 @@
     "allreplica/12486",
     "allreplica/12487",
     "allreplica/12488",
-    "allreplica/12489"
+    "allreplica/12489",
+    "allreplica/12490"
    ],
    "tg:repplug1": [
     "repplug1/887308",
@@ -40903,7 +40967,13 @@
     "Cnfansofficial/200805",
     "Cnfansofficial/200808",
     "Cnfansofficial/200811",
-    "Cnfansofficial/200815"
+    "Cnfansofficial/200815",
+    "Cnfansofficial/200823",
+    "Cnfansofficial/200827",
+    "Cnfansofficial/200831",
+    "Cnfansofficial/200834",
+    "Cnfansofficial/200838",
+    "Cnfansofficial/200841"
    ],
    "tg:hacoo_findss": [
     "hacoo_findss/10401",
@@ -40985,7 +41055,8 @@
     "premium_replica/27645",
     "premium_replica/27646",
     "premium_replica/27647",
-    "premium_replica/27648"
+    "premium_replica/27648",
+    "premium_replica/27649"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14536",
@@ -41073,12 +41144,16 @@
     "Haaco90/1283",
     "Haaco90/1284",
     "Haaco90/1285",
-    "Haaco90/1286"
+    "Haaco90/1286",
+    "Haaco90/1288"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267543356",
     "yupoo:lady-mia:267543360",
     "yupoo:lady-mia:267543366"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/321617"
    ]
   },
   "sent": [
