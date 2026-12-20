@@ -18,7 +18,7 @@ if (!jsonPath) {
 }
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const props = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
-const nombre = `${props.formato === "comparacion" ? "comparacion" : "find"}-${props.find_n}-${props.idioma}`;
+const nombre = `${props.formato || "find"}-${props.find_n}-${props.idioma || "es"}`;
 const salida = salidaArg || path.join(dir, "salida", `${nombre}.mp4`);
 fs.mkdirSync(path.dirname(salida), { recursive: true });
 
@@ -36,7 +36,9 @@ const recortar = (obj, sufijo) => {
 recortar(props, "");
 recortar(props.a, "a");
 recortar(props.b, "b");
-const compId = props.formato === "comparacion" ? "Comparacion" : "Find";
+const compId = props.formato === "comparacion" ? "Comparacion" : props.formato === "bloques" ? "Bloques" : "Find";
+// Las escenas 3D (three.js) usan la placa de video: "angle" en Windows; en un servidor sin placa, "swangle".
+const gl = valor("--gl") || (process.platform === "win32" ? "angle" : "swangle");
 const voz = valor("--voz") || props.voz;
 if (voz && fs.existsSync(voz)) {
   const dest = `voz-${props.find_n}-${props.idioma}${path.extname(voz)}`;
@@ -50,7 +52,7 @@ props.motionBlur = flag("--blur") || props.motionBlur === true;
 
 console.log("Armando el proyecto...");
 const serveUrl = await bundle({ entryPoint: path.join(dir, "src", "index.ts") });
-const composition = await selectComposition({ serveUrl, id: compId, inputProps: props });
+const composition = await selectComposition({ serveUrl, id: compId, inputProps: props, chromiumOptions: { gl } });
 console.log(`Renderizando ${composition.durationInFrames} cuadros...`);
 await renderMedia({
   composition,
@@ -59,6 +61,7 @@ await renderMedia({
   outputLocation: salida,
   inputProps: props,
   crf: 18,
+  chromiumOptions: { gl },
   onProgress: ({ progress }) => process.stdout.write(`\r${Math.round(progress * 100)}%   `),
 });
 console.log(`\nListo: ${salida}`);

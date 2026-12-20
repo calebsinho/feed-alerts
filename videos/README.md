@@ -44,6 +44,16 @@ Para probar solo un pedazo (por ejemplo los primeros 3 segundos):
 npx remotion render src/index.ts Comparacion salida\prueba.mp4 --frames=0-79 --props=ofertas\comparacion-es.json
 ```
 
+## Estilo 3D por bloques (estante que se arma)
+
+Escena 3D real (three.js) con bordes de neón y brillo: un estante se arma bloque a bloque con un "tic" por bloque, se pinta, se apaga, parpadea, se prende y aparece el producto arriba, con una ciudad de fondo y subtítulo tipo karaoke. Dura 5 s.
+
+```
+npx remotion render src/index.ts Bloques salida\estante.mp4 --gl=angle --props="{\"hook\":\"Tu pregunta\",\"find_n\":3,\"fotoArchivo\":\"producto-3.png\"}"
+```
+
+`--gl=angle` usa tu placa (RTX 4050). En la nube sin placa tardó 6,7 min para 5 s; en tu notebook tendría que ser mucho más rápido.
+
 ## Usarla con el otro Claude
 
 1. Pegale el prompt maestro del doc "Reps Finds: prompt maestro para videos" y abajo el aviso del canal (título, precio, link de la foto).

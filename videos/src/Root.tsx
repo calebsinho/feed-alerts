@@ -5,11 +5,21 @@ import type { Oferta } from "./tipos";
 import ejemplo from "../ofertas/ejemplo-es.json";
 import comp from "../ofertas/comparacion-es.json";
 import { ComparacionVideo, T } from "./Comparacion";
+import { BloquesVideo } from "./Bloques";
 
 export const FPS = 24;
 
 export const Root: React.FC = () => (
   <>
+  <Composition
+    id="Bloques"
+    component={BloquesVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={120}
+    defaultProps={{ hook: "¿Qué tiene este estante que no tiene tu placard?", find_n: 3 }}
+  />
   <Composition
     id="Comparacion"
     component={ComparacionVideo as unknown as React.FC<Record<string, unknown>>}
