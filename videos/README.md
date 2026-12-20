@@ -30,6 +30,20 @@ Plantilla de Remotion que arma un video vertical (1080x1920, 24 fps) a partir de
 
 La música no va en el video: agregala al subirlo en TikTok, desde la librería comercial (Commercial Music Library).
 
+## Estilo dibujo animado: comparación
+
+`ofertas/comparacion-es.json` arma un video de 15,5 s en estilo dibujo animado: la cámara baja del cielo a una ciudad con el gancho, se mete por una ventana a un espacio negro con dos productos en pedestales (VS), el segundo se multiplica con contador de precio, la respuesta sale con confeti y vuelve al cielo para el loop.
+
+```
+node render.mjs ofertas\comparacion-es.json
+```
+
+Para probar solo un pedazo (por ejemplo los primeros 3 segundos):
+
+```
+npx remotion render src/index.ts Comparacion salida\prueba.mp4 --frames=0-79 --props=ofertas\comparacion-es.json
+```
+
 ## Usarla con el otro Claude
 
 1. Pegale el prompt maestro del doc "Reps Finds: prompt maestro para videos" y abajo el aviso del canal (título, precio, link de la foto).

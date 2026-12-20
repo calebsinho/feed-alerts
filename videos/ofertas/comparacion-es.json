@@ -1,0 +1,12 @@
+{
+  "formato": "comparacion",
+  "idioma": "es",
+  "find_n": 2,
+  "hook": "¿Qué rinde más: 1 par de zapas o 2 conjuntos?",
+  "moneda": "US$",
+  "a": { "nombre": "Zapas", "precio": "20.32", "foto": "ejemplo/zapa.jpg" },
+  "b": { "nombre": "Conjunto", "precio": "9.83", "foto": "ejemplo/conjunto.jpg", "cantidad": 2 },
+  "desarrollo": ["Las dos son ofertas reales de hoy", "Mirá lo que pasa si duplicás el conjunto"],
+  "respuesta": "2 conjuntos salen casi lo mismo que 1 par",
+  "cta": "Todas las ofertas en el canal: link en el perfil"
+}

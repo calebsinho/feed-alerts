@@ -18,20 +18,25 @@ if (!jsonPath) {
 }
 const dir = path.dirname(fileURLToPath(import.meta.url));
 const props = JSON.parse(fs.readFileSync(jsonPath, "utf8"));
-const nombre = `find-${props.find_n}-${props.idioma}`;
+const nombre = `${props.formato === "comparacion" ? "comparacion" : "find"}-${props.find_n}-${props.idioma}`;
 const salida = salidaArg || path.join(dir, "salida", `${nombre}.mp4`);
 fs.mkdirSync(path.dirname(salida), { recursive: true });
 
 // Foto: si es una ruta o un link, la recorto y la dejo en public/
-if (props.foto && !props.fotoArchivo) {
-  const png = `producto-${props.find_n}.png`;
+const recortar = (obj, sufijo) => {
+  if (!obj || !obj.foto || obj.fotoArchivo) return;
+  const png = `producto-${props.find_n}${sufijo}.png`;
   const py = process.platform === "win32" ? "python" : "python3";
-  const extra = props.referer ? ["--referer", props.referer] : [];
-  execFileSync(py, [path.join(dir, "recortar.py"), props.foto, path.join(dir, "public", png), ...extra], {
+  const extra = obj.referer ? ["--referer", obj.referer] : [];
+  execFileSync(py, [path.join(dir, "recortar.py"), obj.foto, path.join(dir, "public", png), ...extra], {
     stdio: "inherit",
   });
-  props.fotoArchivo = png;
-}
+  obj.fotoArchivo = png;
+};
+recortar(props, "");
+recortar(props.a, "a");
+recortar(props.b, "b");
+const compId = props.formato === "comparacion" ? "Comparacion" : "Find";
 const voz = valor("--voz") || props.voz;
 if (voz && fs.existsSync(voz)) {
   const dest = `voz-${props.find_n}-${props.idioma}${path.extname(voz)}`;
@@ -45,7 +50,7 @@ props.motionBlur = flag("--blur") || props.motionBlur === true;
 
 console.log("Armando el proyecto...");
 const serveUrl = await bundle({ entryPoint: path.join(dir, "src", "index.ts") });
-const composition = await selectComposition({ serveUrl, id: "Find", inputProps: props });
+const composition = await selectComposition({ serveUrl, id: compId, inputProps: props });
 console.log(`Renderizando ${composition.durationInFrames} cuadros...`);
 await renderMedia({
   composition,

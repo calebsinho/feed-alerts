@@ -15,10 +15,10 @@ import {
 import { CameraMotionBlur } from "@remotion/motion-blur";
 import type { Escena, Oferta } from "./tipos";
 
-const FUENTE = "Montserrat";
+export const FUENTE = "Montserrat";
 
 // Carga la fuente local (public/) antes de dibujar el primer cuadro.
-const useFuente = () => {
+export const useFuente = () => {
   const [h] = useState(() => delayRender("fuente"));
   useEffect(() => {
     const pesos: [string, string][] = [

@@ -1,0 +1,24 @@
+{
+  "formato": "comparacion",
+  "idioma": "en",
+  "find_n": 2,
+  "hook": "What gets you more: 1 pair of sneakers or 2 tracksuits?",
+  "moneda": "$",
+  "a": {
+    "nombre": "Sneakers",
+    "precio": "20.32",
+    "foto": "ejemplo/zapa.jpg"
+  },
+  "b": {
+    "nombre": "Tracksuit",
+    "precio": "9.83",
+    "foto": "ejemplo/conjunto.jpg",
+    "cantidad": 2
+  },
+  "desarrollo": [
+    "Both are real deals from today",
+    "Watch what happens when you double the tracksuit"
+  ],
+  "respuesta": "2 tracksuits cost about the same as 1 pair",
+  "cta": "All the deals are in the channel: link in bio"
+}
