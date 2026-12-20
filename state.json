@@ -1429,6 +1429,56 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV Beanie\\knitted hat/Moncler three piece set",
+   "link": "https://t.me/ItaliaUniversal/533151",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Airpods pro /AirPods Max/JBL/Razer/Beats  BEOPLAY HX Auricolare Bluetooth",
+   "link": "https://t.me/ItaliaUniversal/533152",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren / UA Under Armor / Burberry / Palm Angels / Denim tears / Short sleeve/Polo/T-shirt/tee/training wear T-shirt vest Short",
+   "link": "https://t.me/pandabuyfind/1311046",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chanel Beanie / Louis Vuitton LV Néo Petit Damier Heritage/Snug Beanie / Burberry Thomas Burberry Monogram Beanie / Lacoste Rib Knit Beanie / Polo Ral",
+   "link": "https://t.me/pandabuyfind/1311047",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YSL Saint Laurent",
+   "link": "https://t.me/pandabuyfind/1311049",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.47,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1461,7 +1511,17 @@
   "item:weidian:7290064110": 1797763228.739229,
   "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1797763228.739229,
   "item:weidian:7522379998": 1797763228.739229,
-  "txt:denim tears hoodie pants t shirt shorts suit|price$13": 1797763228.739229
+  "txt:denim tears hoodie pants t shirt shorts suit|price$13": 1797763228.739229,
+  "item:weidian:7838617775": 1797764421.5955088,
+  "txt:lv beanie knitted hat moncler three piece set|price4$": 1797764421.5955088,
+  "item:weidian:7704195658": 1797764421.5955088,
+  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797764421.5955088,
+  "item:weidian:7706137325": 1797764421.5955088,
+  "txt:ralph lauren ua under armor burberry palm angels denim tears short sleeve polo t shirt tee training wear t shirt vest short|price8$": 1797764421.5955088,
+  "item:weidian:7868510965": 1797764421.5955088,
+  "txt:chanel beanie louis vuitton lv neo petit damier heritage snug beanie burberry thomas burberry monogram beanie lacoste rib knit beanie polo ral|price5$": 1797764421.5955088,
+  "item:weidian:7655551401": 1797764421.5955088,
+  "txt:ysl saint laurent|price9.47$": 1797764421.5955088
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -37807,7 +37867,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 10,
+ "yupoo_cursor": 189,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
@@ -38555,7 +38615,8 @@
     "hypeallie/780580",
     "hypeallie/780586",
     "hypeallie/780591",
-    "hypeallie/780592"
+    "hypeallie/780592",
+    "hypeallie/780594"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -38640,7 +38701,11 @@
     "ItaliaUniversal/533147",
     "ItaliaUniversal/533148",
     "ItaliaUniversal/533149",
-    "ItaliaUniversal/533150"
+    "ItaliaUniversal/533150",
+    "ItaliaUniversal/533151",
+    "ItaliaUniversal/533152",
+    "ItaliaUniversal/533153",
+    "ItaliaUniversal/533154"
    ],
    "tg:borgfind": [
     "Borgfind/1406",
@@ -38648,7 +38713,8 @@
     "Borgfind/1408",
     "Borgfind/1409",
     "Borgfind/1410",
-    "Borgfind/1411"
+    "Borgfind/1411",
+    "Borgfind/1412"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2081",
@@ -38656,7 +38722,8 @@
     "cnfans_repscommunity/2083",
     "cnfans_repscommunity/2084",
     "cnfans_repscommunity/2085",
-    "cnfans_repscommunity/2086"
+    "cnfans_repscommunity/2086",
+    "cnfans_repscommunity/2087"
    ],
    "tg:borgfinds": [
     "borgfinds/927590",
@@ -38674,7 +38741,8 @@
     "borgfinds/927602",
     "borgfinds/927603",
     "borgfinds/927604",
-    "borgfinds/927605"
+    "borgfinds/927605",
+    "borgfinds/927606"
    ],
    "tg:hacoouk": [
     "hacoouk/219028",
@@ -38911,7 +38979,8 @@
     "w2cFinds/931930",
     "w2cFinds/931933",
     "w2cFinds/931937",
-    "w2cFinds/931941"
+    "w2cFinds/931941",
+    "w2cFinds/931945"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:267485864",
@@ -39096,7 +39165,13 @@
     "pandabuyfind/1311042",
     "pandabuyfind/1311043",
     "pandabuyfind/1311044",
-    "pandabuyfind/1311045"
+    "pandabuyfind/1311045",
+    "pandabuyfind/1311046",
+    "pandabuyfind/1311047",
+    "pandabuyfind/1311048",
+    "pandabuyfind/1311049",
+    "pandabuyfind/1311050",
+    "pandabuyfind/1311051"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38410",
@@ -39110,7 +39185,9 @@
     "enlaces_hacoo/38450",
     "enlaces_hacoo/38451",
     "enlaces_hacoo/38459",
-    "enlaces_hacoo/38466"
+    "enlaces_hacoo/38466",
+    "enlaces_hacoo/38475",
+    "enlaces_hacoo/38476"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -39556,7 +39633,13 @@
     "SaramartHacooLinks/13655",
     "SaramartHacooLinks/13656",
     "SaramartHacooLinks/13657",
-    "SaramartHacooLinks/13658"
+    "SaramartHacooLinks/13658",
+    "SaramartHacooLinks/13659",
+    "SaramartHacooLinks/13660",
+    "SaramartHacooLinks/13661"
+   ],
+   "tg:hacoolinkssesp": [
+    "hacoolinkssesp/7963"
    ]
   },
   "sent": [
@@ -39642,7 +39725,10 @@
    "yupoo:justinluxury",
    "tg:hacooi",
    "tg:pandabuy_buy_finds_italia",
-   "tg:hoobuy_buy_top_finds"
+   "tg:hoobuy_buy_top_finds",
+   "tg:italiauniversal",
+   "tg:w2cfinds",
+   "tg:pandabuyfind"
   ]
  }
 }
