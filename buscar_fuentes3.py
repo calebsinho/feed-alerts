@@ -55,17 +55,24 @@ SUBS = ["FashionReps", "Repsneakers", "DesignerReps", "RepladiesDesigner", "Qual
         "ACBuy", "Superbuy", "basetao", "Repfashion", "Fashionreps_", "RepsSneakers"]
 
 
-def arctic(kind, sub, term, pages=6):
+ERRS = Counter()
+
+
+def arctic(kind, field, sub, term, pages=15):
     """Posts o comentarios de un sub que contienen 'term' (de más nuevo a más viejo)."""
     out, before = [], None
     for _ in range(pages):
-        params = {"subreddit": sub, "limit": 100, "sort": "desc"}
-        params["body" if kind == "comments" else "query"] = term
+        if time.time() - T_START > 660:
+            break
+        params = {"subreddit": sub, "limit": 100, "sort": "desc", field: term}
         if before:
             params["before"] = before
         r = get(f"https://arctic-shift.photon-reddit.com/api/{kind}/search", params=params, tries=2)
         if not r or not r.ok:
-            log(f"arctic {kind} {sub} {term}: {getattr(r, 'status_code', 'sin respuesta')}")
+            code = getattr(r, "status_code", "sin respuesta")
+            if not ERRS[(kind, field, code)]:
+                log(f"arctic {kind}/{field} {sub} {term}: {code} {getattr(r, 'text', '')[:200]}")
+            ERRS[(kind, field, code)] += 1
             break
         try:
             data = r.json().get("data") or []
@@ -83,14 +90,34 @@ def arctic(kind, sub, term, pages=6):
 
 def reddit_sources():
     yup, tg = Counter(), Counter()
-    jobs = [(k, s, t) for s in SUBS for k in ("comments", "posts") for t in ("x.yupoo.com", "t.me")]
-    with ThreadPoolExecutor(4) as ex:
+    jobs = [(k, f, s, t) for s in SUBS for k, f in (("comments", "body"), ("posts", "selftext"),
+                                                    ("posts", "url"), ("posts", "title"))
+            for t in ("x.yupoo.com", "t.me", "yupoo")]
+    with ThreadPoolExecutor(8) as ex:
         for texts in ex.map(lambda j: arctic(*j), jobs):
             for txt in texts:
                 low = txt.lower()
                 yup.update({m for m in YUP.findall(low)} - BAD_YUP)
                 tg.update({m for m in NAME.findall(low)})
+    log("arctic errores", dict(ERRS))
     return yup, tg
+
+
+DIR_URLS = [f"https://tgstat.com/search?q={q}" for q in ("weidian", "cnfans", "kakobuy", "reps finds", "yupoo")] + \
+           [f"https://telemetr.me/channels/?q={q}" for q in ("weidian", "cnfans", "kakobuy", "finds", "yupoo")] + \
+           [f"https://tgstat.com/channel/@{c}/similar" for c in ("kakobuyfinds", "cnfansbuyfinds", "mulebuyfind")] + \
+           [f"https://telemetr.me/similar/@{c}" for c in ("kakobuyfinds", "cnfansbuyfinds")]
+DIR_NAME = re.compile(r"(?:/channel/@|t\.me/|/@|telemetr\.me/content/)([A-Za-z][A-Za-z0-9_]{4,31})")
+
+
+def directory_sources():
+    tg = Counter()
+    for u in DIR_URLS:
+        r = get(u, tries=1)
+        names = set(n.lower() for n in DIR_NAME.findall(r.text)) if r is not None and r.ok else set()
+        log(f"directorio {getattr(r, 'status_code', '-')} · {len(names)} nombres · {u}")
+        tg.update(names)
+    return tg
 
 
 # ---------------------------------------------------------------- B) Telegram
@@ -142,9 +169,11 @@ def main():
     log(f"REDDIT tiendas yupoo {len(ry)} (nuevas {len(set(ry) - have_yup)}) · canales {len(rt)} "
         f"(nuevos {len(set(rt) - known)})")
     yup.update(ry); tg.update({k: v for k, v in rt.items() if k not in known and k not in SKIP})
+    dt = directory_sources()
+    tg.update({k: v for k, v in dt.items() if k not in known and k not in SKIP and not k.endswith("bot")})
 
     with ThreadPoolExecutor(6) as ex:
-        for html in ex.map(lambda c: channel_pages(c, 5), sorted(known)):
+        for html in ex.map(lambda c: channel_pages(c, 2), sorted(known)):
             names, ys = mine(html, known)
             tg.update(names); yup.update(ys)
     log(f"TELEGRAM 1er nivel: candidatos {len(tg)} · yupoo vistas {len(yup)}")
@@ -171,7 +200,7 @@ def main():
     for n in list(good):
         names, ys = mine(checked[n][6], known | set(checked))
         lvl2.update(names); yup.update(ys)
-    if time.time() - T_START < 600:
+    if time.time() - T_START < 900:
         consider([n for n, _ in lvl2.most_common(400)])
     log(f"TELEGRAM 2do nivel: candidatos {len(lvl2)} · revisados {len(checked)} · buenos {len(good)}")
 
@@ -179,13 +208,13 @@ def main():
     new_y = [s for s, _ in yup.most_common() if s not in have_yup]
     log(f"YUPOO nuevas para revisar {len(new_y)}")
     def chk(st_):  # corta a los 17 min para llegar a tiempo
-        if time.time() - T_START > 1020:
+        if time.time() - T_START > 1080:
             return st_, "sin revisar", "tiempo", []
         return revisar_tiendas.check(st_)
     with ThreadPoolExecutor(6) as ex:
         res = list(ex.map(chk, new_y))
     retry = [r[0] for r in res if r[1] == "error" and r[2] not in ("con clave", "HTTP 404", "HTTP 410")]
-    if retry and time.time() - T_START < 960:
+    if retry and time.time() - T_START < 1020:
         time.sleep(30)
         with ThreadPoolExecutor(2) as ex:
             fixed = {r[0]: r for r in ex.map(chk, retry)}
