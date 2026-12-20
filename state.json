@@ -2669,6 +2669,86 @@
    "usd": 6.68,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Funda New FACE",
+   "link": "https://t.me/DavidTheTester/2249",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.4,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250164",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.94,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250169",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.41,
+   "wish": true,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250173",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250175",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250176",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250177",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250178",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.65,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2677,7 +2757,15 @@
  "recent": {
   "txt:nike x nocta tracksuit|nikexnoctatracksuitbackinstock4colors": 1797805375.2023046,
   "txt:bullfinds|price16.57€": 1797806417.3748205,
-  "txt:bullfinds|price6.68$": 1797806417.3748205
+  "txt:bullfinds|price6.68$": 1797806417.3748205,
+  "txt:chic funda new face|chicfundanewfacefundamovil,funda15pr,newface,stoneisland3.18": 1797807033.9465513,
+  "txt:deepfinds|price5.56€": 1797807033.9465513,
+  "txt:deepfinds|price8.8€": 1797807033.9465513,
+  "txt:deepfinds|price10.00€": 1797807033.9465513,
+  "txt:deepfinds|price20.00€": 1797807033.9465513,
+  "txt:deepfinds|price10€": 1797807033.9465513,
+  "txt:deepfinds|price10.43€": 1797807033.9465513,
+  "txt:deepfinds|price4.35€": 1797807033.9465513
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -39234,7 +39322,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 129,
+ "yupoo_cursor": 90,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -42003,7 +42091,10 @@
     "mensinspo/10159",
     "mensinspo/10160",
     "mensinspo/10161",
-    "mensinspo/10163"
+    "mensinspo/10163",
+    "mensinspo/10164",
+    "mensinspo/10165",
+    "mensinspo/10166"
    ],
    "tg:bullfinds": [
     "bullfinds/475450",
@@ -42023,7 +42114,23 @@
     "cnfansfinds9/250044",
     "cnfansfinds9/250045",
     "cnfansfinds9/250046",
-    "cnfansfinds9/250047"
+    "cnfansfinds9/250047",
+    "cnfansfinds9/250164",
+    "cnfansfinds9/250165",
+    "cnfansfinds9/250166",
+    "cnfansfinds9/250167",
+    "cnfansfinds9/250168",
+    "cnfansfinds9/250169",
+    "cnfansfinds9/250170",
+    "cnfansfinds9/250171",
+    "cnfansfinds9/250172",
+    "cnfansfinds9/250173",
+    "cnfansfinds9/250174",
+    "cnfansfinds9/250175",
+    "cnfansfinds9/250176",
+    "cnfansfinds9/250177",
+    "cnfansfinds9/250178",
+    "cnfansfinds9/250179"
    ]
   },
   "sent": [
@@ -42168,7 +42275,8 @@
    "tg:repplug1",
    "yupoo:tmf001",
    "tg:hacoouk",
-   "tg:iammmchannel"
+   "tg:iammmchannel",
+   "tg:cnfansfinds9"
   ]
  }
 }
