@@ -1959,21 +1959,22 @@
    "usd": 5.73,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton/Gucci Wallet",
+   "link": "https://t.me/FashionRep/676302",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.8,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7929329835": 1797769219.9487154,
-  "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797769219.9487154,
-  "item:weidian:7929273227": 1797769219.9487154,
-  "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1797769219.9487154,
-  "item:weidian:7910563164": 1797769219.9487154,
-  "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 8 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797769219.9487154,
-  "item:weidian:7851810039": 1797769219.9487154,
-  "txt:repshub  repshub official store product nike ua under armour asics down jacket vest suit40 style high quality offer price 8 usfa|repshubofficialstoreproductnikeuaunderarmourasicsdownjacketv": 1797769219.9487154,
-  "txt:lacoste bracelet|price6.32€": 1797769219.9487154,
   "item:weidian:7937132468": 1797769824.1765466,
   "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797769824.1765466,
   "item:weidian:7247632987": 1797770418.4828794,
@@ -2006,7 +2007,9 @@
   "item:weidian:7816821402": 1797772819.0227757,
   "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price$7.91": 1797772819.0227757,
   "item:weidian:7816860782": 1797772819.0227757,
-  "txt:chanel beanie lv knitted hat ouis vuitton scarf set cap rl ralph lauren scarf nike gloves|price$5.73": 1797772819.0227757
+  "txt:chanel beanie lv knitted hat ouis vuitton scarf set cap rl ralph lauren scarf nike gloves|price$5.73": 1797772819.0227757,
+  "item:weidian:7480570055": 1797773420.130542,
+  "txt:louis vuitton gucci wallet|price$5.80": 1797773420.130542
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38403,7 +38406,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 69,
+ "yupoo_cursor": 30,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39146,7 +39149,8 @@
     "hypeallie/780595",
     "hypeallie/780600",
     "hypeallie/780605",
-    "hypeallie/780610"
+    "hypeallie/780610",
+    "hypeallie/780615"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -39264,7 +39268,8 @@
     "Borgfind/1410",
     "Borgfind/1411",
     "Borgfind/1412",
-    "Borgfind/1413"
+    "Borgfind/1413",
+    "Borgfind/1414"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2081",
@@ -39274,7 +39279,8 @@
     "cnfans_repscommunity/2085",
     "cnfans_repscommunity/2086",
     "cnfans_repscommunity/2087",
-    "cnfans_repscommunity/2088"
+    "cnfans_repscommunity/2088",
+    "cnfans_repscommunity/2089"
    ],
    "tg:borgfinds": [
     "borgfinds/927590",
@@ -39294,7 +39300,8 @@
     "borgfinds/927604",
     "borgfinds/927605",
     "borgfinds/927606",
-    "borgfinds/927607"
+    "borgfinds/927607",
+    "borgfinds/927608"
    ],
    "tg:hacoouk": [
     "hacoouk/219028",
@@ -39599,7 +39606,10 @@
     "FashionRep/676205",
     "FashionRep/676210",
     "FashionRep/676214",
-    "FashionRep/676218"
+    "FashionRep/676218",
+    "FashionRep/676302",
+    "FashionRep/676305",
+    "FashionRep/676309"
    ],
    "tg:daubarfinds": [
     "daubarfinds/193049",
@@ -40006,7 +40016,9 @@
     "repplug1/887321",
     "repplug1/887327",
     "repplug1/887328",
-    "repplug1/887329"
+    "repplug1/887329",
+    "repplug1/887330",
+    "repplug1/887331"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
@@ -40737,7 +40749,8 @@
    "tg:alphafinds",
    "tg:repfound",
    "tg:usfansfindofficial",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:fashionrep"
   ]
  }
 }
