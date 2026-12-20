@@ -45,8 +45,9 @@ La música no va en el video: agregala al subirlo en TikTok, desde la librería 
   "precio_ahora": "18.50",
   "moneda": "US$",
   "producto": "Buzo oversize gris",
-  "foto": "https://foto-del-producto.jpg",
-  "referer": "https://TIENDA.x.yupoo.com/",
+  "modelo": "Jordan 4 Bin23",
+  "mostrar_modelo": false,
+  "foto": "https://TIENDA.x.yupoo.com/albums/123456?uid=1",
   "voz_texto": "Texto que va a decir la voz",
   "escenas": [
     { "desde_s": 0, "hasta_s": 2.6, "tipo": "3d", "texto": "¿Cuánto pagarías por esto?", "camara": "base", "sfx": "golpe" },
@@ -62,7 +63,8 @@ La música no va en el video: agregala al subirlo en TikTok, desde la librería 
 - `tipo`: `3d` (producto con texto), `precio` (contador de precio; si hay `precio_antes` lo tacha y baja hasta `precio_ahora`, si no sube desde 0) y `cta` (llamado al canal).
 - `camara`: `base`, `acercar`, `alejar`, `girar`, `paneo`, `detalle`.
 - `sfx`: `whoosh`, `pop`, `caja`, `golpe`, `ninguno`.
-- `foto`: ruta en tu compu o link. Las fotos de Yupoo piden `referer` con la dirección de la tienda.
+- `foto`: lo mejor es pegar el link del álbum de Yupoo del aviso (botón "Ver álbum en Yupoo"): la plantilla baja sola la primera foto, igual que el bot, y le saca el fondo. También sirve una foto guardada en tu compu (`"C:\\Users\\vos\\Downloads\\foto.jpg"`) o el link directo a una foto (si es de Yupoo, agregá `"referer": "https://TIENDA.x.yupoo.com/"`). Usá la foto real del álbum, no fotos oficiales de la marca: así se ve lo que de verdad llega.
+- `modelo` y `mostrar_modelo`: con `true` muestra el nombre del modelo debajo de "Find #N". Con `false` no aparece. Mostrar marcas sube el riesgo de que TikTok borre el video: decidís vos.
 - La duración del video sale del `hasta_s` más alto.
 
 3. Guardá cada JSON en `ofertas\` y corré `node render.mjs` con cada uno.

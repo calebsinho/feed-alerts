@@ -17,6 +17,8 @@ export type Oferta = {
   precio_ahora: string;
   moneda: string;
   producto: string;
+  modelo?: string; // ej. "Jordan 4 Bin23": se muestra solo si mostrar_modelo es true
+  mostrar_modelo?: boolean;
   foto?: string;
   fotoArchivo?: string; // la pone render.mjs: PNG recortado dentro de public/
   voz?: string; // archivo de audio dentro de public/ (opcional)

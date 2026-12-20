@@ -6,6 +6,8 @@
   "precio_ahora": "20.32",
   "moneda": "US$",
   "producto": "Chunky street sneakers",
+  "modelo": "New Balance 9060",
+  "mostrar_modelo": false,
   "foto": "ejemplo/zapa.jpg",
   "voz_texto": "How much would you pay for these cheap sneakers? Chunky sole, street look. Check the stitching. They go with everything. Only twenty dollars. All the deals are in the channel, link in bio. Tomorrow, find number two.",
   "musica_estilo": "soft phonk 100-110 bpm (pick it from the Commercial Music Library)",

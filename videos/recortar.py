@@ -2,6 +2,8 @@
 
 Uso:  python recortar.py foto.jpg public/producto.png
       python recortar.py https://... public/producto.png --referer https://TIENDA.x.yupoo.com/
+      python recortar.py https://TIENDA.x.yupoo.com/albums/123?uid=1 public/producto.png
+      (con el link del álbum baja sola la primera foto, igual que el bot)
 
 1) Si tenés instalado rembg (pip install rembg), usa IA local: recorta bien
    cualquier fondo. La primera vez baja un modelo de ~170 MB.
@@ -12,12 +14,29 @@ import argparse
 import io
 import sys
 from collections import deque
+from pathlib import Path
 
 import numpy as np
 from PIL import Image, ImageFilter
 
 
+def foto_de_album(url):
+    """Si el link es un álbum de Yupoo, baja su primera foto con el mismo código del bot."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+    import yupoo  # yupoo.py del bot, en la carpeta de arriba
+    m = yupoo.ALBUM_URL_RE.search(url)
+    if not m:
+        return None
+    src = yupoo.album_photo(url)
+    datos = yupoo.download_photo(src, m.group(1).lower()) if src else None
+    if not datos:
+        raise SystemExit(f"No pude bajar la foto del álbum: {url}")
+    return Image.open(io.BytesIO(datos)).convert("RGB")
+
+
 def cargar(origen, referer=None):
+    if "yupoo.com/albums/" in origen:
+        return foto_de_album(origen)
     if origen.startswith("http"):
         import requests
         h = {"User-Agent": "Mozilla/5.0"}

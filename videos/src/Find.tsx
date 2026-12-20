@@ -229,7 +229,7 @@ const Texto: React.FC<{ texto: string; inicio: number; acento: string; grande?: 
         position: "absolute",
         left: 70,
         right: 150, // lejos de la columna de botones de la derecha
-        top: grande ? 450 : 1360,
+        top: grande ? 480 : 1360,
         textAlign: "center",
         fontFamily: FUENTE,
         fontWeight: 800,
@@ -306,6 +306,32 @@ const Precio: React.FC<{ o: Oferta; inicio: number; acento: string }> = ({ o, in
       >
         {o.moneda} {valor.toFixed(dec)}
       </div>
+    </div>
+  );
+};
+
+const Modelo: React.FC<{ texto: string }> = ({ texto }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const sp = spring({ frame: f - 6, fps, config: { damping: 14 } });
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: 60,
+        top: 380,
+        fontFamily: FUENTE,
+        fontWeight: 600,
+        fontSize: 40,
+        color: "rgba(255,255,255,0.9)",
+        letterSpacing: 2,
+        textTransform: "uppercase",
+        textShadow: "0 3px 12px rgba(0,0,0,0.8)",
+        opacity: sp,
+        transform: `translateX(${(1 - sp) * -30}px)`,
+      }}
+    >
+      {texto}
     </div>
   );
 };
@@ -444,6 +470,7 @@ export const Find: React.FC<Oferta> = (o) => {
       <Grano />
       <Escenas o={o} acento={acento} />
       <Etiqueta n={o.find_n} acento={acento} />
+      {o.mostrar_modelo && o.modelo && <Modelo texto={o.modelo} />}
       <Sonidos o={o} />
     </AbsoluteFill>
   );

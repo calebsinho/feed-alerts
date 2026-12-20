@@ -6,16 +6,59 @@
   "precio_ahora": "20.32",
   "moneda": "US$",
   "producto": "Zapatillas urbanas de suela gruesa",
+  "modelo": "New Balance 9060",
+  "mostrar_modelo": false,
   "foto": "ejemplo/zapa.jpg",
   "voz_texto": "¿Cuánto pagarías por estas zapatillas baratas? Suela gruesa, look urbano. Mirá las costuras. Combinan con todo. Salieron solo veinte dólares. Todas las ofertas en el canal, link en el perfil. Mañana, el find número dos.",
   "musica_estilo": "phonk suave 100-110 bpm (elegila de la librería comercial al subir)",
   "escenas": [
-    { "desde_s": 0, "hasta_s": 2.6, "tipo": "3d", "texto": "¿Cuánto pagarías por estas zapas?", "camara": "base", "sfx": "golpe" },
-    { "desde_s": 2.6, "hasta_s": 5.0, "tipo": "3d", "texto": "Suela gruesa, look urbano", "camara": "acercar", "sfx": "whoosh" },
-    { "desde_s": 5.0, "hasta_s": 7.4, "tipo": "3d", "texto": "Mirá las costuras", "camara": "detalle", "sfx": "pop" },
-    { "desde_s": 7.4, "hasta_s": 9.8, "tipo": "3d", "texto": "Combinan con todo", "camara": "girar", "sfx": "whoosh" },
-    { "desde_s": 9.8, "hasta_s": 13.0, "tipo": "precio", "texto": "Salieron solo", "camara": "alejar" },
-    { "desde_s": 13.0, "hasta_s": 16.0, "tipo": "cta", "texto": "Todas las ofertas en el canal: link en el perfil", "camara": "paneo", "sfx": "pop" }
+    {
+      "desde_s": 0,
+      "hasta_s": 2.6,
+      "tipo": "3d",
+      "texto": "¿Cuánto pagarías por estas zapas?",
+      "camara": "base",
+      "sfx": "golpe"
+    },
+    {
+      "desde_s": 2.6,
+      "hasta_s": 5.0,
+      "tipo": "3d",
+      "texto": "Suela gruesa, look urbano",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 5.0,
+      "hasta_s": 7.4,
+      "tipo": "3d",
+      "texto": "Mirá las costuras",
+      "camara": "detalle",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 7.4,
+      "hasta_s": 9.8,
+      "tipo": "3d",
+      "texto": "Combinan con todo",
+      "camara": "girar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 9.8,
+      "hasta_s": 13.0,
+      "tipo": "precio",
+      "texto": "Salieron solo",
+      "camara": "alejar"
+    },
+    {
+      "desde_s": 13.0,
+      "hasta_s": 16.0,
+      "tipo": "cta",
+      "texto": "Todas las ofertas en el canal: link en el perfil",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
   ],
   "cta": "Todas las ofertas en el canal: link en el perfil",
   "color_acento": "#FFD400"
