@@ -2779,13 +2779,32 @@
    "usd": 17.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Cómodo Gorro The North Face",
+   "link": "https://t.me/hacoofam/3772",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.75,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Camiseta Carhartt Desgastada",
+   "link": "https://t.me/hacoofam/3773",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.11,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:nike x nocta tracksuit|nikexnoctatracksuitbackinstock4colors": 1797805375.2023046,
   "txt:bullfinds|price16.57€": 1797806417.3748205,
   "txt:bullfinds|price6.68$": 1797806417.3748205,
   "txt:chic funda new face|chicfundanewfacefundamovil,funda15pr,newface,stoneisland3.18": 1797807033.9465513,
@@ -2801,7 +2820,9 @@
   "item:weidian:7937169654": 1797807620.8210135,
   "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797807620.8210135,
   "item:weidian:7889054053": 1797808818.9239447,
-  "txt:universal top find|price17.9$": 1797808818.9239447
+  "txt:universal top find|price17.9$": 1797808818.9239447,
+  "txt:comodo gorro the north face|comodogorrothenorthfacetnfgorro,gorrolana,thenorthfacegorro,": 1797809422.0183172,
+  "txt:camiseta carhartt desgastada|camisetacarharttdesgastadacamisetacarhartt,carhartttshirt,ca": 1797809422.0183172
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -39358,7 +39379,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 134,
+ "yupoo_cursor": 95,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
