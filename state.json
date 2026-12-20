@@ -1639,6 +1639,16 @@
    "usd": 11.59,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Cómodo Sombrero Carhartt",
+   "link": "https://t.me/canfansoopbuy/7421",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.65,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1679,7 +1689,8 @@
   "txt:air jordan 5|price$23": 1797766690.552579,
   "txt:ralph lauren moncler louis vuitton dior|precio14.13€": 1797766848.0967362,
   "txt:purple brand jeans|precio12.41€": 1797766848.0967362,
-  "txt:nike af1 air force 1 x supreme|precio10.84€": 1797766848.0967362
+  "txt:nike af1 air force 1 x supreme|precio10.84€": 1797766848.0967362,
+  "txt:comodo sombrero carhartt|comodosombrerocarharttsombrerotrabajo,sombrerolana,carhartts": 1797767417.6672707
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5432,24 +5443,20 @@
     "267511228",
     "267511204",
     "267511189",
-    "267511169",
-    "267511153",
     "267511133",
     "267511118",
     "267511098",
     "267511072",
     "267511046",
     "267511039",
+    "267511025",
+    "267510986",
     "267509211",
     "267509181",
     "267509151",
-    "267509119",
     "267509086",
-    "267509064",
     "267509036",
     "267509005",
-    "267508977",
-    "267508949",
     "267508933",
     "267508912",
     "267508896",
@@ -5462,7 +5469,11 @@
     "267508679",
     "267508649",
     "267508604",
-    "267508570",
+    "267508519",
+    "267508471",
+    "267508451",
+    "267508422",
+    "267508395",
     "192722663",
     "192721816",
     "192721421",
@@ -5512,6 +5523,13 @@
     "193603561",
     "240705208",
     "240704738",
+    "267511169",
+    "267511153",
+    "267509119",
+    "267509064",
+    "267508977",
+    "267508949",
+    "267508570",
     "267507728",
     "267507704",
     "267507690",
@@ -38028,7 +38046,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 70,
+ "yupoo_cursor": 31,
  "tandas": {
   "adidas yeezy": [
    {
@@ -39570,7 +39588,8 @@
     "repplug1/887308",
     "repplug1/887309",
     "repplug1/887310",
-    "repplug1/887311"
+    "repplug1/887311",
+    "repplug1/887321"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
@@ -40028,6 +40047,20 @@
     "Cnfansofficial/200777",
     "Cnfansofficial/200781",
     "Cnfansofficial/200785"
+   ],
+   "tg:hacoo_findss": [
+    "hacoo_findss/10401",
+    "hacoo_findss/10402",
+    "hacoo_findss/10403",
+    "hacoo_findss/10404",
+    "hacoo_findss/10405",
+    "hacoo_findss/10406",
+    "hacoo_findss/10407",
+    "hacoo_findss/10409",
+    "hacoo_findss/10410",
+    "hacoo_findss/10411",
+    "hacoo_findss/10412",
+    "hacoo_findss/10413"
    ]
   },
   "sent": [
