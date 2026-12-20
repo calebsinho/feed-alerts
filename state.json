@@ -1119,40 +1119,112 @@
    "usd": 2.55,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "air",
+   "link": "https://t.me/hoobuyfindsw/820036",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LACOSTE bag",
+   "link": "https://t.me/hoobuyfindsw/820042",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "180Y【GT Batch】BLCG 10XL 34-46 白灰红 9645",
+   "link": "https://yolo66.x.yupoo.com/albums/197522811?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "180Y【GT Batch】BLCG 10XL 34-46 灰粉 9050",
+   "link": "https://yolo66.x.yupoo.com/albums/197522814?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "180Y【GT Batch】BLCG 10XL 34-46 绿灰9031",
+   "link": "https://yolo66.x.yupoo.com/albums/197522815?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "180Y【GT Batch】BLCG 10XL 34-46 黑色 1010",
+   "link": "https://yolo66.x.yupoo.com/albums/197522823?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "180Y【GT Batch】BLCG 10XL 34-46 黑灰蓝 1143",
+   "link": "https://yolo66.x.yupoo.com/albums/197522827?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "180Y【GT Batch】BLCG 10XL 34-46 白黑灰 9110",
+   "link": "https://yolo66.x.yupoo.com/albums/197522829?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "370Y 【MAX Batch】NOCTA Hot Step 2 39-47.5 橙色 DZ7293",
+   "link": "https://yolo66.x.yupoo.com/albums/266417100?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【160Y】【PB/MAX Batch】N*K Air Max Shox TL Special Offers Series Collection",
+   "link": "https://7eeshop.x.yupoo.com/albums/267499600?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7848928201": 1797754836.600618,
-  "txt:airpodsmaxwatchsonyearphoneheadsetgalaxy buds pro earphone|articleairpodsmaxwatchsonyearphoneheadsetgalaxybudsproearpho": 1797754836.600618,
-  "item:weidian:7845641780": 1797754836.600618,
-  "txt:nike tech windrunner nocta tracksuit|price13$": 1797754836.600618,
-  "item:weidian:7848841309": 1797754836.600618,
-  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1797754836.600618,
-  "item:weidian:7839330514": 1797754836.600618,
-  "txt:lv gucci burberry loewe amiri moncler gd gallery dept acne studios margiela cp sup supreme prada balenciaga celineteetshirtt shirts collect|price10$": 1797754836.600618,
-  "item:weidian:7845600324": 1797754836.600618,
-  "txt:prada lacoste burberry waist bags houlder bag|price10$": 1797754836.600618,
-  "item:weidian:7897873351": 1797754836.600618,
-  "txt:lacoste tracksuit hoodies sweatshirts down jackets|price9.86$": 1797754836.600618,
-  "item:weidian:7901191412": 1797754836.600618,
-  "txt:burberry hoodies sweatshirts sweaters down jacket|price14.17$": 1797754836.600618,
-  "item:weidian:7902143652": 1797754836.600618,
-  "txt:burberry polo shirts louis vuitton lv t shirt fendi gucci dior pure cotton short sleeved t shirt|price10.14$": 1797754836.600618,
-  "item:weidian:7932889326": 1797754836.600618,
-  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|price10.86$": 1797754836.600618,
-  "item:weidian:7913449556": 1797754836.600618,
-  "txt:ralph lauren down jacket suits sweatshirt pants burberry prada down jacket|price9.16$": 1797754836.600618,
-  "item:weidian:7853237333": 1797754836.600618,
-  "txt:air jordan 4 39 style og|price19$": 1797754836.600618,
-  "item:weidian:7852468170": 1797754836.600618,
-  "txt:jordan 3 sneakers|price21$": 1797754836.600618,
-  "item:weidian:7853239395": 1797754836.600618,
-  "txt:saint  article saint laurent lv mi stone island ralph lauren sweater price 15 weidian link usfans link usfans 40 off |price15$": 1797754836.600618,
-  "item:weidian:7937071642": 1797754836.600618,
-  "txt:130y pb max batch n k air max plus special offers series collection|130ypbmaxbatchnkairmaxplusspecialoffersseriescollection": 1797754836.600618,
   "item:weidian:7540376947": 1797756017.6941833,
   "txt:patagonia bag|price6.00$": 1797756017.6941833,
   "item:weidian:7872924559": 1797757823.228812,
@@ -1174,7 +1246,20 @@
   "txt:archaeopteryx lv louis vuitton monk burberry ralph lauren north knitted hat|price9.8$": 1797758418.4117455,
   "txt:lv beanie knitted hat louis vuitton scarf set 28 styles ralph lauren cap ralph lauren scarf 1 1 top quality|price$9.86": 1797758418.4117455,
   "txt:ralph lauren hoodie zip hoodie pants sweater v neck sweater zip sweater full zip sweater set|price14.61$": 1797758418.4117455,
-  "txt:goyard saint sulpice wallet card pack lv louis vuitton goyard victoire bifold short wallet|price2.55$": 1797758418.4117455
+  "txt:goyard saint sulpice wallet card pack lv louis vuitton goyard victoire bifold short wallet|price2.55$": 1797758418.4117455,
+  "item:weidian:7813513892": 1797758643.3064296,
+  "txt:air  article air jordan 5 price 23 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$23": 1797758643.3064296,
+  "item:weidian:7823522346": 1797758643.3064296,
+  "txt:lacoste bag|price$9": 1797758643.3064296,
+  "txt:180y gt batch blcg 10xl 34 46 白灰红 9645|180ygtbatchblcg10xl34469645factoryspecialofferpromotion": 1797758643.3064296,
+  "txt:180y gt batch blcg 10xl 34 46 灰粉 9050|180ygtbatchblcg10xl34469050factoryspecialofferpromotion": 1797758643.3064296,
+  "txt:180y gt batch blcg 10xl 34 46 绿灰9031|180ygtbatchblcg10xl34469031factoryspecialofferpromotion": 1797758643.3064296,
+  "txt:180y gt batch blcg 10xl 34 46 黑色 1010|180ygtbatchblcg10xl34461010factoryspecialofferpromotion": 1797758643.3064296,
+  "txt:180y gt batch blcg 10xl 34 46 黑灰蓝 1143|180ygtbatchblcg10xl34461143factoryspecialofferpromotion": 1797758643.3064296,
+  "txt:180y gt batch blcg 10xl 34 46 白黑灰 9110|180ygtbatchblcg10xl34469110factoryspecialofferpromotion": 1797758643.3064296,
+  "txt:370y max batch nocta hot step 2 39 47 5 橙色 dz7293|370ymaxbatchnoctahotstep23947.5dz7293factoryspecialofferprom": 1797758643.3064296,
+  "item:weidian:7937075848": 1797758643.3064296,
+  "txt:160y pb max batch n k air max shox tl special offers series collection|160ypbmaxbatchnkairmaxshoxtlspecialoffersseriescollection": 1797758643.3064296
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -9201,6 +9286,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "267499600",
     "267492962",
     "256255133",
     "266739554",
@@ -13200,6 +13286,12 @@
     "265700159",
     "265602712",
     "265602694",
+    "267502062",
+    "267502049",
+    "267502036",
+    "267502023",
+    "267501800",
+    "267501794",
     "267363351",
     "267363341",
     "267363331",
@@ -13217,12 +13309,10 @@
     "267361737",
     "267361722",
     "267361462",
-    "267361446",
-    "267361423",
-    "207931134",
-    "267207938",
-    "267207911",
-    "267207894",
+    "267502403",
+    "267502384",
+    "267502370",
+    "267502343",
     "208086627",
     "267363075",
     "267363067",
@@ -13242,10 +13332,6 @@
     "207931871",
     "207931844",
     "207931814",
-    "207931762",
-    "207931715",
-    "207931683",
-    "207931630",
     "260049004",
     "260048964",
     "222076431",
@@ -13269,6 +13355,16 @@
     "218006800",
     "218006744",
     "218006671",
+    "267361446",
+    "267361423",
+    "207931134",
+    "267207938",
+    "267207911",
+    "267207894",
+    "207931762",
+    "207931715",
+    "207931683",
+    "207931630",
     "265602666",
     "265602638",
     "264790728",
@@ -26257,6 +26353,9 @@
     "234128341",
     "224796251",
     "224796217",
+    "267501474",
+    "267501232",
+    "267501064",
     "267500923",
     "267500754",
     "267500570",
@@ -35014,6 +35113,7 @@
    ],
    "cats_at": 1797699683.8540318,
    "seen": [
+    "266417100",
     "265581085",
     "261413044",
     "261413024",
@@ -35089,13 +35189,6 @@
     "258913517",
     "258913501",
     "258913484",
-    "254491511",
-    "254491498",
-    "254491482",
-    "254491468",
-    "254491458",
-    "254491443",
-    "254491427",
     "254183817",
     "254183796",
     "254183774",
@@ -35134,6 +35227,12 @@
     "252762494",
     "252762472",
     "252762452",
+    "197522829",
+    "197522827",
+    "197522823",
+    "197522815",
+    "197522814",
+    "197522811",
     "266972260",
     "266972164",
     "266971995",
@@ -35175,6 +35274,13 @@
     "185101939",
     "185101879",
     "185043085",
+    "254491511",
+    "254491498",
+    "254491482",
+    "254491468",
+    "254491458",
+    "254491443",
+    "254491427",
     "259141333",
     "259141211",
     "259141196",
@@ -37355,7 +37461,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 211,
+ "yupoo_cursor": 164,
  "tandas": {
   "air jordan": [
    {
@@ -37364,6 +37470,69 @@
     "lo": null,
     "hi": null,
     "src": null
+   }
+  ],
+  "180y【gt batch】blcg 10xl 34-46 白灰红": [
+   {
+    "start": 1797758643.3064296,
+    "first": "9645",
+    "lo": 9645,
+    "hi": 9645,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "180y【gt batch】blcg 10xl 34-46 灰粉": [
+   {
+    "start": 1797758643.3064296,
+    "first": "9050",
+    "lo": 9050,
+    "hi": 9050,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "180y【gt batch】blcg 10xl 34-46 绿灰": [
+   {
+    "start": 1797758643.3064296,
+    "first": "9031",
+    "lo": 9031,
+    "hi": 9031,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "180y【gt batch】blcg 10xl 34-46 黑色": [
+   {
+    "start": 1797758643.3064296,
+    "first": "1010",
+    "lo": 1010,
+    "hi": 1010,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "180y【gt batch】blcg 10xl 34-46 黑灰蓝": [
+   {
+    "start": 1797758643.3064296,
+    "first": "1143",
+    "lo": 1143,
+    "hi": 1143,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "180y【gt batch】blcg 10xl 34-46 白黑灰": [
+   {
+    "start": 1797758643.3064296,
+    "first": "9110",
+    "lo": 9110,
+    "hi": 9110,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "370y 【max batch】nocta hot step 2 39-47.5 橙色": [
+   {
+    "start": 1797758643.3064296,
+    "first": "7293",
+    "lo": null,
+    "hi": null,
+    "src": "yolo66|Factory special offer promotion"
    }
   ]
  },
@@ -38129,7 +38298,17 @@
     "hoobuyfindsw/820030",
     "hoobuyfindsw/820031",
     "hoobuyfindsw/820032",
-    "hoobuyfindsw/820033"
+    "hoobuyfindsw/820033",
+    "hoobuyfindsw/820034",
+    "hoobuyfindsw/820035",
+    "hoobuyfindsw/820036",
+    "hoobuyfindsw/820037",
+    "hoobuyfindsw/820038",
+    "hoobuyfindsw/820039",
+    "hoobuyfindsw/820040",
+    "hoobuyfindsw/820041",
+    "hoobuyfindsw/820042",
+    "hoobuyfindsw/820043"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/104865",
@@ -38141,7 +38320,17 @@
     "cnfansssfinds/104871",
     "cnfansssfinds/104872",
     "cnfansssfinds/104873",
-    "cnfansssfinds/104874"
+    "cnfansssfinds/104874",
+    "cnfansssfinds/104875",
+    "cnfansssfinds/104876",
+    "cnfansssfinds/104877",
+    "cnfansssfinds/104878",
+    "cnfansssfinds/104879",
+    "cnfansssfinds/104880",
+    "cnfansssfinds/104881",
+    "cnfansssfinds/104882",
+    "cnfansssfinds/104883",
+    "cnfansssfinds/104884"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/533129",
@@ -38448,7 +38637,15 @@
     "yupoo:chaopaiku:209153247",
     "yupoo:chaopaiku:209153374",
     "yupoo:chaopaiku:209153434",
-    "yupoo:chaopaiku:209153480"
+    "yupoo:chaopaiku:209153480",
+    "yupoo:chaopaiku:267501794",
+    "yupoo:chaopaiku:267501800",
+    "yupoo:chaopaiku:267502023",
+    "yupoo:chaopaiku:267502036",
+    "yupoo:chaopaiku:267502049",
+    "yupoo:chaopaiku:267502062",
+    "yupoo:chaopaiku:267502343",
+    "yupoo:chaopaiku:267502370"
    ],
    "tg:fashionrep": [
     "FashionRep/675937",
@@ -38651,7 +38848,8 @@
     "generalfind/230575"
    ],
    "yupoo:7eeshop": [
-    "yupoo:7eeshop:267492962"
+    "yupoo:7eeshop:267492962",
+    "yupoo:7eeshop:267499600"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170355",
@@ -38769,7 +38967,13 @@
     "cssbuyfinds/513440",
     "cssbuyfinds/513441",
     "cssbuyfinds/513442",
-    "cssbuyfinds/513443"
+    "cssbuyfinds/513443",
+    "cssbuyfinds/513444",
+    "cssbuyfinds/513445",
+    "cssbuyfinds/513446",
+    "cssbuyfinds/513447",
+    "cssbuyfinds/513448",
+    "cssbuyfinds/513449"
    ],
    "tg:usfans": [
     "usfans/127271",
@@ -38789,6 +38993,22 @@
     "usfans/127285",
     "usfans/127286",
     "usfans/127290"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/76526",
+    "tiagoxfinds/76530",
+    "tiagoxfinds/76534",
+    "tiagoxfinds/76538",
+    "tiagoxfinds/76542"
+   ],
+   "yupoo:yolo66": [
+    "yupoo:yolo66:197522811",
+    "yupoo:yolo66:197522814",
+    "yupoo:yolo66:197522815",
+    "yupoo:yolo66:197522823",
+    "yupoo:yolo66:197522827",
+    "yupoo:yolo66:197522829",
+    "yupoo:yolo66:266417100"
    ]
   },
   "sent": [
@@ -38828,7 +39048,8 @@
    "tg:cnfansfindsforyouu",
    "tg:canfansoopbuy",
    "tg:cssbuyfinds",
-   "tg:usfans"
+   "tg:usfans",
+   "yupoo:yolo66"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -38864,7 +39085,8 @@
    "tg:lovegobuyf",
    "yupoo:oujia-factory-supplier",
    "yupoo:repsunofficial",
-   "yupoo:onfind"
+   "yupoo:onfind",
+   "yupoo:chaopaiku"
   ]
  }
 }
