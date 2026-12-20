@@ -50,10 +50,11 @@ def cargar(origen, referer=None):
 
 def con_rembg(img):
     try:
-        from rembg import remove
+        from rembg import new_session, remove
     except ImportError:
         return None
-    return remove(img).convert("RGBA")
+    # u2net (~170 MB): las versiones nuevas de rembg usan por defecto un modelo de ~1 GB
+    return remove(img, session=new_session("u2net")).convert("RGBA")
 
 
 def por_bordes(img, tolerancia=38):

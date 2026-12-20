@@ -1,0 +1,67 @@
+{
+  "idioma": "es",
+  "find_n": 2,
+  "hook": "¿Cuánto pagarías por estas zapas?",
+  "hook_b": "40 colores y casi nadie las conoce",
+  "precio_antes": "38",
+  "precio_ahora": "20.32",
+  "moneda": "US$",
+  "producto": "Zapatillas retro de suela gruesa",
+  "modelo": "",
+  "mostrar_modelo": false,
+  "foto": "/home/claude/vid/img/p21.jpg",
+  "voz_texto": "¿Cuánto pagarías por estas zapas? Suela gruesa, onda retro. Hay cuarenta colores. Mirá el detalle de la suela. Normalmente, treinta y ocho. Salieron veinte dólares. Todas las ofertas en el canal. Link en el perfil.",
+  "musica_estilo": "phonk suave 100-110 bpm (librería comercial al subir)",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2.4,
+      "tipo": "3d",
+      "texto": "¿Cuánto pagarías por estas zapas?",
+      "camara": "base",
+      "sfx": "golpe"
+    },
+    {
+      "desde_s": 2.4,
+      "hasta_s": 5.07,
+      "tipo": "3d",
+      "texto": "Suela gruesa, onda retro",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 5.07,
+      "hasta_s": 7.27,
+      "tipo": "3d",
+      "texto": "40 colores",
+      "camara": "girar",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 7.27,
+      "hasta_s": 9.47,
+      "tipo": "3d",
+      "texto": "Mirá la suela",
+      "camara": "detalle",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 9.47,
+      "hasta_s": 13.99,
+      "tipo": "precio",
+      "texto": "Salieron solo",
+      "camara": "alejar",
+      "sfx": "caja"
+    },
+    {
+      "desde_s": 13.99,
+      "hasta_s": 16.99,
+      "tipo": "cta",
+      "texto": "Todas las ofertas en el canal: link en el perfil",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
+  ],
+  "cta": "Todas las ofertas en el canal: link en el perfil",
+  "color_acento": "#FFD400"
+}

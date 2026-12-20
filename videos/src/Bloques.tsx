@@ -60,7 +60,7 @@ const armarEstante = (): Bloque[] => {
   return out;
 };
 
-const useTextura = (archivo: string) => {
+export const useTextura = (archivo: string) => {
   const [h] = useState(() => delayRender("textura"));
   const [tex, setTex] = useState<THREE.Texture | null>(null);
   useEffect(() => {
@@ -123,7 +123,7 @@ const Ciudad: React.FC<{ luz: number }> = ({ luz }) => {
 
 const hdr = (c: string, k: number) => new THREE.Color(c).multiplyScalar(k);
 
-const Caja: React.FC<{ pos: [number, number, number]; size: [number, number, number]; color: string; borde?: string; luz: number; rot?: [number, number, number] }> = ({ pos, size, color, borde, luz, rot }) => (
+export const Caja: React.FC<{ pos: [number, number, number]; size: [number, number, number]; color: string; borde?: string; luz: number; rot?: [number, number, number] }> = ({ pos, size, color, borde, luz, rot }) => (
   <group position={pos} rotation={rot}>
     <mesh>
       <boxGeometry args={size} />
@@ -195,7 +195,7 @@ const Tienda: React.FC<{ luz: number }> = ({ luz }) => (
 );
 
 // Espacio liminal: negro total, un cono de luz arriba y cubos que flotan.
-const Liminal: React.FC<{ luz: number; acento: string }> = ({ luz, acento }) => {
+export const Liminal: React.FC<{ luz: number; acento: string }> = ({ luz, acento }) => {
   const f = useCurrentFrame();
   return (
     <>
@@ -247,7 +247,7 @@ const Atardecer: React.FC<{ luz: number }> = ({ luz }) => (
   </>
 );
 
-const Luces: React.FC = () => {
+export const Luces: React.FC = () => {
   const f = useCurrentFrame();
   const pts = useMemo(
     () =>
@@ -356,7 +356,7 @@ const Escena: React.FC<BloquesProps> = (p) => {
 };
 
 // Subtítulo tipo karaoke: la palabra que suena va en blanco dentro de un recuadro.
-const Karaoke: React.FC<{ texto: string }> = ({ texto }) => {
+export const Karaoke: React.FC<{ texto: string }> = ({ texto }) => {
   const f = useCurrentFrame();
   const palabras = texto.split(" ");
   const actual = Math.min(palabras.length - 1, Math.floor(f / 7));

@@ -6,6 +6,7 @@ import ejemplo from "../ofertas/ejemplo-es.json";
 import comp from "../ofertas/comparacion-es.json";
 import { ComparacionVideo, T } from "./Comparacion";
 import { BloquesVideo } from "./Bloques";
+import { PodioVideo, PODIO_CUADROS } from "./escenas/Podio";
 
 export const FPS = 24;
 
@@ -19,6 +20,15 @@ export const Root: React.FC = () => (
     fps={FPS}
     durationInFrames={120}
     defaultProps={{ hook: "¿Qué tiene este estante que no tiene tu placard?", find_n: 3 }}
+  />
+  <Composition
+    id="Podio"
+    component={PodioVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={PODIO_CUADROS}
+    defaultProps={{ hook: "¿Sabías que esta suela tiene truco?", find_n: 3 }}
   />
   <Composition
     id="Comparacion"
