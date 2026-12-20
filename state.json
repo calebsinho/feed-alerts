@@ -1339,30 +1339,52 @@
    "usd": 2.55,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Saint",
+   "link": "https://t.me/ItaliaUniversal/533134",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Under Armour Breathable High-Elasticity Sports Training (40 Styles)",
+   "link": "https://t.me/ItaliaUniversal/533135",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry  various brands perfume  100ml",
+   "link": "https://t.me/ItaliaUniversal/533140",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193053",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.62,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7813513892": 1797758643.3064296,
-  "txt:air  article air jordan 5 price 23 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$23": 1797758643.3064296,
-  "item:weidian:7823522346": 1797758643.3064296,
-  "txt:lacoste bag|price$9": 1797758643.3064296,
-  "txt:180y gt batch blcg 10xl 34 46 白灰红 9645|180ygtbatchblcg10xl34469645factoryspecialofferpromotion": 1797758643.3064296,
-  "txt:180y gt batch blcg 10xl 34 46 灰粉 9050|180ygtbatchblcg10xl34469050factoryspecialofferpromotion": 1797758643.3064296,
-  "txt:180y gt batch blcg 10xl 34 46 绿灰9031|180ygtbatchblcg10xl34469031factoryspecialofferpromotion": 1797758643.3064296,
-  "txt:180y gt batch blcg 10xl 34 46 黑色 1010|180ygtbatchblcg10xl34461010factoryspecialofferpromotion": 1797758643.3064296,
-  "txt:180y gt batch blcg 10xl 34 46 黑灰蓝 1143|180ygtbatchblcg10xl34461143factoryspecialofferpromotion": 1797758643.3064296,
-  "txt:180y gt batch blcg 10xl 34 46 白黑灰 9110|180ygtbatchblcg10xl34469110factoryspecialofferpromotion": 1797758643.3064296,
-  "txt:370y max batch nocta hot step 2 39 47 5 橙色 dz7293|370ymaxbatchnoctahotstep23947.5dz7293factoryspecialofferprom": 1797758643.3064296,
-  "item:weidian:7937075848": 1797758643.3064296,
-  "txt:160y pb max batch n k air max shox tl special offers series collection|160ypbmaxbatchnkairmaxshoxtlspecialoffersseriescollection": 1797758643.3064296,
-  "item:weidian:7467900509": 1797759021.2735758,
-  "txt:purple brand jeans 66 styles|price17$": 1797759021.2735758,
-  "item:weidian:7933915451": 1797759021.2735758,
-  "txt:60y cs sl 72 sale|60ycssl72salesale": 1797759021.2735758,
-  "txt:60y cs dunk sale|60ycsdunksalesale": 1797759021.2735758,
   "item:weidian:7929329835": 1797759624.8428483,
   "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797759624.8428483,
   "item:weidian:7929273227": 1797759624.8428483,
@@ -1378,7 +1400,15 @@
   "txt:gucci wallet|price$8.85": 1797760973.5182662,
   "item:weidian:7515294179": 1797761416.9063876,
   "txt:ralph lauren sweatshirt|price$15": 1797761416.9063876,
-  "txt:nike ralph lauren socks high version high quality|price2.39€": 1797762018.549185
+  "txt:nike ralph lauren socks high version high quality|price2.39€": 1797762018.549185,
+  "item:weidian:7827251883": 1797762621.630002,
+  "txt:saint  article saint laurent lv mi stone island ralph lauren sweater price 15 weidian link usfans link hoobuy link kakobuy lin|price15$": 1797762621.630002,
+  "item:weidian:7804294016": 1797762621.630002,
+  "txt:nike under armour breathable high elasticity sports training 40 styles|price9$": 1797762621.630002,
+  "item:weidian:7812955091": 1797762621.630002,
+  "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1797762621.630002,
+  "item:weidian:7700365683": 1797762621.630002,
+  "txt:darticle|price€9": 1797762621.630002
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5116,29 +5146,52 @@
     "192203024",
     "192203448",
     "192203718",
-    "267507728",
-    "267507704",
-    "267507690",
-    "267507662",
-    "267507641",
-    "267507618",
-    "267507599",
-    "267507579",
-    "267507563",
-    "267507551",
-    "267507541",
-    "267507530",
-    "267507519",
-    "267507509",
-    "267507500",
-    "267507490",
-    "267507473",
-    "267507458",
-    "267507439",
-    "267507426",
-    "267507405",
-    "267507391",
-    "267507376",
+    "267511448",
+    "267511432",
+    "267511414",
+    "267511385",
+    "267511366",
+    "267511350",
+    "267511330",
+    "267511314",
+    "267511301",
+    "267511281",
+    "267511264",
+    "267511241",
+    "267511228",
+    "267511204",
+    "267511189",
+    "267511169",
+    "267511153",
+    "267511133",
+    "267511118",
+    "267511098",
+    "267511072",
+    "267511046",
+    "267511039",
+    "267509211",
+    "267509181",
+    "267509151",
+    "267509119",
+    "267509086",
+    "267509064",
+    "267509036",
+    "267509005",
+    "267508977",
+    "267508949",
+    "267508933",
+    "267508912",
+    "267508896",
+    "267508874",
+    "267508837",
+    "267508819",
+    "267508772",
+    "267508735",
+    "267508708",
+    "267508679",
+    "267508649",
+    "267508604",
+    "267508570",
     "192722663",
     "192721816",
     "192721421",
@@ -5188,6 +5241,29 @@
     "193603561",
     "240705208",
     "240704738",
+    "267507728",
+    "267507704",
+    "267507690",
+    "267507662",
+    "267507641",
+    "267507618",
+    "267507599",
+    "267507579",
+    "267507563",
+    "267507551",
+    "267507541",
+    "267507530",
+    "267507519",
+    "267507509",
+    "267507500",
+    "267507490",
+    "267507473",
+    "267507458",
+    "267507439",
+    "267507426",
+    "267507405",
+    "267507391",
+    "267507376",
     "223114618",
     "161050777",
     "161051371",
@@ -37678,8 +37754,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 16,
- "tandas": {},
+ "yupoo_cursor": 216,
+ "tandas": {
+  "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
+   {
+    "start": 1797762621.630002,
+    "first": "100",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -38415,7 +38501,8 @@
     "hypeallie/780575",
     "hypeallie/780580",
     "hypeallie/780586",
-    "hypeallie/780591"
+    "hypeallie/780591",
+    "hypeallie/780592"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -38967,7 +39054,8 @@
     "enlaces_hacoo/38439",
     "enlaces_hacoo/38445",
     "enlaces_hacoo/38450",
-    "enlaces_hacoo/38451"
+    "enlaces_hacoo/38451",
+    "enlaces_hacoo/38459"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -39095,7 +39183,8 @@
    "tg:repplug1": [
     "repplug1/887308",
     "repplug1/887309",
-    "repplug1/887310"
+    "repplug1/887310",
+    "repplug1/887311"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
@@ -39367,7 +39456,17 @@
     "HOOBUY_BUY_TOP_FINDS/1292714",
     "HOOBUY_BUY_TOP_FINDS/1292723",
     "HOOBUY_BUY_TOP_FINDS/1292724",
-    "HOOBUY_BUY_TOP_FINDS/1292725"
+    "HOOBUY_BUY_TOP_FINDS/1292725",
+    "HOOBUY_BUY_TOP_FINDS/1292753",
+    "HOOBUY_BUY_TOP_FINDS/1292761"
+   ],
+   "tg:hacoofam": [
+    "hacoofam/3766",
+    "hacoofam/3767",
+    "hacoofam/3768",
+    "hacoofam/3769",
+    "hacoofam/3770",
+    "hacoofam/3771"
    ]
   },
   "sent": [
@@ -39452,7 +39551,8 @@
    "yupoo:minkang",
    "yupoo:justinluxury",
    "tg:hacooi",
-   "tg:pandabuy_buy_finds_italia"
+   "tg:pandabuy_buy_finds_italia",
+   "tg:hoobuy_buy_top_finds"
   ]
  }
 }
