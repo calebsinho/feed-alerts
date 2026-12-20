@@ -2409,21 +2409,22 @@
    "usd": 9.53,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "NIKE Nocta& Syna World x Nike& Polo Ralph Lauren& Essentials 1977& Angel Palm& CELINE Philip plein Hoodie& DENIM TEARS& Hellstar Tracksuits& Corteiz h",
+   "link": "https://t.me/daubuyfinds/138498",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.81,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:lacoste bracelet|price6.32€": 1797778821.6180017,
-  "item:weidian:7528316311": 1797778821.6180017,
-  "txt:dior sweater|price16.91$": 1797778821.6180017,
-  "item:weidian:7257916072": 1797778821.6180017,
-  "txt:van cleef arpels bracelet|price$7": 1797778821.6180017,
-  "item:weidian:7237383905": 1797778821.6180017,
-  "txt:stone island bag|price6.88$": 1797778821.6180017,
-  "item:weidian:7536905847": 1797778821.6180017,
-  "txt:supreme underwear|price5.50$": 1797778821.6180017,
   "item:weidian:7937132468": 1797779435.2250786,
   "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797779435.2250786,
   "txt:louis vuitton lv chanel givenchy hermes hermes versace dior gucci prada ysl face towel bath towel bathrobe set|price$12.8": 1797779435.2250786,
@@ -2444,7 +2445,8 @@
   "item:weidian:7886790204": 1797782421.5544107,
   "txt:universal top find|price15$": 1797782421.5544107,
   "item:weidian:7896349979": 1797782421.5544107,
-  "txt:darticle nike under armour longshort quick drying kit jacket suit set|price8.92€": 1797782421.5544107
+  "txt:darticle nike under armour longshort quick drying kit jacket suit set|price8.92€": 1797782421.5544107,
+  "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz h|price10.11€": 1797782635.6748555
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38917,8 +38919,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
- "tandas": {},
+ "yupoo_cursor": 56,
+ "tandas": {
+  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz h": [
+   {
+    "start": 1797782635.6748555,
+    "first": "1977",
+    "lo": 1977,
+    "hi": 1977,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -39859,7 +39871,8 @@
     "hacoouk/219207",
     "hacoouk/219217",
     "hacoouk/219220",
-    "hacoouk/219230"
+    "hacoouk/219230",
+    "hacoouk/219240"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -40628,7 +40641,8 @@
     "daubuyfinds/138477",
     "daubuyfinds/138482",
     "daubuyfinds/138483",
-    "daubuyfinds/138489"
+    "daubuyfinds/138489",
+    "daubuyfinds/138498"
    ],
    "tg:allreplica": [
     "allreplica/12486",
@@ -40653,7 +40667,8 @@
     "repplug1/887334",
     "repplug1/887335",
     "repplug1/887336",
-    "repplug1/887337"
+    "repplug1/887337",
+    "repplug1/887338"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
