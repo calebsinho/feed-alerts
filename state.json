@@ -9,13 +9,25 @@
    "usd": 14.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "𝐐𝐂𝐃𝐀𝐓𝐀𝐁𝐀𝐒𝐄",
+   "link": "https://t.me/kakobuy/121377",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.57,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893008,
  "paused": false,
  "recent": {
-  "txt:universal top find|price13.8€": 1797732743.0977561
+  "txt:universal top find|price13.8€": 1797732743.0977561,
+  "item:weidian:7770850231": 1797733822.3718054,
+  "txt:  product nike longsleeve price 8 57 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price8.57$": 1797733822.3718054
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -31522,6 +31534,8 @@
    ],
    "cats_at": 1797699683.8540318,
    "seen": [
+    "267465942",
+    "267465902",
     "119327",
     "266850219",
     "266850151",
@@ -35479,7 +35493,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 140,
+ "yupoo_cursor": 104,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36376,7 +36390,12 @@
     "kakobuy/121241",
     "kakobuy/121245",
     "kakobuy/121249",
-    "kakobuy/121253"
+    "kakobuy/121253",
+    "kakobuy/121373",
+    "kakobuy/121377",
+    "kakobuy/121381",
+    "kakobuy/121385",
+    "kakobuy/121389"
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:219449446",
@@ -38335,6 +38354,10 @@
    ],
    "yupoo:huskyreps": [
     "yupoo:huskyreps:267464606"
+   ],
+   "yupoo:vipno1": [
+    "yupoo:vipno1:267465902",
+    "yupoo:vipno1:267465942"
    ]
   },
   "sent": [
@@ -38396,7 +38419,8 @@
    "tg:hoobuy_links",
    "tg:hacoolinkfinds",
    "tg:findslovegobuyy97",
-   "tg:cnfansuniversal"
+   "tg:cnfansuniversal",
+   "tg:kakobuy"
   ],
   "blocked": [
    "yupoo:chaosmade",
