@@ -20,7 +20,17 @@ import { FUENTE, useFuente } from "./Find";
 
 // Estante que se arma bloque a bloque: bordes de neón, se pinta, se apaga, se prende
 // y aparece el producto arriba. Estilo 3D de dibujo animado con brillo (bloom).
-export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string };
+export type Estilo = "ciudad" | "pieza" | "tienda" | "liminal" | "atardecer";
+export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string };
+
+// Cada ambiente: fondo, niebla, piso y color de neón por defecto. El estante siempre es grafito.
+const AMBIENTES: Record<Estilo, { fondo: string; niebla: [number, number]; piso: string; acento: string; luz: number; grilla?: [string, string] }> = {
+  ciudad: { fondo: "#0a0618", niebla: [12, 34], piso: "#120a26", acento: "#b6ff3b", luz: 1, grilla: ["#ff4fd8", "#3a2a8a"] },
+  pieza: { fondo: "#100a1c", niebla: [14, 30], piso: "#2a1d18", acento: "#b06bff", luz: 0.9 },
+  tienda: { fondo: "#efe7dc", niebla: [16, 40], piso: "#d9c2a0", acento: "#ffffff", luz: 2.2 },
+  liminal: { fondo: "#000000", niebla: [7, 17], piso: "#050505", acento: "#b6ff3b", luz: 0.7 },
+  atardecer: { fondo: "#2a0d3a", niebla: [14, 38], piso: "#1d0a2c", acento: "#ff4fd8", luz: 1, grilla: ["#ff9a3d", "#7a2a8a"] },
+};
 
 const PASO = 2; // cuadros entre bloque y bloque (un "tic" por bloque)
 const FIN_ARMADO = 50;
@@ -74,7 +84,7 @@ const Camara: React.FC = () => {
   const r = interpolate(f, [0, 120], [11.5, 9.8]);
   const h = interpolate(f, [0, 120], [2.9, 2.2]);
   camera.position.set(Math.sin(a) * r, h + Math.sin(f / 17) * 0.05, Math.cos(a) * r);
-  camera.lookAt(0, 2.55 + Math.sin(f / 23) * 0.03, 0);
+  camera.lookAt(0, 3.0 + Math.sin(f / 23) * 0.03, 0);
   return null;
 };
 
@@ -105,6 +115,133 @@ const Ciudad: React.FC<{ luz: number }> = ({ luz }) => {
     </>
   );
 };
+
+
+const hdr = (c: string, k: number) => new THREE.Color(c).multiplyScalar(k);
+
+const Caja: React.FC<{ pos: [number, number, number]; size: [number, number, number]; color: string; borde?: string; luz: number; rot?: [number, number, number] }> = ({ pos, size, color, borde, luz, rot }) => (
+  <group position={pos} rotation={rot}>
+    <mesh>
+      <boxGeometry args={size} />
+      <meshStandardMaterial color={color} />
+    </mesh>
+    {borde && (
+      <lineSegments>
+        <edgesGeometry args={[new THREE.BoxGeometry(...size)]} />
+        <lineBasicMaterial color={hdr(borde, 1.8)} toneMapped={false} transparent opacity={luz} />
+      </lineSegments>
+    )}
+  </group>
+);
+
+// Pieza gamer: paredes oscuras, tiras LED, ventana de noche, escritorio con monitor.
+const Pieza: React.FC<{ luz: number; acento: string }> = ({ luz, acento }) => (
+  <>
+    <Caja pos={[0, 4, -3.5]} size={[16, 8.4, 0.2]} color="#2c2250" luz={luz} />
+    <Caja pos={[-6.5, 4, 1]} size={[0.2, 8.4, 9]} color="#160f28" luz={luz} />
+    <Caja pos={[0, 0.06, -3.35]} size={[16, 0.08, 0.08]} color="#000" borde={acento} luz={luz} />
+    <Caja pos={[0, 7.6, -3.35]} size={[16, 0.08, 0.08]} color="#000" borde="#4de1ff" luz={luz} />
+    {/* ventana con la ciudad de noche */}
+    <mesh position={[3.0, 3.0, -3.38]}>
+      <planeGeometry args={[3, 2.2]} />
+      <meshBasicMaterial color="#0b1838" />
+    </mesh>
+    {Array.from({ length: 24 }, (_, i) => (
+      <mesh key={i} position={[1.8 + (i % 8) * 0.34, 2.2 + Math.floor(i / 8) * 0.5, -3.37]}>
+        <planeGeometry args={[0.12, 0.16]} />
+        <meshBasicMaterial color={hdr(i % 3 ? "#ffd27a" : "#7ad7ff", 1.4 * luz + 0.1)} toneMapped={false} />
+      </mesh>
+    ))}
+    <Caja pos={[3.0, 3.0, -3.36]} size={[3.1, 2.3, 0.05]} color="#0b1838" borde="#ffffff" luz={luz * 0.6} />
+    {/* pósters */}
+    <Caja pos={[-2.8, 2.9, -3.36]} size={[1.3, 1.8, 0.05]} color="#ff4fd8" borde="#ff4fd8" luz={luz} />
+    <Caja pos={[-4.4, 2.6, -3.36]} size={[1.1, 1.5, 0.05]} color="#2b6cff" borde="#4de1ff" luz={luz} />
+    {/* escritorio con monitor */}
+    <Caja pos={[4.6, 1.2, -1.8]} size={[3, 0.15, 1.4]} color="#2a2f3a" borde={acento} luz={luz} />
+    <Caja pos={[4.6, 1.95, -2.3]} size={[1.8, 1.0, 0.08]} color="#111" borde="#4de1ff" luz={luz} />
+    <mesh position={[4.6, 1.95, -2.25]}>
+      <planeGeometry args={[1.65, 0.85]} />
+      <meshBasicMaterial color={hdr("#3b7bff", 0.9 * luz + 0.05)} toneMapped={false} />
+    </mesh>
+  </>
+);
+
+// Tienda de zapas: luminosa, pared con nichos y cajas de colores, focos en el techo.
+const Tienda: React.FC<{ luz: number }> = ({ luz }) => (
+  <>
+    <Caja pos={[0, 4, -3.5]} size={[18, 8.4, 0.2]} color="#f6f1ea" luz={luz} />
+    {Array.from({ length: 18 }, (_, i) => {
+      const x = -6 + (i % 6) * 2.4;
+      const y = 1.4 + Math.floor(i / 6) * 1.6;
+      const c = ["#ff7a3d", "#222222", "#ffffff", "#e9d8c4", "#ff4f6d", "#3d6bff"][i % 6];
+      return (
+        <group key={i}>
+          <Caja pos={[x, y, -3.1]} size={[2.1, 1.3, 0.6]} color="#e8dfd2" luz={luz} />
+          <Caja pos={[x, y - 0.25, -2.85]} size={[1.3, 0.55, 0.6]} color={c} luz={luz} />
+        </group>
+      );
+    })}
+    {[-4, 0, 4].map((x, i) => (
+      <mesh key={i} position={[x, 7.9, 0]} rotation={[Math.PI / 2, 0, 0]}>
+        <circleGeometry args={[0.35, 32]} />
+        <meshBasicMaterial color={hdr("#fff6e0", 2.5 * luz + 0.2)} toneMapped={false} />
+      </mesh>
+    ))}
+  </>
+);
+
+// Espacio liminal: negro total, un cono de luz arriba y cubos que flotan.
+const Liminal: React.FC<{ luz: number; acento: string }> = ({ luz, acento }) => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <mesh position={[0, 5.5, 0]}>
+        <coneGeometry args={[3.2, 9, 48, 1, true]} />
+        <meshBasicMaterial color="#ffffff" transparent opacity={0.07 * luz} side={THREE.DoubleSide} depthWrite={false} />
+      </mesh>
+      <pointLight position={[0, 6, 0.5]} intensity={80 * luz} color="#ffffff" />
+      {Array.from({ length: 7 }, (_, i) => (
+        <Caja
+          key={i}
+          pos={[Math.sin(i * 2.1) * 5, 1.5 + (i % 3) * 1.6 + Math.sin(f / 30 + i) * 0.3, -2 - (i % 3) * 2]}
+          size={[0.6, 0.6, 0.6]}
+          rot={[f / 40 + i, f / 55 + i, 0]}
+          color="#0c0c0c"
+          borde={i % 2 ? acento : "#ffffff"}
+          luz={luz}
+        />
+      ))}
+    </>
+  );
+};
+
+// Atardecer synthwave: sol naranja, montañas con borde neón, grilla rosa.
+const Atardecer: React.FC<{ luz: number }> = ({ luz }) => (
+  <>
+    <mesh position={[0, 3.2, -24]}>
+      <circleGeometry args={[6, 64]} />
+      <meshBasicMaterial color={hdr("#ff7a3d", 1.3)} toneMapped={false} fog={false} />
+    </mesh>
+    {Array.from({ length: 5 }, (_, i) => (
+      <mesh key={i} position={[0, 1.2 - i * 0.9, -23.9]}>
+        <planeGeometry args={[13, 0.18 + i * 0.06]} />
+        <meshBasicMaterial color="#2a0d3a" fog={false} />
+      </mesh>
+    ))}
+    {[-9, -4, 3, 8].map((x, i) => (
+      <group key={i} position={[x, 2, -16 - (i % 2) * 2]}>
+        <mesh>
+          <coneGeometry args={[3.5, 4.5, 4]} />
+          <meshStandardMaterial color="#2c0f45" />
+        </mesh>
+        <lineSegments>
+          <edgesGeometry args={[new THREE.ConeGeometry(3.5, 4.5, 4)]} />
+          <lineBasicMaterial color={hdr("#ff4fd8", 1.6)} toneMapped={false} transparent opacity={luz} />
+        </lineSegments>
+      </group>
+    ))}
+  </>
+);
 
 const Luces: React.FC = () => {
   const f = useCurrentFrame();
@@ -141,23 +278,29 @@ const Escena: React.FC<BloquesProps> = (p) => {
   const pinta = interpolate(f, PINTA, [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   const prod = spring({ frame: f - PRODUCTO, fps, config: { damping: 9, mass: 0.6 } });
   const aspecto = tex && tex.image ? tex.image.width / tex.image.height : 2;
-  const anchoProd = 2.6;
+  const anchoProd = 2.1;
+  const estilo = p.estilo ?? "ciudad";
+  const amb = AMBIENTES[estilo];
+  const acento = p.acento ?? amb.acento;
   return (
     <>
-      <color attach="background" args={["#0a0618"]} />
-      <fog attach="fog" args={["#0a0618", 12, 34]} />
-      <ambientLight intensity={0.35 * prendido + 0.05} color="#8a7cff" />
-      <pointLight position={[3, 5, 4]} intensity={60 * prendido} color="#ffd9f2" />
-      <pointLight position={[-4, 3, 2]} intensity={40 * prendido} color="#4de1ff" />
+      <color attach="background" args={[amb.fondo]} />
+      <fog attach="fog" args={[amb.fondo, amb.niebla[0], amb.niebla[1]]} />
+      <ambientLight intensity={(0.35 * prendido + 0.05) * amb.luz} color={estilo === "tienda" ? "#fff4e6" : "#8a7cff"} />
+      <pointLight position={[3, 5, 4]} intensity={60 * prendido * amb.luz} color={estilo === "tienda" ? "#fff1dc" : "#ffd9f2"} />
+      <pointLight position={[-4, 3, 2]} intensity={40 * prendido * amb.luz} color={estilo === "tienda" ? "#ffe2c2" : "#9fb8ff"} />
       <Camara />
-      {/* piso con grilla neón */}
       <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -0.05, 0]}>
         <planeGeometry args={[60, 60]} />
-        <meshStandardMaterial color="#120a26" />
+        <meshStandardMaterial color={amb.piso} roughness={estilo === "liminal" ? 0.25 : 0.8} />
       </mesh>
-      <gridHelper args={[40, 40, "#ff4fd8", "#3a2a8a"]} position={[0, -0.04, 0]} />
-      <Ciudad luz={prendido} />
-      <Luces />
+      {amb.grilla && <gridHelper args={[40, 40, amb.grilla[0], amb.grilla[1]]} position={[0, -0.04, 0]} />}
+      {estilo === "ciudad" && <Ciudad luz={prendido} />}
+      {estilo === "pieza" && <Pieza luz={prendido} acento={acento} />}
+      {estilo === "tienda" && <Tienda luz={prendido} />}
+      {estilo === "liminal" && <Liminal luz={prendido} acento={acento} />}
+      {estilo === "atardecer" && <Atardecer luz={prendido} />}
+      {estilo !== "tienda" && <Luces />}
       {bloques.map((b, i) => {
         const t0 = i * PASO;
         const k = interpolate(f, [t0, t0 + 8], [0, 1], {
@@ -166,9 +309,9 @@ const Escena: React.FC<BloquesProps> = (p) => {
           easing: Easing.out(Easing.back(1.8)),
         });
         if (f < t0) return null;
-        const base = new THREE.Color("#211a45");
-        const col = base.clone().lerp(new THREE.Color(PASTEL[b.fila % 4]), pinta);
-        const borde = NEON[b.fila % 4];
+        const base = new THREE.Color("#1c1e24");
+        const col = base.clone().lerp(new THREE.Color("#3a3e48"), pinta);
+        const borde = acento;
         const destello = interpolate(f, [t0, t0 + 6], [2.5, 1], { extrapolateRight: "clamp" });
         return (
           <group key={i} position={[b.pos[0], b.pos[1] + (1 - k) * 1.4, b.pos[2]]} scale={0.5 + k * 0.5}>
@@ -176,8 +319,7 @@ const Escena: React.FC<BloquesProps> = (p) => {
               <boxGeometry args={b.size} />
               <meshStandardMaterial
                 color={col}
-                emissive={PASTEL[b.fila % 4]}
-                emissiveIntensity={(0.05 + pinta * 0.18) * prendido}
+                emissive="#000000"
                 roughness={0.45}
               />
             </mesh>
@@ -197,12 +339,12 @@ const Escena: React.FC<BloquesProps> = (p) => {
           </mesh>
           <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -anchoProd / aspecto / 2 - 0.05, 0]}>
             <torusGeometry args={[1.0, 0.03, 8, 64]} />
-            <meshBasicMaterial color={new THREE.Color("#ffd23f").multiplyScalar(3)} toneMapped={false} />
+            <meshBasicMaterial color={new THREE.Color(acento).multiplyScalar(3)} toneMapped={false} />
           </mesh>
         </group>
       )}
       <EffectComposer>
-        <Bloom intensity={1.6} luminanceThreshold={0.95} luminanceSmoothing={0.2} mipmapBlur />
+        <Bloom intensity={estilo === "tienda" ? 0.5 : 1.6} luminanceThreshold={estilo === "tienda" ? 1.2 : 0.95} luminanceSmoothing={0.2} mipmapBlur />
       </EffectComposer>
     </>
   );
@@ -225,6 +367,9 @@ const Karaoke: React.FC<{ texto: string }> = ({ texto }) => {
         fontWeight: 800,
         fontSize: 70,
         lineHeight: 1.25,
+        padding: "18px 10px",
+        borderRadius: 28,
+        background: "rgba(8,6,20,0.38)",
       }}
     >
       {palabras.map((w, i) => (
