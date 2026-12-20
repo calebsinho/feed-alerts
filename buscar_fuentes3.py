@@ -144,7 +144,7 @@ def main():
     yup.update(ry); tg.update({k: v for k, v in rt.items() if k not in known and k not in SKIP})
 
     with ThreadPoolExecutor(6) as ex:
-        for html in ex.map(lambda c: channel_pages(c, 8), sorted(known)):
+        for html in ex.map(lambda c: channel_pages(c, 5), sorted(known)):
             names, ys = mine(html, known)
             tg.update(names); yup.update(ys)
     log(f"TELEGRAM 1er nivel: candidatos {len(tg)} · yupoo vistas {len(yup)}")
@@ -165,26 +165,30 @@ def main():
         for n in todo:
             checked.setdefault(n, None)
 
-    consider([n for n, _ in tg.most_common(800)])
+    consider([n for n, _ in tg.most_common(600)])
     log(f"TELEGRAM revisados {len(checked)} · buenos {len(good)}")
     lvl2 = Counter()
     for n in list(good):
         names, ys = mine(checked[n][6], known | set(checked))
         lvl2.update(names); yup.update(ys)
-    if time.time() - T_START < 2400:
+    if time.time() - T_START < 600:
         consider([n for n, _ in lvl2.most_common(400)])
     log(f"TELEGRAM 2do nivel: candidatos {len(lvl2)} · revisados {len(checked)} · buenos {len(good)}")
 
     # ---------------------------------------------------------- C) Yupoo
     new_y = [s for s, _ in yup.most_common() if s not in have_yup]
     log(f"YUPOO nuevas para revisar {len(new_y)}")
-    with ThreadPoolExecutor(4) as ex:
-        res = list(ex.map(revisar_tiendas.check, new_y))
+    def chk(st_):  # corta a los 17 min para llegar a tiempo
+        if time.time() - T_START > 1020:
+            return st_, "sin revisar", "tiempo", []
+        return revisar_tiendas.check(st_)
+    with ThreadPoolExecutor(6) as ex:
+        res = list(ex.map(chk, new_y))
     retry = [r[0] for r in res if r[1] == "error" and r[2] not in ("con clave", "HTTP 404", "HTTP 410")]
-    if retry:
-        time.sleep(60)
+    if retry and time.time() - T_START < 960:
+        time.sleep(30)
         with ThreadPoolExecutor(2) as ex:
-            fixed = {r[0]: r for r in ex.map(revisar_tiendas.check, retry)}
+            fixed = {r[0]: r for r in ex.map(chk, retry)}
         res = [fixed.get(r[0], r) for r in res]
     ok_y = [r for r in res if r[1] == "con ofertas"]
     log("YUPOO estados", dict(Counter(r[1] for r in res)), dict(Counter(r[2] for r in res if r[1] == "error")))
