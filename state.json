@@ -1319,6 +1319,16 @@
    "usd": 8.85,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/haulvault/1481599",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1375,7 +1385,9 @@
   "item:weidian:7891405035": 1797760973.5182662,
   "txt:repshub  repshub official store product pokmon pokemon trading card booster box offer price 5 usfans link kakobuy link oopbuy li|repshubofficialstoreproductpokmonpokemontradingcardboosterbo": 1797760973.5182662,
   "item:weidian:7688630945": 1797760973.5182662,
-  "txt:gucci wallet|price$8.85": 1797760973.5182662
+  "txt:gucci wallet|price$8.85": 1797760973.5182662,
+  "item:weidian:7515294179": 1797761416.9063876,
+  "txt:ralph lauren sweatshirt|price$15": 1797761416.9063876
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -37668,7 +37680,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 94,
+ "yupoo_cursor": 55,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -38956,7 +38968,8 @@
     "enlaces_hacoo/38433",
     "enlaces_hacoo/38439",
     "enlaces_hacoo/38445",
-    "enlaces_hacoo/38450"
+    "enlaces_hacoo/38450",
+    "enlaces_hacoo/38451"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -39040,7 +39053,12 @@
     "haulvault/1481571",
     "haulvault/1481575",
     "haulvault/1481580",
-    "haulvault/1481583"
+    "haulvault/1481583",
+    "haulvault/1481599",
+    "haulvault/1481604",
+    "haulvault/1481608",
+    "haulvault/1481613",
+    "haulvault/1481618"
    ],
    "yupoo:onfind": [
     "yupoo:onfind:267495259",
@@ -39290,7 +39308,11 @@
     "hacooi/3714",
     "hacooi/3715",
     "hacooi/3716",
-    "hacooi/3717"
+    "hacooi/3717",
+    "hacooi/3718",
+    "hacooi/3719",
+    "hacooi/3720",
+    "hacooi/3721"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1305464",
@@ -39306,7 +39328,18 @@
     "PandaBuy_buy_finds_italia/1305497",
     "PandaBuy_buy_finds_italia/1305498",
     "PandaBuy_buy_finds_italia/1305499",
-    "PandaBuy_buy_finds_italia/1305505"
+    "PandaBuy_buy_finds_italia/1305505",
+    "PandaBuy_buy_finds_italia/1305512",
+    "PandaBuy_buy_finds_italia/1305520",
+    "PandaBuy_buy_finds_italia/1305521",
+    "PandaBuy_buy_finds_italia/1305525",
+    "PandaBuy_buy_finds_italia/1305526",
+    "PandaBuy_buy_finds_italia/1305531",
+    "PandaBuy_buy_finds_italia/1305532",
+    "PandaBuy_buy_finds_italia/1305533",
+    "PandaBuy_buy_finds_italia/1305534",
+    "PandaBuy_buy_finds_italia/1305535",
+    "PandaBuy_buy_finds_italia/1305536"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1292585",
@@ -39318,7 +39351,15 @@
     "HOOBUY_BUY_TOP_FINDS/1292615",
     "HOOBUY_BUY_TOP_FINDS/1292620",
     "HOOBUY_BUY_TOP_FINDS/1292621",
-    "HOOBUY_BUY_TOP_FINDS/1292627"
+    "HOOBUY_BUY_TOP_FINDS/1292627",
+    "HOOBUY_BUY_TOP_FINDS/1292650",
+    "HOOBUY_BUY_TOP_FINDS/1292653",
+    "HOOBUY_BUY_TOP_FINDS/1292656",
+    "HOOBUY_BUY_TOP_FINDS/1292657",
+    "HOOBUY_BUY_TOP_FINDS/1292658",
+    "HOOBUY_BUY_TOP_FINDS/1292659",
+    "HOOBUY_BUY_TOP_FINDS/1292660",
+    "HOOBUY_BUY_TOP_FINDS/1292666"
    ]
   },
   "sent": [
@@ -39361,7 +39402,8 @@
    "tg:usfans",
    "yupoo:yolo66",
    "yupoo:tianjin-no1",
-   "yupoo:crestbuy"
+   "yupoo:crestbuy",
+   "tg:haulvault"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -39400,7 +39442,8 @@
    "yupoo:onfind",
    "yupoo:chaopaiku",
    "yupoo:minkang",
-   "yupoo:justinluxury"
+   "yupoo:justinluxury",
+   "tg:hacooi"
   ]
  }
 }
