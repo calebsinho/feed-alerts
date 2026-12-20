@@ -1649,22 +1649,52 @@
    "usd": 4.65,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LV Beanie\\knitted hat/Moncler three piece set",
+   "link": "https://t.me/cnfans_CSGG/97099",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Airpods pro /AirPods Max/JBL/Razer/Beats  BEOPLAY HX Auricolare Bluetooth",
+   "link": "https://t.me/cnfans_CSGG/97100",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Camisetas Nike",
+   "link": "https://t.me/hacoo_findss/10416",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.61,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "【60Y】【CS Batch】N*K DUNK Surprise Boxes Special Offers",
+   "link": "https://7eeshop.x.yupoo.com/albums/267522100?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7838617775": 1797764421.5955088,
-  "txt:lv beanie knitted hat moncler three piece set|price4$": 1797764421.5955088,
-  "item:weidian:7704195658": 1797764421.5955088,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797764421.5955088,
-  "item:weidian:7706137325": 1797764421.5955088,
-  "txt:ralph lauren ua under armor burberry palm angels denim tears short sleeve polo t shirt tee training wear t shirt vest short|price8$": 1797764421.5955088,
-  "item:weidian:7868510965": 1797764421.5955088,
-  "txt:chanel beanie louis vuitton lv neo petit damier heritage snug beanie burberry thomas burberry monogram beanie lacoste rib knit beanie polo ral|price5$": 1797764421.5955088,
-  "item:weidian:7655551401": 1797764421.5955088,
-  "txt:ysl saint laurent|price9.47$": 1797764421.5955088,
   "item:weidian:7872924559": 1797764772.801331,
   "txt:best spread sheet|price16.16$": 1797764772.801331,
   "txt:bape 8  bape 8 |bape8€": 1797765019.0829046,
@@ -1690,7 +1720,14 @@
   "txt:ralph lauren moncler louis vuitton dior|precio14.13€": 1797766848.0967362,
   "txt:purple brand jeans|precio12.41€": 1797766848.0967362,
   "txt:nike af1 air force 1 x supreme|precio10.84€": 1797766848.0967362,
-  "txt:comodo sombrero carhartt|comodosombrerocarharttsombrerotrabajo,sombrerolana,carhartts": 1797767417.6672707
+  "txt:comodo sombrero carhartt|comodosombrerocarharttsombrerotrabajo,sombrerolana,carhartts": 1797767417.6672707,
+  "item:weidian:7634948223": 1797768027.157405,
+  "txt:lv beanie knitted hat moncler three piece set|price4$": 1797768027.157405,
+  "item:weidian:7650755011": 1797768027.157405,
+  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1797768027.157405,
+  "txt:camisetas nike|camisetasnike€7.12enlacedirectoregistratedesdeesteenlaceyobt": 1797768027.157405,
+  "item:weidian:7937136354": 1797768027.157405,
+  "txt:60y cs batch n k dunk surprise boxes special offers|60ycsbatchnkdunksurpriseboxesspecialoffers": 1797768027.157405
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -9805,6 +9842,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "267522100",
     "267499600",
     "267492962",
     "256255133",
@@ -38046,17 +38084,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 31,
+ "yupoo_cursor": 231,
  "tandas": {
-  "adidas yeezy": [
-   {
-    "start": 1797766220.2077878,
-    "first": "350",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
   "air jordan": [
    {
     "start": 1797766690.552579,
@@ -38805,7 +38834,8 @@
     "hypeallie/780591",
     "hypeallie/780592",
     "hypeallie/780594",
-    "hypeallie/780595"
+    "hypeallie/780595",
+    "hypeallie/780600"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -39117,7 +39147,9 @@
     "compartiendolinkshacoo/34298",
     "compartiendolinkshacoo/34299",
     "compartiendolinkshacoo/34300",
-    "compartiendolinkshacoo/34301"
+    "compartiendolinkshacoo/34301",
+    "compartiendolinkshacoo/34302",
+    "compartiendolinkshacoo/34303"
    ],
    "tg:agtfind": [
     "agtfind/999575",
@@ -39382,7 +39414,8 @@
     "enlaces_hacoo/38475",
     "enlaces_hacoo/38476",
     "enlaces_hacoo/38481",
-    "enlaces_hacoo/38485"
+    "enlaces_hacoo/38485",
+    "enlaces_hacoo/38491"
    ],
    "tg:universalfind": [
     "Universalfind/826703",
@@ -39493,7 +39526,8 @@
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:267492962",
-    "yupoo:7eeshop:267499600"
+    "yupoo:7eeshop:267499600",
+    "yupoo:7eeshop:267522100"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/170355",
@@ -39569,7 +39603,8 @@
     "hipobuyfindsesp/111593",
     "hipobuyfindsesp/111598",
     "hipobuyfindsesp/111599",
-    "hipobuyfindsesp/111603"
+    "hipobuyfindsesp/111603",
+    "hipobuyfindsesp/111613"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
@@ -39578,7 +39613,8 @@
     "daubuyfinds/138406",
     "daubuyfinds/138412",
     "daubuyfinds/138418",
-    "daubuyfinds/138428"
+    "daubuyfinds/138428",
+    "daubuyfinds/138429"
    ],
    "tg:allreplica": [
     "allreplica/12486",
@@ -40060,7 +40096,33 @@
     "hacoo_findss/10410",
     "hacoo_findss/10411",
     "hacoo_findss/10412",
-    "hacoo_findss/10413"
+    "hacoo_findss/10413",
+    "hacoo_findss/10416",
+    "hacoo_findss/10420",
+    "hacoo_findss/10421",
+    "hacoo_findss/10422",
+    "hacoo_findss/10423",
+    "hacoo_findss/10424",
+    "hacoo_findss/10425",
+    "hacoo_findss/10426",
+    "hacoo_findss/10427",
+    "hacoo_findss/10428",
+    "hacoo_findss/10431",
+    "hacoo_findss/10432",
+    "hacoo_findss/10433",
+    "hacoo_findss/10434"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/347904",
+    "usfansfindofficial/347907",
+    "usfansfindofficial/347910",
+    "usfansfindofficial/347913",
+    "usfansfindofficial/347916",
+    "usfansfindofficial/347919",
+    "usfansfindofficial/347920",
+    "usfansfindofficial/347921",
+    "usfansfindofficial/347922",
+    "usfansfindofficial/347923"
    ]
   },
   "sent": [
@@ -40109,7 +40171,8 @@
    "tg:repfound",
    "tg:alphafinds",
    "tg:cnfansfranca",
-   "tg:cnfansofficial"
+   "tg:cnfansofficial",
+   "tg:hacoo_findss"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -40162,7 +40225,8 @@
    "tg:saramarthacoolinks",
    "tg:usfans",
    "tg:hacooesp",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:hacoo_findss"
   ]
  }
 }
