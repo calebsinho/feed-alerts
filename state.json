@@ -639,14 +639,52 @@
    "usd": 21.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior Hoodie/Sweatshirt（27+ Styles）",
+   "link": "https://t.me/HappycnfansABC/1813334",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike bag",
+   "link": "https://t.me/HappycnfansABC/1813335",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.09,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "CK underwear",
+   "link": "https://t.me/cnfans_CSGG/97081",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.28,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Cap",
+   "link": "https://t.me/cnfans_CSGG/97098",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.02,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7620535193": 1797745817.6963444,
-  "txt:balenciaga black logo slide sandals stylish comfortable|price12$": 1797745817.6963444,
   "item:weidian:7936960074": 1797748223.2696853,
   "txt:groupe de discussion|groupedediscussionburberrypradaguccilacostediesellvlouisvuit": 1797748223.2696853,
   "item:weidian:7933386239": 1797748223.2696853,
@@ -662,7 +700,15 @@
   "txt:dior alex foxton saddle bag unisex 40 style|pricecny¥14218": 1797748818.1578372,
   "txt:herme maison margiela prada shoes|pricecny¥12518": 1797748818.1578372,
   "txt:chanel lv louis vuitton burberry ralph lauren chrome hearts arc teryx moncler c p knit hat warm hat winter hats|pricecny¥98": 1797748818.1578372,
-  "txt:prada lacoste diesel burberry waist bag shoulder bag|pricecny¥146": 1797748818.1578372
+  "txt:prada lacoste diesel burberry waist bag shoulder bag|pricecny¥146": 1797748818.1578372,
+  "item:weidian:7392860452": 1797749418.480816,
+  "txt:dior hoodie sweatshirt 27 styles|price20€": 1797749418.480816,
+  "item:weidian:7390141495": 1797749418.480816,
+  "txt:nike bag|price8.5€": 1797749418.480816,
+  "item:weidian:7399095625": 1797749418.480816,
+  "txt:ck underwear|price4€": 1797749418.480816,
+  "item:weidian:7401365374": 1797749418.480816,
+  "txt:ralph lauren cap|price7.5€": 1797749418.480816
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5544,6 +5590,7 @@
     "261303321",
     "261302948",
     "261302619",
+    "267483978",
     "267483445",
     "267482562",
     "267482289",
@@ -5566,7 +5613,6 @@
     "267028861",
     "267028687",
     "267028079",
-    "267027876",
     "225751209",
     "250885710",
     "220548263",
@@ -5626,6 +5672,7 @@
     "261048167",
     "261047869",
     "261047540",
+    "267027876",
     "267027559",
     "266756854",
     "266756352",
@@ -6306,7 +6353,11 @@
     "213803512",
     "209019205",
     "189470809",
+    "267461164",
     "267461170",
+    "267461011",
+    "267461005",
+    "267460999",
     "263211252",
     "263211237",
     "263211225",
@@ -6462,8 +6513,7 @@
     "212200266",
     "266987832",
     "266987816",
-    "266987849",
-    "266987825"
+    "266987849"
    ],
    "init": true,
    "cats_done": [
@@ -36693,7 +36743,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 118,
+ "yupoo_cursor": 79,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -36916,7 +36966,8 @@
     "oopbuysheets/349912",
     "oopbuysheets/349916",
     "oopbuysheets/349926",
-    "oopbuysheets/349931"
+    "oopbuysheets/349931",
+    "oopbuysheets/349934"
    ],
    "tg:oopbuy": [
     "oopbuy/307180",
@@ -37332,7 +37383,8 @@
     "kakobuy_officials/324193",
     "kakobuy_officials/324196",
     "kakobuy_officials/324199",
-    "kakobuy_officials/324202"
+    "kakobuy_officials/324202",
+    "kakobuy_officials/324205"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/423075",
@@ -37357,7 +37409,8 @@
     "pandabuyvip/423148",
     "pandabuyvip/423151",
     "pandabuyvip/423155",
-    "pandabuyvip/423159"
+    "pandabuyvip/423159",
+    "pandabuyvip/423162"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267468955",
@@ -37557,12 +37610,17 @@
     "yupoo:spjy:265606515"
    ],
    "yupoo:rainbowreps": [
-    "yupoo:rainbowreps:267461170"
+    "yupoo:rainbowreps:267461170",
+    "yupoo:rainbowreps:267460999",
+    "yupoo:rainbowreps:267461005",
+    "yupoo:rainbowreps:267461011",
+    "yupoo:rainbowreps:267461164"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267482289",
     "yupoo:lol2021:267482562",
-    "yupoo:lol2021:267483445"
+    "yupoo:lol2021:267483445",
+    "yupoo:lol2021:267483978"
    ],
    "tg:goodrepsfinds": [
     "goodrepsfinds/402635",
@@ -37597,6 +37655,13 @@
     "ModernLuxury1/344173",
     "ModernLuxury1/344174",
     "ModernLuxury1/344175"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34295",
+    "compartiendolinkshacoo/34296",
+    "compartiendolinkshacoo/34297",
+    "compartiendolinkshacoo/34298",
+    "compartiendolinkshacoo/34299"
    ]
   },
   "sent": [
@@ -37619,7 +37684,9 @@
    "tg:findslovegobuyy97",
    "yupoo:adidas666888",
    "tg:goodrepsfinds",
-   "tg:modernluxury1"
+   "tg:modernluxury1",
+   "tg:happycnfansabc",
+   "tg:cnfans_csgg"
   ],
   "blocked": [
    "tg:cnbuyfinds",
