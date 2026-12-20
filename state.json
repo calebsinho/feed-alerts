@@ -2549,14 +2549,22 @@
    "usd": 32.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "¥19 Star Keychain",
+   "link": "https://hotdog-official.x.yupoo.com/albums/145377320?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.83,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7919924953": 1797786056.2242842,
-  "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797786056.2242842,
   "item:weidian:7870552729": 1797787818.5773714,
   "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1797787818.5773714,
   "item:weidian:7937132468": 1797789008.9112911,
@@ -2576,7 +2584,9 @@
   "item:weidian:7536905847": 1797789008.9112911,
   "txt:supreme underwear|price5.50$": 1797789008.9112911,
   "item:weidian:7925643670": 1797789635.067897,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797789635.067897
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797789635.067897,
+  "item:weidian:7342504562": 1797790232.569431,
+  "txt:19 star keychain|¥19starkeychainspecialdiscountlimitedstock": 1797790232.569431
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -7055,7 +7065,6 @@
     "264068456",
     "177043032",
     "177043225",
-    "134599375",
     "152968053",
     "200965614",
     "200965237",
@@ -7165,6 +7174,7 @@
     "151503349",
     "151642744",
     "145332395",
+    "145377320",
     "258204558",
     "263070142",
     "133137577",
@@ -7214,7 +7224,8 @@
     "263248630",
     "262844958",
     "261551681",
-    "261551443"
+    "261551443",
+    "134599375"
    ],
    "init": true,
    "cats_done": [
@@ -30667,6 +30678,11 @@
     "166143191",
     "166142727",
     "166237495",
+    "267569324",
+    "267569145",
+    "267568922",
+    "267568584",
+    "267568224",
     "267567928",
     "267567548",
     "267567188",
@@ -30685,11 +30701,6 @@
     "267558368",
     "267557893",
     "267557304",
-    "267556774",
-    "267556215",
-    "267555697",
-    "267555229",
-    "267552607",
     "190833797",
     "183049891",
     "183049563",
@@ -30750,6 +30761,11 @@
     "267484918",
     "267484904",
     "267484902",
+    "267556774",
+    "267556215",
+    "267555697",
+    "267555229",
+    "267552607",
     "267552318",
     "267552068",
     "267543063",
@@ -39117,7 +39133,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 160,
+ "yupoo_cursor": 121,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -39995,7 +40011,8 @@
     "Borgfind/1414",
     "Borgfind/1415",
     "Borgfind/1416",
-    "Borgfind/1417"
+    "Borgfind/1417",
+    "Borgfind/1418"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2081",
@@ -40009,7 +40026,8 @@
     "cnfans_repscommunity/2089",
     "cnfans_repscommunity/2090",
     "cnfans_repscommunity/2091",
-    "cnfans_repscommunity/2092"
+    "cnfans_repscommunity/2092",
+    "cnfans_repscommunity/2093"
    ],
    "tg:borgfinds": [
     "borgfinds/927590",
@@ -41707,7 +41725,10 @@
     "brand_copies_replicas_repliki/8253",
     "brand_copies_replicas_repliki/8254",
     "brand_copies_replicas_repliki/8260",
-    "brand_copies_replicas_repliki/8267"
+    "brand_copies_replicas_repliki/8267",
+    "brand_copies_replicas_repliki/8270",
+    "brand_copies_replicas_repliki/8273",
+    "brand_copies_replicas_repliki/8280"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54726",
@@ -41736,7 +41757,13 @@
     "iammmchannel/15843",
     "iammmchannel/15845",
     "iammmchannel/15847",
-    "iammmchannel/15849"
+    "iammmchannel/15849",
+    "iammmchannel/15851",
+    "iammmchannel/15853",
+    "iammmchannel/15855",
+    "iammmchannel/15857",
+    "iammmchannel/15859",
+    "iammmchannel/15861"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/174539",
@@ -41756,6 +41783,9 @@
     "hoobuy_links/174556",
     "hoobuy_links/174557",
     "hoobuy_links/174558"
+   ],
+   "yupoo:hotdog-official": [
+    "yupoo:hotdog-official:145377320"
    ]
   },
   "sent": [
@@ -41816,7 +41846,8 @@
    "tg:universalfind",
    "tg:smilingggg_face",
    "tg:cnfanssfind",
-   "tg:hoobuyofficial"
+   "tg:hoobuyofficial",
+   "yupoo:hotdog-official"
   ],
   "blocked": [
    "tg:cnbuyfinds",
