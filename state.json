@@ -799,6 +799,36 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/pandabuyfind/1311027",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/pandabuyfind/1311029",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren hoodie & Lacoste Sweatshirt",
+   "link": "https://t.me/pandabuyfind/1311033",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.6,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -826,7 +856,13 @@
   "item:weidian:7891281399": 1797753016.7410495,
   "txt:repshub  repshub official store product hermes lv louis vuitton lacoste arman sup supreme belt leather waist strap supreme walle|repshubofficialstoreproducthermeslvlouisvuittonlacostearmans": 1797753016.7410495,
   "item:weidian:7891221573": 1797753016.7410495,
-  "txt:repshub  repshub official store product burberry bape a bathing ape gd gallery dept lv louis vuitton moncler balenciaga mm maiso|repshubofficialstoreproductburberrybapeabathingapegdgalleryd": 1797753016.7410495
+  "txt:repshub  repshub official store product burberry bape a bathing ape gd gallery dept lv louis vuitton moncler balenciaga mm maiso|repshubofficialstoreproductburberrybapeabathingapegdgalleryd": 1797753016.7410495,
+  "item:weidian:7700576201": 1797754239.0524683,
+  "txt:article  article nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tear|price12.5$": 1797754239.0524683,
+  "item:weidian:7696728580": 1797754239.0524683,
+  "txt:article  article stone island hoodies sweaters down jacket corteiz hoodies sweaters suits interchange jacket price 10 5 weidian |price10.5$": 1797754239.0524683,
+  "item:weidian:7536997924": 1797754239.0524683,
+  "txt:ralph lauren hoodie lacoste sweatshirt|price$12.6": 1797754239.0524683
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -1032,7 +1068,7 @@
      "Air Jordan 1 Sales"
     ]
    ],
-   "cats_at": 1797667844.6834302,
+   "cats_at": 1797754273.6755435,
    "seen": [
     "254785509",
     "247979303",
@@ -4397,7 +4433,7 @@
      "特价"
     ]
    ],
-   "cats_at": 1797667844.6834302,
+   "cats_at": 1797754273.6755435,
    "seen": [
     "267075308",
     "267075204",
@@ -36985,27 +37021,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
- "tandas": {
-  "下架fv5717-010 男女同款长裤 s-xxl": [
-   {
-    "start": 1797752417.6627653,
-    "first": "105",
-    "lo": null,
-    "hi": null,
-    "src": "as688|👉下架断码不补货（可接订单）🔥💎😍👍💓🎉☘️💮💝🎀💯💋💥✨👏"
-   }
-  ],
-  "下架ib2978-010 羽绒马甲 s-xxl": [
-   {
-    "start": 1797752417.6627653,
-    "first": "280",
-    "lo": null,
-    "hi": null,
-    "src": "as688|👉下架断码不补货（可接订单）🔥💎😍👍💓🎉☘️💮💝🎀💯💋💥✨👏"
-   }
-  ]
- },
+ "yupoo_cursor": 46,
+ "tandas": {},
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -38155,6 +38172,21 @@
     "CNFans_Official_Channel/156399",
     "CNFans_Official_Channel/156400",
     "CNFans_Official_Channel/156401"
+   ],
+   "tg:pandabuyfind": [
+    "pandabuyfind/1311026",
+    "pandabuyfind/1311027",
+    "pandabuyfind/1311028",
+    "pandabuyfind/1311029",
+    "pandabuyfind/1311030",
+    "pandabuyfind/1311031",
+    "pandabuyfind/1311032",
+    "pandabuyfind/1311033",
+    "pandabuyfind/1311034",
+    "pandabuyfind/1311035"
+   ],
+   "tg:enlaces_hacoo": [
+    "enlaces_hacoo/38410"
    ]
   },
   "sent": [
@@ -38183,7 +38215,8 @@
    "tg:fashionrep",
    "tg:lovegobuyf",
    "yupoo:as688",
-   "tg:usfans_oopbuy_litbuy"
+   "tg:usfans_oopbuy_litbuy",
+   "tg:pandabuyfind"
   ],
   "blocked": [
    "tg:cnbuyfinds",
