@@ -2569,6 +2569,16 @@
    "usd": 6.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/401483",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2596,7 +2606,9 @@
   "item:weidian:7342504562": 1797790232.569431,
   "txt:19 star keychain|¥19starkeychainspecialdiscountlimitedstock": 1797790232.569431,
   "item:weidian:7937169654": 1797791418.7254984,
-  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797791418.7254984
+  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797791418.7254984,
+  "item:weidian:7886790204": 1797791594.2959998,
+  "txt:universal top find|price15$": 1797791594.2959998
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -30688,6 +30700,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267570547",
     "267570007",
     "267569920",
     "267569670",
@@ -30710,7 +30723,6 @@
     "267562550",
     "267559493",
     "267559061",
-    "267558724",
     "190833797",
     "183049891",
     "183049563",
@@ -30771,6 +30783,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267558724",
     "267558368",
     "267557893",
     "267557304",
@@ -39146,7 +39159,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 43,
+ "yupoo_cursor": 4,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
