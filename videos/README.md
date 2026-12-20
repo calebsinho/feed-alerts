@@ -1,0 +1,76 @@
+# Videos de reps finds
+
+Plantilla de Remotion que arma un video vertical (1080x1920, 24 fps) a partir de una oferta: producto flotando en una escena oscura con luz lateral, brillo que barre, sombra y reflejo, fondo desenfocado, cámara con vaivén, grano, viñeta, color con contraste, textos con resorte, contador de precio, "Find #N", llamado al canal y final en loop. Trae efectos de sonido propios (generados, sin derechos) y lugar para tu voz.
+
+## Instalar en la notebook (Windows)
+
+1. Instalá [Node.js](https://nodejs.org) (versión LTS) y [Python](https://www.python.org) (tildá "Add to PATH").
+2. Abrí una terminal en esta carpeta (`feed-alerts\videos`) y corré:
+   ```
+   npm install
+   pip install pillow numpy requests
+   ```
+3. Opcional, para recortar cualquier fondo con IA local (la primera vez baja un modelo de ~170 MB):
+   ```
+   pip install rembg
+   ```
+
+## Hacer un video
+
+1. Armá el JSON de la oferta (ver abajo) y guardalo en `ofertas\`, por ejemplo `ofertas\find-2-es.json`.
+2. Renderizá:
+   ```
+   node render.mjs ofertas\find-2-es.json
+   ```
+   El video queda en `salida\find-2-es.mp4`. Un video de 16 s tarda unos minutos.
+3. Opciones:
+   - `--voz voz.mp3`: agrega tu voz (grabada o de texto a voz).
+   - `--blur`: desenfoque de movimiento real. Se ve más de cine pero tarda unas 6 veces más.
+4. Para ver y retocar en vivo: `npm run estudio` (abre el navegador).
+
+La música no va en el video: agregala al subirlo en TikTok, desde la librería comercial (Commercial Music Library).
+
+## Usarla con el otro Claude
+
+1. Pegale el prompt maestro del doc "Reps Finds: prompt maestro para videos" y abajo el aviso del canal (título, precio, link de la foto).
+2. Pedile: "Devolveme solo el JSON para Remotion, uno en español y uno en inglés". Tiene que tener esta forma:
+
+```json
+{
+  "idioma": "es",
+  "find_n": 2,
+  "hook": "¿Cuánto pagarías por esto?",
+  "hook_b": "Esto bajó hoy",
+  "precio_antes": "",
+  "precio_ahora": "18.50",
+  "moneda": "US$",
+  "producto": "Buzo oversize gris",
+  "foto": "https://foto-del-producto.jpg",
+  "referer": "https://TIENDA.x.yupoo.com/",
+  "voz_texto": "Texto que va a decir la voz",
+  "escenas": [
+    { "desde_s": 0, "hasta_s": 2.6, "tipo": "3d", "texto": "¿Cuánto pagarías por esto?", "camara": "base", "sfx": "golpe" },
+    { "desde_s": 2.6, "hasta_s": 5, "tipo": "3d", "texto": "Tela pesada", "camara": "acercar", "sfx": "whoosh" },
+    { "desde_s": 5, "hasta_s": 8, "tipo": "precio", "texto": "Salió solo", "camara": "alejar" },
+    { "desde_s": 8, "hasta_s": 11, "tipo": "cta", "texto": "Todas las ofertas en el canal: link en el perfil", "camara": "paneo", "sfx": "pop" }
+  ],
+  "cta": "Todas las ofertas en el canal: link en el perfil",
+  "color_acento": "#FFD400"
+}
+```
+
+- `tipo`: `3d` (producto con texto), `precio` (contador de precio; si hay `precio_antes` lo tacha y baja hasta `precio_ahora`, si no sube desde 0) y `cta` (llamado al canal).
+- `camara`: `base`, `acercar`, `alejar`, `girar`, `paneo`, `detalle`.
+- `sfx`: `whoosh`, `pop`, `caja`, `golpe`, `ninguno`.
+- `foto`: ruta en tu compu o link. Las fotos de Yupoo piden `referer` con la dirección de la tienda.
+- La duración del video sale del `hasta_s` más alto.
+
+3. Guardá cada JSON en `ofertas\` y corré `node render.mjs` con cada uno.
+
+## Archivos
+
+- `src/Find.tsx`: la escena y la animación.
+- `recortar.py`: saca el fondo de la foto.
+- `render.mjs`: recorta, renderiza y guarda.
+- `public/sfx/`: efectos de sonido.
+- `ofertas/ejemplo-es.json` y `ejemplo-en.json`: ejemplo con la oferta de unas zapatillas (US$ 20,32) del bot. La foto de ejemplo es un dibujo de muestra.

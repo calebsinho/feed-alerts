@@ -1,0 +1,29 @@
+export type Escena = {
+  desde_s: number;
+  hasta_s: number;
+  tipo: string; // "3d" | "foto" | "ia" | "texto" | "precio" | "cta"
+  texto?: string;
+  camara?: string; // "acercar" | "alejar" | "girar" | "paneo" | "detalle"
+  animacion?: string;
+  sfx?: string; // "whoosh" | "pop" | "caja" | "golpe" | "ninguno"
+};
+
+export type Oferta = {
+  idioma: "es" | "en";
+  find_n: number;
+  hook: string;
+  hook_b?: string;
+  precio_antes?: string;
+  precio_ahora: string;
+  moneda: string;
+  producto: string;
+  foto?: string;
+  fotoArchivo?: string; // la pone render.mjs: PNG recortado dentro de public/
+  voz?: string; // archivo de audio dentro de public/ (opcional)
+  voz_texto?: string;
+  musica_estilo?: string;
+  escenas: Escena[];
+  cta: string;
+  color_acento?: string;
+  motionBlur?: boolean;
+};
