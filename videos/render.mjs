@@ -9,8 +9,12 @@ import { fileURLToPath } from "node:url";
 
 const args = process.argv.slice(2);
 const flag = (n) => args.includes(n);
-const valor = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
-const sueltos = args.filter((a, i) => !a.startsWith("--") && !(args[i - 1] || "").startsWith("--voz"));
+const valor = (n) => {
+  const igual = args.find((a) => a.startsWith(`${n}=`));
+  if (igual) return igual.slice(n.length + 1);
+  return args.includes(n) ? args[args.indexOf(n) + 1] : undefined;
+};
+const sueltos = args.filter((a, i) => !a.startsWith("--") && !["--voz", "--gl"].includes(args[i - 1] || ""));
 const [jsonPath, salidaArg] = sueltos;
 if (!jsonPath) {
   console.error("Uso: node render.mjs ofertas/mi-oferta.json [salida.mp4] [--blur] [--voz voz.mp3]");
