@@ -22,7 +22,7 @@
   }
  ],
  "cmds_version": 11,
- "tg_offset": 830893008,
+ "tg_offset": 830893011,
  "paused": false,
  "recent": {
   "txt:universal top find|price13.8€": 1797732743.0977561,
@@ -1665,6 +1665,12 @@
    "seen": [
     "205622926",
     "120630597",
+    "266724025",
+    "106586849",
+    "248046002",
+    "226135974",
+    "108966300",
+    "163690054",
     "267320506",
     "267320470",
     "267320443",
@@ -1778,12 +1784,6 @@
     "267040096",
     "267040077",
     "267039541",
-    "266724025",
-    "106586849",
-    "248046002",
-    "226135974",
-    "108966300",
-    "163690054",
     "266460532",
     "266460496",
     "266460451",
@@ -35493,7 +35493,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 104,
+ "yupoo_cursor": 68,
  "tandas": {},
  "flood": {
   "day": "2026-12-19",
@@ -36395,7 +36395,12 @@
     "kakobuy/121377",
     "kakobuy/121381",
     "kakobuy/121385",
-    "kakobuy/121389"
+    "kakobuy/121389",
+    "kakobuy/121401",
+    "kakobuy/121405",
+    "kakobuy/121409",
+    "kakobuy/121413",
+    "kakobuy/121417"
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:219449446",
@@ -38137,7 +38142,8 @@
     "borgfinds/927585",
     "borgfinds/927586",
     "borgfinds/927587",
-    "borgfinds/927588"
+    "borgfinds/927588",
+    "borgfinds/927589"
    ],
    "tg:oopbuysheets": [
     "oopbuysheets/349498",
@@ -38347,7 +38353,8 @@
     "yupoo:footlockers:267457061"
    ],
    "tg:cnfans_repscommunity": [
-    "cnfans_repscommunity/2079"
+    "cnfans_repscommunity/2079",
+    "cnfans_repscommunity/2080"
    ],
    "tg:china_buyer_luxe_replica": [
     "china_buyer_luxe_replica/132450"
