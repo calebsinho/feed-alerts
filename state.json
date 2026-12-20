@@ -6353,11 +6353,24 @@
     "213803512",
     "209019205",
     "189470809",
+    "267461042",
     "267461164",
+    "267461044",
     "267461170",
+    "267461168",
+    "267461158",
+    "267461039",
     "267461011",
+    "267461009",
+    "267461007",
     "267461005",
+    "267461004",
+    "267461002",
     "267460999",
+    "267460995",
+    "267460992",
+    "267460989",
+    "267460987",
     "263211252",
     "263211237",
     "263211225",
@@ -6504,16 +6517,7 @@
     "264758093",
     "264758091",
     "264758075",
-    "264758063",
-    "264758049",
-    "264758057",
-    "264758059",
-    "264758054",
-    "264758104",
-    "212200266",
-    "266987832",
-    "266987816",
-    "266987849"
+    "264758063"
    ],
    "init": true,
    "cats_done": [
@@ -36743,7 +36747,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 79,
+ "yupoo_cursor": 40,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -36967,7 +36971,9 @@
     "oopbuysheets/349916",
     "oopbuysheets/349926",
     "oopbuysheets/349931",
-    "oopbuysheets/349934"
+    "oopbuysheets/349934",
+    "oopbuysheets/349938",
+    "oopbuysheets/349942"
    ],
    "tg:oopbuy": [
     "oopbuy/307180",
@@ -37384,7 +37390,8 @@
     "kakobuy_officials/324196",
     "kakobuy_officials/324199",
     "kakobuy_officials/324202",
-    "kakobuy_officials/324205"
+    "kakobuy_officials/324205",
+    "kakobuy_officials/324208"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/423075",
@@ -37410,7 +37417,8 @@
     "pandabuyvip/423151",
     "pandabuyvip/423155",
     "pandabuyvip/423159",
-    "pandabuyvip/423162"
+    "pandabuyvip/423162",
+    "pandabuyvip/423168"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267468955",
@@ -37465,7 +37473,8 @@
     "hypeallie/780541",
     "hypeallie/780545",
     "hypeallie/780548",
-    "hypeallie/780551"
+    "hypeallie/780551",
+    "hypeallie/780557"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -37614,7 +37623,18 @@
     "yupoo:rainbowreps:267460999",
     "yupoo:rainbowreps:267461005",
     "yupoo:rainbowreps:267461011",
-    "yupoo:rainbowreps:267461164"
+    "yupoo:rainbowreps:267461164",
+    "yupoo:rainbowreps:267460987",
+    "yupoo:rainbowreps:267460989",
+    "yupoo:rainbowreps:267460992",
+    "yupoo:rainbowreps:267460995",
+    "yupoo:rainbowreps:267461002",
+    "yupoo:rainbowreps:267461004",
+    "yupoo:rainbowreps:267461007",
+    "yupoo:rainbowreps:267461009",
+    "yupoo:rainbowreps:267461039",
+    "yupoo:rainbowreps:267461042",
+    "yupoo:rainbowreps:267461044"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267482289",
@@ -37662,6 +37682,26 @@
     "compartiendolinkshacoo/34297",
     "compartiendolinkshacoo/34298",
     "compartiendolinkshacoo/34299"
+   ],
+   "tg:agtfind": [
+    "agtfind/999575",
+    "agtfind/999576",
+    "agtfind/999577",
+    "agtfind/999578",
+    "agtfind/999579",
+    "agtfind/999580",
+    "agtfind/999581",
+    "agtfind/999582",
+    "agtfind/999583",
+    "agtfind/999584"
+   ],
+   "tg:w2cfinds": [
+    "w2cFinds/931750",
+    "w2cFinds/931754",
+    "w2cFinds/931758",
+    "w2cFinds/931762",
+    "w2cFinds/931766",
+    "w2cFinds/931769"
    ]
   },
   "sent": [
@@ -37712,7 +37752,8 @@
    "tg:repcn",
    "tg:oopbuy",
    "tg:hoobuy",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "yupoo:rainbowreps"
   ]
  }
 }
