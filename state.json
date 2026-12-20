@@ -2579,6 +2579,16 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Funda New FACE",
+   "link": "https://t.me/DavidTheTester/2249",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.4,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2588,7 +2598,8 @@
   "item:weidian:7937169654": 1797791418.7254984,
   "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797791418.7254984,
   "item:weidian:7886790204": 1797791594.2959998,
-  "txt:universal top find|price15$": 1797791594.2959998
+  "txt:universal top find|price15$": 1797791594.2959998,
+  "txt:chic funda new face|chicfundanewfacefundamovil,funda15pr,newface,stoneisland3.18": 1797794434.4278083
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -39145,7 +39156,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 87,
+ "yupoo_cursor": 186,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -40024,7 +40035,8 @@
     "Borgfind/1415",
     "Borgfind/1416",
     "Borgfind/1417",
-    "Borgfind/1418"
+    "Borgfind/1418",
+    "Borgfind/1419"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2081",
@@ -40039,7 +40051,8 @@
     "cnfans_repscommunity/2090",
     "cnfans_repscommunity/2091",
     "cnfans_repscommunity/2092",
-    "cnfans_repscommunity/2093"
+    "cnfans_repscommunity/2093",
+    "cnfans_repscommunity/2094"
    ],
    "tg:borgfinds": [
     "borgfinds/927590",
@@ -40972,7 +40985,9 @@
     "canfansoopbuy/7428",
     "canfansoopbuy/7429",
     "canfansoopbuy/7430",
-    "canfansoopbuy/7431"
+    "canfansoopbuy/7431",
+    "canfansoopbuy/7432",
+    "canfansoopbuy/7433"
    ],
    "tg:pelefinds": [
     "pelefinds/4625",
@@ -41183,7 +41198,13 @@
     "DavidTheTester/2244",
     "DavidTheTester/2245",
     "DavidTheTester/2246",
-    "DavidTheTester/2248"
+    "DavidTheTester/2248",
+    "DavidTheTester/2249",
+    "DavidTheTester/2250",
+    "DavidTheTester/2251",
+    "DavidTheTester/2252",
+    "DavidTheTester/2253",
+    "DavidTheTester/2254"
    ],
    "tg:hacooi": [
     "hacooi/3696",
@@ -41619,7 +41640,8 @@
     "Haaco90/1289",
     "Haaco90/1290",
     "Haaco90/1291",
-    "Haaco90/1292"
+    "Haaco90/1292",
+    "Haaco90/1294"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267543356",
@@ -41890,7 +41912,8 @@
    "tg:smilingggg_face",
    "tg:cnfanssfind",
    "tg:hoobuyofficial",
-   "yupoo:hotdog-official"
+   "yupoo:hotdog-official",
+   "tg:davidthetester"
   ],
   "blocked": [
    "tg:cnbuyfinds",
