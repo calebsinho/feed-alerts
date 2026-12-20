@@ -1699,16 +1699,52 @@
    "usd": 12.34,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "air",
+   "link": "https://t.me/hoobuyfindsw/820036",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LACOSTE bag",
+   "link": "https://t.me/hoobuyfindsw/820042",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Sweater",
+   "link": "https://t.me/usfansfindofficial/348188",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.34,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Airpods Pro 2",
+   "link": "https://t.me/usfansfindofficial/348191",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:bape 8  bape 8 |bape8€": 1797765019.0829046,
-  "item:weidian:7895114451": 1797765019.0829046,
-  "txt:ua under armor bape bape x miami jersey dior prada burberry off white moncler nike stussy hellstar eyeball vlone chrome hearts|price5.69$": 1797765019.0829046,
-  "txt:ua under armour aj air jordan nike bape a bathing ape ad adidas sup supreme ay alo yoga ess essential gym bag duffel bag sports bag waist pack backpac|price$11.86": 1797765019.0829046,
   "item:weidian:7919924953": 1797765629.345331,
   "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797765629.345331,
   "item:weidian:7785684598": 1797766220.2077878,
@@ -1737,7 +1773,15 @@
   "item:weidian:7937136354": 1797768027.157405,
   "txt:60y cs batch n k dunk surprise boxes special offers|60ycsbatchnkdunksurpriseboxesspecialoffers": 1797768027.157405,
   "item:weidian:7928055664": 1797768588.2439952,
-  "txt:dior perfume|price$12.34": 1797768588.2439952
+  "txt:dior perfume|price$12.34": 1797768588.2439952,
+  "item:weidian:7813513892": 1797768830.6825225,
+  "txt:air  article air jordan 5 price 23 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$23": 1797768830.6825225,
+  "item:weidian:7823522346": 1797768830.6825225,
+  "txt:lacoste bag|price$9": 1797768830.6825225,
+  "item:weidian:7887059745": 1797768830.6825225,
+  "txt:ralph lauren sweater|price$12.34": 1797768830.6825225,
+  "item:weidian:7486130345": 1797768830.6825225,
+  "txt:airpods pro 2|price$6.75": 1797768830.6825225
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38094,8 +38138,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 104,
- "tandas": {},
+ "yupoo_cursor": 212,
+ "tandas": {
+  "airpods pro": [
+   {
+    "start": 1797768830.6825225,
+    "first": "2",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -40143,7 +40197,14 @@
     "usfansfindofficial/348164",
     "usfansfindofficial/348167",
     "usfansfindofficial/348170",
-    "usfansfindofficial/348173"
+    "usfansfindofficial/348173",
+    "usfansfindofficial/348185",
+    "usfansfindofficial/348188",
+    "usfansfindofficial/348191",
+    "usfansfindofficial/348194",
+    "usfansfindofficial/348197",
+    "usfansfindofficial/348200",
+    "usfansfindofficial/348203"
    ]
   },
   "sent": [
