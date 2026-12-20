@@ -1789,18 +1789,22 @@
    "usd": 6.75,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68013",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7919924953": 1797765629.345331,
-  "txt:  item numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes price 22 5 weidian link usfans link lovegobuy lin|price22.5$": 1797765629.345331,
-  "item:weidian:7785684598": 1797766220.2077878,
-  "txt:adidas yeezy 350|price$17.38": 1797766220.2077878,
-  "txt:goyard lv louis vuitton burberry dior gucci prada lacoste diesel dior messenger bag waist bag shoulder bag crossbody bag|price13.5€": 1797766220.2077878,
-  "txt:ralph lauren polo bear hoodie|ralphlaurenpolobearhoodie$11lienlovegobuycreeruncompteicipou": 1797766220.2077878,
   "item:weidian:7520474217": 1797766690.552579,
   "txt:burberry sunglasses|price8.00$": 1797766690.552579,
   "item:weidian:7809811740": 1797766690.552579,
@@ -1840,7 +1844,9 @@
   "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 8 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797769219.9487154,
   "item:weidian:7851810039": 1797769219.9487154,
   "txt:repshub  repshub official store product nike ua under armour asics down jacket vest suit40 style high quality offer price 8 usfa|repshubofficialstoreproductnikeuaunderarmourasicsdownjacketv": 1797769219.9487154,
-  "txt:lacoste bracelet|price6.32€": 1797769219.9487154
+  "txt:lacoste bracelet|price6.32€": 1797769219.9487154,
+  "item:weidian:7937132468": 1797769824.1765466,
+  "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797769824.1765466
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -5581,18 +5587,12 @@
     "267526150",
     "267526120",
     "267526101",
-    "267526074",
-    "267526053",
-    "267526032",
-    "267526004",
     "267525984",
     "267525968",
-    "267525953",
     "267525931",
     "267525922",
     "267525904",
     "267525886",
-    "267525862",
     "267525848",
     "267525831",
     "267525814",
@@ -5601,6 +5601,12 @@
     "267525775",
     "267525757",
     "267525741",
+    "267525726",
+    "267525706",
+    "267525688",
+    "267525671",
+    "267525657",
+    "267525644",
     "267511448",
     "267511432",
     "267511414",
@@ -5693,6 +5699,12 @@
     "256209969",
     "256209937",
     "256209890",
+    "267526074",
+    "267526053",
+    "267526032",
+    "267526004",
+    "267525953",
+    "267525862",
     "267511241",
     "267511098",
     "267511025",
@@ -38223,7 +38235,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 173,
+ "yupoo_cursor": 134,
  "tandas": {
   "airpods pro": [
    {
@@ -38974,7 +38986,8 @@
     "hypeallie/780592",
     "hypeallie/780594",
     "hypeallie/780595",
-    "hypeallie/780600"
+    "hypeallie/780600",
+    "hypeallie/780605"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:267469451",
@@ -39120,7 +39133,8 @@
     "hacoouk/219137",
     "hacoouk/219147",
     "hacoouk/219157",
-    "hacoouk/219167"
+    "hacoouk/219167",
+    "hacoouk/219177"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -39781,7 +39795,9 @@
    ],
    "tg:allreplica": [
     "allreplica/12486",
-    "allreplica/12487"
+    "allreplica/12487",
+    "allreplica/12488",
+    "allreplica/12489"
    ],
    "tg:repplug1": [
     "repplug1/887308",
@@ -40174,7 +40190,15 @@
     "repfound/67993",
     "repfound/67994",
     "repfound/67995",
-    "repfound/67996"
+    "repfound/67996",
+    "repfound/68000",
+    "repfound/68001",
+    "repfound/68005",
+    "repfound/68009",
+    "repfound/68013",
+    "repfound/68017",
+    "repfound/68018",
+    "repfound/68019"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/140",
@@ -40302,6 +40326,22 @@
     "usfansfindofficial/348197",
     "usfansfindofficial/348200",
     "usfansfindofficial/348203"
+   ],
+   "tg:cnfans_findsss": [
+    "cnfans_findsss/88984",
+    "cnfans_findsss/88985",
+    "cnfans_findsss/88989",
+    "cnfans_findsss/88993",
+    "cnfans_findsss/88997",
+    "cnfans_findsss/89001",
+    "cnfans_findsss/89002",
+    "cnfans_findsss/89003"
+   ],
+   "tg:premium_replica": [
+    "premium_replica/27644",
+    "premium_replica/27645",
+    "premium_replica/27646",
+    "premium_replica/27647"
    ]
   },
   "sent": [
