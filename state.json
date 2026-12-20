@@ -519,20 +519,30 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Balenciaga Black Logo Slide Sandals - Stylish & Comfortable",
+   "link": "https://t.me/oopbuysheets/349903",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7893745465": 1797742217.294665,
-  "txt:darticle|price€12.64": 1797742217.294665,
   "txt:groupe de discussion|groupedediscussionunderarmourthenorthfacearcteryxjackettopqu": 1797743429.514142,
   "txt:groupe de discussion|groupedediscussionaj1airjordan1lowxtravisscottshoes18$lovego": 1797743429.514142,
   "txt:groupe de discussion|groupedediscussiondiorknittedcardigan18$lovegobuylinklitbuyl": 1797743429.514142,
   "txt:groupe de discussion|groupedediscussionnewbalance53058$lovegobuylinklitbuylinkhip": 1797743429.514142,
   "txt:groupe de discussion|groupedediscussionnikeairmax90shoes3.21$lovegobuylinklitbuyl": 1797743429.514142,
-  "txt:下架 hj4046 320 男款梭织短裤 s xxl 75|hj4046320sxxl75": 1797744621.962316
+  "txt:下架 hj4046 320 男款梭织短裤 s xxl 75|hj4046320sxxl75": 1797744621.962316,
+  "item:weidian:7620535193": 1797745817.6963444,
+  "txt:balenciaga black logo slide sandals stylish comfortable|price12$": 1797745817.6963444
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -36558,7 +36568,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 130,
+ "yupoo_cursor": 91,
  "tandas": {
   "下架 hj4046-320 男款梭织短裤 s-xxl": [
    {
@@ -36766,7 +36776,8 @@
     "RepCN/285292",
     "RepCN/285298",
     "RepCN/285301",
-    "RepCN/285307"
+    "RepCN/285307",
+    "RepCN/285313"
    ],
    "tg:oopbuysheets": [
     "oopbuysheets/349818",
@@ -36784,7 +36795,9 @@
     "oopbuysheets/349876",
     "oopbuysheets/349880",
     "oopbuysheets/349884",
-    "oopbuysheets/349888"
+    "oopbuysheets/349888",
+    "oopbuysheets/349893",
+    "oopbuysheets/349903"
    ],
    "tg:oopbuy": [
     "oopbuy/307180",
@@ -36811,7 +36824,8 @@
     "oopbuy/307291",
     "oopbuy/307297",
     "oopbuy/307300",
-    "oopbuy/307306"
+    "oopbuy/307306",
+    "oopbuy/307312"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/713127",
@@ -36950,7 +36964,8 @@
     "hoobuy/247130",
     "hoobuy/247136",
     "hoobuy/247139",
-    "hoobuy/247145"
+    "hoobuy/247145",
+    "hoobuy/247151"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/437073",
@@ -37192,7 +37207,8 @@
     "kakobuy_officials/324174",
     "kakobuy_officials/324178",
     "kakobuy_officials/324181",
-    "kakobuy_officials/324184"
+    "kakobuy_officials/324184",
+    "kakobuy_officials/324187"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/423075",
@@ -37211,7 +37227,8 @@
     "pandabuyvip/423128",
     "pandabuyvip/423130",
     "pandabuyvip/423133",
-    "pandabuyvip/423137"
+    "pandabuyvip/423137",
+    "pandabuyvip/423139"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267468955",
@@ -37409,7 +37426,10 @@
    "tg:oopbuy_official",
    "tg:cnfansbuyfinds",
    "yupoo:vipno1",
-   "tg:cnw2c"
+   "tg:cnw2c",
+   "tg:repcn",
+   "tg:oopbuy",
+   "tg:hoobuy"
   ]
  }
 }
