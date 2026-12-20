@@ -89,6 +89,7 @@ npx remotion render src/index.ts Bloques salida\estante.mp4 --gl=angle --props="
 - `sfx`: `whoosh`, `pop`, `caja`, `golpe`, `ninguno`.
 - `foto`: lo mejor es pegar el link del álbum de Yupoo del aviso (botón "Ver álbum en Yupoo"): la plantilla baja sola la primera foto, igual que el bot, y le saca el fondo. También sirve una foto guardada en tu compu (`"C:\\Users\\vos\\Downloads\\foto.jpg"`) o el link directo a una foto (si es de Yupoo, agregá `"referer": "https://TIENDA.x.yupoo.com/"`). Usá la foto real del álbum, no fotos oficiales de la marca: así se ve lo que de verdad llega.
 - `modelo` y `mostrar_modelo`: con `true` muestra el nombre del modelo debajo de "Find #N". Con `false` no aparece. Mostrar marcas sube el riesgo de que TikTok borre el video: decidís vos.
+- **Regla actual (dic 2026): se muestran los modelos con logo.** Usá `"mostrar_modelo": true` con el nombre del modelo (ej. "Jordan 4 Black Cat", "Balenciaga Track LED", "LV Trainer") y la foto del álbum tal como viene, sin tapar el logo. Modelos prioritarios: Jordan 3, 4, 5 y 11; Balenciaga Track y Track LED; Nike Air Force 1 y TN; LV Trainer y LV Skate; prendas de diseñador (Rick Owens, Maison Margiela). Si llega un aviso o bajan un video, se vuelve a `false` y se dejan de mostrar logos.
 - La duración del video sale del `hasta_s` más alto.
 
 3. Guardá cada JSON en `ofertas\` y corré `node render.mjs` con cada uno.
