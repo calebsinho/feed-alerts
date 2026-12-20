@@ -2559,14 +2559,22 @@
    "usd": 2.83,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89018",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7870552729": 1797787818.5773714,
-  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1797787818.5773714,
   "item:weidian:7937132468": 1797789008.9112911,
   "txt:  item gymshark vestt shirt shortstrousers price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price8.8$": 1797789008.9112911,
   "item:weidian:7247632987": 1797789008.9112911,
@@ -2586,7 +2594,9 @@
   "item:weidian:7925643670": 1797789635.067897,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797789635.067897,
   "item:weidian:7342504562": 1797790232.569431,
-  "txt:19 star keychain|¥19starkeychainspecialdiscountlimitedstock": 1797790232.569431
+  "txt:19 star keychain|¥19starkeychainspecialdiscountlimitedstock": 1797790232.569431,
+  "item:weidian:7937169654": 1797791418.7254984,
+  "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797791418.7254984
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -30678,6 +30688,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267570007",
     "267569920",
     "267569670",
     "267569324",
@@ -30700,7 +30711,6 @@
     "267559493",
     "267559061",
     "267558724",
-    "267558368",
     "190833797",
     "183049891",
     "183049563",
@@ -30761,6 +30771,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267558368",
     "267557893",
     "267557304",
     "267556774",
@@ -39135,7 +39146,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 82,
+ "yupoo_cursor": 43,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
