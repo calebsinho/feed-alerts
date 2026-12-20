@@ -2805,8 +2805,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price16.57€": 1797806417.3748205,
-  "txt:bullfinds|price6.68$": 1797806417.3748205,
   "txt:chic funda new face|chicfundanewfacefundamovil,funda15pr,newface,stoneisland3.18": 1797807033.9465513,
   "txt:deepfinds|price5.56€": 1797807033.9465513,
   "txt:deepfinds|price8.8€": 1797807033.9465513,
@@ -39379,7 +39377,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
+ "yupoo_cursor": 56,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
@@ -42199,6 +42197,9 @@
     "cnfansfinds9/250177",
     "cnfansfinds9/250178",
     "cnfansfinds9/250179"
+   ],
+   "tg:ganguillas": [
+    "ganguillas/8668"
    ]
   },
   "sent": [
