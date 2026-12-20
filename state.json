@@ -2429,14 +2429,22 @@
    "usd": 19.19,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171633",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7925643670": 1797780620.337535,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797780620.337535,
   "item:weidian:7937169654": 1797782421.5544107,
   "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1797782421.5544107,
   "item:weidian:7886790204": 1797782421.5544107,
@@ -2445,7 +2453,9 @@
   "txt:darticle nike under armour longshort quick drying kit jacket suit set|price8.92€": 1797782421.5544107,
   "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz h|price10.11€": 1797782635.6748555,
   "item:weidian:7889623439": 1797783618.4005418,
-  "txt:darticle|price€17.95": 1797783618.4005418
+  "txt:darticle|price€17.95": 1797783618.4005418,
+  "item:weidian:7847344543": 1797785418.4926915,
+  "txt:repshub  repshub official store product moncler lv stoneisland burberry gucci dior prada ami sweater hoodie offer price 5 usfans|repshubofficialstoreproductmonclerlvstoneislandburberrygucci": 1797785418.4926915
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -30535,6 +30545,11 @@
     "166143191",
     "166142727",
     "166237495",
+    "267559493",
+    "267559061",
+    "267558724",
+    "267558368",
+    "267557893",
     "267557304",
     "267556774",
     "267556215",
@@ -30553,11 +30568,6 @@
     "267442060",
     "267441699",
     "267441330",
-    "267440918",
-    "267440654",
-    "267440350",
-    "267440051",
-    "267439802",
     "190833797",
     "183049891",
     "183049563",
@@ -30618,6 +30628,11 @@
     "267484918",
     "267484904",
     "267484902",
+    "267440918",
+    "267440654",
+    "267440350",
+    "267440051",
+    "267439802",
     "267439378",
     "267438960",
     "267438479",
@@ -38920,18 +38935,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 142,
- "tandas": {
-  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz h": [
-   {
-    "start": 1797782635.6748555,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 103,
+ "tandas": {},
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -39873,7 +39878,8 @@
     "hacoouk/219217",
     "hacoouk/219220",
     "hacoouk/219230",
-    "hacoouk/219240"
+    "hacoouk/219240",
+    "hacoouk/219245"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/42428",
@@ -40325,7 +40331,10 @@
     "USFANS_OOPBUY_LITBUY/171617",
     "USFANS_OOPBUY_LITBUY/171622",
     "USFANS_OOPBUY_LITBUY/171623",
-    "USFANS_OOPBUY_LITBUY/171626"
+    "USFANS_OOPBUY_LITBUY/171626",
+    "USFANS_OOPBUY_LITBUY/171629",
+    "USFANS_OOPBUY_LITBUY/171633",
+    "USFANS_OOPBUY_LITBUY/171634"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156395",
@@ -40347,7 +40356,10 @@
     "CNFans_Official_Channel/156429",
     "CNFans_Official_Channel/156434",
     "CNFans_Official_Channel/156435",
-    "CNFans_Official_Channel/156438"
+    "CNFans_Official_Channel/156438",
+    "CNFans_Official_Channel/156441",
+    "CNFans_Official_Channel/156445",
+    "CNFans_Official_Channel/156446"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1311026",
@@ -40620,7 +40632,8 @@
     "hipobuyfindsesp/111677",
     "hipobuyfindsesp/111678",
     "hipobuyfindsesp/111679",
-    "hipobuyfindsesp/111685"
+    "hipobuyfindsesp/111685",
+    "hipobuyfindsesp/111686"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138389",
@@ -40677,7 +40690,9 @@
     "repplug1/887338",
     "repplug1/887344",
     "repplug1/887345",
-    "repplug1/887346"
+    "repplug1/887346",
+    "repplug1/887347",
+    "repplug1/887353"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260049",
@@ -41446,6 +41461,14 @@
     "hacoolinks/80600",
     "hacoolinks/80601",
     "hacoolinks/80602"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/749438",
+    "cnfansuniversal/749442",
+    "cnfansuniversal/749445",
+    "cnfansuniversal/749450",
+    "cnfansuniversal/749454",
+    "cnfansuniversal/749458"
    ]
   },
   "sent": [
@@ -41578,7 +41601,8 @@
    "tg:hypeallie",
    "tg:enlaces_hacoo",
    "tg:daubuyfinds",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:hipobuyfindsesp"
   ]
  }
 }
