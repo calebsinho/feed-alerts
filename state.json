@@ -1609,22 +1609,42 @@
    "usd": 23.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren/Moncler/Louis Vuitton/Dior/",
+   "link": "https://t.me/CnFansFindsForYouu/86688",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.1,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Purple Brand Jeans",
+   "link": "https://t.me/CnFansFindsForYouu/86690",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AF1/Air Force 1 x Supreme",
+   "link": "https://t.me/CnFansFindsForYouu/86696",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.59,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7845250839": 1797763228.739229,
-  "txt:repshub  repshub official store product new era 59 fifty baseball cap peaked flat brimmed hat offer price 6 usfans link kakobuy |repshubofficialstoreproductnewera59fiftybaseballcappeakedfla": 1797763228.739229,
-  "item:weidian:7891281399": 1797763228.739229,
-  "txt:repshub  repshub official store product hermes lv louis vuitton lacoste arman sup supreme belt leather waist strap supreme walle|repshubofficialstoreproducthermeslvlouisvuittonlacostearmans": 1797763228.739229,
-  "item:weidian:7891221573": 1797763228.739229,
-  "txt:repshub  repshub official store product burberry bape a bathing ape gd gallery dept lv louis vuitton moncler balenciaga mm maiso|repshubofficialstoreproductburberrybapeabathingapegdgalleryd": 1797763228.739229,
-  "item:weidian:7290064110": 1797763228.739229,
-  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1797763228.739229,
-  "item:weidian:7522379998": 1797763228.739229,
-  "txt:denim tears hoodie pants t shirt shorts suit|price$13": 1797763228.739229,
   "item:weidian:7838617775": 1797764421.5955088,
   "txt:lv beanie knitted hat moncler three piece set|price4$": 1797764421.5955088,
   "item:weidian:7704195658": 1797764421.5955088,
@@ -1656,7 +1676,10 @@
   "item:weidian:7831754114": 1797766690.552579,
   "txt:nike af1 air force 1 shoes sneakers|price$7": 1797766690.552579,
   "item:weidian:7811075875": 1797766690.552579,
-  "txt:air jordan 5|price$23": 1797766690.552579
+  "txt:air jordan 5|price$23": 1797766690.552579,
+  "txt:ralph lauren moncler louis vuitton dior|precio14.13€": 1797766848.0967362,
+  "txt:purple brand jeans|precio12.41€": 1797766848.0967362,
+  "txt:nike af1 air force 1 x supreme|precio10.84€": 1797766848.0967362
  },
  "last_summary": "2026-12-19",
  "yupoo": {
@@ -38005,7 +38028,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 109,
+ "yupoo_cursor": 70,
  "tandas": {
   "adidas yeezy": [
    {
