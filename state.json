@@ -549,24 +549,22 @@
    "usd": 6.54,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Burberry Dior Gucci",
+   "link": "https://t.me/ItaliaUniversal/533319",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 18.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7515294179": 1797827433.6384208,
-  "txt:ralph lauren sweatshirt|price$15": 1797827433.6384208,
-  "item:weidian:7533657139": 1797827433.6384208,
-  "txt:gucci t shirt 40 style|price14.3$": 1797827433.6384208,
-  "item:weidian:7446645145": 1797827433.6384208,
-  "txt:gallery dept jeans pants|price$12.81": 1797827433.6384208,
-  "item:weidian:7846039974": 1797828016.357632,
-  "txt:adidas yeezy slides sneakers|price$17.56": 1797828016.357632,
-  "item:weidian:7843029987": 1797828016.357632,
-  "txt:gucci knit headbands|price$4.46": 1797828016.357632,
-  "item:weidian:7845976886": 1797828016.357632,
-  "txt:pax stainless steel watch|price$7.14": 1797828016.357632,
   "item:weidian:7448562034": 1797828302.3120205,
   "txt:peaked cap|price$4.35": 1797828302.3120205,
   "txt:adidas yeezy slides|adidasyeezyslides$17.96": 1797828617.377361,
@@ -575,7 +573,9 @@
   "item:weidian:7538144885": 1797829818.1474578,
   "txt:lacoste bag|price$7.44": 1797829818.1474578,
   "item:weidian:7578401101": 1797829818.1474578,
-  "txt:top finds|topfindsproductnamecelinekakobuylinkweidianlinkoopbuyprice$6": 1797829818.1474578
+  "txt:top finds|topfindsproductnamecelinekakobuylinkweidianlinkoopbuyprice$6": 1797829818.1474578,
+  "item:weidian:7769408951": 1797831617.6244142,
+  "txt:burberry dior gucci|price18$": 1797831617.6244142
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -4877,6 +4877,33 @@
     "194614980",
     "211836675",
     "211836646",
+    "267618954",
+    "267618932",
+    "267618917",
+    "267618909",
+    "267618894",
+    "267618878",
+    "267618863",
+    "267618833",
+    "267618788",
+    "267618739",
+    "267618709",
+    "267618648",
+    "267618638",
+    "267618619",
+    "267618599",
+    "267618592",
+    "267618576",
+    "267618567",
+    "267618558",
+    "267618546",
+    "267618534",
+    "267618518",
+    "267618495",
+    "267618475",
+    "267618464",
+    "267618448",
+    "267618421",
     "267617900",
     "267608921",
     "267608904",
@@ -37373,7 +37400,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 201,
+ "yupoo_cursor": 162,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -37487,7 +37514,8 @@
     "kakobuy_officials/324660",
     "kakobuy_officials/324664",
     "kakobuy_officials/324668",
-    "kakobuy_officials/324672"
+    "kakobuy_officials/324672",
+    "kakobuy_officials/324676"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/599387",
@@ -37596,7 +37624,8 @@
     "oopbuysheets/350617",
     "oopbuysheets/350626",
     "oopbuysheets/350631",
-    "oopbuysheets/350636"
+    "oopbuysheets/350636",
+    "oopbuysheets/350641"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/707144",
@@ -37865,7 +37894,8 @@
     "pandabuyvip/423609",
     "pandabuyvip/423613",
     "pandabuyvip/423617",
-    "pandabuyvip/423621"
+    "pandabuyvip/423621",
+    "pandabuyvip/423625"
    ],
    "tg:repcn": [
     "RepCN/286408",
@@ -37890,7 +37920,9 @@
     "RepCN/286490",
     "RepCN/286496",
     "RepCN/286502",
-    "RepCN/286505"
+    "RepCN/286505",
+    "RepCN/286511",
+    "RepCN/286517"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/414167",
@@ -37943,7 +37975,9 @@
     "oopbuy/308547",
     "oopbuy/308553",
     "oopbuy/308559",
-    "oopbuy/308562"
+    "oopbuy/308562",
+    "oopbuy/308568",
+    "oopbuy/308574"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/827746",
@@ -37996,7 +38030,9 @@
     "hoobuy/248328",
     "hoobuy/248334",
     "hoobuy/248340",
-    "hoobuy/248343"
+    "hoobuy/248343",
+    "hoobuy/248349",
+    "hoobuy/248355"
    ],
    "tg:cnfansvi": [
     "cnfansvi/455441",
@@ -38160,7 +38196,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/219314",
-    "hacoouk/219324"
+    "hacoouk/219324",
+    "hacoouk/219334"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -38191,6 +38228,11 @@
     "yupoo:stos:267617714",
     "yupoo:stos:267617725",
     "yupoo:stos:267617728"
+   ],
+   "tg:hoobuyofficial": [
+    "hoobuyofficial/247931",
+    "hoobuyofficial/247939",
+    "hoobuyofficial/247945"
    ]
   },
   "sent": [
