@@ -3349,17 +3349,32 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LV wallet /Goyard wallet / Goyard Travel Bag/Backpack",
+   "link": "https://t.me/cssbuyfinds/513552",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.23,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "100% Percent Off-road riding goggles Protective goggles with anti-fog, dust-proof, and UV-protection features （40+styles）",
+   "link": "https://t.me/smilingggg_Face/321859",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chrome hearts glasses lv prada sunglasses|price3€": 1797861018.972771,
-  "item:weidian:7921319073": 1797861018.972771,
-  "txt:dar dar ticle dior prada louis vuitton burberry windbreaker jackets puffer down jacket price 8 hipobuy link usfans link kako|price€8": 1797861018.972771,
-  "txt:groupe de discussion|groupedediscussionlacosteburberrralphlaurencelinecpstoneisla": 1797861018.972771,
-  "txt:groupe de discussion|groupedediscussioncorteizjacketjeanshoodiesweatervesttshirts": 1797861018.972771,
   "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetastone,camisetastone,stoneis": 1797862217.0174205,
   "item:weidian:7879082400": 1797862217.0174205,
   "txt:rimowa phone case goyard coach stone island phone case|price$2": 1797862217.0174205,
@@ -3384,7 +3399,11 @@
   "item:weidian:7290064110": 1797863682.575325,
   "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1797863682.575325,
   "item:weidian:7870318740": 1797864618.206162,
-  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1797864618.206162
+  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1797864618.206162,
+  "item:weidian:7704478398": 1797865241.0583282,
+  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1797865241.0583282,
+  "item:weidian:7936130656": 1797865241.0583282,
+  "txt:100 percent off road riding goggles protective goggles with anti fog dust proof and uv protection features 40 styles|price$4": 1797865241.0583282
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -40956,7 +40975,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 179,
+ "yupoo_cursor": 27,
  "tandas": {
   "apple airpods": [
    {
@@ -41766,7 +41785,9 @@
     "hoobuyfindsw/820101",
     "hoobuyfindsw/820104",
     "hoobuyfindsw/820108",
-    "hoobuyfindsw/820112"
+    "hoobuyfindsw/820112",
+    "hoobuyfindsw/820115",
+    "hoobuyfindsw/820116"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/104920",
@@ -41792,7 +41813,9 @@
     "cnfansssfinds/104942",
     "cnfansssfinds/104945",
     "cnfansssfinds/104949",
-    "cnfansssfinds/104953"
+    "cnfansssfinds/104953",
+    "cnfansssfinds/104956",
+    "cnfansssfinds/104957"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/533327",
@@ -42039,7 +42062,12 @@
     "hoobuyofficial/247963",
     "hoobuyofficial/247967",
     "hoobuyofficial/247968",
-    "hoobuyofficial/247969"
+    "hoobuyofficial/247969",
+    "hoobuyofficial/247992",
+    "hoobuyofficial/247998",
+    "hoobuyofficial/248002",
+    "hoobuyofficial/248006",
+    "hoobuyofficial/248010"
    ],
    "yupoo:xiaozichen": [
     "yupoo:xiaozichen:267620186",
@@ -42681,7 +42709,8 @@
     "enlaces_hacoo/38613",
     "enlaces_hacoo/38614",
     "enlaces_hacoo/38615",
-    "enlaces_hacoo/38616"
+    "enlaces_hacoo/38616",
+    "enlaces_hacoo/38617"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267626768",
@@ -43319,7 +43348,9 @@
     "cssbuyfinds/513539",
     "cssbuyfinds/513540",
     "cssbuyfinds/513541",
-    "cssbuyfinds/513542"
+    "cssbuyfinds/513542",
+    "cssbuyfinds/513552",
+    "cssbuyfinds/513557"
    ],
    "yupoo:chaopaiku": [
     "yupoo:chaopaiku:267658797",
@@ -43635,6 +43666,10 @@
    ],
    "tg:showroomreplica": [
     "showroomreplica/43344"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/321858",
+    "smilingggg_Face/321859"
    ]
   },
   "sent": [
@@ -43694,7 +43729,8 @@
    "yupoo:cheap-soccerjerseys",
    "tg:cnfans_csgg",
    "tg:borgfind",
-   "yupoo:hotclubjersey"
+   "yupoo:hotclubjersey",
+   "tg:smilingggg_face"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -43772,7 +43808,10 @@
    "tg:findslovegobuyy97",
    "tg:cnfans_csgg",
    "tg:universalfind",
-   "yupoo:spjy"
+   "yupoo:spjy",
+   "tg:hoobuyfindsw",
+   "tg:cnfansssfinds",
+   "tg:cssbuyfinds"
   ]
  }
 }
