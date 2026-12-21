@@ -4149,6 +4149,26 @@
    "usd": 13.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/163",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/165",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4168,7 +4188,11 @@
   "item:weidian:7892487734": 1797886217.9861305,
   "txt:zalerxfinds|price9.68€": 1797886217.9861305,
   "item:weidian:7934088477": 1797887415.018044,
-  "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797887415.018044
+  "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797887415.018044,
+  "item:weidian:7926423932": 1797888330.9328713,
+  "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797888330.9328713,
+  "item:weidian:7937543988": 1797888330.9328713,
+  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797888330.9328713
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -8927,14 +8951,18 @@
    "cats_at": 1797840042.3867805,
    "seen": [
     "254487266",
+    "210301576",
+    "263429751",
     "245097838",
     "245097903",
+    "264499678",
     "244579234",
     "244579287",
     "239943741",
     "239944012",
     "244579022",
     "244578971",
+    "257145352",
     "244579075",
     "247809496",
     "245098352",
@@ -8967,10 +8995,8 @@
     "244262857",
     "244262757",
     "244262671",
-    "264499678",
     "162362725",
     "208274357",
-    "257145352",
     "172539479",
     "143590507",
     "264068587",
@@ -9045,8 +9071,6 @@
     "188986160",
     "178408771",
     "188596871",
-    "219631134",
-    "219631571",
     "258204558",
     "263070142",
     "133137577",
@@ -9099,6 +9123,8 @@
     "262844958",
     "261551681",
     "261551443",
+    "219631134",
+    "219631571",
     "219630923",
     "214894694",
     "213225079",
@@ -41931,7 +41957,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 234,
+ "yupoo_cursor": 195,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
