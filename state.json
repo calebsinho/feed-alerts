@@ -4089,6 +4089,56 @@
    "usd": 10.63,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174604",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.13,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174605",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.76,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174606",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.96,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174609",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.56,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174615",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.34,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4099,7 +4149,17 @@
   "txt:universal top find|price8.09$": 1797883632.806214,
   "txt:universal top find|price18.58$": 1797883632.806214,
   "txt:chic cinturon miu miu|chiccinturonmiumiumiumiucinturon,cinturonmiumiu,miucinturon,": 1797885620.8039405,
-  "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797885620.8039405
+  "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797885620.8039405,
+  "item:weidian:7889215211": 1797886217.9861305,
+  "txt:zalerxfinds|price12.29€": 1797886217.9861305,
+  "item:weidian:7889133373": 1797886217.9861305,
+  "txt:zalerxfinds|price11.94€": 1797886217.9861305,
+  "item:weidian:7892233232": 1797886217.9861305,
+  "txt:zalerxfinds|price9.32€": 1797886217.9861305,
+  "item:weidian:7889271649": 1797886217.9861305,
+  "txt:zalerxfinds|price13.63€": 1797886217.9861305,
+  "item:weidian:7892487734": 1797886217.9861305,
+  "txt:zalerxfinds|price9.68€": 1797886217.9861305
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -41856,7 +41916,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 151,
+ "yupoo_cursor": 112,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
