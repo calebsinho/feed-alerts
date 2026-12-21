@@ -4039,6 +4039,36 @@
    "usd": 1.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749889",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.53,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749890",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.09,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749898",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.58,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4048,7 +4078,10 @@
   "txt:chic collar louis vuitton|chiccollarlouisvuittoncollarlv,joyerialv,collaroro,joyeriamu": 1797880217.0895157,
   "txt:universal top find|price11.28$": 1797881005.0588925,
   "txt:calcetas clasicas ralph lauren|calcetasclasicasralphlaurenrlcalcetas,calcetasdeporte,calcet": 1797882022.6153746,
-  "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797882022.6153746
+  "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797882022.6153746,
+  "txt:universal top find|price3.53$": 1797883632.806214,
+  "txt:universal top find|price8.09$": 1797883632.806214,
+  "txt:universal top find|price18.58$": 1797883632.806214
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -8807,6 +8840,9 @@
    "cats_at": 1797840042.3867805,
    "seen": [
     "254487266",
+    "244579075",
+    "247809496",
+    "245098352",
     "245098694",
     "245098767",
     "245098842",
@@ -8924,9 +8960,6 @@
     "198314695",
     "165224493",
     "219164116",
-    "178409000",
-    "176619634",
-    "171291500",
     "258204558",
     "263070142",
     "133137577",
@@ -8979,6 +9012,9 @@
     "262844958",
     "261551681",
     "261551443",
+    "178409000",
+    "176619634",
+    "171291500",
     "176620171",
     "158109799",
     "136195176",
@@ -41799,7 +41835,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 146,
+ "yupoo_cursor": 107,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -44508,7 +44544,8 @@
     "hacooesp/47644",
     "hacooesp/47645",
     "hacooesp/47646",
-    "hacooesp/47647"
+    "hacooesp/47647",
+    "hacooesp/47648"
    ],
    "tg:allreplica": [
     "allreplica/12491",
@@ -44790,7 +44827,21 @@
     "cnfansuniversal/749783",
     "cnfansuniversal/749787",
     "cnfansuniversal/749788",
-    "cnfansuniversal/749789"
+    "cnfansuniversal/749789",
+    "cnfansuniversal/749881",
+    "cnfansuniversal/749882",
+    "cnfansuniversal/749883",
+    "cnfansuniversal/749884",
+    "cnfansuniversal/749885",
+    "cnfansuniversal/749886",
+    "cnfansuniversal/749887",
+    "cnfansuniversal/749888",
+    "cnfansuniversal/749889",
+    "cnfansuniversal/749890",
+    "cnfansuniversal/749894",
+    "cnfansuniversal/749898",
+    "cnfansuniversal/749899",
+    "cnfansuniversal/749900"
    ],
    "yupoo:gxmade": [
     "yupoo:gxmade:267693794"
@@ -44849,6 +44900,18 @@
     "hoobuyfinds5/54748",
     "hoobuyfinds5/54752",
     "hoobuyfinds5/54755"
+   ],
+   "tg:designer_outlet_uk_stock": [
+    "Designer_Outlet_UK_Stock/177864",
+    "Designer_Outlet_UK_Stock/177867",
+    "Designer_Outlet_UK_Stock/177868",
+    "Designer_Outlet_UK_Stock/177871",
+    "Designer_Outlet_UK_Stock/177872",
+    "Designer_Outlet_UK_Stock/177875",
+    "Designer_Outlet_UK_Stock/177876",
+    "Designer_Outlet_UK_Stock/177879",
+    "Designer_Outlet_UK_Stock/177880",
+    "Designer_Outlet_UK_Stock/177883"
    ]
   },
   "sent": [
