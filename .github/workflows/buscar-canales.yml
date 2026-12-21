@@ -2,7 +2,7 @@ name: Buscar canales nuevos (solo rama, solo lectura)
 on:
   push:
     branches: ["claude/**"]
-    paths: ["probar_weidian.py", "buscar_fuentes3.py", "buscar_fuentes2.py", "buscar_fuentes.py", "buscar_canales.py", ".github/workflows/buscar-canales.yml"]
+    paths: ["probar_kakobuy.py", "probar_weidian.py", "buscar_fuentes3.py", "buscar_fuentes2.py", "buscar_fuentes.py", "buscar_canales.py", ".github/workflows/buscar-canales.yml"]
 permissions:
   contents: read
 jobs:
@@ -15,4 +15,4 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - run: python probar_weidian.py
+      - run: python probar_kakobuy.py
