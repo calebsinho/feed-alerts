@@ -2889,18 +2889,32 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "CK",
+   "link": "https://t.me/cnfansfranca/736080",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89062",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:burberry puffer tee hoodie polo shorts|precio10.26€": 1797852621.6406307,
-  "txt:chic bolso chanel de cuero|chicbolsochaneldecuerochanelbolso,bolsocuero,bolsomujer,bols": 1797852621.6406307,
-  "txt:lv beanie knitted hat louis vuitton scarf set 28 styles ralph lauren cap ralph lauren scarf 1 1 top quality|price$9.86": 1797852621.6406307,
-  "txt:goyard saint sulpice wallet card pack lv louis vuitton goyard victoire bifold short wallet|price2.55$": 1797852621.6406307,
-  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|price12.8$": 1797852621.6406307,
-  "txt:goyard wallet card pack storage bag travel bag 40 styles|price9.86€": 1797852621.6406307,
   "item:weidian:7934088477": 1797853218.1933808,
   "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797853218.1933808,
   "item:weidian:7925643670": 1797853218.1933808,
@@ -2948,7 +2962,10 @@
   "txt:26 27 brazil women cheap soccer jerseys yupoo|2627brazilwomencheapsoccerjerseysyupoo": 1797855621.3924694,
   "txt:26 27 vasco cheap soccer jerseys yupoo|2627vascocheapsoccerjerseysyupoo": 1797855621.3924694,
   "txt:26 27 saint etienne special cheap soccer jerseys yupoo|2627saintetiennespecialcheapsoccerjerseysyupoo": 1797855621.3924694,
-  "txt:26 27 nuremberg special cheap soccer jerseys yupoo|2627nurembergspecialcheapsoccerjerseysyupoo": 1797855621.3924694
+  "txt:26 27 nuremberg special cheap soccer jerseys yupoo|2627nurembergspecialcheapsoccerjerseysyupoo": 1797855621.3924694,
+  "txt:ck  ck calvin klein burberry th tommy hilfiger ga armani versace sup 3 72 lien lovegobuy creer un compte ici pour avoir 40 |ckcalvinkleinburberrythtommyhilfigergaarmaniversacesup$3.72l": 1797856237.1424422,
+  "item:weidian:7937543988": 1797856237.1424422,
+  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797856237.1424422
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -21508,7 +21525,9 @@
     "259563034",
     "258392432",
     "258454690",
+    "267661938",
     "267634888",
+    "267634867",
     "267243360",
     "266653678",
     "266113549",
@@ -40423,7 +40442,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 85,
+ "yupoo_cursor": 166,
  "tandas": {
   "airpods pro": [
    {
@@ -41211,7 +41230,8 @@
     "hypeallie/780864",
     "hypeallie/780869",
     "hypeallie/780874",
-    "hypeallie/780884"
+    "hypeallie/780884",
+    "hypeallie/780894"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -41344,7 +41364,15 @@
     "borgfinds/927665",
     "borgfinds/927666",
     "borgfinds/927667",
-    "borgfinds/927668"
+    "borgfinds/927668",
+    "borgfinds/927669",
+    "borgfinds/927670",
+    "borgfinds/927671",
+    "borgfinds/927672",
+    "borgfinds/927673",
+    "borgfinds/927674",
+    "borgfinds/927675",
+    "borgfinds/927676"
    ],
    "yupoo:charlesking77": [
     "yupoo:charlesking77:267606953",
@@ -41634,7 +41662,9 @@
     "cnfans_findsss/89054",
     "cnfans_findsss/89056",
     "cnfans_findsss/89057",
-    "cnfans_findsss/89058"
+    "cnfans_findsss/89058",
+    "cnfans_findsss/89059",
+    "cnfans_findsss/89062"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/344476",
@@ -42038,7 +42068,14 @@
     "cnfansfranca/736068",
     "cnfansfranca/736071",
     "cnfansfranca/736072",
-    "cnfansfranca/736076"
+    "cnfansfranca/736076",
+    "cnfansfranca/736079",
+    "cnfansfranca/736080",
+    "cnfansfranca/736081",
+    "cnfansfranca/736082",
+    "cnfansfranca/736083",
+    "cnfansfranca/736084",
+    "cnfansfranca/736085"
    ],
    "tg:pelefinds": [
     "pelefinds/4659",
@@ -42781,7 +42818,9 @@
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:267634910",
-    "yupoo:godfather-studio:267634888"
+    "yupoo:godfather-studio:267634888",
+    "yupoo:godfather-studio:267634867",
+    "yupoo:godfather-studio:267661938"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348223",
@@ -42943,7 +42982,9 @@
    "tg:lovegobuyf",
    "tg:cnfansofficial",
    "tg:repfound",
-   "yupoo:cheap-soccerjerseys"
+   "yupoo:cheap-soccerjerseys",
+   "tg:cnfansfranca",
+   "tg:borgfinds"
   ]
  }
 }
