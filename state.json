@@ -829,6 +829,86 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 CZ8065-600 粉色",
+   "link": "https://yolo66.x.yupoo.com/albums/267628989?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 CZ8065-800 黄色",
+   "link": "https://yolo66.x.yupoo.com/albums/267629048?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 IV2857-100 白色漆皮",
+   "link": "https://yolo66.x.yupoo.com/albums/267629114?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 CZ8065-500 蓝色",
+   "link": "https://yolo66.x.yupoo.com/albums/267629182?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 HQ2037-004 灰黑",
+   "link": "https://yolo66.x.yupoo.com/albums/267629231?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 HQ2037-101 米白棕",
+   "link": "https://yolo66.x.yupoo.com/albums/267629292?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "120Y【MAX Batch】AF1 35.5-47.5 HQ2037-100 白蓝",
+   "link": "https://yolo66.x.yupoo.com/albums/267629355?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "160Y【MAX Batch】NOCTA Hot Step 2 39-47.5 DZ7293-800 橙色",
+   "link": "https://yolo66.x.yupoo.com/albums/267629847?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -873,7 +953,15 @@
   "txt:120y max batch af1 35 5 47 5 cq0492 001 黑白|120ymaxbatchaf135.547.5cq0492001factoryspecialofferpromotion": 1797835818.6003487,
   "txt:120y max batch af1 35 5 47 5 hq2037 001 黑紫|120ymaxbatchaf135.547.5hq2037001factoryspecialofferpromotion": 1797835818.6003487,
   "txt:120y max batch af1 35 5 47 5 hq2037 006 黑灰|120ymaxbatchaf135.547.5hq2037006factoryspecialofferpromotion": 1797835818.6003487,
-  "txt:120y max batch af1 35 5 47 5 hq2037 200 土黄黑|120ymaxbatchaf135.547.5hq2037200factoryspecialofferpromotion": 1797835818.6003487
+  "txt:120y max batch af1 35 5 47 5 hq2037 200 土黄黑|120ymaxbatchaf135.547.5hq2037200factoryspecialofferpromotion": 1797835818.6003487,
+  "txt:120y max batch af1 35 5 47 5 cz8065 600 粉色|120ymaxbatchaf135.547.5cz8065600factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:120y max batch af1 35 5 47 5 cz8065 800 黄色|120ymaxbatchaf135.547.5cz8065800factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:120y max batch af1 35 5 47 5 iv2857 100 白色漆皮|120ymaxbatchaf135.547.5iv2857100factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:120y max batch af1 35 5 47 5 cz8065 500 蓝色|120ymaxbatchaf135.547.5cz8065500factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:120y max batch af1 35 5 47 5 hq2037 004 灰黑|120ymaxbatchaf135.547.5hq2037004factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:120y max batch af1 35 5 47 5 hq2037 101 米白棕|120ymaxbatchaf135.547.5hq2037101factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:120y max batch af1 35 5 47 5 hq2037 100 白蓝|120ymaxbatchaf135.547.5hq2037100factoryspecialofferpromotion": 1797836423.2733345,
+  "txt:160y max batch nocta hot step 2 39 47 5 dz7293 800 橙色|160ymaxbatchnoctahotstep23947.5dz7293800factoryspecialofferp": 1797836423.2733345
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -10747,6 +10835,24 @@
     "158129150",
     "158129193",
     "158128936",
+    "267630023",
+    "267629981",
+    "267629945",
+    "267629904",
+    "267629874",
+    "267629837",
+    "267628851",
+    "267628817",
+    "267628789",
+    "267628758",
+    "267628728",
+    "267628696",
+    "267628656",
+    "267628628",
+    "267628589",
+    "267628565",
+    "267628530",
+    "267628502",
     "267627639",
     "267627585",
     "267627539",
@@ -29675,6 +29781,26 @@
     "234135745",
     "234135602",
     "234135558",
+    "267630259",
+    "267630200",
+    "267630122",
+    "267629933",
+    "267629801",
+    "267629718",
+    "267629678",
+    "267629620",
+    "267629570",
+    "267629528",
+    "267629443",
+    "267629396",
+    "267629359",
+    "267629304",
+    "267629247",
+    "267629196",
+    "267629167",
+    "267629134",
+    "267629092",
+    "267629037",
     "267504710",
     "267504627",
     "267504264",
@@ -35442,6 +35568,20 @@
    ],
    "cats_at": 1797786101.432523,
    "seen": [
+    "267630328",
+    "267630264",
+    "267630207",
+    "267630025",
+    "267629949",
+    "267629887",
+    "267629847",
+    "267629355",
+    "267629292",
+    "267629231",
+    "267629182",
+    "267629114",
+    "267629048",
+    "267628989",
     "267628941",
     "267628884",
     "267628832",
@@ -35548,20 +35688,6 @@
     "251727919",
     "251727890",
     "251727874",
-    "251727860",
-    "251727839",
-    "251727824",
-    "251727767",
-    "251727754",
-    "251727740",
-    "251727719",
-    "252762629",
-    "252762607",
-    "252762590",
-    "252762573",
-    "252762552",
-    "252762494",
-    "252762472",
     "266972260",
     "266972164",
     "266971995",
@@ -35603,6 +35729,20 @@
     "185101939",
     "185101879",
     "185043085",
+    "251727860",
+    "251727839",
+    "251727824",
+    "251727767",
+    "251727754",
+    "251727740",
+    "251727719",
+    "252762629",
+    "252762607",
+    "252762590",
+    "252762573",
+    "252762552",
+    "252762494",
+    "252762472",
     "252762452",
     "197522829",
     "197522827",
@@ -37799,7 +37939,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 39,
+ "yupoo_cursor": 0,
  "tandas": {
   "acne , chrome hearts, moncler, stone island, burberry london, kenzo, maison margiela, corteiz allstarz, and essentials fog (sweatshirts or long-sl": [
    {
@@ -37870,6 +38010,78 @@
     "first": "2037",
     "lo": 2037,
     "hi": 2037,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 cz -600 粉色": [
+   {
+    "start": 1797836423.2733345,
+    "first": "8065",
+    "lo": 8065,
+    "hi": 8065,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 cz -800 黄色": [
+   {
+    "start": 1797836423.2733345,
+    "first": "8065",
+    "lo": 8065,
+    "hi": 8065,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 iv -100 白色漆皮": [
+   {
+    "start": 1797836423.2733345,
+    "first": "2857",
+    "lo": 2857,
+    "hi": 2857,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 cz -500 蓝色": [
+   {
+    "start": 1797836423.2733345,
+    "first": "8065",
+    "lo": 8065,
+    "hi": 8065,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 hq -004 灰黑": [
+   {
+    "start": 1797836423.2733345,
+    "first": "2037",
+    "lo": 2037,
+    "hi": 2037,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 hq -101 米白棕": [
+   {
+    "start": 1797836423.2733345,
+    "first": "2037",
+    "lo": 2037,
+    "hi": 2037,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "120y【max batch】af1 35.5-47.5 hq -100 白蓝": [
+   {
+    "start": 1797836423.2733345,
+    "first": "2037",
+    "lo": 2037,
+    "hi": 2037,
+    "src": "yolo66|Factory special offer promotion"
+   }
+  ],
+  "160y【max batch】nocta hot step 2 39-47.5 dz -800 橙色": [
+   {
+    "start": 1797836423.2733345,
+    "first": "7293",
+    "lo": 7293,
+    "hi": 7293,
     "src": "yolo66|Factory special offer promotion"
    }
   ]
@@ -37994,7 +38206,8 @@
     "kakobuy_officials/324689",
     "kakobuy_officials/324692",
     "kakobuy_officials/324696",
-    "kakobuy_officials/324699"
+    "kakobuy_officials/324699",
+    "kakobuy_officials/324702"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/599387",
@@ -38111,7 +38324,8 @@
     "oopbuysheets/350660",
     "oopbuysheets/350664",
     "oopbuysheets/350669",
-    "oopbuysheets/350674"
+    "oopbuysheets/350674",
+    "oopbuysheets/350677"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/707144",
@@ -38388,7 +38602,8 @@
     "pandabuyvip/423640",
     "pandabuyvip/423644",
     "pandabuyvip/423648",
-    "pandabuyvip/423652"
+    "pandabuyvip/423652",
+    "pandabuyvip/423656"
    ],
    "tg:repcn": [
     "RepCN/286408",
@@ -38595,7 +38810,8 @@
     "hypeallie/780800",
     "hypeallie/780805",
     "hypeallie/780809",
-    "hypeallie/780813"
+    "hypeallie/780813",
+    "hypeallie/780818"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -38790,7 +39006,12 @@
     "kakobuy/121463",
     "kakobuy/121467",
     "kakobuy/121472",
-    "kakobuy/121477"
+    "kakobuy/121477",
+    "kakobuy/121516",
+    "kakobuy/121520",
+    "kakobuy/121524",
+    "kakobuy/121528",
+    "kakobuy/121532"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:267627636"
@@ -38803,7 +39024,15 @@
     "yupoo:alishop88:267627508",
     "yupoo:alishop88:267627539",
     "yupoo:alishop88:267627585",
-    "yupoo:alishop88:267627639"
+    "yupoo:alishop88:267627639",
+    "yupoo:alishop88:267628502",
+    "yupoo:alishop88:267628530",
+    "yupoo:alishop88:267628565",
+    "yupoo:alishop88:267628589",
+    "yupoo:alishop88:267628628",
+    "yupoo:alishop88:267628656",
+    "yupoo:alishop88:267628696",
+    "yupoo:alishop88:267628728"
    ],
    "tg:cnfans_findsss": [
     "cnfans_findsss/89038",
@@ -38887,7 +39116,49 @@
     "yupoo:yolo66:267628781",
     "yupoo:yolo66:267628832",
     "yupoo:yolo66:267628884",
-    "yupoo:yolo66:267628941"
+    "yupoo:yolo66:267628941",
+    "yupoo:yolo66:267628989",
+    "yupoo:yolo66:267629048",
+    "yupoo:yolo66:267629114",
+    "yupoo:yolo66:267629182",
+    "yupoo:yolo66:267629231",
+    "yupoo:yolo66:267629292",
+    "yupoo:yolo66:267629355",
+    "yupoo:yolo66:267629847",
+    "yupoo:yolo66:267629887"
+   ],
+   "tg:agtfind": [
+    "agtfind/1000415",
+    "agtfind/1000416",
+    "agtfind/1000417",
+    "agtfind/1000418",
+    "agtfind/1000419",
+    "agtfind/1000420"
+   ],
+   "tg:w2cfinds": [
+    "w2cFinds/932978",
+    "w2cFinds/932982",
+    "w2cFinds/932986",
+    "w2cFinds/932990",
+    "w2cFinds/932994"
+   ],
+   "yupoo:sarts8885": [
+    "yupoo:sarts8885:267629037",
+    "yupoo:sarts8885:267629092",
+    "yupoo:sarts8885:267629134",
+    "yupoo:sarts8885:267629167",
+    "yupoo:sarts8885:267629196",
+    "yupoo:sarts8885:267629247",
+    "yupoo:sarts8885:267629304",
+    "yupoo:sarts8885:267629359",
+    "yupoo:sarts8885:267629396",
+    "yupoo:sarts8885:267629443",
+    "yupoo:sarts8885:267629528",
+    "yupoo:sarts8885:267629570",
+    "yupoo:sarts8885:267629620",
+    "yupoo:sarts8885:267629678",
+    "yupoo:sarts8885:267629718",
+    "yupoo:sarts8885:267629801"
    ]
   },
   "sent": [
@@ -38940,7 +39211,10 @@
    "yupoo:stos",
    "tg:repcn",
    "tg:oopbuy",
-   "tg:hoobuy"
+   "tg:hoobuy",
+   "yupoo:alishop88",
+   "yupoo:sarts8885",
+   "yupoo:yolo66"
   ]
  }
 }
