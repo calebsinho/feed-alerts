@@ -2929,14 +2929,22 @@
    "usd": 5.99,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Denim Tears T-shirt Suits",
+   "link": "https://t.me/FashionRep/677029",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.35,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7755126654": 1797855031.467043,
-  "txt:cars x crocs|price$9.85": 1797855031.467043,
   "item:weidian:7865536353": 1797855621.3924694,
   "txt:purple brand jeans|price$17.88": 1797855621.3924694,
   "item:weidian:7486130345": 1797855621.3924694,
@@ -2977,7 +2985,9 @@
   "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797856237.1424422,
   "item:weidian:7643727635": 1797856472.5163903,
   "txt:items burberry|price8$": 1797856472.5163903,
-  "txt:nike pro therma fit hood balaclava|nikeprothermafithoodbalaclava$5.99": 1797858026.5188746
+  "txt:nike pro therma fit hood balaclava|nikeprothermafithoodbalaclava$5.99": 1797858026.5188746,
+  "item:weidian:7688623395": 1797859219.3441195,
+  "txt:denim tears t shirt suits|price$10.35": 1797859219.3441195
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -7991,7 +8001,6 @@
     "249059484",
     "81533869",
     "86381703",
-    "267670503",
     "267670492",
     "267670484",
     "267670478",
@@ -8014,6 +8023,7 @@
     "267669627",
     "267669623",
     "267669617",
+    "267669607",
     "267539795",
     "267539788",
     "267539778",
@@ -8083,7 +8093,7 @@
     "266919037",
     "265001754",
     "265001745",
-    "267669607",
+    "267670503",
     "267669602",
     "267669598",
     "267669590",
@@ -13558,6 +13568,7 @@
     "257143824",
     "257147137",
     "257144330",
+    "267673368",
     "267672351",
     "267672102",
     "267671053",
@@ -13580,7 +13591,6 @@
     "267665266",
     "267664996",
     "267664745",
-    "267664519",
     "262299678",
     "262269458",
     "261652002",
@@ -13621,6 +13631,7 @@
     "166250033",
     "166249897",
     "166249834",
+    "267664519",
     "267664333",
     "267664184",
     "267663980",
@@ -13669,8 +13680,7 @@
     "266532705",
     "266532268",
     "264791898",
-    "264480989",
-    "264312284"
+    "264480989"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -40467,7 +40477,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 210,
+ "yupoo_cursor": 171,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -41949,7 +41959,11 @@
     "FashionRep/676986",
     "FashionRep/676990",
     "FashionRep/676994",
-    "FashionRep/676998"
+    "FashionRep/676998",
+    "FashionRep/677026",
+    "FashionRep/677029",
+    "FashionRep/677032",
+    "FashionRep/677035"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:267629147"
@@ -43076,7 +43090,8 @@
    "tg:italiauniversal",
    "yupoo:jinlaifu888",
    "tg:costpricebuy",
-   "tg:hypeallie"
+   "tg:hypeallie",
+   "tg:fashionrep"
   ]
  }
 }
