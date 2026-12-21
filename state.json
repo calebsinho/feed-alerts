@@ -3649,21 +3649,25 @@
    "usd": 17.07,
    "wish": true,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749777",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7937358340": 1797867622.6025963,
-  "txt:darticle canada goose moncler jacket cardigan|price3.03€": 1797867622.6025963,
-  "item:weidian:7907579805": 1797867622.6025963,
-  "txt:repshub  repshub official store product nike brazil outdoor jacket training gear running sports jersey 40 styleshigh quality off|repshubofficialstoreproductnikebraziloutdoorjackettrainingge": 1797867622.6025963,
-  "txt:balenciaga fur slides|price$18.03": 1797868218.5306218,
-  "item:weidian:7854481214": 1797868218.5306218,
-  "txt:repshub  repshub official store product airpods all series offer price 7 usfans link kakobuy link oopbuy link any trouble follow|repshubofficialstoreproductairpodsallseriesofferprice7$usfan": 1797868218.5306218,
   "item:weidian:7934219575": 1797868823.640123,
-  "txt:darticle lv trainer louis vuitton lv buttersoft lv footprint soccer sneaker lv neo run away lv skate shoes|price15.98€": 1797868823.640123
+  "txt:darticle lv trainer louis vuitton lv buttersoft lv footprint soccer sneaker lv neo run away lv skate shoes|price15.98€": 1797868823.640123,
+  "txt:universal top find|price11.28$": 1797871820.448502
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -41277,7 +41281,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 183,
+ "yupoo_cursor": 144,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -44163,6 +44167,19 @@
    "yupoo:hotdog-official": [
     "yupoo:hotdog-official:267690195",
     "yupoo:hotdog-official:267690366"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/749773",
+    "cnfansuniversal/749774",
+    "cnfansuniversal/749775",
+    "cnfansuniversal/749776",
+    "cnfansuniversal/749777",
+    "cnfansuniversal/749778",
+    "cnfansuniversal/749779",
+    "cnfansuniversal/749783",
+    "cnfansuniversal/749787",
+    "cnfansuniversal/749788",
+    "cnfansuniversal/749789"
    ]
   },
   "sent": [
@@ -44225,7 +44242,8 @@
    "yupoo:hotclubjersey",
    "tg:smilingggg_face",
    "tg:cnfanssfind",
-   "tg:bestusfansfind"
+   "tg:bestusfansfind",
+   "tg:cnfansuniversal"
   ],
   "blocked": [
    "tg:dress_and_more",
