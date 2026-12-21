@@ -1109,6 +1109,26 @@
    "usd": 21.37,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "【110Y】【PB/MAX Batch】N*K AF-1 Special Offers Series Collection",
+   "link": "https://7eeshop.x.yupoo.com/albums/267635830?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【130Y】【PB/MAX Batch】N*K Air Max 90 Special Offers Series Collection",
+   "link": "https://7eeshop.x.yupoo.com/albums/267638327?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1159,7 +1179,11 @@
   "txt:ralph lauren sweatshirt|price$15": 1797839435.2239404,
   "txt:dior down jacketsdior down vestdior sweater|diordownjacketsdiordownvestdiorsweater15€lienlovegobuycreeru": 1797839435.2239404,
   "txt:tnf puffers dior prada down jacket|tnfpuffersdiorpradadownjacket8€lienlovegobuycreeruncompteici": 1797839435.2239404,
-  "txt:dior hoodie sweatshirt down jacket sweater|diorhoodiesweatshirtdownjacketsweater20€lienlovegobuycreerun": 1797839435.2239404
+  "txt:dior hoodie sweatshirt down jacket sweater|diorhoodiesweatshirtdownjacketsweater20€lienlovegobuycreerun": 1797839435.2239404,
+  "item:weidian:7937368320": 1797840022.8718138,
+  "txt:110y pb max batch n k af 1 special offers series collection|110ypbmaxbatchnkaf1specialoffersseriescollection": 1797840022.8718138,
+  "item:weidian:7937451684": 1797840022.8718138,
+  "txt:130y pb max batch n k air max 90 special offers series collection|130ypbmaxbatchnkairmax90specialoffersseriescollection": 1797840022.8718138
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -1170,7 +1194,7 @@
      "大跳水特价区（处理结束随时更新下架）"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "206445671",
     "179977338",
@@ -1707,7 +1731,7 @@
      "On Sale"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "267614596",
     "267614498",
@@ -2260,7 +2284,7 @@
      "热卖款与特价"
     ]
    ],
-   "cats_at": 1797753042.167099,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "262936171",
     "262935942",
@@ -2428,7 +2452,7 @@
      "Big 2026 Discount for thanks"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "215950135",
     "215950152",
@@ -2812,7 +2836,7 @@
      "🔥🔥ON SALE!!🔥🔥"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "205622926",
     "120630597",
@@ -3324,7 +3348,7 @@
      "Anti Promo"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "265645291",
     "265645275",
@@ -3645,7 +3669,7 @@
      "🔥SALE"
     ]
    ],
-   "cats_at": 1797753042.167099,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "251009503",
     "251009488",
@@ -3961,7 +3985,7 @@
      "DISCOUNT ITEM"
     ]
    ],
-   "cats_at": 1797753042.167099,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "219911357",
     "218138933",
@@ -4279,7 +4303,7 @@
      "50% off"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "220548812",
     "220548763",
@@ -4429,7 +4453,7 @@
      "New Release 15TH (10% OFF)"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "224931968",
     "266900297",
@@ -5004,7 +5028,7 @@
      "💝Global sales-Tracking number"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "192201352",
     "192201522",
@@ -5226,7 +5250,7 @@
      "Rol*X 全系列 钢壳 低价批发代发 欢迎日本东南亚贸易公司合作"
     ]
    ],
-   "cats_at": 1797753042.167099,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "89237289",
     "89249004",
@@ -5425,7 +5449,7 @@
      "Anti promo"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "265664787",
     "265664764",
@@ -5741,7 +5765,7 @@
      "🔥Hot Sale"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "264958539",
     "204487963",
@@ -5885,7 +5909,7 @@
      "🎁Special Discount🎁（Limited stock）"
     ]
    ],
-   "cats_at": 1797753042.167099,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "254487266",
     "264499678",
@@ -6073,7 +6097,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "251256470",
     "251256461",
@@ -6094,7 +6118,7 @@
      "NIKE VOMERO 18 【GT.特价】"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "257623948",
     "257623925",
@@ -6585,7 +6609,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "211869054",
     "211869027",
@@ -6961,7 +6985,7 @@
      "🔥🔥🔥HOT SALES PRODUCTS"
     ]
    ],
-   "cats_at": 1797753042.167099,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "267460983",
     "267460980",
@@ -7423,7 +7447,7 @@
      "Clearance Sale"
     ]
    ],
-   "cats_at": 1797752442.913294,
+   "cats_at": 1797840042.3867805,
    "seen": [
     "233566421",
     "190026339",
@@ -9590,6 +9614,8 @@
     "241201147",
     "241211775",
     "253104856",
+    "267638327",
+    "267635830",
     "267631693",
     "267621649",
     "267522100",
@@ -11659,6 +11685,7 @@
     "257143824",
     "257147137",
     "257144330",
+    "267638594",
     "267082532",
     "267081040",
     "267080715",
@@ -11681,7 +11708,6 @@
     "267061367",
     "267061247",
     "267061096",
-    "267060979",
     "262299678",
     "262269458",
     "261652002",
@@ -11698,7 +11724,8 @@
     "260485862",
     "259906453",
     "259588363",
-    "259427743"
+    "259427743",
+    "267060979"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -18680,6 +18707,7 @@
     "139838850",
     "140786397",
     "141391927",
+    "267638090",
     "267402561",
     "267402044",
     "267401980",
@@ -34610,7 +34638,6 @@
    ],
    "cats_at": 1797786101.432523,
    "seen": [
-    "226154713",
     "264346215",
     "261377507",
     "181104726",
@@ -34621,6 +34648,7 @@
     "257176275",
     "181117173",
     "215350238",
+    "226154713",
     "265663642",
     "264085522",
     "256703977",
@@ -35012,6 +35040,11 @@
     "236259537",
     "236259506",
     "236259487",
+    "267626826",
+    "267626833",
+    "267626806",
+    "267626774",
+    "267626768",
     "192029766",
     "219854798",
     "187039162",
@@ -38204,7 +38237,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 176,
+ "yupoo_cursor": 137,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -38937,7 +38970,8 @@
     "hypeallie/780809",
     "hypeallie/780813",
     "hypeallie/780818",
-    "hypeallie/780823"
+    "hypeallie/780823",
+    "hypeallie/780828"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -39099,7 +39133,9 @@
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:267621649",
-    "yupoo:7eeshop:267631693"
+    "yupoo:7eeshop:267631693",
+    "yupoo:7eeshop:267635830",
+    "yupoo:7eeshop:267638327"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:267623556"
@@ -39471,7 +39507,46 @@
     "pelefinds/4664",
     "pelefinds/4668",
     "pelefinds/4672",
-    "pelefinds/4676"
+    "pelefinds/4676",
+    "pelefinds/4680",
+    "pelefinds/4684"
+   ],
+   "tg:kakobuyfindd": [
+    "kakobuyfindd/153",
+    "kakobuyfindd/154",
+    "kakobuyfindd/158",
+    "kakobuyfindd/159",
+    "kakobuyfindd/160"
+   ],
+   "tg:usfansitems": [
+    "usfansitems/147",
+    "usfansitems/148",
+    "usfansitems/152",
+    "usfansitems/153",
+    "usfansitems/154"
+   ],
+   "tg:kakobuysfindss": [
+    "kakobuysfindss/149",
+    "kakobuysfindss/150",
+    "kakobuysfindss/154",
+    "kakobuysfindss/155",
+    "kakobuysfindss/156"
+   ],
+   "tg:enlaces_hacoo": [
+    "enlaces_hacoo/38548"
+   ],
+   "yupoo:windvane168": [
+    "yupoo:windvane168:267626768",
+    "yupoo:windvane168:267626774",
+    "yupoo:windvane168:267626806",
+    "yupoo:windvane168:267626826",
+    "yupoo:windvane168:267626833"
+   ],
+   "yupoo:andyrep": [
+    "yupoo:andyrep:267638594"
+   ],
+   "yupoo:football": [
+    "yupoo:football:267638090"
    ]
   },
   "sent": [
