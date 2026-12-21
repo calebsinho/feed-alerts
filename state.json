@@ -69,6 +69,16 @@
    "usd": 6.68,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/749624",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.9,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -77,7 +87,9 @@
  "recent": {
   "txt:nike x nocta tracksuit|nikexnoctatracksuitbackinstock4colors": 1797818532.2723992,
   "txt:bullfinds|price16.57€": 1797820819.0876648,
-  "txt:bullfinds|price6.68$": 1797820819.0876648
+  "txt:bullfinds|price6.68$": 1797820819.0876648,
+  "item:weidian:7889054053": 1797821759.487072,
+  "txt:universal top find|price17.9$": 1797821759.487072
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -4165,7 +4177,6 @@
    ],
    "cats_at": 1797757846.712468,
    "seen": [
-    "264288792",
     "197808145",
     "259665024",
     "258497819",
@@ -4249,6 +4260,7 @@
     "207464231",
     "207463787",
     "207464621",
+    "264288792",
     "265123489",
     "240489139",
     "228443134",
@@ -36783,7 +36795,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 138,
+ "yupoo_cursor": 99,
  "tandas": {},
  "flood": {
   "day": "2026-12-20",
