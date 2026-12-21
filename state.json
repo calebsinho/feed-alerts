@@ -29,6 +29,16 @@
    "usd": 399.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Adidas Yeezy Slides",
+   "link": "https://t.me/kakobuyfinds/6822",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 17.96,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -40,7 +50,8 @@
   "item:weidian:7697314663": 1797816035.0499525,
   "txt:airpods pro 4|price9.98$": 1797816035.0499525,
   "item:taobao:1101149040644": 1797816633.2552254,
-  "txt:sts1261219 折扣清货 399|sts1261219$399": 1797816633.2552254
+  "txt:sts1261219 折扣清货 399|sts1261219$399": 1797816633.2552254,
+  "txt:adidas yeezy slides|adidasyeezyslides$17.96": 1797817234.0625746
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -21444,7 +21455,6 @@
     "221894438",
     "221894400",
     "221894312",
-    "267048564",
     "264324256",
     "263802323",
     "263709991",
@@ -21532,7 +21542,8 @@
     "265472125",
     "265472398",
     "265472681",
-    "265474987"
+    "265474987",
+    "267048564"
    ],
    "cats_done": [
     "Anti-Promo"
@@ -36659,7 +36670,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 50,
+ "yupoo_cursor": 11,
  "tandas": {
   "airpods pro": [
    {
@@ -39188,7 +39199,9 @@
     "kakobuyfinds/6815",
     "kakobuyfinds/6819",
     "kakobuyfinds/6820",
-    "kakobuyfinds/6821"
+    "kakobuyfinds/6821",
+    "kakobuyfinds/6822",
+    "kakobuyfinds/6826"
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:267466858",
@@ -39614,7 +39627,8 @@
    "tg:mensinspo",
    "tg:cnfansuniversal",
    "tg:usfanseu",
-   "yupoo:martinreps"
+   "yupoo:martinreps",
+   "tg:kakobuyfinds"
   ],
   "blocked": [
    "tg:cnbuyfinds",
