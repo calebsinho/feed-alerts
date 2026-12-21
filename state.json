@@ -3989,14 +3989,22 @@
    "usd": 18.03,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "STUSSY —-> 8€",
+   "link": "https://t.me/hacooesp/47643",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.55,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7926423932": 1797875425.8471136,
-  "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797875425.8471136,
   "item:weidian:7493642261": 1797876024.7776349,
   "txt:139 159 mertra tracksuit heather grey black|¥139159mertratracksuitheathergreyblackspecialdiscountlimited": 1797876024.7776349,
   "item:weidian:7494180119": 1797876024.7776349,
@@ -4028,7 +4036,8 @@
   "txt:calvin klein kenzo versace fendi lacoste puma dior armani burberry underwear boxer briefs|price$8.55": 1797876617.8729913,
   "item:weidian:7521471351": 1797876617.8729913,
   "txt:139 159 mertra tracksuit navy blue|¥139159mertratracksuitnavybluespecialdiscountlimitedstock": 1797876617.8729913,
-  "txt:balenciaga fur slides|price$18.03": 1797877373.1057346
+  "txt:balenciaga fur slides|price$18.03": 1797877373.1057346,
+  "txt:stussy 8|stussy8€": 1797879036.3903608
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -41756,7 +41765,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 205,
+ "yupoo_cursor": 79,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -44436,7 +44445,12 @@
     "hacooesp/47632",
     "hacooesp/47633",
     "hacooesp/47639",
-    "hacooesp/47640"
+    "hacooesp/47640",
+    "hacooesp/47643",
+    "hacooesp/47644",
+    "hacooesp/47645",
+    "hacooesp/47646",
+    "hacooesp/47647"
    ],
    "tg:allreplica": [
     "allreplica/12491",
@@ -44757,6 +44771,9 @@
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:267646898"
+   ],
+   "tg:iammmchannel": [
+    "iammmchannel/16036"
    ]
   },
   "sent": [
@@ -44823,7 +44840,8 @@
    "tg:cnfansuniversal",
    "tg:hoobuy_links",
    "yupoo:hotdog-official",
-   "tg:kakobuyfindd"
+   "tg:kakobuyfindd",
+   "tg:hacooesp"
   ],
   "blocked": [
    "tg:dress_and_more",
