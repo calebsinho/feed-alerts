@@ -4175,8 +4175,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chic cinturon miu miu|chiccinturonmiumiumiumiucinturon,cinturonmiumiu,miucinturon,": 1797885620.8039405,
-  "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797885620.8039405,
   "item:weidian:7889215211": 1797886217.9861305,
   "txt:zalerxfinds|price12.29€": 1797886217.9861305,
   "item:weidian:7889133373": 1797886217.9861305,
@@ -41957,7 +41955,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 117,
+ "yupoo_cursor": 78,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -42853,7 +42851,8 @@
     "Borgfind/1437",
     "Borgfind/1438",
     "Borgfind/1439",
-    "Borgfind/1440"
+    "Borgfind/1440",
+    "Borgfind/1441"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2101",
@@ -42870,7 +42869,8 @@
     "cnfans_repscommunity/2112",
     "cnfans_repscommunity/2113",
     "cnfans_repscommunity/2114",
-    "cnfans_repscommunity/2115"
+    "cnfans_repscommunity/2115",
+    "cnfans_repscommunity/2116"
    ],
    "tg:borgfinds": [
     "borgfinds/927651",
@@ -45063,7 +45063,8 @@
     "Designer_Outlet_UK_Stock/177886",
     "Designer_Outlet_UK_Stock/177887",
     "Designer_Outlet_UK_Stock/177888",
-    "Designer_Outlet_UK_Stock/177889"
+    "Designer_Outlet_UK_Stock/177889",
+    "Designer_Outlet_UK_Stock/177890"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:267638200"
