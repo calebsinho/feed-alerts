@@ -4229,6 +4229,56 @@
    "usd": 11.32,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250269",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.42,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250270",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250273",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.55,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250278",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.37,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250280",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.2,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4240,7 +4290,12 @@
   "txt:calcetas clasicas ralph lauren|calcetasclasicasralphlaurenrlcalcetas,calcetasdeporte,calcet": 1797892818.8494935,
   "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797893270.247073,
   "txt:deepfinds|price9.6€": 1797893270.247073,
-  "txt:deepfinds|price10.6€": 1797893270.247073
+  "txt:deepfinds|price10.6€": 1797893270.247073,
+  "txt:deepfinds|price5.07€": 1797893417.3672967,
+  "txt:deepfinds|price8.13€": 1797893417.3672967,
+  "txt:deepfinds|price8.00€": 1797893417.3672967,
+  "txt:deepfinds|price20.00€": 1797893417.3672967,
+  "txt:deepfinds|price3.00€": 1797893417.3672967
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -42005,7 +42060,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 44,
+ "yupoo_cursor": 5,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -45152,7 +45207,23 @@
     "cnfansfinds9/250218",
     "cnfansfinds9/250221",
     "cnfansfinds9/250224",
-    "cnfansfinds9/250227"
+    "cnfansfinds9/250227",
+    "cnfansfinds9/250268",
+    "cnfansfinds9/250269",
+    "cnfansfinds9/250270",
+    "cnfansfinds9/250271",
+    "cnfansfinds9/250272",
+    "cnfansfinds9/250273",
+    "cnfansfinds9/250274",
+    "cnfansfinds9/250275",
+    "cnfansfinds9/250276",
+    "cnfansfinds9/250277",
+    "cnfansfinds9/250278",
+    "cnfansfinds9/250279",
+    "cnfansfinds9/250280",
+    "cnfansfinds9/250281",
+    "cnfansfinds9/250282",
+    "cnfansfinds9/250283"
    ]
   },
   "sent": [
@@ -45320,7 +45391,8 @@
    "yupoo:hotdog-official",
    "tg:hacoouk",
    "tg:hacooesp",
-   "tg:cnfansuniversal"
+   "tg:cnfansuniversal",
+   "tg:cnfansfinds9"
   ]
  }
 }
