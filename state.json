@@ -2619,22 +2619,32 @@
    "usd": 8.14,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193349",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.61,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193350",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.55,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7549208611": 1797850237.3923597,
-  "txt:tnf beanie|price8$": 1797850237.3923597,
-  "item:weidian:7902363387": 1797850237.3923597,
-  "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1797850237.3923597,
-  "txt:groupe de discussion|groupedediscussiondiormonclerlvburberryguccipradatshirt19€lo": 1797850237.3923597,
-  "item:weidian:7922921520": 1797850621.6240728,
-  "txt:  item hot denim tears cotton wreath hoodie set floral print sweatshirt tracksuit sport pants 15 colors price 10 5 weidia|price10.5$": 1797850621.6240728,
-  "txt:26 27 psg fourth shirt kids kit youth football apparels aaaajerseys wholesale yupoo|2627psgfourthshirtkidskityouthfootballapparelsaaaajerseyswho": 1797850621.6240728,
-  "item:weidian:7930061649": 1797850823.1790028,
-  "txt:  item balenciaga hermes lv louis vuitton chanel cc dior slippers plush slippers warm slippers shoes price 14 5 weidian l|price14.5$": 1797850823.1790028,
   "item:weidian:7891439617": 1797851416.2942405,
   "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1797851416.2942405,
   "txt:chrome hearts glasses lv prada sunglasses|price3€": 1797851416.2942405,
@@ -2669,7 +2679,11 @@
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797853218.1933808,
   "item:weidian:7290064110": 1797853218.1933808,
   "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1797853218.1933808,
-  "txt:estampados infantiles stone island|estampadosinfantilesstoneislandcamisetasnino,bordadobrasil,s": 1797853428.1937492
+  "txt:estampados infantiles stone island|estampadosinfantilesstoneislandcamisetasnino,bordadobrasil,s": 1797853428.1937492,
+  "item:weidian:7653907677": 1797854425.916799,
+  "txt:darticle|price€9": 1797854425.916799,
+  "item:weidian:7906928514": 1797854425.916799,
+  "txt:darticle|price€8": 1797854425.916799
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -40119,7 +40133,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 81,
+ "yupoo_cursor": 42,
  "tandas": {
   "apple airpods": [
    {
@@ -40858,7 +40872,11 @@
     "repplug1/887554",
     "repplug1/887555",
     "repplug1/887556",
-    "repplug1/887557"
+    "repplug1/887557",
+    "repplug1/887563",
+    "repplug1/887564",
+    "repplug1/887565",
+    "repplug1/887566"
    ],
    "yupoo:deepreps": [
     "yupoo:deepreps:267603558"
@@ -40882,7 +40900,8 @@
     "hypeallie/780852",
     "hypeallie/780854",
     "hypeallie/780859",
-    "hypeallie/780864"
+    "hypeallie/780864",
+    "hypeallie/780869"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -41602,7 +41621,8 @@
     "Cnfansofficial/200945",
     "Cnfansofficial/200946",
     "Cnfansofficial/200950",
-    "Cnfansofficial/200954"
+    "Cnfansofficial/200954",
+    "Cnfansofficial/200958"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5031",
@@ -41715,7 +41735,8 @@
     "enlaces_hacoo/38572",
     "enlaces_hacoo/38573",
     "enlaces_hacoo/38580",
-    "enlaces_hacoo/38589"
+    "enlaces_hacoo/38589",
+    "enlaces_hacoo/38595"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267626768",
@@ -41989,7 +42010,8 @@
     "hipobuyfindsesp/111774",
     "hipobuyfindsesp/111781",
     "hipobuyfindsesp/111788",
-    "hipobuyfindsesp/111797"
+    "hipobuyfindsesp/111797",
+    "hipobuyfindsesp/111806"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138565",
@@ -41998,7 +42020,8 @@
     "daubuyfinds/138581",
     "daubuyfinds/138587",
     "daubuyfinds/138591",
-    "daubuyfinds/138594"
+    "daubuyfinds/138594",
+    "daubuyfinds/138603"
    ],
    "yupoo:madebykungfu": [
     "yupoo:madebykungfu:263546200",
@@ -42395,6 +42418,10 @@
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:267634910"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/348223",
+    "usfansfindofficial/348226"
    ]
   },
   "sent": [
@@ -42512,7 +42539,8 @@
    "tg:generalfind",
    "tg:allchinabuyfinds",
    "tg:usfans",
-   "tg:lovegobuyf"
+   "tg:lovegobuyf",
+   "tg:cnfansofficial"
   ]
  }
 }
