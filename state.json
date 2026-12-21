@@ -4199,6 +4199,36 @@
    "usd": 9.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Pulsera Acero Dorado",
+   "link": "https://t.me/canfansoopbuy/7444",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250210",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250211",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.32,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4207,7 +4237,10 @@
  "recent": {
   "txt:stussy 8|stussy8€": 1797890419.9765136,
   "txt:chic collar louis vuitton|chiccollarlouisvuittoncollarlv,joyerialv,collaroro,joyeriamu": 1797891036.875507,
-  "txt:calcetas clasicas ralph lauren|calcetasclasicasralphlaurenrlcalcetas,calcetasdeporte,calcet": 1797892818.8494935
+  "txt:calcetas clasicas ralph lauren|calcetasclasicasralphlaurenrlcalcetas,calcetasdeporte,calcet": 1797892818.8494935,
+  "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797893270.247073,
+  "txt:deepfinds|price9.6€": 1797893270.247073,
+  "txt:deepfinds|price10.6€": 1797893270.247073
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -41972,7 +42005,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 83,
+ "yupoo_cursor": 44,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -45101,6 +45134,25 @@
     "mensinspo/10171",
     "mensinspo/10172",
     "mensinspo/10173"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/475720",
+    "bullfinds/475724",
+    "bullfinds/475728",
+    "bullfinds/475732",
+    "bullfinds/475736"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250208",
+    "cnfansfinds9/250209",
+    "cnfansfinds9/250210",
+    "cnfansfinds9/250211",
+    "cnfansfinds9/250212",
+    "cnfansfinds9/250215",
+    "cnfansfinds9/250218",
+    "cnfansfinds9/250221",
+    "cnfansfinds9/250224",
+    "cnfansfinds9/250227"
    ]
   },
   "sent": [
@@ -45169,7 +45221,8 @@
    "yupoo:hotdog-official",
    "tg:kakobuyfindd",
    "tg:hacooesp",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "tg:cnfansfinds9"
   ],
   "blocked": [
    "tg:dress_and_more",
