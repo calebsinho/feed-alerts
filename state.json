@@ -3639,6 +3639,16 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DArticle：LV Trainer & Louis Vuitton LV Buttersoft & LV Footprint Soccer Sneaker & LV Neo Run Away & LV Skate shoes",
+   "link": "https://t.me/daubarfinds/193387",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 17.07,
+   "wish": true,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3693,7 +3703,9 @@
   "txt:repshub  repshub official store product nike brazil outdoor jacket training gear running sports jersey 40 styleshigh quality off|repshubofficialstoreproductnikebraziloutdoorjackettrainingge": 1797867622.6025963,
   "txt:balenciaga fur slides|price$18.03": 1797868218.5306218,
   "item:weidian:7854481214": 1797868218.5306218,
-  "txt:repshub  repshub official store product airpods all series offer price 7 usfans link kakobuy link oopbuy link any trouble follow|repshubofficialstoreproductairpodsallseriesofferprice7$usfan": 1797868218.5306218
+  "txt:repshub  repshub official store product airpods all series offer price 7 usfans link kakobuy link oopbuy link any trouble follow|repshubofficialstoreproductairpodsallseriesofferprice7$usfan": 1797868218.5306218,
+  "item:weidian:7934219575": 1797868823.640123,
+  "txt:darticle lv trainer louis vuitton lv buttersoft lv footprint soccer sneaker lv neo run away lv skate shoes|price15.98€": 1797868823.640123
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -8583,6 +8595,7 @@
     "199156950",
     "244872484",
     "161451571",
+    "267690195",
     "267443084",
     "267442776",
     "267099941",
@@ -41300,18 +41313,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 214,
- "tandas": {
-  "panini fifa world cup souvenirs stickers photo album mascot keychainkeychain": [
-   {
-    "start": 1797866424.1588984,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 139,
+ "tandas": {},
  "flood": {
   "day": "2026-12-21",
   "src": {
@@ -42794,7 +42797,8 @@
     "daubarfinds/193368",
     "daubarfinds/193374",
     "daubarfinds/193380",
-    "daubarfinds/193381"
+    "daubarfinds/193381",
+    "daubarfinds/193387"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267600401",
@@ -43060,7 +43064,8 @@
     "enlaces_hacoo/38616",
     "enlaces_hacoo/38617",
     "enlaces_hacoo/38618",
-    "enlaces_hacoo/38619"
+    "enlaces_hacoo/38619",
+    "enlaces_hacoo/38620"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267626768",
@@ -44168,6 +44173,9 @@
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:267688451"
+   ],
+   "yupoo:hotdog-official": [
+    "yupoo:hotdog-official:267690195"
    ]
   },
   "sent": [
