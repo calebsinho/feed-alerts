@@ -1619,21 +1619,32 @@
    "usd": 2.38,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171761",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【120Y】【G Batch】MLB Bigball chunky Special Offers Series Collection",
+   "link": "https://7eeshop.x.yupoo.com/albums/267647054?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7515294179": 1797839435.2239404,
-  "txt:ralph lauren sweatshirt|price$15": 1797839435.2239404,
-  "txt:dior down jacketsdior down vestdior sweater|diordownjacketsdiordownvestdiorsweater15€lienlovegobuycreeru": 1797839435.2239404,
-  "txt:tnf puffers dior prada down jacket|tnfpuffersdiorpradadownjacket8€lienlovegobuycreeruncompteici": 1797839435.2239404,
-  "txt:dior hoodie sweatshirt down jacket sweater|diorhoodiesweatshirtdownjacketsweater20€lienlovegobuycreerun": 1797839435.2239404,
-  "item:weidian:7937368320": 1797840022.8718138,
-  "txt:110y pb max batch n k af 1 special offers series collection|110ypbmaxbatchnkaf1specialoffersseriescollection": 1797840022.8718138,
-  "item:weidian:7937451684": 1797840022.8718138,
-  "txt:130y pb max batch n k air max 90 special offers series collection|130ypbmaxbatchnkairmax90specialoffersseriescollection": 1797840022.8718138,
   "item:weidian:7578401101": 1797840484.968175,
   "txt:top finds|topfindsproductnamecelinekakobuylinkweidianlinkoopbuyprice$6": 1797840484.968175,
   "item:weidian:7706137325": 1797840484.968175,
@@ -1721,7 +1732,11 @@
   "txt:prada手提包 普拉達女包 普拉達斜挎包 采用進口原單牛皮 高端品質 配送禮品袋發票 尺寸31x17 c2301550|prada31x17c2301550": 1797842421.1744025,
   "txt:prada手提包 普拉達女包 普拉達斜挎包 采用進口原單牛皮 高端品質 配送禮品袋發票 尺寸24x12 c2301750|prada24x12c2301750": 1797842421.1744025,
   "item:weidian:7539468004": 1797843022.319247,
-  "txt:kenzo underwear|price2.38$": 1797843022.319247
+  "txt:kenzo underwear|price2.38$": 1797843022.319247,
+  "item:weidian:7891439617": 1797843626.6317902,
+  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1797843626.6317902,
+  "item:weidian:7934322609": 1797843626.6317902,
+  "txt:120y g batch mlb bigball chunky special offers series collection|120ygbatchmlbbigballchunkyspecialoffersseriescollection": 1797843626.6317902
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -5045,14 +5060,14 @@
     "263546744",
     "263546247",
     "263546270",
-    "263546282",
     "263546812",
     "263546234",
-    "263546108",
     "263546546",
     "263546530",
     "263546562",
     "263752554",
+    "263546200",
+    "263642280",
     "184061019",
     "214840536",
     "195620297",
@@ -5097,6 +5112,8 @@
     "263019034",
     "263018955",
     "263018921",
+    "263546282",
+    "263546108",
     "266556813",
     "266556850",
     "266556918",
@@ -7783,6 +7800,9 @@
     "213803512",
     "209019205",
     "189470809",
+    "267592013",
+    "267592006",
+    "267592052",
     "267460950",
     "267460971",
     "267460973",
@@ -7945,10 +7965,7 @@
     "267461005",
     "267461002",
     "267460999",
-    "267460992",
-    "267460981",
-    "267460975",
-    "264830089"
+    "267460992"
    ],
    "init": true,
    "cats_done": [
@@ -10159,7 +10176,6 @@
     "223794799",
     "223794805",
     "223794847",
-    "267645490",
     "223803494",
     "246739640",
     "223803492",
@@ -10174,6 +10190,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "267647054",
     "267638327",
     "267635830",
     "267631693",
@@ -10196,6 +10213,7 @@
     "264158882",
     "263985308",
     "263582011",
+    "267645490",
     "262931412",
     "262927833",
     "262231560",
@@ -31829,6 +31847,7 @@
     "267101025",
     "267101011",
     "267100994",
+    "267100914",
     "267100793",
     "267100643",
     "267100619",
@@ -35748,11 +35767,6 @@
     "236259537",
     "236259506",
     "236259487",
-    "267626826",
-    "267626833",
-    "267626806",
-    "267626774",
-    "267626768",
     "192029766",
     "219854798",
     "187039162",
@@ -35789,6 +35803,11 @@
     "266725953",
     "266725950",
     "266725946",
+    "267626826",
+    "267626833",
+    "267626806",
+    "267626774",
+    "267626768",
     "263361443",
     "256353262",
     "266725940"
@@ -38945,98 +38964,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 142,
+ "yupoo_cursor": 103,
  "tandas": {
-  "💰(€24=199cny)dissipated logo wool sweatshirtitem id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "10000625",
-    "lo": 10000625,
-    "hi": 10000625,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(€22=179cny)embroidered logo knitwear item id: -s": [
-   {
-    "start": 1797841820.4697704,
-    "first": "10003862",
-    "lo": 10003862,
-    "hi": 10003862,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(€24=199cny)25ss solid color logo letter hooded long-sleeve sweatshirt item id: -z": [
-   {
-    "start": 1797841820.4697704,
-    "first": "10007743",
-    "lo": 10007743,
-    "hi": 10007743,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(169cny)high-elastic ribbed embroidered base layer shirt item id: -s": [
-   {
-    "start": 1797841820.4697704,
-    "first": "110120",
-    "lo": 110120,
-    "hi": 10004135,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(69cny) new letter embroidered baseball cap item id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "610004",
-    "lo": 610004,
-    "hi": 610004,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(69cny) new preppy style baseball cap with embroidered lettering item id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "610007",
-    "lo": 610006,
-    "hi": 610008,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(69cny) ralph baseball cap 1⃣ item id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "610011",
-    "lo": 610011,
-    "hi": 610011,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(69cny) new york yankees item id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "610013",
-    "lo": 610012,
-    "hi": 610013,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(69cny) los angeles dodgers item id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "610015",
-    "lo": 610014,
-    "hi": 610015,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(159cny) classic logo knit beanie item id:": [
-   {
-    "start": 1797841820.4697704,
-    "first": "610649",
-    "lo": 610649,
-    "hi": 610649,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
   "ysl托特包 聖羅蘭女包 聖羅蘭斜挎包 采用進口原單牛皮 高端品質 配送禮品袋發票 尺寸30x28": [
    {
     "start": 1797842421.1744025,
@@ -39862,7 +39791,8 @@
     "hypeallie/780818",
     "hypeallie/780823",
     "hypeallie/780828",
-    "hypeallie/780832"
+    "hypeallie/780832",
+    "hypeallie/780837"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -40045,7 +39975,8 @@
     "yupoo:7eeshop:267631693",
     "yupoo:7eeshop:267635830",
     "yupoo:7eeshop:267638327",
-    "yupoo:7eeshop:267645490"
+    "yupoo:7eeshop:267645490",
+    "yupoo:7eeshop:267647054"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:267623556"
@@ -40066,7 +39997,9 @@
     "USFANS_OOPBUY_LITBUY/171748",
     "USFANS_OOPBUY_LITBUY/171749",
     "USFANS_OOPBUY_LITBUY/171753",
-    "USFANS_OOPBUY_LITBUY/171757"
+    "USFANS_OOPBUY_LITBUY/171757",
+    "USFANS_OOPBUY_LITBUY/171761",
+    "USFANS_OOPBUY_LITBUY/171768"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156545",
@@ -40076,7 +40009,9 @@
     "CNFans_Official_Channel/156560",
     "CNFans_Official_Channel/156561",
     "CNFans_Official_Channel/156565",
-    "CNFans_Official_Channel/156569"
+    "CNFans_Official_Channel/156569",
+    "CNFans_Official_Channel/156573",
+    "CNFans_Official_Channel/156580"
    ],
    "tg:kakobuy": [
     "kakobuy/121421",
@@ -40294,7 +40229,11 @@
     "w2cFinds/933026",
     "w2cFinds/933027",
     "w2cFinds/933028",
-    "w2cFinds/933029"
+    "w2cFinds/933029",
+    "w2cFinds/933033",
+    "w2cFinds/933037",
+    "w2cFinds/933040",
+    "w2cFinds/933044"
    ],
    "yupoo:sarts8885": [
     "yupoo:sarts8885:267629037",
@@ -40524,7 +40463,8 @@
     "yupoo:steven-1989:267100129",
     "yupoo:steven-1989:267100152",
     "yupoo:steven-1989:267100172",
-    "yupoo:steven-1989:267101189"
+    "yupoo:steven-1989:267101189",
+    "yupoo:steven-1989:267100914"
    ],
    "yupoo:westsoul": [
     "yupoo:westsoul:267638602"
@@ -40655,6 +40595,16 @@
     "yupoo:jmp81314:267643917",
     "yupoo:jmp81314:267643922",
     "yupoo:jmp81314:267643942"
+   ],
+   "tg:hipobuyfindsesp": [
+    "hipobuyfindsesp/111753"
+   ],
+   "tg:daubuyfinds": [
+    "daubuyfinds/138565"
+   ],
+   "yupoo:madebykungfu": [
+    "yupoo:madebykungfu:263546200",
+    "yupoo:madebykungfu:263642280"
    ]
   },
   "sent": [
@@ -40733,7 +40683,8 @@
    "yupoo:andyrep",
    "yupoo:andymade",
    "yupoo:loganhere",
-   "yupoo:jmp81314"
+   "yupoo:jmp81314",
+   "tg:w2cfinds"
   ]
  }
 }
