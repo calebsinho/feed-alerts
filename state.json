@@ -4069,6 +4069,26 @@
    "usd": 18.58,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Cinturón Miu Miu",
+   "link": "https://t.me/hacoofam/3785",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.51,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Mini Dumpling Bag",
+   "link": "https://t.me/hacoofam/3789",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.63,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4079,7 +4099,9 @@
   "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797882022.6153746,
   "txt:universal top find|price3.53$": 1797883632.806214,
   "txt:universal top find|price8.09$": 1797883632.806214,
-  "txt:universal top find|price18.58$": 1797883632.806214
+  "txt:universal top find|price18.58$": 1797883632.806214,
+  "txt:chic cinturon miu miu|chiccinturonmiumiumiumiucinturon,cinturonmiumiu,miucinturon,": 1797885620.8039405,
+  "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797885620.8039405
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -20980,6 +21002,7 @@
     "254536203",
     "244215244",
     "247028842",
+    "267638200",
     "266894054",
     "266912635",
     "266912256",
@@ -41835,7 +41858,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 229,
+ "yupoo_cursor": 190,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -42730,7 +42753,8 @@
     "Borgfind/1436",
     "Borgfind/1437",
     "Borgfind/1438",
-    "Borgfind/1439"
+    "Borgfind/1439",
+    "Borgfind/1440"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2101",
@@ -42746,7 +42770,8 @@
     "cnfans_repscommunity/2111",
     "cnfans_repscommunity/2112",
     "cnfans_repscommunity/2113",
-    "cnfans_repscommunity/2114"
+    "cnfans_repscommunity/2114",
+    "cnfans_repscommunity/2115"
    ],
    "tg:borgfinds": [
     "borgfinds/927651",
@@ -44095,7 +44120,14 @@
     "hacoofam/3781",
     "hacoofam/3782",
     "hacoofam/3783",
-    "hacoofam/3784"
+    "hacoofam/3784",
+    "hacoofam/3785",
+    "hacoofam/3786",
+    "hacoofam/3787",
+    "hacoofam/3788",
+    "hacoofam/3789",
+    "hacoofam/3790",
+    "hacoofam/3791"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1293517",
@@ -44918,6 +44950,9 @@
     "Designer_Outlet_UK_Stock/177887",
     "Designer_Outlet_UK_Stock/177888",
     "Designer_Outlet_UK_Stock/177889"
+   ],
+   "yupoo:eliterep": [
+    "yupoo:eliterep:267638200"
    ]
   },
   "sent": [
@@ -44985,7 +45020,8 @@
    "tg:hoobuy_links",
    "yupoo:hotdog-official",
    "tg:kakobuyfindd",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "tg:hacoofam"
   ],
   "blocked": [
    "tg:dress_and_more",
