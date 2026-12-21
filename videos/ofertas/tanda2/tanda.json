@@ -1,0 +1,34 @@
+[
+  {
+    "nombre": "hellstar-calle-es",
+    "intro": {
+      "comp": "Calle",
+      "props": {
+        "hook": "Si vas a comprar tu primer buzo Hellstar, mirá esto primero",
+        "find_n": 8,
+        "mostrar_find": false,
+        "fotoArchivo": "producto-8.png"
+      }
+    },
+    "find": "ofertas/tanda2/hellstar-calle-es.json",
+    "voz": "public/voz-hellstar-calle-es.wav",
+    "cruce": 0.3
+  },
+  {
+    "nombre": "chromehearts-contador-es",
+    "intro": {
+      "comp": "Contador",
+      "props": {
+        "hook": "¿Por qué una campera con cruces sale 800 dólares?",
+        "find_n": 9,
+        "mostrar_find": false,
+        "fotoArchivo": "producto-7.png",
+        "precio": "800",
+        "moneda": "US$"
+      }
+    },
+    "find": "ofertas/tanda2/chromehearts-contador-es.json",
+    "voz": "public/voz-chromehearts-contador-es.wav",
+    "cruce": 0.3
+  }
+]

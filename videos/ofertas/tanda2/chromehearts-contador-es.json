@@ -1,0 +1,49 @@
+{
+  "idioma": "es",
+  "find_n": 9,
+  "mostrar_find": false,
+  "hook": "¿Por qué una campera con cruces sale 800 dólares?",
+  "precio_antes": "800",
+  "precio_ahora": "9.05",
+  "moneda": "US$",
+  "producto": "Chrome Hearts Horseshoe Zip Hoodie",
+  "modelo": "Chrome Hearts Horseshoe Zip Hoodie",
+  "mostrar_modelo": true,
+  "fotoArchivo": "producto-7.png",
+  "escenas": [
+    {
+      "desde_s": 0.0,
+      "hasta_s": 4.65,
+      "tipo": "3d",
+      "texto": "Hecha en Los Ángeles, se vende casi solo en sus tiendas",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 4.65,
+      "hasta_s": 9.18,
+      "tipo": "3d",
+      "texto": "Pocas unidades + famosos = reventa por las nubes",
+      "camara": "girar",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 9.18,
+      "hasta_s": 12.78,
+      "tipo": "precio",
+      "texto": "¿Esta?",
+      "camara": "alejar",
+      "sfx": "caja"
+    },
+    {
+      "desde_s": 12.78,
+      "hasta_s": 15.78,
+      "tipo": "cta",
+      "texto": "Todas las ofertas en el canal: link en el perfil",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
+  ],
+  "cta": "Todas las ofertas en el canal: link en el perfil",
+  "color_acento": "#b6ff3b"
+}
