@@ -4195,10 +4195,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7926423932": 1797888330.9328713,
-  "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797888330.9328713,
-  "item:weidian:7937543988": 1797888330.9328713,
-  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797888330.9328713,
   "txt:stussy 8|stussy8€": 1797890419.9765136,
   "txt:chic collar louis vuitton|chiccollarlouisvuittoncollarlv,joyerialv,collaroro,joyeriamu": 1797891036.875507
  },
@@ -41965,7 +41961,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 161,
+ "yupoo_cursor": 122,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -45003,7 +44999,8 @@
     "cnfansuniversal/749894",
     "cnfansuniversal/749898",
     "cnfansuniversal/749899",
-    "cnfansuniversal/749900"
+    "cnfansuniversal/749900",
+    "cnfansuniversal/749933"
    ],
    "yupoo:gxmade": [
     "yupoo:gxmade:267693794"
@@ -45088,7 +45085,11 @@
    "tg:mensinspo": [
     "mensinspo/10167",
     "mensinspo/10168",
-    "mensinspo/10169"
+    "mensinspo/10169",
+    "mensinspo/10170",
+    "mensinspo/10171",
+    "mensinspo/10172",
+    "mensinspo/10173"
    ]
   },
   "sent": [
@@ -45254,7 +45255,8 @@
    "tg:usfans_oopbuy_litbuy",
    "yupoo:hotdog-official",
    "tg:hacoouk",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "tg:cnfansuniversal"
   ]
  }
 }
