@@ -2909,6 +2909,16 @@
    "usd": 16.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Items: Burberry",
+   "link": "https://t.me/cnfans_CSGG/97109",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2965,7 +2975,9 @@
   "txt:26 27 nuremberg special cheap soccer jerseys yupoo|2627nurembergspecialcheapsoccerjerseysyupoo": 1797855621.3924694,
   "txt:ck  ck calvin klein burberry th tommy hilfiger ga armani versace sup 3 72 lien lovegobuy creer un compte ici pour avoir 40 |ckcalvinkleinburberrythtommyhilfigergaarmaniversacesup$3.72l": 1797856237.1424422,
   "item:weidian:7937543988": 1797856237.1424422,
-  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797856237.1424422
+  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797856237.1424422,
+  "item:weidian:7643727635": 1797856472.5163903,
+  "txt:items burberry|price8$": 1797856472.5163903
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -12635,6 +12647,9 @@
     "265181313",
     "265181306",
     "265179096",
+    "267471461",
+    "267471412",
+    "267471390",
     "265117551",
     "264590909",
     "264468441",
@@ -13542,6 +13557,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "267668931",
+    "267668697",
+    "267668343",
+    "267668083",
     "267667729",
     "267667316",
     "267666941",
@@ -13561,10 +13580,6 @@
     "267654926",
     "267654662",
     "267654510",
-    "267654364",
-    "267654209",
-    "267654030",
-    "267653914",
     "262299678",
     "262269458",
     "261652002",
@@ -13605,6 +13620,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "267654364",
+    "267654209",
+    "267654030",
+    "267653914",
     "267653741",
     "267653523",
     "267653328",
@@ -13650,11 +13669,7 @@
     "260765987",
     "259114771",
     "246830335",
-    "267055236",
-    "267055073",
-    "267054938",
-    "267054793",
-    "267051706"
+    "267055236"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -40442,7 +40457,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 166,
+ "yupoo_cursor": 127,
  "tandas": {
   "airpods pro": [
    {
@@ -41231,7 +41246,8 @@
     "hypeallie/780869",
     "hypeallie/780874",
     "hypeallie/780884",
-    "hypeallie/780894"
+    "hypeallie/780894",
+    "hypeallie/780899"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -42841,7 +42857,10 @@
     "usfansfindofficial/348544"
    ],
    "yupoo:alaskareps": [
-    "yupoo:alaskareps:265122736"
+    "yupoo:alaskareps:265122736",
+    "yupoo:alaskareps:267471390",
+    "yupoo:alaskareps:267471412",
+    "yupoo:alaskareps:267471461"
    ],
    "yupoo:cheap-soccerjerseys": [
     "yupoo:cheap-soccerjerseys:267653814",
@@ -42860,6 +42879,18 @@
     "yupoo:cheap-soccerjerseys:267655566",
     "yupoo:cheap-soccerjerseys:267655704",
     "yupoo:cheap-soccerjerseys:267655823"
+   ],
+   "tg:cnfans_csgg": [
+    "cnfans_CSGG/97109",
+    "cnfans_CSGG/97110",
+    "cnfans_CSGG/97111",
+    "cnfans_CSGG/97112",
+    "cnfans_CSGG/97113",
+    "cnfans_CSGG/97114",
+    "cnfans_CSGG/97115",
+    "cnfans_CSGG/97116",
+    "cnfans_CSGG/97117",
+    "cnfans_CSGG/97118"
    ]
   },
   "sent": [
@@ -42916,7 +42947,8 @@
    "yupoo:joyjerseys",
    "tg:cnfans_official_channel",
    "tg:usfansfindofficial",
-   "yupoo:cheap-soccerjerseys"
+   "yupoo:cheap-soccerjerseys",
+   "tg:cnfans_csgg"
   ],
   "blocked": [
    "tg:dress_and_more",
