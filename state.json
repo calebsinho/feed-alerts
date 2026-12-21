@@ -3619,14 +3619,32 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Balenciaga Fur Slides",
+   "link": "https://t.me/Borgfind/1434",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.03,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171793",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7870318740": 1797864618.206162,
-  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1797864618.206162,
   "item:weidian:7704478398": 1797865241.0583282,
   "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1797865241.0583282,
   "item:weidian:7936130656": 1797865241.0583282,
@@ -3672,7 +3690,10 @@
   "item:weidian:7937358340": 1797867622.6025963,
   "txt:darticle canada goose moncler jacket cardigan|price3.03€": 1797867622.6025963,
   "item:weidian:7907579805": 1797867622.6025963,
-  "txt:repshub  repshub official store product nike brazil outdoor jacket training gear running sports jersey 40 styleshigh quality off|repshubofficialstoreproductnikebraziloutdoorjackettrainingge": 1797867622.6025963
+  "txt:repshub  repshub official store product nike brazil outdoor jacket training gear running sports jersey 40 styleshigh quality off|repshubofficialstoreproductnikebraziloutdoorjackettrainingge": 1797867622.6025963,
+  "txt:balenciaga fur slides|price$18.03": 1797868218.5306218,
+  "item:weidian:7854481214": 1797868218.5306218,
+  "txt:repshub  repshub official store product airpods all series offer price 7 usfans link kakobuy link oopbuy link any trouble follow|repshubofficialstoreproductairpodsallseriesofferprice7$usfan": 1797868218.5306218
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -23013,6 +23034,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "267688951",
     "267688348",
     "267687794",
     "267687448",
@@ -32591,6 +32613,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267689486",
+    "267688842",
     "267688506",
     "267688201",
     "267687996",
@@ -32612,8 +32636,6 @@
     "267672555",
     "267571675",
     "267571491",
-    "267571342",
-    "267571236",
     "190833797",
     "183049891",
     "183049563",
@@ -32674,6 +32696,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267571342",
+    "267571236",
     "267571057",
     "267570758",
     "267570547",
@@ -32870,9 +32894,7 @@
     "267105006",
     "267104592",
     "267104170",
-    "267103632",
-    "267103013",
-    "267102114"
+    "267103632"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41278,7 +41300,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 14,
+ "yupoo_cursor": 214,
  "tandas": {
   "panini fifa world cup souvenirs stickers photo album mascot keychainkeychain": [
    {
@@ -42035,7 +42057,8 @@
     "repplug1/887591",
     "repplug1/887592",
     "repplug1/887593",
-    "repplug1/887594"
+    "repplug1/887594",
+    "repplug1/887595"
    ],
    "yupoo:deepreps": [
     "yupoo:deepreps:267603558"
@@ -42176,7 +42199,8 @@
     "Borgfind/1432",
     "Borgfind/1433",
     "Borgfind/1434",
-    "Borgfind/1435"
+    "Borgfind/1435",
+    "Borgfind/1436"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2101",
@@ -42188,7 +42212,8 @@
     "cnfans_repscommunity/2107",
     "cnfans_repscommunity/2108",
     "cnfans_repscommunity/2109",
-    "cnfans_repscommunity/2110"
+    "cnfans_repscommunity/2110",
+    "cnfans_repscommunity/2111"
    ],
    "tg:borgfinds": [
     "borgfinds/927651",
@@ -42445,7 +42470,10 @@
     "USFANS_OOPBUY_LITBUY/171787",
     "USFANS_OOPBUY_LITBUY/171793",
     "USFANS_OOPBUY_LITBUY/171797",
-    "USFANS_OOPBUY_LITBUY/171798"
+    "USFANS_OOPBUY_LITBUY/171798",
+    "USFANS_OOPBUY_LITBUY/171802",
+    "USFANS_OOPBUY_LITBUY/171806",
+    "USFANS_OOPBUY_LITBUY/171810"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156545",
@@ -42467,7 +42495,12 @@
     "CNFans_Official_Channel/156593",
     "CNFans_Official_Channel/156599",
     "CNFans_Official_Channel/156600",
-    "CNFans_Official_Channel/156606"
+    "CNFans_Official_Channel/156606",
+    "CNFans_Official_Channel/156610",
+    "CNFans_Official_Channel/156611",
+    "CNFans_Official_Channel/156615",
+    "CNFans_Official_Channel/156619",
+    "CNFans_Official_Channel/156623"
    ],
    "tg:kakobuy": [
     "kakobuy/121421",
@@ -42760,7 +42793,8 @@
     "daubarfinds/193367",
     "daubarfinds/193368",
     "daubarfinds/193374",
-    "daubarfinds/193380"
+    "daubarfinds/193380",
+    "daubarfinds/193381"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267600401",
@@ -44070,7 +44104,8 @@
     "yupoo:hanfei001-011:267687044",
     "yupoo:hanfei001-011:267687448",
     "yupoo:hanfei001-011:267687794",
-    "yupoo:hanfei001-011:267688348"
+    "yupoo:hanfei001-011:267688348",
+    "yupoo:hanfei001-011:267688951"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14556",
@@ -44126,7 +44161,10 @@
     "hacoolinks/80610",
     "hacoolinks/80611",
     "hacoolinks/80612",
-    "hacoolinks/80613"
+    "hacoolinks/80613",
+    "hacoolinks/80614",
+    "hacoolinks/80615",
+    "hacoolinks/80616"
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:267688451"
