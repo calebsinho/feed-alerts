@@ -555,12 +555,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7446225271": 1797826218.2883327,
-  "txt:goyard bag wallet 30|price$5.09": 1797826218.2883327,
-  "item:weidian:7495687871": 1797826218.2883327,
-  "txt:palm angel shorts 40tyle|price$9.50": 1797826218.2883327,
-  "item:weidian:7843047751": 1797826819.1936648,
-  "txt:chanel classic flap bag|price$18.45": 1797826819.1936648,
   "item:weidian:7515294179": 1797827433.6384208,
   "txt:ralph lauren sweatshirt|price$15": 1797827433.6384208,
   "item:weidian:7533657139": 1797827433.6384208,
@@ -37356,7 +37350,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 112,
+ "yupoo_cursor": 1,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -37468,7 +37462,8 @@
     "kakobuy_officials/324652",
     "kakobuy_officials/324656",
     "kakobuy_officials/324660",
-    "kakobuy_officials/324664"
+    "kakobuy_officials/324664",
+    "kakobuy_officials/324668"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/599387",
@@ -37574,7 +37569,8 @@
     "oopbuysheets/350602",
     "oopbuysheets/350608",
     "oopbuysheets/350612",
-    "oopbuysheets/350617"
+    "oopbuysheets/350617",
+    "oopbuysheets/350626"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/707144",
@@ -37841,7 +37837,8 @@
     "pandabuyvip/423601",
     "pandabuyvip/423605",
     "pandabuyvip/423609",
-    "pandabuyvip/423613"
+    "pandabuyvip/423613",
+    "pandabuyvip/423617"
    ],
    "tg:repcn": [
     "RepCN/286408",
@@ -37863,7 +37860,9 @@
     "RepCN/286472",
     "RepCN/286478",
     "RepCN/286484",
-    "RepCN/286490"
+    "RepCN/286490",
+    "RepCN/286496",
+    "RepCN/286502"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/414167",
@@ -37913,7 +37912,9 @@
     "oopbuy/308529",
     "oopbuy/308535",
     "oopbuy/308541",
-    "oopbuy/308547"
+    "oopbuy/308547",
+    "oopbuy/308553",
+    "oopbuy/308559"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/827746",
@@ -37963,7 +37964,8 @@
     "hoobuy/248310",
     "hoobuy/248316",
     "hoobuy/248322",
-    "hoobuy/248328"
+    "hoobuy/248328",
+    "hoobuy/248334"
    ],
    "tg:cnfansvi": [
     "cnfansvi/455441",
@@ -37990,7 +37992,8 @@
     "cnfansvi/455535",
     "cnfansvi/455539",
     "cnfansvi/455543",
-    "cnfansvi/455547"
+    "cnfansvi/455547",
+    "cnfansvi/455550"
    ],
    "yupoo:deateath": [
     "yupoo:deateath:267351704",
@@ -38176,7 +38179,8 @@
    "tg:cncnfansnet",
    "tg:obraz_gentleman",
    "tg:cnfansbuyfinds",
-   "tg:sgtopluxury"
+   "tg:sgtopluxury",
+   "tg:cnfansvi"
   ]
  }
 }
