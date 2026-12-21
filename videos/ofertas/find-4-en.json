@@ -1,0 +1,49 @@
+{
+  "idioma": "en",
+  "find_n": 4,
+  "hook": "Did you know these all-white Air Force 1s cost under $12?",
+  "hook_b": "The shoe that goes with everything",
+  "precio_antes": "",
+  "precio_ahora": "11.59",
+  "moneda": "US$",
+  "producto": "Nike Air Force 1 Low White",
+  "modelo": "Nike Air Force 1 Low White",
+  "mostrar_modelo": true,
+  "fotoArchivo": "producto-4.png",
+  "escenas": [
+    {
+      "desde_s": 0,
+      "hasta_s": 2.6,
+      "tipo": "3d",
+      "texto": "All white, the classic",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 2.6,
+      "hasta_s": 5.2,
+      "tipo": "3d",
+      "texto": "Goes with every fit",
+      "camara": "girar",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 5.2,
+      "hasta_s": 8.8,
+      "tipo": "precio",
+      "texto": "Under $12? Yes:",
+      "camara": "alejar",
+      "sfx": "caja"
+    },
+    {
+      "desde_s": 8.8,
+      "hasta_s": 11.8,
+      "tipo": "cta",
+      "texto": "All the deals are in the channel: link in bio",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
+  ],
+  "cta": "All the deals are in the channel: link in bio",
+  "color_acento": "#b6ff3b"
+}
