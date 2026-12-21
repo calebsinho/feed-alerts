@@ -9,6 +9,7 @@ import { BloquesVideo } from "./Bloques";
 import { PodioVideo, PODIO_CUADROS } from "./escenas/Podio";
 import { CalleVideo, CALLE_CUADROS } from "./escenas/Calle";
 import { ContadorVideo, CONTADOR_CUADROS } from "./escenas/Contador";
+import { Completo, duracionCompleto, type CompletoProps } from "./Completo";
 
 export const FPS = 24;
 
@@ -58,6 +59,16 @@ export const Root: React.FC = () => (
     fps={FPS}
     durationInFrames={Math.round(T.fin * FPS)}
     defaultProps={comp as unknown as Record<string, unknown>}
+  />
+  <Composition
+    id="Completo"
+    component={Completo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={FPS * 20}
+    defaultProps={{ intro: { comp: "Podio", props: { hook: "¿Sabías que…?", find_n: 1 } }, find: ejemplo } as unknown as Record<string, unknown>}
+    calculateMetadata={({ props }) => ({ durationInFrames: duracionCompleto(props as unknown as CompletoProps, FPS) })}
   />
   <Composition
     id="Find"
