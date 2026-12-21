@@ -1,9 +1,35 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "Patagonia Cap",
+   "link": "https://t.me/usfanseu/202135",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.66,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Airpods Pro 4",
+   "link": "https://t.me/usfanseu/202142",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.98,
+   "wish": false,
+   "real": false
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "item:weidian:7697389683": 1797816035.0499525,
+  "txt:patagonia cap|price6.66$": 1797816035.0499525,
+  "item:weidian:7697314663": 1797816035.0499525,
+  "txt:airpods pro 4|price9.98$": 1797816035.0499525
+ },
  "last_summary": "2026-12-20",
  "yupoo": {
   "775180006": {
@@ -7758,12 +7784,15 @@
     "116526485",
     "147914892",
     "108985139",
+    "267590729",
+    "266183045",
+    "267590536",
+    "267588970",
     "267474726",
     "267474602",
     "266712852",
     "266712800",
     "266712638",
-    "266183045",
     "266182149",
     "266182132",
     "266182057",
@@ -7778,9 +7807,6 @@
     "265759113",
     "265643791",
     "254749228",
-    "254656718",
-    "171428699",
-    "147988010",
     "222466415",
     "267476393",
     "267475151",
@@ -7802,7 +7828,6 @@
     "264837930",
     "264837609",
     "264837310",
-    "264833708",
     "266181227",
     "266180856",
     "266180814",
@@ -7826,6 +7851,10 @@
     "243498407",
     "243497250",
     "243492748",
+    "254656718",
+    "171428699",
+    "147988010",
+    "264833708",
     "264573100",
     "206384606",
     "264572484",
@@ -23333,6 +23362,8 @@
     "258384838",
     "258384792",
     "258235937",
+    "267591879",
+    "267591501",
     "267591453",
     "267591400",
     "267591338",
@@ -36572,8 +36603,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 45,
- "tandas": {},
+ "yupoo_cursor": 151,
+ "tandas": {
+  "airpods pro": [
+   {
+    "start": 1797816035.0499525,
+    "first": "4",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-20",
   "src": {
@@ -37328,7 +37369,9 @@
     "yupoo:liulang666:267469569",
     "yupoo:liulang666:267591338",
     "yupoo:liulang666:267591400",
-    "yupoo:liulang666:267591453"
+    "yupoo:liulang666:267591453",
+    "yupoo:liulang666:267591501",
+    "yupoo:liulang666:267591879"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/247737",
@@ -37575,7 +37618,10 @@
     "yupoo:441847652:267475025",
     "yupoo:441847652:267475151",
     "yupoo:441847652:267476393",
-    "yupoo:441847652:222466415"
+    "yupoo:441847652:222466415",
+    "yupoo:441847652:267588970",
+    "yupoo:441847652:267590536",
+    "yupoo:441847652:267590729"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5101",
@@ -37602,7 +37648,11 @@
     "usfanseu/202116",
     "usfanseu/202120",
     "usfanseu/202124",
-    "usfanseu/202128"
+    "usfanseu/202128",
+    "usfanseu/202132",
+    "usfanseu/202135",
+    "usfanseu/202139",
+    "usfanseu/202142"
    ],
    "tg:globalfind": [
     "globalfind/612988",
@@ -39481,7 +39531,8 @@
    "tg:davidthetester",
    "tg:hacoofam",
    "tg:mensinspo",
-   "tg:cnfansuniversal"
+   "tg:cnfansuniversal",
+   "tg:usfanseu"
   ],
   "blocked": [
    "tg:cnbuyfinds",
