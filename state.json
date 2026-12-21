@@ -2359,6 +2359,26 @@
    "usd": 20.3,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68050",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "26-27 PSG Fourth Shirt Kids Kit Youth Football Apparels AAAAJerseys Wholesale Yupoo",
+   "link": "https://joyjerseys.x.yupoo.com/albums/267659998?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": true,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2444,7 +2464,10 @@
   "txt:tnf beanie|price8$": 1797850237.3923597,
   "item:weidian:7902363387": 1797850237.3923597,
   "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1797850237.3923597,
-  "txt:groupe de discussion|groupedediscussiondiormonclerlvburberryguccipradatshirt19€lo": 1797850237.3923597
+  "txt:groupe de discussion|groupedediscussiondiormonclerlvburberryguccipradatshirt19€lo": 1797850237.3923597,
+  "item:weidian:7922921520": 1797850621.6240728,
+  "txt:  item hot denim tears cotton wreath hoodie set floral print sweatshirt tracksuit sport pants 15 colors price 10 5 weidia|price10.5$": 1797850621.6240728,
+  "txt:26 27 psg fourth shirt kids kit youth football apparels aaaajerseys wholesale yupoo|2627psgfourthshirtkidskityouthfootballapparelsaaaajerseyswho": 1797850621.6240728
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -15073,6 +15096,14 @@
     "265700159",
     "265602712",
     "265602694",
+    "267660144",
+    "267660135",
+    "267660126",
+    "267659942",
+    "267659923",
+    "267659910",
+    "267659904",
+    "267659896",
     "267658814",
     "267658807",
     "267658797",
@@ -15088,14 +15119,6 @@
     "267363341",
     "267363331",
     "267362828",
-    "267362811",
-    "267362540",
-    "267362523",
-    "267362511",
-    "267362095",
-    "267362083",
-    "267362069",
-    "267362029",
     "267502698",
     "267502683",
     "267502403",
@@ -15142,6 +15165,14 @@
     "218007562",
     "218007508",
     "218007405",
+    "267362811",
+    "267362540",
+    "267362523",
+    "267362511",
+    "267362095",
+    "267362083",
+    "267362069",
+    "267362029",
     "218006800",
     "218006744",
     "218006671",
@@ -24139,6 +24170,22 @@
     "246827037",
     "246826989",
     "246826961",
+    "267660387",
+    "267660360",
+    "267660334",
+    "267660310",
+    "267660282",
+    "267660252",
+    "267660218",
+    "267660195",
+    "267660169",
+    "267660137",
+    "267660112",
+    "267660083",
+    "267660061",
+    "267660030",
+    "267659998",
+    "267659961",
     "267659912",
     "267659871",
     "267659800",
@@ -24146,22 +24193,12 @@
     "267659711",
     "267659679",
     "267659652",
-    "267659612",
     "267659566",
-    "266771320",
-    "266771276",
-    "266771225",
-    "266771177",
-    "266771145",
     "266771095",
     "266771039",
-    "266770965",
     "266770909",
     "266770857",
-    "266770813",
-    "266770719",
     "266770645",
-    "266770208",
     "266770023",
     "266769500",
     "266769468",
@@ -24179,6 +24216,16 @@
     "265134369",
     "265134314",
     "265134262",
+    "267659612",
+    "266771320",
+    "266771276",
+    "266771225",
+    "266771177",
+    "266771145",
+    "266770965",
+    "266770813",
+    "266770719",
+    "266770208",
     "266770122",
     "266769932",
     "266769861",
@@ -39819,7 +39866,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 197,
+ "yupoo_cursor": 158,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -40579,7 +40626,8 @@
     "hypeallie/780842",
     "hypeallie/780847",
     "hypeallie/780852",
-    "hypeallie/780854"
+    "hypeallie/780854",
+    "hypeallie/780859"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -41379,7 +41427,9 @@
     "enlaces_hacoo/38548",
     "enlaces_hacoo/38549",
     "enlaces_hacoo/38550",
-    "enlaces_hacoo/38558"
+    "enlaces_hacoo/38558",
+    "enlaces_hacoo/38564",
+    "enlaces_hacoo/38572"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267626768",
@@ -41908,14 +41958,27 @@
     "yupoo:chaopaiku:267658814",
     "yupoo:chaopaiku:267659210",
     "yupoo:chaopaiku:267659220",
-    "yupoo:chaopaiku:267659230"
+    "yupoo:chaopaiku:267659230",
+    "yupoo:chaopaiku:267659896",
+    "yupoo:chaopaiku:267659904",
+    "yupoo:chaopaiku:267659910",
+    "yupoo:chaopaiku:267659923",
+    "yupoo:chaopaiku:267659942",
+    "yupoo:chaopaiku:267660126",
+    "yupoo:chaopaiku:267660135",
+    "yupoo:chaopaiku:267660144"
    ],
    "tg:hacooeu": [
     "hacooeu/28960"
    ],
    "tg:repfound": [
     "repfound/68046",
-    "repfound/68047"
+    "repfound/68047",
+    "repfound/68048",
+    "repfound/68049",
+    "repfound/68050",
+    "repfound/68051",
+    "repfound/68052"
    ],
    "yupoo:amiparis": [
     "yupoo:amiparis:267659553"
@@ -41929,7 +41992,14 @@
     "yupoo:joyjerseys:267659741",
     "yupoo:joyjerseys:267659800",
     "yupoo:joyjerseys:267659871",
-    "yupoo:joyjerseys:267659912"
+    "yupoo:joyjerseys:267659912",
+    "yupoo:joyjerseys:267659961",
+    "yupoo:joyjerseys:267659998",
+    "yupoo:joyjerseys:267660030",
+    "yupoo:joyjerseys:267660061",
+    "yupoo:joyjerseys:267660083",
+    "yupoo:joyjerseys:267660112",
+    "yupoo:joyjerseys:267660137"
    ],
    "yupoo:repbox": [
     "yupoo:repbox:267659689",
@@ -41991,7 +42061,9 @@
    "tg:hacoo_findss",
    "tg:daubuyfinds",
    "tg:cssbuyfinds",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:repfound",
+   "yupoo:joyjerseys"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -42044,7 +42116,8 @@
    "tg:alphafinds",
    "tg:hacoo_findss",
    "tg:goodrepsfinds",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "yupoo:joyjerseys"
   ]
  }
 }
