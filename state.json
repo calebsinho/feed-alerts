@@ -19,6 +19,16 @@
    "usd": 9.98,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "STS1261219 折扣清货$399",
+   "link": "https://martinreps.x.yupoo.com/albums/267591829?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 399.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -28,7 +38,9 @@
   "item:weidian:7697389683": 1797816035.0499525,
   "txt:patagonia cap|price6.66$": 1797816035.0499525,
   "item:weidian:7697314663": 1797816035.0499525,
-  "txt:airpods pro 4|price9.98$": 1797816035.0499525
+  "txt:airpods pro 4|price9.98$": 1797816035.0499525,
+  "item:taobao:1101149040644": 1797816633.2552254,
+  "txt:sts1261219 折扣清货 399|sts1261219$399": 1797816633.2552254
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -2257,6 +2269,45 @@
     "224887008",
     "224886945",
     "224886942",
+    "267593397",
+    "267593382",
+    "267593376",
+    "267593362",
+    "267593243",
+    "267593226",
+    "267593207",
+    "267593183",
+    "267593172",
+    "267593153",
+    "267593123",
+    "267592993",
+    "267592938",
+    "267592926",
+    "267592889",
+    "267592874",
+    "267592861",
+    "267592837",
+    "267592820",
+    "267592802",
+    "267592782",
+    "267592775",
+    "267592768",
+    "267592718",
+    "267592662",
+    "267592609",
+    "267592552",
+    "267592543",
+    "267592530",
+    "267592517",
+    "267592506",
+    "267592497",
+    "267592483",
+    "267592462",
+    "267591963",
+    "267591839",
+    "267591829",
+    "267591684",
+    "267591582",
     "267591569",
     "267591434",
     "267591379",
@@ -7784,6 +7835,8 @@
     "116526485",
     "147914892",
     "108985139",
+    "267593098",
+    "267593035",
     "267590729",
     "266183045",
     "267590536",
@@ -7805,8 +7858,6 @@
     "266033045",
     "266033042",
     "265759113",
-    "265643791",
-    "254749228",
     "222466415",
     "267476393",
     "267475151",
@@ -7851,6 +7902,8 @@
     "243498407",
     "243497250",
     "243492748",
+    "265643791",
+    "254749228",
     "254656718",
     "171428699",
     "147988010",
@@ -30126,6 +30179,7 @@
     "74550443",
     "74550436",
     "74550426",
+    "267591965",
     "267309699",
     "267309623",
     "267309541",
@@ -30775,6 +30829,8 @@
     "266889875",
     "266889837",
     "266889829",
+    "267593281",
+    "267593239",
     "267142411",
     "267142370",
     "267141473",
@@ -36603,7 +36659,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 151,
+ "yupoo_cursor": 50,
  "tandas": {
   "airpods pro": [
    {
@@ -36612,6 +36668,15 @@
     "lo": null,
     "hi": null,
     "src": null
+   }
+  ],
+  "sts 折扣清货$399": [
+   {
+    "start": 1797816633.2552254,
+    "first": "1261219",
+    "lo": 1261219,
+    "hi": 1261219,
+    "src": "martinreps|"
    }
   ]
  },
@@ -37503,7 +37568,8 @@
     "Borgfind/1420",
     "Borgfind/1421",
     "Borgfind/1422",
-    "Borgfind/1423"
+    "Borgfind/1423",
+    "Borgfind/1424"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2081",
@@ -37523,7 +37589,8 @@
     "cnfans_repscommunity/2095",
     "cnfans_repscommunity/2096",
     "cnfans_repscommunity/2097",
-    "cnfans_repscommunity/2098"
+    "cnfans_repscommunity/2098",
+    "cnfans_repscommunity/2099"
    ],
    "tg:borgfinds": [
     "borgfinds/927590",
@@ -37621,7 +37688,9 @@
     "yupoo:441847652:222466415",
     "yupoo:441847652:267588970",
     "yupoo:441847652:267590536",
-    "yupoo:441847652:267590729"
+    "yupoo:441847652:267590729",
+    "yupoo:441847652:267593035",
+    "yupoo:441847652:267593098"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5101",
@@ -37999,7 +38068,9 @@
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267486592",
     "yupoo:tianjin-no1:267500962",
-    "yupoo:tianjin-no1:267501691"
+    "yupoo:tianjin-no1:267501691",
+    "yupoo:tianjin-no1:267593239",
+    "yupoo:tianjin-no1:267593281"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:253686081",
@@ -39465,7 +39536,17 @@
     "yupoo:martinreps:267591318",
     "yupoo:martinreps:267591379",
     "yupoo:martinreps:267591434",
-    "yupoo:martinreps:267591569"
+    "yupoo:martinreps:267591569",
+    "yupoo:martinreps:267591582",
+    "yupoo:martinreps:267591684",
+    "yupoo:martinreps:267591829",
+    "yupoo:martinreps:267591839",
+    "yupoo:martinreps:267591963",
+    "yupoo:martinreps:267592462",
+    "yupoo:martinreps:267592483"
+   ],
+   "yupoo:suplook": [
+    "yupoo:suplook:267591965"
    ]
   },
   "sent": [
@@ -39532,7 +39613,8 @@
    "tg:hacoofam",
    "tg:mensinspo",
    "tg:cnfansuniversal",
-   "tg:usfanseu"
+   "tg:usfanseu",
+   "yupoo:martinreps"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -39614,7 +39696,8 @@
    "tg:hacoouk",
    "tg:iammmchannel",
    "tg:cnfansfinds9",
-   "tg:hoobuyofficial"
+   "tg:hoobuyofficial",
+   "yupoo:martinreps"
   ]
  }
 }
