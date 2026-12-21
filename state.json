@@ -4169,28 +4169,29 @@
    "usd": 16.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "STUSSY —-> 8€",
+   "link": "https://t.me/hacooesp/47643",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.55,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7889215211": 1797886217.9861305,
-  "txt:zalerxfinds|price12.29€": 1797886217.9861305,
-  "item:weidian:7889133373": 1797886217.9861305,
-  "txt:zalerxfinds|price11.94€": 1797886217.9861305,
-  "item:weidian:7892233232": 1797886217.9861305,
-  "txt:zalerxfinds|price9.32€": 1797886217.9861305,
-  "item:weidian:7889271649": 1797886217.9861305,
-  "txt:zalerxfinds|price13.63€": 1797886217.9861305,
-  "item:weidian:7892487734": 1797886217.9861305,
-  "txt:zalerxfinds|price9.68€": 1797886217.9861305,
   "item:weidian:7934088477": 1797887415.018044,
   "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797887415.018044,
   "item:weidian:7926423932": 1797888330.9328713,
   "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797888330.9328713,
   "item:weidian:7937543988": 1797888330.9328713,
-  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797888330.9328713
+  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797888330.9328713,
+  "txt:stussy 8|stussy8€": 1797890419.9765136
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -41955,7 +41956,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 39,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
