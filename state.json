@@ -1019,6 +1019,56 @@
    "usd": 7.48,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Cristiano Ronaldo longsleeves",
+   "link": "https://t.me/Cnfansofficial/200860",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Pandora Ring/Necklace/Bracelet",
+   "link": "https://t.me/Cnfansofficial/200864",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.75,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton/Gucci/goyard wallet",
+   "link": "https://t.me/Cnfansofficial/200872",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler / Canada Goose / Ralph Lauren / Burberry / Prada: chaqueta de plumón / chaqueta de algodón / prendas de abrigo / chaleco",
+   "link": "https://t.me/AlphaFinds/443643",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.74,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren / Moncler / Canada Goose / Burberry / The North Face / chaqueta de plumón, chaleco, abrigo (Prada)",
+   "link": "https://t.me/AlphaFinds/443656",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.48,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1088,7 +1138,17 @@
   "item:weidian:7646686593": 1797838220.688193,
   "txt:yeezy slide 30|price$6.87": 1797838220.688193,
   "item:weidian:7643653129": 1797838220.688193,
-  "txt:football jersey 30|price$7.48": 1797838220.688193
+  "txt:football jersey 30|price$7.48": 1797838220.688193,
+  "item:weidian:7521173769": 1797838815.1639087,
+  "txt:cristiano ronaldo longsleeves|price9.13$": 1797838815.1639087,
+  "item:weidian:7536913833": 1797838815.1639087,
+  "txt:pandora ring necklace bracelet|price7.75$": 1797838815.1639087,
+  "item:weidian:7536838571": 1797838815.1639087,
+  "txt:louis vuitton gucci goyard wallet|price6.75$": 1797838815.1639087,
+  "item:weidian:7920580900": 1797838815.1639087,
+  "txt:moncler canada goose ralph lauren burberry prada chaqueta de plumon chaqueta de algodon prendas de abrigo chaleco|price20.74$": 1797838815.1639087,
+  "item:weidian:7901232815": 1797838815.1639087,
+  "txt:ralph lauren moncler canada goose burberry the north face chaqueta de plumon chaleco abrigo prada|price19.48$": 1797838815.1639087
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -7133,12 +7193,16 @@
     "209019205",
     "189470809",
     "267591940",
+    "267591933",
     "267591928",
     "267591922",
     "267591917",
     "267591907",
     "267591901",
     "267591897",
+    "267591894",
+    "267591888",
+    "267591883",
     "267591880",
     "267591873",
     "267591868",
@@ -7290,8 +7354,7 @@
     "264830129",
     "264830115",
     "264830130",
-    "213877935",
-    "211423067"
+    "213877935"
    ],
    "init": true,
    "cats_done": [
@@ -38130,80 +38193,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 122,
+ "yupoo_cursor": 83,
  "tandas": {
-  "120y【max batch】af1 35.5-47.5 cz -600 粉色": [
-   {
-    "start": 1797836423.2733345,
-    "first": "8065",
-    "lo": 8065,
-    "hi": 8065,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "120y【max batch】af1 35.5-47.5 cz -800 黄色": [
-   {
-    "start": 1797836423.2733345,
-    "first": "8065",
-    "lo": 8065,
-    "hi": 8065,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "120y【max batch】af1 35.5-47.5 iv -100 白色漆皮": [
-   {
-    "start": 1797836423.2733345,
-    "first": "2857",
-    "lo": 2857,
-    "hi": 2857,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "120y【max batch】af1 35.5-47.5 cz -500 蓝色": [
-   {
-    "start": 1797836423.2733345,
-    "first": "8065",
-    "lo": 8065,
-    "hi": 8065,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "120y【max batch】af1 35.5-47.5 hq -004 灰黑": [
-   {
-    "start": 1797836423.2733345,
-    "first": "2037",
-    "lo": 2037,
-    "hi": 2037,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "120y【max batch】af1 35.5-47.5 hq -101 米白棕": [
-   {
-    "start": 1797836423.2733345,
-    "first": "2037",
-    "lo": 2037,
-    "hi": 2037,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "120y【max batch】af1 35.5-47.5 hq -100 白蓝": [
-   {
-    "start": 1797836423.2733345,
-    "first": "2037",
-    "lo": 2037,
-    "hi": 2037,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
-  "160y【max batch】nocta hot step 2 39-47.5 dz -800 橙色": [
-   {
-    "start": 1797836423.2733345,
-    "first": "7293",
-    "lo": 7293,
-    "hi": 7293,
-    "src": "yolo66|Factory special offer promotion"
-   }
-  ],
   "ch chrome hearts bt burberry dior/prada/lv st stone island/fendi /goyard /rimowa phone case/iphone": [
    {
     "start": 1797837616.4209435,
@@ -39057,7 +39048,8 @@
     "hacoouk/219334",
     "hacoouk/219344",
     "hacoouk/219354",
-    "hacoouk/219364"
+    "hacoouk/219364",
+    "hacoouk/219374"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -39393,12 +39385,55 @@
     "yupoo:rainbowreps:267591917",
     "yupoo:rainbowreps:267591922",
     "yupoo:rainbowreps:267591928",
-    "yupoo:rainbowreps:267591940"
+    "yupoo:rainbowreps:267591940",
+    "yupoo:rainbowreps:267591883",
+    "yupoo:rainbowreps:267591888",
+    "yupoo:rainbowreps:267591894",
+    "yupoo:rainbowreps:267591933"
    ],
    "yupoo:as688": [
     "yupoo:as688:267631871",
     "yupoo:as688:267632054",
     "yupoo:as688:267632268"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/200856",
+    "Cnfansofficial/200860",
+    "Cnfansofficial/200864",
+    "Cnfansofficial/200868",
+    "Cnfansofficial/200872"
+   ],
+   "tg:pandabuysng": [
+    "pandabuysng/5031"
+   ],
+   "tg:alphafinds": [
+    "AlphaFinds/443640",
+    "AlphaFinds/443641",
+    "AlphaFinds/443642",
+    "AlphaFinds/443643",
+    "AlphaFinds/443644",
+    "AlphaFinds/443645",
+    "AlphaFinds/443646",
+    "AlphaFinds/443647",
+    "AlphaFinds/443648",
+    "AlphaFinds/443649",
+    "AlphaFinds/443650",
+    "AlphaFinds/443651",
+    "AlphaFinds/443652",
+    "AlphaFinds/443653",
+    "AlphaFinds/443654",
+    "AlphaFinds/443655",
+    "AlphaFinds/443656",
+    "AlphaFinds/443657",
+    "AlphaFinds/443658",
+    "AlphaFinds/443659"
+   ],
+   "tg:findslovegobuyy97": [
+    "findslovegobuyy97/42791",
+    "findslovegobuyy97/42800",
+    "findslovegobuyy97/42801",
+    "findslovegobuyy97/42805",
+    "findslovegobuyy97/42810"
    ]
   },
   "sent": [
@@ -39427,7 +39462,9 @@
    "tg:globalfind",
    "yupoo:yolo66",
    "tg:daubarfinds",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:cnfansofficial",
+   "tg:alphafinds"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -39460,7 +39497,8 @@
    "tg:agtfind",
    "tg:oopbuysheets",
    "tg:kakobuy_officials",
-   "tg:pandabuyvip"
+   "tg:pandabuyvip",
+   "yupoo:rainbowreps"
   ]
  }
 }
