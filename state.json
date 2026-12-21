@@ -3999,6 +3999,16 @@
    "usd": 8.55,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Collar Louis Vuitton",
+   "link": "https://t.me/hacoolinkfinds/2501",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.91,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -4027,7 +4037,8 @@
   "item:weidian:7521471351": 1797876617.8729913,
   "txt:139 159 mertra tracksuit navy blue|¥139159mertratracksuitnavybluespecialdiscountlimitedstock": 1797876617.8729913,
   "txt:balenciaga fur slides|price$18.03": 1797877373.1057346,
-  "txt:stussy 8|stussy8€": 1797879036.3903608
+  "txt:stussy 8|stussy8€": 1797879036.3903608,
+  "txt:chic collar louis vuitton|chiccollarlouisvuittoncollarlv,joyerialv,collaroro,joyeriamu": 1797880217.0895157
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -12779,6 +12790,8 @@
     "179775289",
     "179775268",
     "187552905",
+    "267701409",
+    "267701258",
     "267553203",
     "267552895",
     "267544034",
@@ -12800,8 +12813,6 @@
     "266488556",
     "266173521",
     "266173319",
-    "266173086",
-    "266031777",
     "228926831",
     "228731456",
     "227355851",
@@ -12851,6 +12862,8 @@
     "243252137",
     "243251872",
     "243251850",
+    "266173086",
+    "266031777",
     "198089946",
     "205388949",
     "193056153",
@@ -20668,6 +20681,8 @@
     "257882687",
     "257882560",
     "257882556",
+    "267699027",
+    "267699080",
     "267646898",
     "267410029",
     "267409141",
@@ -41755,7 +41770,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 40,
+ "yupoo_cursor": 1,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -42783,7 +42798,8 @@
     "hacoouk/219480",
     "hacoouk/219490",
     "hacoouk/219500",
-    "hacoouk/219504"
+    "hacoouk/219504",
+    "hacoouk/219505"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -43889,7 +43905,13 @@
     "hacoolinkfinds/2493",
     "hacoolinkfinds/2494",
     "hacoolinkfinds/2495",
-    "hacoolinkfinds/2496"
+    "hacoolinkfinds/2496",
+    "hacoolinkfinds/2497",
+    "hacoolinkfinds/2498",
+    "hacoolinkfinds/2499",
+    "hacoolinkfinds/2500",
+    "hacoolinkfinds/2501",
+    "hacoolinkfinds/2502"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/260545",
@@ -44761,7 +44783,9 @@
     "onlyreeps/57025"
    ],
    "yupoo:elderlydogs": [
-    "yupoo:elderlydogs:267646898"
+    "yupoo:elderlydogs:267646898",
+    "yupoo:elderlydogs:267699027",
+    "yupoo:elderlydogs:267699080"
    ],
    "tg:iammmchannel": [
     "iammmchannel/16036"
@@ -44927,7 +44951,8 @@
    "tg:enlaces_hacoo",
    "tg:cnfans_official_channel",
    "tg:usfans_oopbuy_litbuy",
-   "yupoo:hotdog-official"
+   "yupoo:hotdog-official",
+   "tg:hacoouk"
   ]
  }
 }
