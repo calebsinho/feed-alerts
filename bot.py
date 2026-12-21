@@ -644,6 +644,18 @@ def cssbuy_link(shop, iid):
     return f"https://www.cssbuy.com/{path}.html" + (f"?promotionCode={code}" if code else "")
 
 
+def kakobuy_link(shop, iid):
+    """Link del producto en KakoBuy con tu código de afiliado."""
+    code = getattr(config, "KAKOBUY_AFFCODE", "")
+    orig = {"weidian": f"https://weidian.com/item.html?itemID={iid}",
+            "taobao": f"https://item.taobao.com/item.htm?id={iid}",
+            "1688": f"https://detail.1688.com/offer/{iid}.html"}.get(shop)
+    if not orig:
+        return ""
+    url = "https://www.kakobuy.com/item/details?url=" + requests.utils.quote(orig, safe="")
+    return url + (f"&affcode={code}" if code else "")
+
+
 def agent_links(item):
     """Botones para abrir el producto en tus agentes."""
     shop, iid, raw = item
@@ -929,16 +941,21 @@ def buttons(post, info):
     if item is None:
         text = f"{post.get('url', '')} {post.get('url_overridden_by_dest', '')} {post.get('selftext', '')}"
         item = find_item(unquote(unquote(text)))
-    if item:  # con link de producto: el botón de CSSBuy con tu código va arriba
-        rows.append([{"text": "🛒 " + tr("Comprar en CSSBuy", "Buy on CSSBuy"),
-                      "url": cssbuy_link(item[0], item[1])}])
+    if item:  # con link de producto: CSSBuy y KakoBuy con tus códigos, juntos arriba
+        row = [{"text": "🛒 CSSBuy", "url": cssbuy_link(item[0], item[1])}]
+        kako = kakobuy_link(item[0], item[1])
+        if kako:
+            row.append({"text": "🛒 KakoBuy", "url": kako})
+        rows.append(row)
     label = (f"{yupoo.EMOJI} " + tr("Ver álbum en Yupoo", "View Yupoo album") if post.get("yupoo") else
              "🔗 " + tr("Ver en Telegram", "View on Telegram") if post.get("source") else
              "🔗 " + tr("Ver post en Reddit", "View on Reddit"))
     rows.append([{"text": label, "url": post_link(post)}])
-    invite = getattr(config, "CSSBUY_INVITE", "")
-    if invite:  # quien se registra con este link queda a tu nombre en CSSBuy
-        rows.append([{"text": "📝 " + tr("Registrarse en CSSBuy", "Sign up on CSSBuy"), "url": invite}])
+    # quien se registra con estos links queda a tu nombre
+    signup = [(name, url) for name, url in (("CSSBuy", getattr(config, "CSSBUY_INVITE", "")),
+                                            ("KakoBuy", getattr(config, "KAKOBUY_INVITE", ""))) if url]
+    if signup:
+        rows.append([{"text": f"📝 {tr('Registro', 'Sign up')} {name}", "url": url} for name, url in signup])
     return {"inline_keyboard": rows}
 
 

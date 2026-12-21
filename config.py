@@ -355,6 +355,9 @@ AGENTS = ["cssbuy", "kakobuy"]
 CSSBUY_PROMO = "4b87fd84ddc14263"
 # Tu link de invitación de CSSBuy: botón "Registrarse en CSSBuy" al final de cada aviso.
 CSSBUY_INVITE = "https://cssb.uy/2Ot4"
+# Tu código de afiliado de KakoBuy: va en el botón de KakoBuy de cada producto y en "Registro KakoBuy".
+KAKOBUY_AFFCODE = "ja7md"
+KAKOBUY_INVITE = "https://www.kakobuy.com/register?affcode=ja7md"
 
 # ------------------------------------------------------------- 📋 resumen diario
 SUMMARY_HOUR = 22      # hora (de Argentina) a partir de la cual se manda el resumen
