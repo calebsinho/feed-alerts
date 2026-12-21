@@ -949,6 +949,56 @@
    "usd": 8.55,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/FashionRep/676736",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.06,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Phone Case",
+   "link": "https://t.me/FashionRep/676739",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "AirPods",
+   "link": "https://t.me/FashionRep/676742",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "CH Chrome Hearts BT Burberry Dior/Prada/LV ST Stone Island/Fendi /Goyard /RIMOWA Phone Case/iphone 17",
+   "link": "https://t.me/FashionRep/676749",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【160Y】【PB/MAX Batch】N*K NOCTA Special Offers",
+   "link": "https://7eeshop.x.yupoo.com/albums/267631693?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1004,7 +1054,17 @@
   "item:weidian:7653907677": 1797837017.63255,
   "txt:darticle|price€9": 1797837017.63255,
   "item:weidian:7906928514": 1797837017.63255,
-  "txt:darticle|price€8": 1797837017.63255
+  "txt:darticle|price€8": 1797837017.63255,
+  "item:weidian:7529397327": 1797837616.4209435,
+  "txt:ralph lauren sweatshirt|price$12.06": 1797837616.4209435,
+  "item:weidian:7480558285": 1797837616.4209435,
+  "txt:goyard phone case|price$2.90": 1797837616.4209435,
+  "item:weidian:7482094106": 1797837616.4209435,
+  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1797837616.4209435,
+  "item:weidian:7690548857": 1797837616.4209435,
+  "txt:ch chrome hearts bt burberry dior prada lv st stone island fendi goyard rimowa phone case iphone 17|price$0.5": 1797837616.4209435,
+  "item:weidian:7937385956": 1797837616.4209435,
+  "txt:160y pb max batch n k nocta special offers|160ypbmaxbatchnknoctaspecialoffers": 1797837616.4209435
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -1557,18 +1617,18 @@
     "267614596",
     "267614498",
     "267614392",
-    "267361282",
-    "267361043",
-    "267360923",
-    "267360753",
-    "267360664",
-    "267360368",
-    "267360135",
     "186317501",
     "186318933",
     "186244027",
     "186317149",
     "186243731",
+    "267361282",
+    "267360923",
+    "267361043",
+    "267360753",
+    "267360664",
+    "267360135",
+    "267360368",
     "267359780",
     "267359740",
     "267359712",
@@ -2122,6 +2182,7 @@
     "245105006",
     "245804695",
     "211462610",
+    "267629147",
     "267486556",
     "267486276",
     "267485982",
@@ -6278,6 +6339,8 @@
     "261303321",
     "261302948",
     "261302619",
+    "267631032",
+    "267629068",
     "267627636",
     "267485725",
     "267485455",
@@ -6299,8 +6362,6 @@
     "267176524",
     "267176125",
     "267175631",
-    "267174889",
-    "267038717",
     "225751209",
     "250885710",
     "220548263",
@@ -6360,6 +6421,8 @@
     "261048167",
     "261047869",
     "261047540",
+    "267174889",
+    "267038717",
     "267038113",
     "267028861",
     "267028687",
@@ -7045,6 +7108,9 @@
     "213803512",
     "209019205",
     "189470809",
+    "267591873",
+    "267591868",
+    "267591862",
     "263211252",
     "263211237",
     "263211225",
@@ -9424,6 +9490,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "267631693",
     "267621649",
     "267522100",
     "267499600",
@@ -11856,6 +11923,9 @@
     "67372224",
     "67372207",
     "67368342",
+    "267632268",
+    "267632054",
+    "267631871",
     "267346271",
     "267346113",
     "266740798",
@@ -11876,9 +11946,6 @@
     "263601999",
     "263601851",
     "262030724",
-    "261634121",
-    "261161840",
-    "260444917",
     "242431366",
     "242073323",
     "242073305",
@@ -11925,6 +11992,9 @@
     "139816107",
     "196160117",
     "194123311",
+    "261634121",
+    "261161840",
+    "260444917",
     "212888280",
     "212888322",
     "205692423",
@@ -35617,6 +35687,18 @@
    ],
    "cats_at": 1797786101.432523,
    "seen": [
+    "267632117",
+    "267630964",
+    "267630917",
+    "267630851",
+    "267630795",
+    "267630725",
+    "267630670",
+    "267630618",
+    "267630575",
+    "267630519",
+    "267630460",
+    "267630374",
     "267630328",
     "267630264",
     "267630207",
@@ -35725,18 +35807,6 @@
     "251728268",
     "251728258",
     "251728241",
-    "251728191",
-    "251728180",
-    "251728040",
-    "251728031",
-    "251728008",
-    "251727986",
-    "251727972",
-    "251727949",
-    "251727935",
-    "251727919",
-    "251727890",
-    "251727874",
     "266972260",
     "266972164",
     "266971995",
@@ -35778,6 +35848,18 @@
     "185101939",
     "185101879",
     "185043085",
+    "251728191",
+    "251728180",
+    "251728040",
+    "251728031",
+    "251728008",
+    "251727986",
+    "251727972",
+    "251727949",
+    "251727935",
+    "251727919",
+    "251727890",
+    "251727874",
     "251727860",
     "251727839",
     "251727824",
@@ -37988,17 +38070,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 200,
+ "yupoo_cursor": 161,
  "tandas": {
-  "acne , chrome hearts, moncler, stone island, burberry london, kenzo, maison margiela, corteiz allstarz, and essentials fog (sweatshirts or long-sl": [
-   {
-    "start": 1797835527.3221102,
-    "first": "1996",
-    "lo": 1996,
-    "hi": 1996,
-    "src": null
-   }
-  ],
   "120y【max batch】af1 35.5-47.5 cu -102 白黑": [
    {
     "start": 1797835818.6003487,
@@ -38133,6 +38206,15 @@
     "hi": 7293,
     "src": "yolo66|Factory special offer promotion"
    }
+  ],
+  "ch chrome hearts bt burberry dior/prada/lv st stone island/fendi /goyard /rimowa phone case/iphone": [
+   {
+    "start": 1797837616.4209435,
+    "first": "17",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
   ]
  },
  "flood": {
@@ -38257,7 +38339,8 @@
     "kakobuy_officials/324696",
     "kakobuy_officials/324699",
     "kakobuy_officials/324702",
-    "kakobuy_officials/324706"
+    "kakobuy_officials/324706",
+    "kakobuy_officials/324709"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/599387",
@@ -38655,7 +38738,8 @@
     "pandabuyvip/423648",
     "pandabuyvip/423652",
     "pandabuyvip/423656",
-    "pandabuyvip/423660"
+    "pandabuyvip/423660",
+    "pandabuyvip/423663"
    ],
    "tg:repcn": [
     "RepCN/286408",
@@ -39020,7 +39104,8 @@
     "yupoo:xiaozichen:267620448"
    ],
    "yupoo:7eeshop": [
-    "yupoo:7eeshop:267621649"
+    "yupoo:7eeshop:267621649",
+    "yupoo:7eeshop:267631693"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:267623556"
@@ -39072,7 +39157,9 @@
     "kakobuy/121588"
    ],
    "yupoo:lol2021": [
-    "yupoo:lol2021:267627636"
+    "yupoo:lol2021:267627636",
+    "yupoo:lol2021:267629068",
+    "yupoo:lol2021:267631032"
    ],
    "yupoo:alishop88": [
     "yupoo:alishop88:267627389",
@@ -39269,6 +39356,32 @@
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267600401"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34309",
+    "compartiendolinkshacoo/34310"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/676729",
+    "FashionRep/676733",
+    "FashionRep/676736",
+    "FashionRep/676739",
+    "FashionRep/676742",
+    "FashionRep/676746",
+    "FashionRep/676749"
+   ],
+   "yupoo:yunnan0594": [
+    "yupoo:yunnan0594:267629147"
+   ],
+   "yupoo:rainbowreps": [
+    "yupoo:rainbowreps:267591862",
+    "yupoo:rainbowreps:267591868",
+    "yupoo:rainbowreps:267591873"
+   ],
+   "yupoo:as688": [
+    "yupoo:as688:267631871",
+    "yupoo:as688:267632054",
+    "yupoo:as688:267632268"
    ]
   },
   "sent": [
@@ -39296,7 +39409,8 @@
    "tg:happycnfansabc",
    "tg:globalfind",
    "yupoo:yolo66",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:fashionrep"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -39327,7 +39441,9 @@
    "yupoo:sarts8885",
    "yupoo:yolo66",
    "tg:agtfind",
-   "tg:oopbuysheets"
+   "tg:oopbuysheets",
+   "tg:kakobuy_officials",
+   "tg:pandabuyvip"
   ]
  }
 }
