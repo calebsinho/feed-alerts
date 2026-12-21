@@ -3129,14 +3129,42 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "TNF Beanie",
+   "link": "https://t.me/hoobuyfindsw/820101",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Mea",
+   "link": "https://t.me/cssbuyfinds/513525",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.1,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/42820",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.3,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7643727635": 1797856472.5163903,
-  "txt:items burberry|price8$": 1797856472.5163903,
   "txt:nike pro therma fit hood balaclava|nikeprothermafithoodbalaclava$5.99": 1797858026.5188746,
   "item:weidian:7688623395": 1797859219.3441195,
   "txt:denim tears t shirt suits|price$10.35": 1797859219.3441195,
@@ -3162,7 +3190,12 @@
   "txt:26 27 brazil women yupoo cheap soccer jerseys|2627brazilwomenyupoocheapsoccerjerseys": 1797859842.2294846,
   "txt:26 27 vasco yupoo cheap soccer jerseys|2627vascoyupoocheapsoccerjerseys": 1797859842.2294846,
   "txt:26 27 saint etienne special yupoo cheap soccer jerseys|2627saintetiennespecialyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 nuremberg special yupoo cheap soccer jerseys|2627nurembergspecialyupoocheapsoccerjerseys": 1797859842.2294846
+  "txt:26 27 nuremberg special yupoo cheap soccer jerseys|2627nurembergspecialyupoocheapsoccerjerseys": 1797859842.2294846,
+  "item:weidian:7549208611": 1797860419.6413069,
+  "txt:tnf beanie|price8$": 1797860419.6413069,
+  "item:weidian:7902363387": 1797860419.6413069,
+  "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1797860419.6413069,
+  "txt:groupe de discussion|groupedediscussiondiormonclerlvburberryguccipradatshirt19€lo": 1797860419.6413069
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -13743,6 +13776,7 @@
     "257143824",
     "257147137",
     "257144330",
+    "267675780",
     "267675111",
     "267674631",
     "267673368",
@@ -13765,7 +13799,6 @@
     "267666511",
     "267665996",
     "267665528",
-    "267665266",
     "262299678",
     "262269458",
     "261652002",
@@ -13806,6 +13839,7 @@
     "166250033",
     "166249897",
     "166249834",
+    "267665266",
     "267664996",
     "267664745",
     "267664519",
@@ -13854,8 +13888,7 @@
     "267647744",
     "267647536",
     "267647255",
-    "266532705",
-    "266532268"
+    "266532705"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -25553,6 +25586,7 @@
     "264190404",
     "264190079",
     "264189706",
+    "259217833",
     "256930895",
     "254151824",
     "254151632",
@@ -32027,6 +32061,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267675311",
     "267674091",
     "267673518",
     "267672841",
@@ -32049,7 +32084,6 @@
     "267567928",
     "267567548",
     "267567188",
-    "267566746",
     "190833797",
     "183049891",
     "183049563",
@@ -32110,6 +32144,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267566746",
     "267565946",
     "267565618",
     "267565350",
@@ -40677,7 +40712,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 132,
+ "yupoo_cursor": 93,
  "tandas": {
   "palmeiras v estudiantes yupoo cheap soccer jerseys": [
    {
@@ -41682,7 +41717,8 @@
     "hacoouk/219416",
     "hacoouk/219426",
     "hacoouk/219428",
-    "hacoouk/219429"
+    "hacoouk/219429",
+    "hacoouk/219439"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -42645,7 +42681,8 @@
     "hipobuyfindsesp/111806",
     "hipobuyfindsesp/111811",
     "hipobuyfindsesp/111812",
-    "hipobuyfindsesp/111815"
+    "hipobuyfindsesp/111815",
+    "hipobuyfindsesp/111821"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138565",
@@ -42658,7 +42695,8 @@
     "daubuyfinds/138603",
     "daubuyfinds/138604",
     "daubuyfinds/138613",
-    "daubuyfinds/138616"
+    "daubuyfinds/138616",
+    "daubuyfinds/138625"
    ],
    "yupoo:madebykungfu": [
     "yupoo:madebykungfu:263546200",
@@ -43166,7 +43204,8 @@
     "hacooesp/47615"
    ],
    "tg:allreplica": [
-    "allreplica/12491"
+    "allreplica/12491",
+    "allreplica/12492"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6827"
@@ -43184,7 +43223,8 @@
     "yupoo:repsunofficial:267672555",
     "yupoo:repsunofficial:267672841",
     "yupoo:repsunofficial:267673518",
-    "yupoo:repsunofficial:267674091"
+    "yupoo:repsunofficial:267674091",
+    "yupoo:repsunofficial:267675311"
    ],
    "yupoo:hotclubjersey": [
     "yupoo:hotclubjersey:267668374",
@@ -43203,6 +43243,9 @@
     "yupoo:hotclubjersey:267670013",
     "yupoo:hotclubjersey:267670133",
     "yupoo:hotclubjersey:267670243"
+   ],
+   "yupoo:kara2018": [
+    "yupoo:kara2018:259217833"
    ]
   },
   "sent": [
