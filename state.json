@@ -41965,7 +41965,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 200,
+ "yupoo_cursor": 161,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -44701,7 +44701,11 @@
     "hacooesp/47645",
     "hacooesp/47646",
     "hacooesp/47647",
-    "hacooesp/47648"
+    "hacooesp/47648",
+    "hacooesp/47649",
+    "hacooesp/47650",
+    "hacooesp/47651",
+    "hacooesp/47652"
    ],
    "tg:allreplica": [
     "allreplica/12491",
@@ -45080,6 +45084,11 @@
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:267638200"
+   ],
+   "tg:mensinspo": [
+    "mensinspo/10167",
+    "mensinspo/10168",
+    "mensinspo/10169"
    ]
   },
   "sent": [
@@ -45244,7 +45253,8 @@
    "tg:cnfans_official_channel",
    "tg:usfans_oopbuy_litbuy",
    "yupoo:hotdog-official",
-   "tg:hacoouk"
+   "tg:hacoouk",
+   "tg:hacooesp"
   ]
  }
 }
