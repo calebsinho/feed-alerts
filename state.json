@@ -3995,36 +3995,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7889215211": 1797874226.0188553,
-  "txt:zalerxfinds|price12.29€": 1797874226.0188553,
-  "item:weidian:7889133373": 1797874226.0188553,
-  "txt:zalerxfinds|price11.94€": 1797874226.0188553,
-  "item:weidian:7892233232": 1797874226.0188553,
-  "txt:zalerxfinds|price9.32€": 1797874226.0188553,
-  "item:weidian:7889271649": 1797874226.0188553,
-  "txt:zalerxfinds|price13.63€": 1797874226.0188553,
-  "item:weidian:7892487734": 1797874226.0188553,
-  "txt:zalerxfinds|price9.68€": 1797874226.0188553,
-  "item:weidian:7801404254": 1797874226.0188553,
-  "txt:139 divin straight zip grey black|¥139divin...straightzipgreyblackspecialdiscountlimitedstock": 1797874226.0188553,
-  "item:weidian:7801384512": 1797874226.0188553,
-  "txt:139 divin black hole print zip|¥139divin...blackholeprintzipspecialdiscountlimitedstock": 1797874226.0188553,
-  "item:weidian:7798317533": 1797874226.0188553,
-  "txt:59 divin basic polo blue black|¥59divin...basicpoloblueblackspecialdiscountlimitedstock": 1797874226.0188553,
-  "item:weidian:7925643670": 1797874819.3691788,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1797874819.3691788,
-  "item:weidian:7937543988": 1797874819.3691788,
-  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797874819.3691788,
-  "item:weidian:7886790204": 1797874819.3691788,
-  "txt:universal top find|price16$": 1797874819.3691788,
-  "item:weidian:7494738239": 1797874819.3691788,
-  "txt:139 mertra pants|¥139mertrapantsspecialdiscountlimitedstock": 1797874819.3691788,
-  "item:weidian:7717429151": 1797874819.3691788,
-  "txt:129 mertra tech joggers black|¥129mertratechjoggersblackspecialdiscountlimitedstock": 1797874819.3691788,
-  "item:weidian:7801325434": 1797874819.3691788,
-  "txt:59 divin dark hole print t shirt grey|¥59divin...darkholeprinttshirtgreyspecialdiscountlimitedstoc": 1797874819.3691788,
-  "item:weidian:7822155524": 1797874819.3691788,
-  "txt:139 mertr pants heather grey|¥139mertrpantsheathergreyspecialdiscountlimitedstock": 1797874819.3691788,
   "item:weidian:7926423932": 1797875425.8471136,
   "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797875425.8471136,
   "item:weidian:7493642261": 1797876024.7776349,
@@ -20699,6 +20669,7 @@
     "257882687",
     "257882560",
     "257882556",
+    "267646898",
     "267410029",
     "267409141",
     "267410153",
@@ -33004,6 +32975,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267700112",
+    "267699862",
     "267698889",
     "267698499",
     "267698279",
@@ -33025,8 +32998,6 @@
     "267695187",
     "267695029",
     "267693588",
-    "267693225",
-    "267692793",
     "190833797",
     "183049891",
     "183049563",
@@ -33087,6 +33058,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267693225",
+    "267692793",
     "267692488",
     "267691930",
     "267691687",
@@ -33283,9 +33256,7 @@
     "267240437",
     "267239796",
     "267238731",
-    "267238267",
-    "267237226",
-    "267236048"
+    "267238267"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41785,7 +41756,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 5,
+ "yupoo_cursor": 205,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -44461,7 +44432,11 @@
     "hacooesp/47628",
     "hacooesp/47629",
     "hacooesp/47630",
-    "hacooesp/47631"
+    "hacooesp/47631",
+    "hacooesp/47632",
+    "hacooesp/47633",
+    "hacooesp/47639",
+    "hacooesp/47640"
    ],
    "tg:allreplica": [
     "allreplica/12491",
@@ -44779,6 +44754,9 @@
     "onlyreeps/57023",
     "onlyreeps/57024",
     "onlyreeps/57025"
+   ],
+   "yupoo:elderlydogs": [
+    "yupoo:elderlydogs:267646898"
    ]
   },
   "sent": [
