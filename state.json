@@ -4019,6 +4019,26 @@
    "usd": 11.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Calcetas Clásicas Ralph Lauren",
+   "link": "https://t.me/canfansoopbuy/7442",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Pulsera Acero Dorado",
+   "link": "https://t.me/canfansoopbuy/7444",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.75,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4027,7 +4047,9 @@
  "recent": {
   "txt:stussy 8|stussy8€": 1797879036.3903608,
   "txt:chic collar louis vuitton|chiccollarlouisvuittoncollarlv,joyerialv,collaroro,joyeriamu": 1797880217.0895157,
-  "txt:universal top find|price11.28$": 1797881005.0588925
+  "txt:universal top find|price11.28$": 1797881005.0588925,
+  "txt:calcetas clasicas ralph lauren|calcetasclasicasralphlaurenrlcalcetas,calcetasdeporte,calcet": 1797882022.6153746,
+  "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797882022.6153746
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -20670,6 +20692,10 @@
     "257882687",
     "257882560",
     "257882556",
+    "267698420",
+    "267698498",
+    "267698543",
+    "267697601",
     "267699027",
     "267699080",
     "267646898",
@@ -35974,6 +36000,16 @@
     "267566506",
     "267566507",
     "267566505",
+    "267566380",
+    "267566378",
+    "267566374",
+    "267566372",
+    "267566370",
+    "267566371",
+    "267566369",
+    "222145703",
+    "265635573",
+    "232217485",
     "267564432",
     "267564431",
     "267564427",
@@ -35982,13 +36018,6 @@
     "267564424",
     "267564334",
     "267564335",
-    "267566380",
-    "267566378",
-    "267566374",
-    "267566372",
-    "267566370",
-    "267566371",
-    "267566369",
     "267564248",
     "267564244",
     "267564243",
@@ -35996,9 +36025,6 @@
     "267562048",
     "267562046",
     "267562045",
-    "222145703",
-    "265635573",
-    "232217485",
     "246265948",
     "222394492",
     "197221414",
@@ -41759,7 +41785,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 24,
+ "yupoo_cursor": 224,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -44077,7 +44103,14 @@
     "canfansoopbuy/7437",
     "canfansoopbuy/7438",
     "canfansoopbuy/7439",
-    "canfansoopbuy/7440"
+    "canfansoopbuy/7440",
+    "canfansoopbuy/7441",
+    "canfansoopbuy/7442",
+    "canfansoopbuy/7443",
+    "canfansoopbuy/7444",
+    "canfansoopbuy/7445",
+    "canfansoopbuy/7446",
+    "canfansoopbuy/7447"
    ],
    "yupoo:godlikeuyu": [
     "yupoo:godlikeuyu:267650568",
@@ -44776,10 +44809,21 @@
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:267646898",
     "yupoo:elderlydogs:267699027",
-    "yupoo:elderlydogs:267699080"
+    "yupoo:elderlydogs:267699080",
+    "yupoo:elderlydogs:267697601",
+    "yupoo:elderlydogs:267698420",
+    "yupoo:elderlydogs:267698498",
+    "yupoo:elderlydogs:267698543"
    ],
    "tg:iammmchannel": [
     "iammmchannel/16036"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54742",
+    "hoobuyfinds5/54745",
+    "hoobuyfinds5/54748",
+    "hoobuyfinds5/54752",
+    "hoobuyfinds5/54755"
    ]
   },
   "sent": [
