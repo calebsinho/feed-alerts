@@ -1,0 +1,49 @@
+{
+  "idioma": "es",
+  "find_n": 5,
+  "mostrar_find": false,
+  "hook": "¿Sabías que estas Air Force 1 blancas salen menos de 12 dólares?",
+  "precio_antes": "",
+  "precio_ahora": "11.59",
+  "moneda": "US$",
+  "producto": "Nike Air Force 1 Low White",
+  "modelo": "Nike Air Force 1 Low White",
+  "mostrar_modelo": true,
+  "fotoArchivo": "producto-6.png",
+  "escenas": [
+    {
+      "desde_s": 0.0,
+      "hasta_s": 2.29,
+      "tipo": "3d",
+      "texto": "Todo blanco, el clásico",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 2.29,
+      "hasta_s": 4.49,
+      "tipo": "3d",
+      "texto": "Van con cualquier outfit",
+      "camara": "girar",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 4.49,
+      "hasta_s": 8.09,
+      "tipo": "precio",
+      "texto": "¿Menos de 12? Sí:",
+      "camara": "alejar",
+      "sfx": "caja"
+    },
+    {
+      "desde_s": 8.09,
+      "hasta_s": 11.09,
+      "tipo": "cta",
+      "texto": "Todas las ofertas en el canal: link en el perfil",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
+  ],
+  "cta": "Todas las ofertas en el canal: link en el perfil",
+  "color_acento": "#b6ff3b"
+}

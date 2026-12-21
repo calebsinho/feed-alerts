@@ -19,6 +19,7 @@ export type Comparacion = {
   formato: "comparacion";
   idioma: "es" | "en";
   find_n: number;
+  mostrar_find?: boolean; // etiqueta "FIND #N": oculta salvo true
   hook: string;
   moneda: string;
   a: Producto;
@@ -539,7 +540,7 @@ export const ComparacionVideo: React.FC<Comparacion> = (o) => {
       <Sequence from={s(T.cta + 0.2)} layout="none">
         <Titulo texto={o.cta} desde={0} top={560} size={70} />
       </Sequence>
-      <Badge n={o.find_n} />
+      {o.mostrar_find && <Badge n={o.find_n} />}
       {/* sonido */}
       <Sfx s={0} f="viento" v={0.6} />
       <Sfx s={0.15} f="golpe" />

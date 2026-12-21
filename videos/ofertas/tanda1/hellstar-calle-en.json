@@ -1,0 +1,49 @@
+{
+  "idioma": "en",
+  "find_n": 6,
+  "mostrar_find": false,
+  "hook": "If you're buying your first Hellstar hoodie, watch this first",
+  "precio_antes": "300",
+  "precio_ahora": "13.26",
+  "moneda": "US$",
+  "producto": "Hellstar Hoodie Blue",
+  "modelo": "Hellstar Hoodie Blue",
+  "mostrar_modelo": true,
+  "fotoArchivo": "producto-8.png",
+  "escenas": [
+    {
+      "desde_s": 0.0,
+      "hasta_s": 2.96,
+      "tipo": "3d",
+      "texto": "Royal blue, red logo on the chest",
+      "camara": "acercar",
+      "sfx": "whoosh"
+    },
+    {
+      "desde_s": 2.96,
+      "hasta_s": 5.51,
+      "tipo": "3d",
+      "texto": "That faded, washed look",
+      "camara": "girar",
+      "sfx": "pop"
+    },
+    {
+      "desde_s": 5.51,
+      "hasta_s": 11.69,
+      "tipo": "precio",
+      "texto": "In store: ~$300. This one:",
+      "camara": "alejar",
+      "sfx": "caja"
+    },
+    {
+      "desde_s": 11.69,
+      "hasta_s": 14.69,
+      "tipo": "cta",
+      "texto": "All the deals are in the channel: link in bio",
+      "camara": "paneo",
+      "sfx": "pop"
+    }
+  ],
+  "cta": "All the deals are in the channel: link in bio",
+  "color_acento": "#b6ff3b"
+}

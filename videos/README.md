@@ -101,3 +101,17 @@ npx remotion render src/index.ts Bloques salida\estante.mp4 --gl=angle --props="
 - `render.mjs`: recorta, renderiza y guarda.
 - `public/sfx/`: efectos de sonido.
 - `ofertas/ejemplo-es.json` y `ejemplo-en.json`: ejemplo con la oferta de unas zapatillas (US$ 20,32) del bot. La foto de ejemplo es un dibujo de muestra.
+
+## Tanda de videos completos (intro + precio + voz)
+
+`tanda.mjs` renderiza varios videos de una: la intro 3D (Podio, Bloques, Calle o Contador), la parte del precio y el CTA, los une con un destello blanco (sin corte en negro) y mezcla la voz del narrador.
+
+```
+git pull
+npm install
+node tanda.mjs ofertas/tanda1/tanda.json
+```
+
+En Windows usa la placa (`--gl=angle`) por defecto. Los videos quedan en `salida\`. Para uno solo: `--solo=af1-podio-en`.
+
+La etiqueta "FIND #N" ya no aparece: solo se muestra si el JSON tiene `"mostrar_find": true`. La parte del precio tiene un golpe de zoom con tic cada 0,75 s para que haya un cambio con sonido cada 0,5 a 1 s.

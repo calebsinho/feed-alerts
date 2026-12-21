@@ -37,6 +37,18 @@ export const useFuente = () => {
 const mano = (f: number, k: number) =>
   Math.sin(f * 0.071 + k) * 0.6 + Math.sin(f * 0.143 + k * 2.1) * 0.3 + Math.sin(f * 0.31 + k * 3.7) * 0.1;
 
+// Pulsos: un golpe de zoom con tic cada 0,75 s dentro de cada escena, para que haya
+// un cambio con sonido cada 0,5 a 1 s (no cae a menos de 0,4 s de un corte de escena).
+export const pulsos = (o: Oferta, fps: number, total: number): number[] => {
+  const paso = Math.round(fps * 0.75);
+  const cortes = o.escenas.map((e) => Math.round(e.desde_s * fps));
+  const out: number[] = [];
+  for (let p = paso; p < total - fps * 0.3; p += paso) {
+    if (cortes.every((c) => Math.abs(p - c) > fps * 0.4)) out.push(p);
+  }
+  return out;
+};
+
 const escenaActual = (escenas: Escena[], t: number) =>
   escenas.find((e) => t >= e.desde_s && t < e.hasta_s) ?? escenas[escenas.length - 1];
 
@@ -122,7 +134,10 @@ const Producto: React.FC<{ o: Oferta }> = ({ o }) => {
   const inicio = ENCUADRES[o.escenas[0]?.camara ?? "base"] ?? ENCUADRES.base;
   const mix = (p: number, q: number) => p + (q - p) * k;
   const fin = (v: number, w: number) => v + (w - v) * vuelta;
-  const s = fin(mix(b.s, a.s), inicio.s) * (1 + t * 0.006);
+  const golpe = pulsos(o, fps, durationInFrames)
+    .map((p) => (f - p >= 0 && f - p < 8 ? (1 - (f - p) / 8) * 0.05 : 0))
+    .reduce((p, q) => Math.max(p, q), 0);
+  const s = fin(mix(b.s, a.s), inicio.s) * (1 + t * 0.006) * (1 + golpe);
   const ry = fin(mix(b.ry, a.ry), inicio.ry) + Math.sin(f / 40) * 6;
   const x = fin(mix(b.x, a.x), inicio.x) + mano(f, 1) * 6;
   const flota = Math.sin(f / 22) * 14;
@@ -401,9 +416,14 @@ const Escenas: React.FC<{ o: Oferta; acento: string }> = ({ o, acento }) => {
 };
 
 const Sonidos: React.FC<{ o: Oferta }> = ({ o }) => {
-  const { fps } = useVideoConfig();
+  const { fps, durationInFrames } = useVideoConfig();
   return (
     <>
+      {pulsos(o, fps, durationInFrames).map((p) => (
+        <Sequence key={`p${p}`} from={p} layout="none">
+          <Audio src={staticFile("sfx/tic.wav")} volume={0.32} />
+        </Sequence>
+      ))}
       {o.escenas.map((e, i) => {
         const sfx = e.sfx ?? (e.tipo === "precio" ? "caja" : i === 0 ? "golpe" : "whoosh");
         if (sfx === "ninguno") return null;
@@ -469,7 +489,7 @@ export const Find: React.FC<Oferta> = (o) => {
       <Destellos o={o} />
       <Grano />
       <Escenas o={o} acento={acento} />
-      <Etiqueta n={o.find_n} acento={acento} />
+      {o.mostrar_find && <Etiqueta n={o.find_n} acento={acento} />}
       {o.mostrar_modelo && o.modelo && <Modelo texto={o.modelo} />}
       <Sonidos o={o} />
     </AbsoluteFill>

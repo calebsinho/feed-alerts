@@ -12,7 +12,7 @@ import { BloqueCae, ProductoAro, Puntitos, SiluetaCamina, luzEscena } from "./co
 // a su paso (tic por bloque); al fondo se arma una tienda con marco neón, se pinta, apagón,
 // parpadeo y la cámara gira hasta la vidriera donde aparece el producto con su aro de luz.
 // Dura 6 s (144 cuadros). Para "Si vas a comprar tu primera…, mirá esto" o el punto de vista del comprador.
-export type CalleProps = { hook: string; find_n: number; fotoArchivo?: string; acento?: string };
+export type CalleProps = { mostrar_find?: boolean; hook: string; find_n: number; fotoArchivo?: string; acento?: string };
 
 export const CALLE_CUADROS = 144;
 const PASO = 2;
@@ -152,9 +152,11 @@ export const CalleVideo: React.FC<CalleProps> = (p) => {
       </ThreeCanvas>
       <AbsoluteFill style={{ background: "radial-gradient(90% 65% at 50% 50%, transparent 60%, rgba(0,0,0,0.55) 100%)" }} />
       <Karaoke texto={p.hook} />
-      <div style={{ position: "absolute", left: 56, top: 200, padding: "10px 22px", borderRadius: 18, border: "3px solid #4de1ff", background: "rgba(10,6,24,0.6)", fontFamily: FUENTE, fontWeight: 800, fontSize: 42, color: "#fff", boxShadow: "0 0 24px #4de1ff88" }}>
+      {p.mostrar_find && (
+        <div style={{ position: "absolute", left: 56, top: 200, padding: "10px 22px", borderRadius: 18, border: "3px solid #4de1ff", background: "rgba(10,6,24,0.6)", fontFamily: FUENTE, fontWeight: 800, fontSize: 42, color: "#fff", boxShadow: "0 0 24px #4de1ff88" }}>
         FIND <span style={{ color: "#ffd23f" }}>#{p.find_n}</span>
       </div>
+      )}
       {tics.map((t, i) => (
         <Sequence key={i} from={t} layout="none">
           <Audio src={staticFile("sfx/tic.wav")} volume={0.5} />

@@ -13,7 +13,7 @@ import { BloqueCae, ProductoAro, Puntitos, SiluetaCamina, luzEscena } from "./co
 // parpadeo: la torre se desarma, queda una pila chica, aparece el producto y el contador
 // frena en el precio real de la oferta. Dura 5 s (120 cuadros). Para temas de plata:
 // "¿Cuánto pagás de más por…?", "Lo que gastás vs lo que ahorrarías".
-export type ContadorProps = { hook: string; find_n: number; fotoArchivo?: string; acento?: string; precio?: string; moneda?: string };
+export type ContadorProps = { mostrar_find?: boolean; hook: string; find_n: number; fotoArchivo?: string; acento?: string; precio?: string; moneda?: string };
 
 export const CONTADOR_CUADROS = 120;
 const PASO = 2;
@@ -133,9 +133,11 @@ export const ContadorVideo: React.FC<ContadorProps> = (p) => {
       <AbsoluteFill style={{ background: "radial-gradient(90% 65% at 50% 50%, transparent 60%, rgba(0,0,0,0.55) 100%)" }} />
       <Karaoke texto={p.hook} />
       <Display precio={p.precio} moneda={p.moneda} />
-      <div style={{ position: "absolute", left: 56, top: 200, padding: "10px 22px", borderRadius: 18, border: "3px solid #4de1ff", background: "rgba(10,6,24,0.6)", fontFamily: FUENTE, fontWeight: 800, fontSize: 42, color: "#fff", boxShadow: "0 0 24px #4de1ff88" }}>
+      {p.mostrar_find && (
+        <div style={{ position: "absolute", left: 56, top: 200, padding: "10px 22px", borderRadius: 18, border: "3px solid #4de1ff", background: "rgba(10,6,24,0.6)", fontFamily: FUENTE, fontWeight: 800, fontSize: 42, color: "#fff", boxShadow: "0 0 24px #4de1ff88" }}>
         FIND <span style={{ color: "#ffd23f" }}>#{p.find_n}</span>
       </div>
+      )}
       {Array.from({ length: PARED + BILLETES }, (_, i) => (
         <Sequence key={i} from={i * PASO} layout="none">
           <Audio src={staticFile("sfx/tic.wav")} volume={0.5} />

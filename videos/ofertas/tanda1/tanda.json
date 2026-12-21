@@ -1,0 +1,65 @@
+[
+  {
+    "nombre": "af1-podio-en",
+    "intro": {
+      "comp": "Podio",
+      "props": {
+        "hook": "Did you know these all-white Air Force 1s cost under $12?",
+        "find_n": 4,
+        "mostrar_find": false,
+        "fotoArchivo": "producto-6.png"
+      }
+    },
+    "find": "ofertas/tanda1/af1-podio-en.json",
+    "voz": "public/voz-af1-podio-en.wav",
+    "cruce": 0.3
+  },
+  {
+    "nombre": "af1-bloques-es",
+    "intro": {
+      "comp": "Bloques",
+      "props": {
+        "hook": "¿Sabías que estas Air Force 1 blancas salen menos de 12 dólares?",
+        "find_n": 5,
+        "mostrar_find": false,
+        "fotoArchivo": "producto-6.png",
+        "estilo": "liminal"
+      }
+    },
+    "find": "ofertas/tanda1/af1-bloques-es.json",
+    "voz": "public/voz-af1-bloques-es.wav",
+    "cruce": 0.3
+  },
+  {
+    "nombre": "hellstar-calle-en",
+    "intro": {
+      "comp": "Calle",
+      "props": {
+        "hook": "If you're buying your first Hellstar hoodie, watch this first",
+        "find_n": 6,
+        "mostrar_find": false,
+        "fotoArchivo": "producto-8.png"
+      }
+    },
+    "find": "ofertas/tanda1/hellstar-calle-en.json",
+    "voz": "public/voz-hellstar-calle-en.wav",
+    "cruce": 0.3
+  },
+  {
+    "nombre": "chromehearts-contador-en",
+    "intro": {
+      "comp": "Contador",
+      "props": {
+        "hook": "Why does a hoodie with crosses cost $800?",
+        "find_n": 7,
+        "mostrar_find": false,
+        "fotoArchivo": "producto-7.png",
+        "precio": "800",
+        "moneda": "$"
+      }
+    },
+    "find": "ofertas/tanda1/chromehearts-contador-en.json",
+    "voz": "public/voz-chromehearts-contador-en.wav",
+    "cruce": 0.3
+  }
+]

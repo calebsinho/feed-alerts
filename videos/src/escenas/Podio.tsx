@@ -10,7 +10,7 @@ import { Karaoke, Luces, useTextura } from "../Bloques";
 // Podio: 3 pisos que se arman bloque a bloque en espiral mientras la cámara baja girando
 // desde arriba; apagón, parpadeo y la zapa sube con resorte, haz de luz y aro de neón.
 // Dura 3 s (72 cuadros). Sirve de intro corta para "¿Sabías que…?" / "Si tuviera que empezar de 0…".
-export type PodioProps = { hook: string; find_n: number; fotoArchivo?: string; acento?: string };
+export type PodioProps = { mostrar_find?: boolean; hook: string; find_n: number; fotoArchivo?: string; acento?: string };
 
 export const PODIO_CUADROS = 72;
 const PASO = 2;
@@ -211,9 +211,11 @@ export const PodioVideo: React.FC<PodioProps> = (p) => {
       </ThreeCanvas>
       <AbsoluteFill style={{ background: "radial-gradient(90% 65% at 50% 50%, transparent 60%, rgba(0,0,0,0.55) 100%)" }} />
       <Karaoke texto={p.hook} />
-      <div style={{ position: "absolute", left: 56, top: 200, padding: "10px 22px", borderRadius: 18, border: "3px solid #4de1ff", background: "rgba(10,6,24,0.6)", fontFamily: FUENTE, fontWeight: 800, fontSize: 42, color: "#fff", boxShadow: "0 0 24px #4de1ff88" }}>
+      {p.mostrar_find && (
+        <div style={{ position: "absolute", left: 56, top: 200, padding: "10px 22px", borderRadius: 18, border: "3px solid #4de1ff", background: "rgba(10,6,24,0.6)", fontFamily: FUENTE, fontWeight: 800, fontSize: 42, color: "#fff", boxShadow: "0 0 24px #4de1ff88" }}>
         FIND <span style={{ color: "#ffd23f" }}>#{p.find_n}</span>
       </div>
+      )}
       {Array.from({ length: n }, (_, i) => (
         <Sequence key={i} from={i * PASO} layout="none">
           <Audio src={staticFile("sfx/tic.wav")} volume={0.55} />

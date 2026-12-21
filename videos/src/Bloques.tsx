@@ -22,7 +22,7 @@ import { Persona, TipoPersona } from "./Personas";
 // Estante que se arma bloque a bloque: bordes de neón, se pinta, se apaga, se prende
 // y aparece el producto arriba. Estilo 3D de dibujo animado con brillo (bloom).
 export type Estilo = "ciudad" | "pieza" | "tienda" | "liminal" | "atardecer";
-export type BloquesProps = { hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string; persona?: TipoPersona; personaColor?: string; personaOjos?: boolean };
+export type BloquesProps = { mostrar_find?: boolean; hook: string; find_n: number; fotoArchivo?: string; estilo?: Estilo; acento?: string; persona?: TipoPersona; personaColor?: string; personaOjos?: boolean };
 
 // Cada ambiente: fondo, niebla, piso y color de neón por defecto. El estante siempre es grafito.
 const AMBIENTES: Record<Estilo, { fondo: string; niebla: [number, number]; piso: string; acento: string; luz: number; grilla?: [string, string] }> = {
@@ -410,7 +410,8 @@ export const BloquesVideo: React.FC<BloquesProps> = (p) => {
       </ThreeCanvas>
       <AbsoluteFill style={{ background: "radial-gradient(90% 65% at 50% 50%, transparent 60%, rgba(0,0,0,0.55) 100%)" }} />
       <Karaoke texto={p.hook} />
-      <div
+      {p.mostrar_find && (
+        <div
         style={{
           position: "absolute",
           left: 56,
@@ -428,6 +429,7 @@ export const BloquesVideo: React.FC<BloquesProps> = (p) => {
       >
         FIND <span style={{ color: "#ffd23f" }}>#{p.find_n}</span>
       </div>
+      )}
       {Array.from({ length: n }, (_, i) => (
         <Sequence key={i} from={i * PASO} layout="none">
           <Audio src={staticFile("sfx/tic.wav")} volume={0.55} />

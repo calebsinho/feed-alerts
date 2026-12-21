@@ -11,6 +11,7 @@ export type Escena = {
 export type Oferta = {
   idioma: "es" | "en";
   find_n: number;
+  mostrar_find?: boolean; // etiqueta "FIND #N" arriba a la izquierda: oculta salvo true
   hook: string;
   hook_b?: string;
   precio_antes?: string;
