@@ -3309,35 +3309,42 @@
    "usd": 17.07,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Bolso Chanel de Cuero",
+   "link": "https://t.me/DavidTheTester/2257",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.51,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Estampados Infantiles Stone Island",
+   "link": "https://t.me/canfansoopbuy/7435",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.14,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry scarf",
+   "link": "https://t.me/cssbuyfinds/513526",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7564762576": 1797859842.2294846,
-  "txt:articolo|price$8.65": 1797859842.2294846,
-  "txt:balenciaga fur slides|price$18.03": 1797859842.2294846,
-  "item:weidian:7910521416": 1797859842.2294846,
-  "txt:repshub  repshub official store product moncler maya down jacket nfc offer price 16 usfans link kakobuy link oopbuy link any tro|repshubofficialstoreproductmonclermayadownjacket,nfcofferpri": 1797859842.2294846,
-  "item:weidian:7848487822": 1797859842.2294846,
-  "txt:repshub  repshub official store product numeris chanel alo dior b25 hermes shoes offer price 18 usfans link kakobuy link oopbuy |repshubofficialstoreproductnumerischanelalodiorb25hermesshoe": 1797859842.2294846,
-  "item:weidian:7854481214": 1797859842.2294846,
-  "txt:repshub  repshub official store product airpods all series offer price 7 usfans link kakobuy link oopbuy link any trouble follow|repshubofficialstoreproductairpodsallseriesofferprice7$usfan": 1797859842.2294846,
-  "txt:27 28 manchester city home kids yupoo cheap soccer jerseys|2728manchestercityhomekidsyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:27 28 manchester city away kids yupoo cheap soccer jerseys|2728manchestercityawaykidsyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 lens special kids yupoo cheap soccer jerseys|2627lensspecialkidsyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:real madrid goalkeeper retro yupoo cheap soccer jerseys|realmadridgoalkeeperretroyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:2026 palmeiras v estudiantes yupoo cheap soccer jerseys|2026palmeirasvestudiantesyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 inter milan special yupoo cheap soccer jerseys|2627intermilanspecialyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 nurnberg special yupoo cheap soccer jerseys|2627nurnbergspecialyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 vasco special yupoo cheap soccer jerseys|2627vascospecialyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 pisa sc home yupoo cheap soccer jerseys|2627pisaschomeyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 flamengo training women yupoo cheap soccer jerseys|2627flamengotrainingwomenyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 brazil women yupoo cheap soccer jerseys|2627brazilwomenyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 vasco yupoo cheap soccer jerseys|2627vascoyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 saint etienne special yupoo cheap soccer jerseys|2627saintetiennespecialyupoocheapsoccerjerseys": 1797859842.2294846,
-  "txt:26 27 nuremberg special yupoo cheap soccer jerseys|2627nurembergspecialyupoocheapsoccerjerseys": 1797859842.2294846,
   "item:weidian:7549208611": 1797860419.6413069,
   "txt:tnf beanie|price8$": 1797860419.6413069,
   "item:weidian:7902363387": 1797860419.6413069,
@@ -3366,7 +3373,11 @@
   "item:weidian:7934181575": 1797862816.7518306,
   "txt:carhartt jordan hoodies jackets zip up hoodies polo style jackets sweatshirts|price14.77$": 1797862816.7518306,
   "txt:burberry puffer tee hoodie polo shorts|precio10.26€": 1797863438.9836247,
-  "txt:air force asics amiri aj4 mc queen dior lv louis vuitton new balance shoes|price15.98€": 1797863438.9836247
+  "txt:air force asics amiri aj4 mc queen dior lv louis vuitton new balance shoes|price15.98€": 1797863438.9836247,
+  "txt:chic bolso chanel de cuero|chicbolsochaneldecuerochanelbolso,bolsocuero,bolsomujer,bols": 1797863682.575325,
+  "txt:estampados infantiles stone island|estampadosinfantilesstoneislandcamisetasnino,bordadobrasil,s": 1797863682.575325,
+  "item:weidian:7290064110": 1797863682.575325,
+  "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1797863682.575325
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -8403,6 +8414,14 @@
     "267669623",
     "267669617",
     "267669607",
+    "267682674",
+    "267682669",
+    "267682658",
+    "267682652",
+    "267682647",
+    "267682641",
+    "267682637",
+    "267682541",
     "267539795",
     "267539788",
     "267539778",
@@ -8624,15 +8643,7 @@
     "267397314",
     "267397308",
     "267397304",
-    "267397298",
-    "267397294",
-    "267397286",
-    "267397427",
-    "267374347",
-    "267374300",
-    "267374295",
-    "267374282",
-    "267374272"
+    "267397298"
    ],
    "init": true,
    "cats_done": [
@@ -22303,6 +22314,7 @@
     "233005052",
     "233001963",
     "231526766",
+    "261444726",
     "260784568",
     "264018777",
     "266650757",
@@ -22325,7 +22337,6 @@
     "255174417",
     "257431798",
     "261325629",
-    "262640598",
     "245819105",
     "248454043",
     "266244546",
@@ -22347,6 +22358,7 @@
     "248454035",
     "245819785",
     "245819019",
+    "262640598",
     "255174435",
     "266465246",
     "261332347",
@@ -32250,6 +32262,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267682497",
     "267681313",
     "267680309",
     "267679483",
@@ -32272,7 +32285,6 @@
     "267570547",
     "267570007",
     "267569920",
-    "267569670",
     "190833797",
     "183049891",
     "183049563",
@@ -32333,6 +32345,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267569670",
     "267569324",
     "267569145",
     "267568922",
@@ -32530,8 +32543,7 @@
     "267101094",
     "267100453",
     "267099802",
-    "267099411",
-    "267099075"
+    "267099411"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -33664,6 +33676,14 @@
     "239532340",
     "239532326",
     "239532277",
+    "267682592",
+    "267682538",
+    "267682386",
+    "267682322",
+    "267682294",
+    "267682258",
+    "267682197",
+    "267682140",
     "267682109",
     "267682064",
     "267682003",
@@ -33679,14 +33699,6 @@
     "267681276",
     "267681214",
     "267681086",
-    "267681049",
-    "267681006",
-    "267680932",
-    "267680854",
-    "267680779",
-    "267680729",
-    "267680679",
-    "267680584",
     "256441442",
     "256441429",
     "256441414",
@@ -33733,6 +33745,14 @@
     "258305140",
     "257642856",
     "257642846",
+    "267681049",
+    "267681006",
+    "267680932",
+    "267680854",
+    "267680779",
+    "267680729",
+    "267680679",
+    "267680584",
     "267680541",
     "267680494",
     "267680460",
@@ -40929,8 +40949,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 74,
- "tandas": {},
+ "yupoo_cursor": 35,
+ "tandas": {
+  "apple airpods": [
+   {
+    "start": 1797863682.575325,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-21",
   "src": {
@@ -41804,7 +41834,8 @@
     "Borgfind/1431",
     "Borgfind/1432",
     "Borgfind/1433",
-    "Borgfind/1434"
+    "Borgfind/1434",
+    "Borgfind/1435"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2101",
@@ -41815,7 +41846,8 @@
     "cnfans_repscommunity/2106",
     "cnfans_repscommunity/2107",
     "cnfans_repscommunity/2108",
-    "cnfans_repscommunity/2109"
+    "cnfans_repscommunity/2109",
+    "cnfans_repscommunity/2110"
    ],
    "tg:borgfinds": [
     "borgfinds/927651",
@@ -41927,7 +41959,8 @@
     "hacoouk/219428",
     "hacoouk/219429",
     "hacoouk/219439",
-    "hacoouk/219449"
+    "hacoouk/219449",
+    "hacoouk/219459"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -42413,7 +42446,10 @@
     "compartiendolinkshacoo/34324",
     "compartiendolinkshacoo/34325",
     "compartiendolinkshacoo/34326",
-    "compartiendolinkshacoo/34327"
+    "compartiendolinkshacoo/34327",
+    "compartiendolinkshacoo/34328",
+    "compartiendolinkshacoo/34329",
+    "compartiendolinkshacoo/34330"
    ],
    "tg:fashionrep": [
     "FashionRep/676729",
@@ -43211,7 +43247,8 @@
     "SaramartHacooLinks/13675"
    ],
    "yupoo:guangzhouyunying": [
-    "yupoo:guangzhouyunying:260784568"
+    "yupoo:guangzhouyunying:260784568",
+    "yupoo:guangzhouyunying:261444726"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267654904"
@@ -43499,7 +43536,8 @@
     "yupoo:repsunofficial:267678721",
     "yupoo:repsunofficial:267679483",
     "yupoo:repsunofficial:267680309",
-    "yupoo:repsunofficial:267681313"
+    "yupoo:repsunofficial:267681313",
+    "yupoo:repsunofficial:267682497"
    ],
    "yupoo:hotclubjersey": [
     "yupoo:hotclubjersey:267668374",
