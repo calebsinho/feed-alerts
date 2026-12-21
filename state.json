@@ -2639,23 +2639,22 @@
    "usd": 8.55,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Cars x Crocs",
+   "link": "https://t.me/usfansfindofficial/348514",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.85,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7891439617": 1797851416.2942405,
-  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1797851416.2942405,
-  "txt:chrome hearts glasses lv prada sunglasses|price3€": 1797851416.2942405,
-  "item:weidian:7921319073": 1797851416.2942405,
-  "txt:dar dar ticle dior prada louis vuitton burberry windbreaker jackets puffer down jacket price 8 hipobuy link usfans link kako|price€8": 1797851416.2942405,
-  "item:weidian:7894445708": 1797851416.2942405,
-  "txt:repshub  repshub official store product polo ralph lauren rl nike socks offer price 2 usfans link kakobuy link oopbuy link any t|repshubofficialstoreproductpoloralphlaurenrlnikesocksofferpr": 1797851416.2942405,
-  "item:weidian:7907439421": 1797851416.2942405,
-  "txt:repshub  repshub official store product moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl|repshubofficialstoreproductmoncler,lvlouisvuitton,stoneislan": 1797851416.2942405,
-  "item:weidian:7891289247": 1797851416.2942405,
-  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods high quality offer price 2 usfans li|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1797851416.2942405,
   "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetastone,camisetastone,stoneis": 1797852018.4876232,
   "item:weidian:7879082400": 1797852018.4876232,
   "txt:rimowa phone case goyard coach stone island phone case|price$2": 1797852018.4876232,
@@ -2683,7 +2682,9 @@
   "item:weidian:7653907677": 1797854425.916799,
   "txt:darticle|price€9": 1797854425.916799,
   "item:weidian:7906928514": 1797854425.916799,
-  "txt:darticle|price€8": 1797854425.916799
+  "txt:darticle|price€8": 1797854425.916799,
+  "item:weidian:7755126654": 1797855031.467043,
+  "txt:cars x crocs|price$9.85": 1797855031.467043
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -13259,6 +13260,13 @@
     "257143824",
     "257147137",
     "257144330",
+    "267666511",
+    "267665996",
+    "267665528",
+    "267665266",
+    "267664996",
+    "267664745",
+    "267664519",
     "267664333",
     "267664184",
     "267663980",
@@ -13275,13 +13283,6 @@
     "267653741",
     "267653523",
     "267653328",
-    "267653154",
-    "267652850",
-    "267652672",
-    "267652420",
-    "267652224",
-    "267652049",
-    "267651866",
     "262299678",
     "262269458",
     "261652002",
@@ -13322,6 +13323,13 @@
     "166250033",
     "166249897",
     "166249834",
+    "267653154",
+    "267652850",
+    "267652672",
+    "267652420",
+    "267652224",
+    "267652049",
+    "267651866",
     "267651599",
     "267651412",
     "267651143",
@@ -13364,14 +13372,7 @@
     "267051706",
     "267081040",
     "267080715",
-    "267080535",
-    "267080374",
-    "267080200",
-    "267080015",
-    "267079854",
-    "267079104",
-    "267078914",
-    "267078737"
+    "267080535"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -21219,6 +21220,7 @@
     "259563034",
     "258392432",
     "258454690",
+    "267634888",
     "267243360",
     "266653678",
     "266113549",
@@ -40133,18 +40135,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 42,
- "tandas": {
-  "apple airpods": [
-   {
-    "start": 1797853218.1933808,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 124,
+ "tandas": {},
  "flood": {
   "day": "2026-12-21",
   "src": {
@@ -40983,7 +40975,8 @@
     "Borgfind/1429",
     "Borgfind/1430",
     "Borgfind/1431",
-    "Borgfind/1432"
+    "Borgfind/1432",
+    "Borgfind/1433"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2101",
@@ -40992,7 +40985,8 @@
     "cnfans_repscommunity/2104",
     "cnfans_repscommunity/2105",
     "cnfans_repscommunity/2106",
-    "cnfans_repscommunity/2107"
+    "cnfans_repscommunity/2107",
+    "cnfans_repscommunity/2108"
    ],
    "tg:borgfinds": [
     "borgfinds/927651",
@@ -41001,7 +40995,18 @@
     "borgfinds/927654",
     "borgfinds/927655",
     "borgfinds/927656",
-    "borgfinds/927657"
+    "borgfinds/927657",
+    "borgfinds/927658",
+    "borgfinds/927659",
+    "borgfinds/927660",
+    "borgfinds/927661",
+    "borgfinds/927662",
+    "borgfinds/927663",
+    "borgfinds/927664",
+    "borgfinds/927665",
+    "borgfinds/927666",
+    "borgfinds/927667",
+    "borgfinds/927668"
    ],
    "yupoo:charlesking77": [
     "yupoo:charlesking77:267606953",
@@ -41081,7 +41086,8 @@
     "hacoouk/219414",
     "hacoouk/219415",
     "hacoouk/219416",
-    "hacoouk/219426"
+    "hacoouk/219426",
+    "hacoouk/219428"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -41736,7 +41742,8 @@
     "enlaces_hacoo/38573",
     "enlaces_hacoo/38580",
     "enlaces_hacoo/38589",
-    "enlaces_hacoo/38595"
+    "enlaces_hacoo/38595",
+    "enlaces_hacoo/38604"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267626768",
@@ -42417,11 +42424,19 @@
     "yupoo:repbox:267660289"
    ],
    "yupoo:godfather-studio": [
-    "yupoo:godfather-studio:267634910"
+    "yupoo:godfather-studio:267634910",
+    "yupoo:godfather-studio:267634888"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348223",
-    "usfansfindofficial/348226"
+    "usfansfindofficial/348226",
+    "usfansfindofficial/348502",
+    "usfansfindofficial/348505",
+    "usfansfindofficial/348508",
+    "usfansfindofficial/348511",
+    "usfansfindofficial/348514",
+    "usfansfindofficial/348517",
+    "usfansfindofficial/348520"
    ]
   },
   "sent": [
@@ -42476,7 +42491,8 @@
    "tg:findslovegobuyy97",
    "tg:repfound",
    "yupoo:joyjerseys",
-   "tg:cnfans_official_channel"
+   "tg:cnfans_official_channel",
+   "tg:usfansfindofficial"
   ],
   "blocked": [
    "tg:dress_and_more",
