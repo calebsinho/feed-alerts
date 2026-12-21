@@ -2329,29 +2329,42 @@
    "usd": 12.46,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "TNF Beanie",
+   "link": "https://t.me/hoobuyfindsw/820101",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Mea",
+   "link": "https://t.me/cssbuyfinds/513525",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.1,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/42820",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.3,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7840998829": 1797846620.377829,
-  "txt:darticle|price€15": 1797846620.377829,
-  "item:weidian:7653907677": 1797846620.377829,
-  "txt:darticle|price€9": 1797846620.377829,
-  "item:weidian:7906928514": 1797846620.377829,
-  "txt:darticle|price€8": 1797846620.377829,
-  "item:weidian:7916193065": 1797846620.377829,
-  "txt:gallery dept hoodie sweatshirt|price$9.68": 1797846620.377829,
-  "item:weidian:7916267957": 1797846620.377829,
-  "txt:louis vuitton prada gucci canada goose chrome hearts north archaeopteryx hat scarf beanie wool hat hat and scarf set knitted hat|price$6.32": 1797846620.377829,
-  "item:weidian:7919292266": 1797846620.377829,
-  "txt:burberry ralph lauren c p company moose knuckles bomber canada goose chilliwack bomber moncler parajumpers pjs jayden tyrik elysis|price$20.28": 1797846620.377829,
-  "item:weidian:7916250161": 1797846620.377829,
-  "txt:nike air jordan aj4 air force 1 af1 asics gel nyc asics gel kayano 14 dior b22 b30 b25 lv louis vuitton trainer skate prada off white|price$12.18": 1797846620.377829,
-  "txt:goyard wallet card pack storage bag travel bag 40 styles|price8.68€": 1797846620.377829,
-  "item:weidian:7937484000": 1797846620.377829,
-  "txt:120y em batch n k air max 95 special offers series collection|120yembatchnkairmax95specialoffersseriescollection": 1797846620.377829,
   "item:weidian:7811075875": 1797847225.44691,
   "txt:air jordan 5|price$23": 1797847225.44691,
   "item:weidian:7823478782": 1797847225.44691,
@@ -2426,7 +2439,12 @@
   "txt:articolo|price$8.65": 1797849620.9820118,
   "item:weidian:7275471569": 1797849620.9820118,
   "txt:chrome hearts jeans|price15.38$": 1797849620.9820118,
-  "txt:burberry prada lacoste waist bag shoulder bag|price11.66€": 1797849620.9820118
+  "txt:burberry prada lacoste waist bag shoulder bag|price11.66€": 1797849620.9820118,
+  "item:weidian:7549208611": 1797850237.3923597,
+  "txt:tnf beanie|price8$": 1797850237.3923597,
+  "item:weidian:7902363387": 1797850237.3923597,
+  "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1797850237.3923597,
+  "txt:groupe de discussion|groupedediscussiondiormonclerlvburberryguccipradatshirt19€lo": 1797850237.3923597
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -12444,6 +12462,7 @@
     "173041459",
     "172689016",
     "173153543",
+    "267659553",
     "266468009",
     "266466993",
     "266466608",
@@ -15100,6 +15119,9 @@
     "207932091",
     "207932043",
     "207931871",
+    "267659230",
+    "267659220",
+    "267659210",
     "260049004",
     "260048964",
     "222076431",
@@ -24117,6 +24139,15 @@
     "246827037",
     "246826989",
     "246826961",
+    "267659912",
+    "267659871",
+    "267659800",
+    "267659741",
+    "267659711",
+    "267659679",
+    "267659652",
+    "267659612",
+    "267659566",
     "266771320",
     "266771276",
     "266771225",
@@ -24131,15 +24162,7 @@
     "266770719",
     "266770645",
     "266770208",
-    "266770122",
     "266770023",
-    "266769932",
-    "266769861",
-    "266769797",
-    "266769707",
-    "266769618",
-    "266769564",
-    "266769533",
     "266769500",
     "266769468",
     "265135378",
@@ -24156,6 +24179,14 @@
     "265134369",
     "265134314",
     "265134262",
+    "266770122",
+    "266769932",
+    "266769861",
+    "266769797",
+    "266769707",
+    "266769618",
+    "266769564",
+    "266769533",
     "265134212"
    ],
    "cats_done": [
@@ -30686,6 +30717,14 @@
     "201182912",
     "201182898",
     "209735844",
+    "267659926",
+    "267659903",
+    "267659875",
+    "267659856",
+    "267659816",
+    "267659780",
+    "267659754",
+    "267659689",
     "267375090",
     "267375076",
     "267375010",
@@ -39780,17 +39819,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 236,
+ "yupoo_cursor": 197,
  "tandas": {
-  "nike p nike x nocta hot step 2shox tlshox ride 2air max plusair max 95air max 90 shoes": [
-   {
-    "start": 1797848418.3362715,
-    "first": "6000",
-    "lo": 6000,
-    "hi": 6000,
-    "src": null
-   }
-  ],
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
     "start": 1797849047.1041925,
@@ -40570,7 +40600,12 @@
     "hoobuyfindsw/820094",
     "hoobuyfindsw/820095",
     "hoobuyfindsw/820096",
-    "hoobuyfindsw/820097"
+    "hoobuyfindsw/820097",
+    "hoobuyfindsw/820098",
+    "hoobuyfindsw/820101",
+    "hoobuyfindsw/820104",
+    "hoobuyfindsw/820108",
+    "hoobuyfindsw/820112"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/104920",
@@ -40591,7 +40626,12 @@
     "cnfansssfinds/104935",
     "cnfansssfinds/104936",
     "cnfansssfinds/104937",
-    "cnfansssfinds/104938"
+    "cnfansssfinds/104938",
+    "cnfansssfinds/104939",
+    "cnfansssfinds/104942",
+    "cnfansssfinds/104945",
+    "cnfansssfinds/104949",
+    "cnfansssfinds/104953"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/533327",
@@ -41272,7 +41312,17 @@
     "findslovegobuyy97/42800",
     "findslovegobuyy97/42801",
     "findslovegobuyy97/42805",
-    "findslovegobuyy97/42810"
+    "findslovegobuyy97/42810",
+    "findslovegobuyy97/42811",
+    "findslovegobuyy97/42812",
+    "findslovegobuyy97/42813",
+    "findslovegobuyy97/42814",
+    "findslovegobuyy97/42815",
+    "findslovegobuyy97/42816",
+    "findslovegobuyy97/42817",
+    "findslovegobuyy97/42818",
+    "findslovegobuyy97/42819",
+    "findslovegobuyy97/42820"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/735978",
@@ -41328,7 +41378,8 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38548",
     "enlaces_hacoo/38549",
-    "enlaces_hacoo/38550"
+    "enlaces_hacoo/38550",
+    "enlaces_hacoo/38558"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267626768",
@@ -41475,7 +41526,13 @@
     "COSTPRICEBUY/170495",
     "COSTPRICEBUY/170500",
     "COSTPRICEBUY/170504",
-    "COSTPRICEBUY/170508"
+    "COSTPRICEBUY/170508",
+    "COSTPRICEBUY/170515",
+    "COSTPRICEBUY/170519",
+    "COSTPRICEBUY/170523",
+    "COSTPRICEBUY/170527",
+    "COSTPRICEBUY/170531",
+    "COSTPRICEBUY/170534"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76647",
@@ -41833,12 +41890,56 @@
     "cssbuyfinds/513512",
     "cssbuyfinds/513513",
     "cssbuyfinds/513514",
-    "cssbuyfinds/513515"
+    "cssbuyfinds/513515",
+    "cssbuyfinds/513516",
+    "cssbuyfinds/513517",
+    "cssbuyfinds/513518",
+    "cssbuyfinds/513519",
+    "cssbuyfinds/513520",
+    "cssbuyfinds/513521",
+    "cssbuyfinds/513522",
+    "cssbuyfinds/513523",
+    "cssbuyfinds/513524",
+    "cssbuyfinds/513525"
    ],
    "yupoo:chaopaiku": [
     "yupoo:chaopaiku:267658797",
     "yupoo:chaopaiku:267658807",
-    "yupoo:chaopaiku:267658814"
+    "yupoo:chaopaiku:267658814",
+    "yupoo:chaopaiku:267659210",
+    "yupoo:chaopaiku:267659220",
+    "yupoo:chaopaiku:267659230"
+   ],
+   "tg:hacooeu": [
+    "hacooeu/28960"
+   ],
+   "tg:repfound": [
+    "repfound/68046",
+    "repfound/68047"
+   ],
+   "yupoo:amiparis": [
+    "yupoo:amiparis:267659553"
+   ],
+   "yupoo:joyjerseys": [
+    "yupoo:joyjerseys:267659566",
+    "yupoo:joyjerseys:267659612",
+    "yupoo:joyjerseys:267659652",
+    "yupoo:joyjerseys:267659679",
+    "yupoo:joyjerseys:267659711",
+    "yupoo:joyjerseys:267659741",
+    "yupoo:joyjerseys:267659800",
+    "yupoo:joyjerseys:267659871",
+    "yupoo:joyjerseys:267659912"
+   ],
+   "yupoo:repbox": [
+    "yupoo:repbox:267659689",
+    "yupoo:repbox:267659754",
+    "yupoo:repbox:267659780",
+    "yupoo:repbox:267659816",
+    "yupoo:repbox:267659856",
+    "yupoo:repbox:267659875",
+    "yupoo:repbox:267659903",
+    "yupoo:repbox:267659926"
    ]
   },
   "sent": [
@@ -41888,7 +41989,9 @@
    "tg:canfansoopbuy",
    "tg:hipobuyfindsesp",
    "tg:hacoo_findss",
-   "tg:daubuyfinds"
+   "tg:daubuyfinds",
+   "tg:cssbuyfinds",
+   "tg:findslovegobuyy97"
   ],
   "blocked": [
    "tg:dress_and_more",
