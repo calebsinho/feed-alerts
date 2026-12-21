@@ -4139,15 +4139,22 @@
    "usd": 10.34,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/172",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.8,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:universal top find|price3.53$": 1797883632.806214,
-  "txt:universal top find|price8.09$": 1797883632.806214,
-  "txt:universal top find|price18.58$": 1797883632.806214,
   "txt:chic cinturon miu miu|chiccinturonmiumiumiumiucinturon,cinturonmiumiu,miucinturon,": 1797885620.8039405,
   "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797885620.8039405,
   "item:weidian:7889215211": 1797886217.9861305,
@@ -4159,7 +4166,9 @@
   "item:weidian:7889271649": 1797886217.9861305,
   "txt:zalerxfinds|price13.63€": 1797886217.9861305,
   "item:weidian:7892487734": 1797886217.9861305,
-  "txt:zalerxfinds|price9.68€": 1797886217.9861305
+  "txt:zalerxfinds|price9.68€": 1797886217.9861305,
+  "item:weidian:7934088477": 1797887415.018044,
+  "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797887415.018044
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -8918,6 +8927,11 @@
    "cats_at": 1797840042.3867805,
    "seen": [
     "254487266",
+    "245097838",
+    "245097903",
+    "244579234",
+    "244579287",
+    "239943741",
     "239944012",
     "244579022",
     "244578971",
@@ -9033,11 +9047,6 @@
     "188596871",
     "219631134",
     "219631571",
-    "219630923",
-    "214894694",
-    "213225079",
-    "211393190",
-    "216889905",
     "258204558",
     "263070142",
     "133137577",
@@ -9090,6 +9099,11 @@
     "262844958",
     "261551681",
     "261551443",
+    "219630923",
+    "214894694",
+    "213225079",
+    "211393190",
+    "216889905",
     "198314695",
     "165224493",
     "219164116",
@@ -41917,7 +41931,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 73,
+ "yupoo_cursor": 34,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -43661,7 +43675,12 @@
     "kakobuyfindd/162",
     "kakobuyfindd/163",
     "kakobuyfindd/164",
-    "kakobuyfindd/165"
+    "kakobuyfindd/165",
+    "kakobuyfindd/169",
+    "kakobuyfindd/170",
+    "kakobuyfindd/171",
+    "kakobuyfindd/172",
+    "kakobuyfindd/173"
    ],
    "tg:usfansitems": [
     "usfansitems/147",
@@ -43673,7 +43692,12 @@
     "usfansitems/156",
     "usfansitems/157",
     "usfansitems/158",
-    "usfansitems/159"
+    "usfansitems/159",
+    "usfansitems/163",
+    "usfansitems/164",
+    "usfansitems/165",
+    "usfansitems/166",
+    "usfansitems/167"
    ],
    "tg:kakobuysfindss": [
     "kakobuysfindss/149",
@@ -43685,7 +43709,12 @@
     "kakobuysfindss/158",
     "kakobuysfindss/159",
     "kakobuysfindss/160",
-    "kakobuysfindss/161"
+    "kakobuysfindss/161",
+    "kakobuysfindss/165",
+    "kakobuysfindss/166",
+    "kakobuysfindss/167",
+    "kakobuysfindss/168",
+    "kakobuysfindss/169"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38548",
