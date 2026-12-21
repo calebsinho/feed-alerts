@@ -3819,6 +3819,56 @@
    "usd": 9.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "💥¥139+159（Mertra tracksuit Heather Grey/Black）",
+   "link": "https://hotdog-official.x.yupoo.com/albums/200255329?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💥¥139+159（Mertra Tracksuit Black/Grey）",
+   "link": "https://hotdog-official.x.yupoo.com/albums/200441093?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💥¥139+159（Mertra tracksuit Grey/Blue）",
+   "link": "https://hotdog-official.x.yupoo.com/albums/206218512?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💥¥139+159（Mertra Double cap sportswear sets｜Grey）",
+   "link": "https://hotdog-official.x.yupoo.com/albums/211394557?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💥¥139+159（Mertra Double cap sportswear sets｜Back",
+   "link": "https://hotdog-official.x.yupoo.com/albums/213225240?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 20.72,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3856,7 +3906,17 @@
   "item:weidian:7822155524": 1797874819.3691788,
   "txt:139 mertr pants heather grey|¥139mertrpantsheathergreyspecialdiscountlimitedstock": 1797874819.3691788,
   "item:weidian:7926423932": 1797875425.8471136,
-  "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797875425.8471136
+  "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797875425.8471136,
+  "item:weidian:7493642261": 1797876024.7776349,
+  "txt:139 159 mertra tracksuit heather grey black|¥139159mertratracksuitheathergreyblackspecialdiscountlimited": 1797876024.7776349,
+  "item:weidian:7494180119": 1797876024.7776349,
+  "txt:139 159 mertra tracksuit black grey|¥139159mertratracksuitblackgreyspecialdiscountlimitedstock": 1797876024.7776349,
+  "item:weidian:7521864571": 1797876024.7776349,
+  "txt:139 159 mertra tracksuit grey blue|¥139159mertratracksuitgreybluespecialdiscountlimitedstock": 1797876024.7776349,
+  "item:weidian:7557620873": 1797876024.7776349,
+  "txt:139 159 mertra double cap sportswear sets grey|¥139159mertradoublecapsportswearsetsgreyspecialdiscountlimit": 1797876024.7776349,
+  "item:weidian:7571735685": 1797876024.7776349,
+  "txt:139 159 mertra double cap sportswear sets back|¥139159mertradoublecapsportswearsetsbackspecialdiscountlimit": 1797876024.7776349
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -8615,6 +8675,11 @@
    "cats_at": 1797840042.3867805,
    "seen": [
     "254487266",
+    "200441093",
+    "200255329",
+    "213225240",
+    "211394557",
+    "206218512",
     "229976448",
     "248681106",
     "200632951",
@@ -8730,11 +8795,6 @@
     "134072571",
     "158520496",
     "135823227",
-    "166484419",
-    "179681550",
-    "171264932",
-    "151189197",
-    "171950649",
     "258204558",
     "263070142",
     "133137577",
@@ -8787,6 +8847,11 @@
     "262844958",
     "261551681",
     "261551443",
+    "166484419",
+    "179681550",
+    "171264932",
+    "151189197",
+    "171950649",
     "162362587",
     "175988904",
     "130280797",
@@ -37369,7 +37434,7 @@
      "AI*R JORDA*N 1 M*ID REA*L P*ICS"
     ]
    ],
-   "cats_at": 1797787871.5267417,
+   "cats_at": 1797876075.71115,
    "seen": [
     "165908408",
     "165908372",
@@ -41572,7 +41637,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 200,
+ "yupoo_cursor": 161,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -42743,7 +42808,9 @@
     "USFANS_OOPBUY_LITBUY/171798",
     "USFANS_OOPBUY_LITBUY/171802",
     "USFANS_OOPBUY_LITBUY/171806",
-    "USFANS_OOPBUY_LITBUY/171810"
+    "USFANS_OOPBUY_LITBUY/171810",
+    "USFANS_OOPBUY_LITBUY/171811",
+    "USFANS_OOPBUY_LITBUY/171812"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156545",
@@ -42770,7 +42837,8 @@
     "CNFans_Official_Channel/156611",
     "CNFans_Official_Channel/156615",
     "CNFans_Official_Channel/156619",
-    "CNFans_Official_Channel/156623"
+    "CNFans_Official_Channel/156623",
+    "CNFans_Official_Channel/156624"
    ],
    "tg:kakobuy": [
     "kakobuy/121421",
@@ -44237,7 +44305,8 @@
     "hacooesp/47620",
     "hacooesp/47621",
     "hacooesp/47622",
-    "hacooesp/47623"
+    "hacooesp/47623",
+    "hacooesp/47624"
    ],
    "tg:allreplica": [
     "allreplica/12491",
@@ -44498,7 +44567,12 @@
     "yupoo:hotdog-official:200632951",
     "yupoo:hotdog-official:229976448",
     "yupoo:hotdog-official:244262897",
-    "yupoo:hotdog-official:248681106"
+    "yupoo:hotdog-official:248681106",
+    "yupoo:hotdog-official:200255329",
+    "yupoo:hotdog-official:200441093",
+    "yupoo:hotdog-official:206218512",
+    "yupoo:hotdog-official:211394557",
+    "yupoo:hotdog-official:213225240"
    ],
    "tg:cnfansuniversal": [
     "cnfansuniversal/749773",
@@ -44705,7 +44779,9 @@
    "tg:repplug1",
    "tg:compartiendolinkshacoo",
    "tg:hacoolinkssesp",
-   "tg:enlaces_hacoo"
+   "tg:enlaces_hacoo",
+   "tg:cnfans_official_channel",
+   "tg:usfans_oopbuy_litbuy"
   ]
  }
 }
