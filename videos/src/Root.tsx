@@ -7,6 +7,8 @@ import comp from "../ofertas/comparacion-es.json";
 import { ComparacionVideo, T } from "./Comparacion";
 import { BloquesVideo } from "./Bloques";
 import { PodioVideo, PODIO_CUADROS } from "./escenas/Podio";
+import { CalleVideo, CALLE_CUADROS } from "./escenas/Calle";
+import { ContadorVideo, CONTADOR_CUADROS } from "./escenas/Contador";
 
 export const FPS = 24;
 
@@ -29,6 +31,24 @@ export const Root: React.FC = () => (
     fps={FPS}
     durationInFrames={PODIO_CUADROS}
     defaultProps={{ hook: "¿Sabías que esta suela tiene truco?", find_n: 3 }}
+  />
+  <Composition
+    id="Calle"
+    component={CalleVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={CALLE_CUADROS}
+    defaultProps={{ hook: "If you're buying your first hoodie, watch this first", find_n: 4 }}
+  />
+  <Composition
+    id="Contador"
+    component={ContadorVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={CONTADOR_CUADROS}
+    defaultProps={{ hook: "How much are you overpaying for a tracksuit?", find_n: 5, precio: "8.19", moneda: "US$" }}
   />
   <Composition
     id="Comparacion"
