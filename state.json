@@ -1399,6 +1399,116 @@
    "usd": 7.89,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/76655",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.65,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "💰(€24=199CNY)Dissipated Logo Wool SweatshirtItem ID:10000625",
+   "link": "https://andymade.x.yupoo.com/albums/218888808?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 25.64,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(€22=179CNY)Embroidered logo knitwear Item ID:10003862-S",
+   "link": "https://andymade.x.yupoo.com/albums/218888836?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(€24=199CNY)25SS Solid Color Logo Letter Hooded Long-Sleeve Sweatshirt Item ID:10007743-Z",
+   "link": "https://andymade.x.yupoo.com/albums/218888908?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 25.64,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(169CNY)High-elastic ribbed embroidered base layer shirt Item ID:10004135-S",
+   "link": "https://andymade.x.yupoo.com/albums/226749164?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 25.19,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(69CNY) New letter embroidered baseball cap Item ID:610004",
+   "link": "https://andymade.x.yupoo.com/albums/236249862?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(69CNY) New preppy style baseball cap with embroidered lettering Item ID:610006",
+   "link": "https://andymade.x.yupoo.com/albums/236250655?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(69CNY) Ralph baseball cap 1⃣ Item ID:610011",
+   "link": "https://andymade.x.yupoo.com/albums/236251593?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(69CNY) New York Yankees Item ID:610012",
+   "link": "https://andymade.x.yupoo.com/albums/236251773?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(69CNY) Los Angeles Dodgers Item ID:610014",
+   "link": "https://andymade.x.yupoo.com/albums/236252199?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(159CNY） Classic logo knit beanie Item ID:610649",
+   "link": "https://andymade.x.yupoo.com/albums/240643948?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.7,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1481,7 +1591,29 @@
   "item:weidian:7897261605": 1797841216.7509003,
   "txt:dior sweater|price7.89$": 1797841216.7509003,
   "item:weidian:7900123444": 1797841216.7509003,
-  "txt:moncler lv stone island ralph lauren ysl saint laurent cb cole buxton hoodie sweater|price7.89$": 1797841216.7509003
+  "txt:moncler lv stone island ralph lauren ysl saint laurent cb cole buxton hoodie sweater|price7.89$": 1797841216.7509003,
+  "item:weidian:7564762576": 1797841820.4697704,
+  "txt:articolo|price$8.65": 1797841820.4697704,
+  "item:weidian:7585750625": 1797841820.4697704,
+  "txt:24 199cny dissipated logo wool sweatshirtitem id 10000625|€24199cnydissipatedlogowoolsweatshirtitemid10000625discounte": 1797841820.4697704,
+  "item:weidian:7608013862": 1797841820.4697704,
+  "txt:22 179cny embroidered logo knitwear item id 10003862 s|€22179cnyembroideredlogoknitwearitemid10003862sdiscountedsto": 1797841820.4697704,
+  "item:weidian:7613517743": 1797841820.4697704,
+  "txt:24 199cny 25ss solid color logo letter hooded long sleeve sweatshirt item id 10007743 z|€24199cny25sssolidcolorlogoletterhoodedlongsleevesweatshirti": 1797841820.4697704,
+  "item:weidian:7619494135": 1797841820.4697704,
+  "txt:169cny high elastic ribbed embroidered base layer shirt item id 10004135 s|169cnyhighelasticribbedembroideredbaselayershirtitemid100041": 1797841820.4697704,
+  "item:weidian:7754843705": 1797841820.4697704,
+  "txt:69cny new letter embroidered baseball cap item id 610004|69cnynewletterembroideredbaseballcapitemid610004discountedst": 1797841820.4697704,
+  "item:weidian:7754847753": 1797841820.4697704,
+  "txt:69cny new preppy style baseball cap with embroidered lettering item id 610006|69cnynewpreppystylebaseballcapwithembroideredletteringitemid": 1797841820.4697704,
+  "item:weidian:7754761349": 1797841820.4697704,
+  "txt:69cny ralph baseball cap 1 item id 610011|69cnyralphbaseballcap1itemid610011discountedstock": 1797841820.4697704,
+  "item:weidian:7754749491": 1797841820.4697704,
+  "txt:69cny new york yankees item id 610012|69cnynewyorkyankeesitemid610012discountedstock": 1797841820.4697704,
+  "item:weidian:7754841933": 1797841820.4697704,
+  "txt:69cny los angeles dodgers item id 610014|69cnylosangelesdodgersitemid610014discountedstock": 1797841820.4697704,
+  "item:weidian:7782964946": 1797841820.4697704,
+  "txt:159cny classic logo knit beanie item id 610649|159cnyclassiclogoknitbeanieitemid610649discountedstock": 1797841820.4697704
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -7526,7 +7658,17 @@
     "213803512",
     "209019205",
     "189470809",
+    "267460950",
+    "267460971",
     "267460973",
+    "267591971",
+    "267591982",
+    "267591979",
+    "267591966",
+    "267591958",
+    "267591952",
+    "267591951",
+    "267591947",
     "267591943",
     "267591968",
     "267460965",
@@ -7681,17 +7823,7 @@
     "267460992",
     "267460981",
     "267460975",
-    "264830089",
-    "264830082",
-    "264830093",
-    "264830087",
-    "264830109",
-    "264830102",
-    "264830112",
-    "264830116",
-    "264830129",
-    "264830115",
-    "264830130"
+    "264830089"
    ],
    "init": true,
    "cats_done": [
@@ -11587,7 +11719,6 @@
     "247529817",
     "218888873",
     "218888865",
-    "244080371",
     "265216617",
     "265216635",
     "265078567",
@@ -11618,24 +11749,25 @@
     "250513320",
     "218888825",
     "218888814",
-    "252797800",
-    "252797787",
-    "252796688",
-    "252796710",
-    "252796756",
-    "252797337",
-    "240007271",
-    "240006961",
-    "230851551",
-    "243065930",
-    "243065717",
-    "238392655",
-    "243217640",
-    "239770382",
     "236792278",
     "236792262",
     "236792274",
     "240644485",
+    "240643948",
+    "236251593",
+    "236251961",
+    "236251011",
+    "236250655",
+    "226749164",
+    "231361953",
+    "218888908",
+    "236250831",
+    "218888836",
+    "236252199",
+    "218888808",
+    "236252368",
+    "236249862",
+    "236251773",
     "266617038",
     "260974071",
     "250866741",
@@ -11702,6 +11834,32 @@
     "220380549",
     "216816415",
     "232152116",
+    "267333373",
+    "267479705",
+    "267472798",
+    "266871989",
+    "266868188",
+    "265574750",
+    "264954788",
+    "265076862",
+    "224067639",
+    "255639391",
+    "241090580",
+    "244080371",
+    "252797800",
+    "252797787",
+    "252796688",
+    "252796710",
+    "252796756",
+    "252797337",
+    "240007271",
+    "240006961",
+    "230851551",
+    "243065930",
+    "243065717",
+    "238392655",
+    "243217640",
+    "239770382",
     "265214189",
     "265215829",
     "265244026",
@@ -11711,8 +11869,6 @@
     "262916625",
     "262916449",
     "262916309",
-    "224067639",
-    "255639391",
     "243403929"
    ],
    "cats_done": [
@@ -11987,29 +12143,24 @@
     "257143824",
     "257147137",
     "257144330",
-    "267081040",
-    "267080715",
-    "267080535",
-    "267080374",
-    "267080200",
-    "267080015",
-    "267079854",
-    "267079104",
-    "267078914",
-    "267078737",
-    "267078484",
-    "267078193",
-    "267078053",
-    "267072551",
-    "267072363",
-    "267061658",
-    "267061579",
-    "267061502",
-    "267061367",
-    "267061247",
-    "267061096",
-    "267060979",
-    "267060759",
+    "267055236",
+    "267055073",
+    "267054938",
+    "267054793",
+    "267051706",
+    "266532705",
+    "266532268",
+    "264791898",
+    "264480989",
+    "264312284",
+    "262658991",
+    "262658898",
+    "262658775",
+    "261928939",
+    "261605971",
+    "260765987",
+    "259114771",
+    "246830335",
     "262299678",
     "262269458",
     "261652002",
@@ -12050,6 +12201,29 @@
     "166250033",
     "166249897",
     "166249834",
+    "267081040",
+    "267080715",
+    "267080535",
+    "267080374",
+    "267080200",
+    "267080015",
+    "267079854",
+    "267079104",
+    "267078914",
+    "267078737",
+    "267078484",
+    "267078193",
+    "267078053",
+    "267072551",
+    "267072363",
+    "267061658",
+    "267061579",
+    "267061502",
+    "267061367",
+    "267061247",
+    "267061096",
+    "267060979",
+    "267060759",
     "267639469",
     "267639324",
     "267639216",
@@ -19603,6 +19777,8 @@
     "147608904",
     "147608727",
     "147608534",
+    "267642871",
+    "267642739",
     "267355785",
     "267355703",
     "267355493",
@@ -31464,6 +31640,7 @@
     "267100573",
     "267100401",
     "267100345",
+    "267100172",
     "267100152",
     "267100129",
     "267100083",
@@ -38572,7 +38749,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 20,
+ "yupoo_cursor": 220,
  "tandas": {
   "nike p nike x nocta hot step 2shox tlshox ride 2air max plusair max 95air max 90 shoes": [
    {
@@ -38590,6 +38767,96 @@
     "lo": 1977,
     "hi": 1977,
     "src": null
+   }
+  ],
+  "💰(€24=199cny)dissipated logo wool sweatshirtitem id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "10000625",
+    "lo": 10000625,
+    "hi": 10000625,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(€22=179cny)embroidered logo knitwear item id: -s": [
+   {
+    "start": 1797841820.4697704,
+    "first": "10003862",
+    "lo": 10003862,
+    "hi": 10003862,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(€24=199cny)25ss solid color logo letter hooded long-sleeve sweatshirt item id: -z": [
+   {
+    "start": 1797841820.4697704,
+    "first": "10007743",
+    "lo": 10007743,
+    "hi": 10007743,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(169cny)high-elastic ribbed embroidered base layer shirt item id: -s": [
+   {
+    "start": 1797841820.4697704,
+    "first": "110120",
+    "lo": 110120,
+    "hi": 10004135,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(69cny) new letter embroidered baseball cap item id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "610004",
+    "lo": 610004,
+    "hi": 610004,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(69cny) new preppy style baseball cap with embroidered lettering item id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "610007",
+    "lo": 610006,
+    "hi": 610008,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(69cny) ralph baseball cap 1⃣ item id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "610011",
+    "lo": 610011,
+    "hi": 610011,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(69cny) new york yankees item id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "610013",
+    "lo": 610012,
+    "hi": 610013,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(69cny) los angeles dodgers item id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "610015",
+    "lo": 610014,
+    "hi": 610015,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(159cny) classic logo knit beanie item id:": [
+   {
+    "start": 1797841820.4697704,
+    "first": "610649",
+    "lo": 610649,
+    "hi": 610649,
+    "src": "andymade|🔥Discounted stock🔥"
    }
   ]
  },
@@ -39326,7 +39593,8 @@
     "hypeallie/780813",
     "hypeallie/780818",
     "hypeallie/780823",
-    "hypeallie/780828"
+    "hypeallie/780828",
+    "hypeallie/780832"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820079",
@@ -39440,7 +39708,8 @@
     "hacoouk/219354",
     "hacoouk/219364",
     "hacoouk/219374",
-    "hacoouk/219384"
+    "hacoouk/219384",
+    "hacoouk/219394"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -39954,7 +40223,8 @@
    ],
    "yupoo:steven-1989": [
     "yupoo:steven-1989:267100129",
-    "yupoo:steven-1989:267100152"
+    "yupoo:steven-1989:267100152",
+    "yupoo:steven-1989:267100172"
    ],
    "yupoo:westsoul": [
     "yupoo:westsoul:267638602"
@@ -40027,6 +40297,42 @@
     "allchinabuyfinds/257316",
     "allchinabuyfinds/257317",
     "allchinabuyfinds/257318"
+   ],
+   "tg:costpricebuy": [
+    "COSTPRICEBUY/170471",
+    "COSTPRICEBUY/170475",
+    "COSTPRICEBUY/170484",
+    "COSTPRICEBUY/170488"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/76647",
+    "tiagoxfinds/76651",
+    "tiagoxfinds/76655",
+    "tiagoxfinds/76658",
+    "tiagoxfinds/76662",
+    "tiagoxfinds/76665"
+   ],
+   "yupoo:andymade": [
+    "yupoo:andymade:218888808",
+    "yupoo:andymade:218888836",
+    "yupoo:andymade:218888908",
+    "yupoo:andymade:226749164",
+    "yupoo:andymade:231361953",
+    "yupoo:andymade:236249862",
+    "yupoo:andymade:236250655",
+    "yupoo:andymade:236250831",
+    "yupoo:andymade:236251011",
+    "yupoo:andymade:236251593",
+    "yupoo:andymade:236251773",
+    "yupoo:andymade:236251961",
+    "yupoo:andymade:236252199",
+    "yupoo:andymade:236252368",
+    "yupoo:andymade:240643948",
+    "yupoo:andymade:241090580"
+   ],
+   "yupoo:funny1": [
+    "yupoo:funny1:267642739",
+    "yupoo:funny1:267642871"
    ]
   },
   "sent": [
@@ -40063,7 +40369,9 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:tiagoxfinds",
+   "yupoo:andymade"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -40099,7 +40407,8 @@
    "tg:pandabuyvip",
    "yupoo:rainbowreps",
    "tg:modernluxury1",
-   "yupoo:andyrep"
+   "yupoo:andyrep",
+   "yupoo:andymade"
   ]
  }
 }
