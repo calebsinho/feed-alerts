@@ -119,13 +119,102 @@
    "usd": 13.27,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph Lauren Hoodie",
+   "link": "https://t.me/dress_and_more/470967",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "STUSSY Jersey",
+   "link": "https://t.me/Cncnfansnet/414167",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.12,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Sp5der T-shirt   (40 CP)",
+   "link": "https://t.me/cnfansvi/455441",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.58,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Best Spreadshee",
+   "link": "https://t.me/cnbuyfinds/1318282",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.71,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Stussy Tshirt",
+   "link": "https://t.me/dress_and_more/470971",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Stone Island Hoodie",
+   "link": "https://t.me/dress_and_more/470974",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "PSD Underwear",
+   "link": "https://t.me/cnfansvi/455445",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.72,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "TJ303 220",
+   "link": "https://premium888.x.yupoo.com/albums/261787613?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Christmas Special Offer！！",
+   "link": "https://angelking47.x.yupoo.com/albums/267603180?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:nike x nocta tracksuit|nikexnoctatracksuitbackinstock4colors": 1797818532.2723992,
   "txt:bullfinds|price16.57€": 1797820819.0876648,
   "txt:bullfinds|price6.68$": 1797820819.0876648,
   "item:weidian:7889054053": 1797821759.487072,
@@ -137,7 +226,23 @@
   "item:weidian:7846032056": 1797822022.009628,
   "txt:adidas superstar sneakers|price$15.77": 1797822022.009628,
   "item:weidian:7533723017": 1797822022.009628,
-  "txt:gallery dept tee|price¥89$12.36": 1797822022.009628
+  "txt:gallery dept tee|price¥89$12.36": 1797822022.009628,
+  "item:weidian:7631729007": 1797822617.1990328,
+  "txt:ralph lauren hoodie|price13usd": 1797822617.1990328,
+  "item:weidian:7533759723": 1797822617.1990328,
+  "txt:stussy jersey|price¥88$12.22": 1797822617.1990328,
+  "item:weidian:7533615407": 1797822617.1990328,
+  "txt:sp5der t shirt 40 cp|price¥69$9.58": 1797822617.1990328,
+  "item:weidian:7714006830": 1797822617.1990328,
+  "txt:best spreadshee|price$14.71": 1797822617.1990328,
+  "item:weidian:7760647631": 1797822617.1990328,
+  "txt:stussy tshirt|price9usd": 1797822617.1990328,
+  "item:weidian:7634693000": 1797822617.1990328,
+  "txt:stone island hoodie|price10usd": 1797822617.1990328,
+  "item:weidian:7535605068": 1797822617.1990328,
+  "txt:psd underwear|price¥70$9.72": 1797822617.1990328,
+  "txt:tj303 220|tj303220specialoffer": 1797822617.1990328,
+  "txt:christmas special offer|christmasspecialoffer": 1797822617.1990328
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -1682,6 +1787,7 @@
     "116660646",
     "120995064",
     "120996285",
+    "267603180",
     "186648315",
     "186941745",
     "186950495",
@@ -2419,6 +2525,7 @@
     "267596888",
     "267596854",
     "267596821",
+    "267596793",
     "267596763",
     "267596741",
     "267596721",
@@ -2426,7 +2533,6 @@
     "267596676",
     "267596669",
     "267596661",
-    "267596793",
     "267596654",
     "267596645",
     "267596634",
@@ -14950,6 +15056,16 @@
     "183842484",
     "183842724",
     "183842727",
+    "242794581",
+    "262081598",
+    "262080928",
+    "262081426",
+    "169101241",
+    "167560502",
+    "165528203",
+    "262871277",
+    "209675648",
+    "168040579",
     "267351720",
     "267351712",
     "267351753",
@@ -14984,6 +15100,9 @@
     "267361426",
     "267361329",
     "267361315",
+    "267361314",
+    "267361306",
+    "267361301",
     "267361290",
     "267361239",
     "267361235",
@@ -15018,6 +15137,7 @@
     "267351745",
     "267351728",
     "267351722",
+    "267351704",
     "267351700",
     "267351696",
     "267351689",
@@ -15035,16 +15155,6 @@
     "267351623",
     "267351621",
     "267351611",
-    "242794581",
-    "262081598",
-    "262080928",
-    "262081426",
-    "169101241",
-    "167560502",
-    "165528203",
-    "262871277",
-    "209675648",
-    "168040579",
     "261444014",
     "262970839",
     "265765110",
@@ -15223,11 +15333,7 @@
     "267197290",
     "267197305",
     "267197299",
-    "264314446",
-    "267044691",
-    "267057139",
-    "267057131",
-    "267044673"
+    "264314446"
    ],
    "cats_done": [
     "🔥SALE"
@@ -27290,7 +27396,6 @@
     "261786962",
     "261786841",
     "252452202",
-    "254989948",
     "254991247",
     "252453496",
     "252453568",
@@ -27313,6 +27418,7 @@
     "252452903",
     "249685518",
     "247133433",
+    "261787613",
     "264694843",
     "181348623",
     "181140056",
@@ -27385,6 +27491,7 @@
     "263008639",
     "262634625",
     "262634588",
+    "254989948",
     "265469589",
     "262913730",
     "246908378",
@@ -28994,6 +29101,10 @@
     "209238166",
     "207858728",
     "204733055",
+    "259233278",
+    "177867229",
+    "227188063",
+    "168220703",
     "267351554",
     "267351588",
     "267361396",
@@ -29020,10 +29131,6 @@
     "267351480",
     "267351474",
     "267351466",
-    "259233278",
-    "177867229",
-    "227188063",
-    "168220703",
     "210347043",
     "236938750",
     "262871223",
@@ -36846,19 +36953,26 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 60,
+ "yupoo_cursor": 21,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
   "src": {
    "tg:joyagoobuy": [
-    "joyagoobuy/501567"
+    "joyagoobuy/501567",
+    "joyagoobuy/501571",
+    "joyagoobuy/501574"
    ],
    "tg:cnbuyfinds": [
-    "cnbuyfinds/1318271"
+    "cnbuyfinds/1318271",
+    "cnbuyfinds/1318276",
+    "cnbuyfinds/1318282",
+    "cnbuyfinds/1318286"
    ],
    "tg:fashionrepsfind": [
-    "Fashionrepsfind/635348"
+    "Fashionrepsfind/635348",
+    "Fashionrepsfind/635353",
+    "Fashionrepsfind/635357"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267361387",
@@ -36869,13 +36983,117 @@
    ],
    "yupoo:martinreps": [
     "yupoo:martinreps:267602131"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/324619"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/599387",
+    "fashionrepfind/599390"
+   ],
+   "tg:usfanseu": [
+    "usfanseu/202292",
+    "usfanseu/202296",
+    "usfanseu/202300",
+    "usfanseu/202304",
+    "usfanseu/202308"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/470963",
+    "dress_and_more/470967",
+    "dress_and_more/470971",
+    "dress_and_more/470974"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/376186",
+    "oopbuy_official/376190"
+   ],
+   "tg:oopbuysheets": [
+    "oopbuysheets/350554"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/707144",
+    "cnbuyvip/707147"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/730740",
+    "CNfans_Hoobuy_Find/730743"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/830217",
+    "cnbuysheets/830220"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/437818",
+    "CNfanskakobuyFind/437819"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/883360",
+    "yupoochinabuy/883364"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/472724",
+    "cnfansbuyfinds/472728"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/610204",
+    "cnfansbuyvip/610208"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/714287",
+    "obraz_gentleman/714290"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/649849",
+    "Dr_Stone_480pp1/649850"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/423567"
+   ],
+   "tg:repcn": [
+    "RepCN/286408",
+    "RepCN/286410"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/414167",
+    "Cncnfansnet/414170"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/308465",
+    "oopbuy/308467"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/827746",
+    "SGtopluxury/827749"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/248246"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/455441",
+    "cnfansvi/455445"
+   ],
+   "yupoo:deateath": [
+    "yupoo:deateath:267351704",
+    "yupoo:deateath:267361301",
+    "yupoo:deateath:267361306",
+    "yupoo:deateath:267361314"
+   ],
+   "yupoo:premium888": [
+    "yupoo:premium888:261787613"
+   ],
+   "yupoo:angelking47": [
+    "yupoo:angelking47:267603180"
    ]
   },
   "sent": [
    "tg:dress_and_more",
    "tg:cncnfansnet",
    "tg:yupoochinabuy",
-   "tg:cnfansvi"
+   "tg:cnfansvi",
+   "tg:cnbuyfinds",
+   "yupoo:premium888",
+   "yupoo:angelking47"
   ]
  }
 }
