@@ -4284,16 +4284,7 @@
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {
-  "txt:chic pulsera acero dorado|chicpulseraacerodoradopulseraacero,pulseraoro,pulserapersona": 1797893270.247073,
-  "txt:deepfinds|price9.6€": 1797893270.247073,
-  "txt:deepfinds|price10.6€": 1797893270.247073,
-  "txt:deepfinds|price5.07€": 1797893417.3672967,
-  "txt:deepfinds|price8.13€": 1797893417.3672967,
-  "txt:deepfinds|price8.00€": 1797893417.3672967,
-  "txt:deepfinds|price20.00€": 1797893417.3672967,
-  "txt:deepfinds|price3.00€": 1797893417.3672967
- },
+ "recent": {},
  "last_summary": "2026-12-20",
  "yupoo": {
   "775180006": {
@@ -42057,7 +42048,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 39,
+ "yupoo_cursor": 0,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
