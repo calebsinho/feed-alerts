@@ -39,6 +39,16 @@
    "usd": 17.96,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike x Nocta Tracksuit",
+   "link": "https://t.me/mensinspo/10156",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -51,7 +61,8 @@
   "txt:airpods pro 4|price9.98$": 1797816035.0499525,
   "item:taobao:1101149040644": 1797816633.2552254,
   "txt:sts1261219 折扣清货 399|sts1261219$399": 1797816633.2552254,
-  "txt:adidas yeezy slides|adidasyeezyslides$17.96": 1797817234.0625746
+  "txt:adidas yeezy slides|adidasyeezyslides$17.96": 1797817234.0625746,
+  "txt:nike x nocta tracksuit|nikexnoctatracksuitbackinstock4colors": 1797818532.2723992
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -2280,6 +2291,19 @@
     "224887008",
     "224886945",
     "224886942",
+    "267596428",
+    "267596411",
+    "267596400",
+    "267596382",
+    "267596363",
+    "267596342",
+    "267596332",
+    "267596321",
+    "267596311",
+    "267596300",
+    "267596268",
+    "267596245",
+    "267596238",
     "267595853",
     "267595842",
     "267595822",
@@ -2335,8 +2359,8 @@
     "267591582",
     "267591569",
     "267591434",
-    "267591379",
     "267591318",
+    "267591379",
     "267591279",
     "267591046",
     "267591038",
@@ -36685,18 +36709,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 133,
- "tandas": {
-  "sts 折扣清货$399": [
-   {
-    "start": 1797816633.2552254,
-    "first": "1261219",
-    "lo": 1261219,
-    "hi": 1261219,
-    "src": "martinreps|"
-   }
-  ]
- },
+ "yupoo_cursor": 94,
+ "tandas": {},
  "flood": {
   "day": "2026-12-20",
   "src": {
