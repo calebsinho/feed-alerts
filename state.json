@@ -599,19 +599,41 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171744",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171748",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7769408951": 1797831617.6244142,
-  "txt:burberry dior gucci|price18$": 1797831617.6244142,
   "item:weidian:7934272665": 1797832825.106476,
   "txt:60y cs batch ad sl 72 surprise boxes special offers|60ycsbatchadsl72surpriseboxesspecialoffers": 1797832825.106476,
   "txt:tj220 200|tj220200specialoffer": 1797832825.106476,
   "txt:tj301 200|tj301200specialoffer": 1797832825.106476,
-  "txt:tj409 200|tj409200specialoffer": 1797832825.106476
+  "txt:tj409 200|tj409200specialoffer": 1797832825.106476,
+  "item:weidian:7807679618": 1797835228.318762,
+  "txt:repshub  repshub official store product goyard lv wallet goyard travel bag offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproductgoyardlvwalletgoyardtravelbagoffe": 1797835228.318762,
+  "item:weidian:7891393005": 1797835228.318762,
+  "txt:repshub  repshub official store product chanel cc runner sneakers gucci shoes hermes bouncing rick owens shoes offer price 16 us|repshubofficialstoreproductchanelccrunnersneakersguccishoesh": 1797835228.318762
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -4913,6 +4935,7 @@
     "194614980",
     "211836675",
     "211836646",
+    "267618833",
     "267621475",
     "267621411",
     "267621374",
@@ -4985,7 +5008,6 @@
     "267618894",
     "267618878",
     "267618863",
-    "267618833",
     "267618788",
     "267618739",
     "267618709",
@@ -5885,6 +5907,7 @@
     "261303321",
     "261302948",
     "261302619",
+    "267627636",
     "267485725",
     "267485455",
     "267485180",
@@ -5907,7 +5930,6 @@
     "267175631",
     "267174889",
     "267038717",
-    "267038113",
     "225751209",
     "250885710",
     "220548263",
@@ -5967,6 +5989,7 @@
     "261048167",
     "261047869",
     "261047540",
+    "267038113",
     "267028861",
     "267028687",
     "267028079",
@@ -10484,6 +10507,14 @@
     "158129150",
     "158129193",
     "158128936",
+    "267627639",
+    "267627585",
+    "267627539",
+    "267627508",
+    "267627478",
+    "267627454",
+    "267627414",
+    "267627389",
     "265685825",
     "265635305",
     "265635294",
@@ -37516,7 +37547,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 23,
+ "yupoo_cursor": 128,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -37636,7 +37667,8 @@
     "kakobuy_officials/324683",
     "kakobuy_officials/324686",
     "kakobuy_officials/324689",
-    "kakobuy_officials/324692"
+    "kakobuy_officials/324692",
+    "kakobuy_officials/324696"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/599387",
@@ -38026,7 +38058,8 @@
     "pandabuyvip/423633",
     "pandabuyvip/423636",
     "pandabuyvip/423640",
-    "pandabuyvip/423644"
+    "pandabuyvip/423644",
+    "pandabuyvip/423648"
    ],
    "tg:repcn": [
     "RepCN/286408",
@@ -38340,7 +38373,8 @@
     "hacoouk/219314",
     "hacoouk/219324",
     "hacoouk/219334",
-    "hacoouk/219344"
+    "hacoouk/219344",
+    "hacoouk/219354"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267614392",
@@ -38395,6 +38429,37 @@
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:267624591"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/171733",
+    "USFANS_OOPBUY_LITBUY/171736",
+    "USFANS_OOPBUY_LITBUY/171737",
+    "USFANS_OOPBUY_LITBUY/171744",
+    "USFANS_OOPBUY_LITBUY/171748"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/156545",
+    "CNFans_Official_Channel/156548",
+    "CNFans_Official_Channel/156549",
+    "CNFans_Official_Channel/156556",
+    "CNFans_Official_Channel/156560"
+   ],
+   "tg:kakobuy": [
+    "kakobuy/121421",
+    "kakobuy/121424"
+   ],
+   "yupoo:lol2021": [
+    "yupoo:lol2021:267627636"
+   ],
+   "yupoo:alishop88": [
+    "yupoo:alishop88:267627389",
+    "yupoo:alishop88:267627414",
+    "yupoo:alishop88:267627454",
+    "yupoo:alishop88:267627478",
+    "yupoo:alishop88:267627508",
+    "yupoo:alishop88:267627539",
+    "yupoo:alishop88:267627585",
+    "yupoo:alishop88:267627639"
    ]
   },
   "sent": [
@@ -38413,7 +38478,8 @@
    "tg:haulvault",
    "tg:kakobuyfinds",
    "tg:ztshopofficefind",
-   "yupoo:7eeshop"
+   "yupoo:7eeshop",
+   "tg:usfans_oopbuy_litbuy"
   ],
   "blocked": [
    "tg:dress_and_more",
