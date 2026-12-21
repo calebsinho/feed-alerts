@@ -3979,6 +3979,16 @@
    "usd": 20.72,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Balenciaga Fur Slides",
+   "link": "https://t.me/Borgfind/1434",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.03,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4047,7 +4057,8 @@
   "item:weidian:7923765119": 1797876617.8729913,
   "txt:calvin klein kenzo versace fendi lacoste puma dior armani burberry underwear boxer briefs|price$8.55": 1797876617.8729913,
   "item:weidian:7521471351": 1797876617.8729913,
-  "txt:139 159 mertra tracksuit navy blue|¥139159mertratracksuitnavybluespecialdiscountlimitedstock": 1797876617.8729913
+  "txt:139 159 mertra tracksuit navy blue|¥139159mertratracksuitnavybluespecialdiscountlimitedstock": 1797876617.8729913,
+  "txt:balenciaga fur slides|price$18.03": 1797877373.1057346
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -41774,7 +41785,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 83,
+ "yupoo_cursor": 44,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
