@@ -605,10 +605,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7849162894": 1797914419.717262,
-  "txt:true religion zip up hoodie|price$9.09": 1797914419.717262,
-  "item:weidian:7545278900": 1797914419.717262,
-  "txt:c male h female g box flat mirror classic|price7.74$": 1797914419.717262,
   "item:weidian:7620431551": 1797915019.1430776,
   "txt:gucci t shirts classic and bold designs for men and women|price9$": 1797915019.1430776,
   "item:weidian:7545317752": 1797915019.1430776,
@@ -3172,6 +3168,7 @@
     "124669886",
     "144939112",
     "144938938",
+    "267618614",
     "267630810",
     "267626914",
     "267600401",
@@ -3431,8 +3428,7 @@
     "266717849",
     "266717805",
     "266717694",
-    "266717655",
-    "266717498"
+    "266717655"
    ],
    "init": true,
    "cats_done": [
@@ -17011,6 +17007,7 @@
     "249246657",
     "249243364",
     "249244464",
+    "253852475",
     "267688451",
     "267091088",
     "267090979",
@@ -17033,7 +17030,6 @@
     "249226966",
     "258975611",
     "259251326",
-    "253504795",
     "249106922",
     "249106503",
     "249106634",
@@ -17054,6 +17050,7 @@
     "251815120",
     "251813749",
     "251362920",
+    "253504795",
     "256670092"
    ],
    "cats_done": [
@@ -31687,7 +31684,7 @@
      "Weidian Final Sale - the exact pair you'll receive"
     ]
    ],
-   "cats_at": 1797831878.2497215,
+   "cats_at": 1797918638.0145075,
    "seen": [
     "267735495",
     "200830992",
@@ -33709,6 +33706,7 @@
     "205523826",
     "211499801",
     "214072735",
+    "267723345",
     "267719046",
     "267719041",
     "267719036",
@@ -33887,8 +33885,7 @@
     "267322733",
     "244377939",
     "243639835",
-    "244377974",
-    "252811400"
+    "244377974"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -38483,7 +38480,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 212,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -38624,7 +38621,9 @@
     "RepCN/287755",
     "RepCN/287761",
     "RepCN/287764",
-    "RepCN/287768"
+    "RepCN/287768",
+    "RepCN/287774",
+    "RepCN/287779"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/828900",
@@ -38734,7 +38733,9 @@
     "oopbuy/309812",
     "oopbuy/309818",
     "oopbuy/309821",
-    "oopbuy/309825"
+    "oopbuy/309825",
+    "oopbuy/309831",
+    "oopbuy/309836"
    ],
    "tg:cnbuysheets": [
     "cnbuysheets/831481",
@@ -38872,7 +38873,9 @@
     "hoobuy/249593",
     "hoobuy/249599",
     "hoobuy/249602",
-    "hoobuy/249606"
+    "hoobuy/249606",
+    "hoobuy/249612",
+    "hoobuy/249617"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/473738",
@@ -39142,7 +39145,8 @@
     "kakobuy_officials/325186",
     "kakobuy_officials/325190",
     "kakobuy_officials/325194",
-    "kakobuy_officials/325197"
+    "kakobuy_officials/325197",
+    "kakobuy_officials/325201"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/424106",
@@ -39160,7 +39164,8 @@
     "pandabuyvip/424155",
     "pandabuyvip/424159",
     "pandabuyvip/424163",
-    "pandabuyvip/424169"
+    "pandabuyvip/424169",
+    "pandabuyvip/424174"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267647192",
@@ -39170,7 +39175,8 @@
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267626914",
-    "yupoo:mook-official:267630810"
+    "yupoo:mook-official:267630810",
+    "yupoo:mook-official:267618614"
    ],
    "yupoo:akdingji": [
     "yupoo:akdingji:267599576",
@@ -39291,7 +39297,13 @@
     "store_premium_replica/186990",
     "store_premium_replica/186994",
     "store_premium_replica/186998",
-    "store_premium_replica/187002"
+    "store_premium_replica/187002",
+    "store_premium_replica/187070",
+    "store_premium_replica/187074",
+    "store_premium_replica/187078",
+    "store_premium_replica/187082",
+    "store_premium_replica/187086",
+    "store_premium_replica/187090"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/552978",
@@ -39316,6 +39328,9 @@
    ],
    "yupoo:stsa": [
     "yupoo:stsa:267735495"
+   ],
+   "yupoo:eaglerep": [
+    "yupoo:eaglerep:253852475"
    ]
   },
   "sent": [
@@ -39356,7 +39371,10 @@
    "tg:oopbuy_official",
    "tg:fashionrepsfind",
    "tg:obraz_gentleman",
-   "tg:cnfansvi"
+   "tg:cnfansvi",
+   "tg:repcn",
+   "tg:oopbuy",
+   "tg:hoobuy"
   ]
  }
 }
