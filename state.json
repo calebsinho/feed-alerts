@@ -819,6 +819,16 @@
    "usd": 8.13,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171830",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -839,7 +849,9 @@
   "txt:asics gel kayano 14 nike air force 1 air jordan 4 aj4 lv louis vuitton skate trainer chanel runing dior b22 b30 alexander mcqueen amiri ma 1 sneakers|pricecny¥12514.47$": 1797924641.9836655,
   "txt:canada goose hoodie pants set beanie sweatpants|pricecny¥9812.64$": 1797924641.9836655,
   "item:weidian:7520432217": 1797924641.9836655,
-  "txt:nike bag|price8.13$": 1797924641.9836655
+  "txt:nike bag|price8.13$": 1797924641.9836655,
+  "item:weidian:7854863654": 1797925217.069232,
+  "txt:repshub  repshub official store product ralph lauren stone island company lacoste burberry celine hoodie offer price 10 usfans l|repshubofficialstoreproductralphlaurenstoneislandcompanylaco": 1797925217.069232
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -11536,6 +11548,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "267754181",
+    "267754023",
+    "267753792",
+    "267753604",
     "267753335",
     "267753041",
     "267752231",
@@ -11555,10 +11571,6 @@
     "267675111",
     "267674631",
     "267673368",
-    "267672351",
-    "267672102",
-    "267671053",
-    "267670858",
     "262299678",
     "262269458",
     "261652002",
@@ -11599,6 +11611,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "267672351",
+    "267672102",
+    "267671053",
+    "267670858",
     "267670724",
     "267670376",
     "267670170",
@@ -11644,11 +11660,7 @@
     "267651599",
     "267651412",
     "267651143",
-    "267650987",
-    "267650748",
-    "267650576",
-    "267650444",
-    "267650306"
+    "267650987"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -33958,6 +33970,11 @@
     "211499801",
     "214072735",
     "267740947",
+    "267740941",
+    "267740928",
+    "267740923",
+    "267740918",
+    "267740911",
     "267723345",
     "267723340",
     "267723338",
@@ -34131,12 +34148,7 @@
     "267322731",
     "267322729",
     "267322726",
-    "267322724",
-    "267310273",
-    "267310259",
-    "267310249",
-    "267310081",
-    "267310066"
+    "267322724"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -34153,6 +34165,15 @@
    ],
    "cats_at": 1797873084.573273,
    "seen": [
+    "267754048",
+    "267753883",
+    "267753802",
+    "267753708",
+    "267753620",
+    "267753537",
+    "267753443",
+    "267753357",
+    "267753266",
     "119327",
     "267475447",
     "267475416",
@@ -38731,7 +38752,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 136,
+ "yupoo_cursor": 97,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -39552,7 +39573,8 @@
     "hacoouk/219526",
     "hacoouk/219536",
     "hacoouk/219546",
-    "hacoouk/219556"
+    "hacoouk/219556",
+    "hacoouk/219566"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -39816,7 +39838,11 @@
     "yupoo:andyrep:267750111",
     "yupoo:andyrep:267752231",
     "yupoo:andyrep:267753041",
-    "yupoo:andyrep:267753335"
+    "yupoo:andyrep:267753335",
+    "yupoo:andyrep:267753604",
+    "yupoo:andyrep:267753792",
+    "yupoo:andyrep:267754023",
+    "yupoo:andyrep:267754181"
    ],
    "tg:hacooi": [
     "hacooi/4063"
@@ -39830,6 +39856,26 @@
    ],
    "tg:pandabuysng": [
     "pandabuysng/5053"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/171830",
+    "USFANS_OOPBUY_LITBUY/171834",
+    "USFANS_OOPBUY_LITBUY/171838"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/156643",
+    "CNFans_Official_Channel/156647"
+   ],
+   "yupoo:vipno1": [
+    "yupoo:vipno1:267753266",
+    "yupoo:vipno1:267753357",
+    "yupoo:vipno1:267753443",
+    "yupoo:vipno1:267753537",
+    "yupoo:vipno1:267753620",
+    "yupoo:vipno1:267753708",
+    "yupoo:vipno1:267753802",
+    "yupoo:vipno1:267753883",
+    "yupoo:vipno1:267754048"
    ]
   },
   "sent": [
@@ -39856,7 +39902,8 @@
    "tg:daubarfinds",
    "tg:fashionrep",
    "tg:borgfind",
-   "tg:cnfansofficial"
+   "tg:cnfansofficial",
+   "tg:usfans_oopbuy_litbuy"
   ],
   "blocked": [
    "yupoo:deateath",
