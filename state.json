@@ -3139,6 +3139,26 @@
    "usd": 13.11,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171881",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171882",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3155,7 +3175,11 @@
   "item:weidian:7886790204": 1797960620.8480108,
   "txt:universal top find|price15$": 1797960620.8480108,
   "item:weidian:7938351800": 1797960620.8480108,
-  "txt:b r price 88cny|brprice88cnydiscountedproductsnorefundnoexchange": 1797960620.8480108
+  "txt:b r price 88cny|brprice88cnydiscountedproductsnorefundnoexchange": 1797960620.8480108,
+  "item:weidian:7910463470": 1797961219.1784785,
+  "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo alo yoga pants trousers sweatpant|repshubofficialstoreproductrl,ralphlauren,nike,moncler,ess,e": 1797961219.1784785,
+  "item:weidian:7840596309": 1797961219.1784785,
+  "txt:repshub  repshub official store product gallery dept sweater offer price 10 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductgallerydeptsweaterofferprice10$us": 1797961219.1784785
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -30178,7 +30202,7 @@
      "GX Batch Air Max 95 Sale"
     ]
    ],
-   "cats_at": 1797873679.1816206,
+   "cats_at": 1797961259.5568292,
    "seen": [
     "266846715",
     "266846698",
@@ -30311,7 +30335,7 @@
      "1996 Retro Nuptse Collection | On Sale 特价1996"
     ]
    ],
-   "cats_at": 1797873679.1816206,
+   "cats_at": 1797961259.5568292,
    "seen": [
     "241130577",
     "241131229",
@@ -41142,7 +41166,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 159,
+ "yupoo_cursor": 120,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42061,7 +42085,8 @@
     "hacoouk/219716",
     "hacoouk/219726",
     "hacoouk/219736",
-    "hacoouk/219746"
+    "hacoouk/219746",
+    "hacoouk/219756"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -42529,7 +42554,8 @@
     "pandabuysng/5068",
     "pandabuysng/5078",
     "pandabuysng/5082",
-    "pandabuysng/5087"
+    "pandabuysng/5087",
+    "pandabuysng/5089"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171830",
@@ -42803,7 +42829,8 @@
     "enlaces_hacoo/38741",
     "enlaces_hacoo/38742",
     "enlaces_hacoo/38743",
-    "enlaces_hacoo/38744"
+    "enlaces_hacoo/38744",
+    "enlaces_hacoo/38745"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -43892,7 +43919,9 @@
    "tg:daubuyfinds",
    "tg:repplug1",
    "tg:compartiendolinkshacoo",
-   "tg:hipobuyfindsesp"
+   "tg:hipobuyfindsesp",
+   "tg:hacoouk",
+   "tg:enlaces_hacoo"
   ]
  }
 }
