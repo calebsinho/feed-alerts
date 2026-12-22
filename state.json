@@ -41207,7 +41207,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 203,
+ "yupoo_cursor": 164,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42049,7 +42049,8 @@
     "cnfans_repscommunity/2129",
     "cnfans_repscommunity/2130",
     "cnfans_repscommunity/2131",
-    "cnfans_repscommunity/2132"
+    "cnfans_repscommunity/2132",
+    "cnfans_repscommunity/2133"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
@@ -42073,7 +42074,8 @@
     "borgfinds/927719",
     "borgfinds/927720",
     "borgfinds/927721",
-    "borgfinds/927722"
+    "borgfinds/927722",
+    "borgfinds/927723"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -42624,7 +42626,8 @@
     "USFANS_OOPBUY_LITBUY/171889",
     "USFANS_OOPBUY_LITBUY/171890",
     "USFANS_OOPBUY_LITBUY/171891",
-    "USFANS_OOPBUY_LITBUY/171895"
+    "USFANS_OOPBUY_LITBUY/171895",
+    "USFANS_OOPBUY_LITBUY/171900"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
@@ -42651,7 +42654,8 @@
     "CNFans_Official_Channel/156702",
     "CNFans_Official_Channel/156703",
     "CNFans_Official_Channel/156704",
-    "CNFans_Official_Channel/156708"
+    "CNFans_Official_Channel/156708",
+    "CNFans_Official_Channel/156713"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -43826,6 +43830,11 @@
    "yupoo:thethunder": [
     "yupoo:thethunder:223262870",
     "yupoo:thethunder:223263595"
+   ],
+   "tg:brand_copies_replicas_repliki": [
+    "brand_copies_replicas_repliki/8295",
+    "brand_copies_replicas_repliki/8296",
+    "brand_copies_replicas_repliki/8300"
    ]
   },
   "sent": [
@@ -43964,7 +43973,9 @@
    "tg:compartiendolinkshacoo",
    "tg:hipobuyfindsesp",
    "tg:hacoouk",
-   "tg:enlaces_hacoo"
+   "tg:enlaces_hacoo",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfans_official_channel"
   ]
  }
 }
