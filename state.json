@@ -1,11 +1,24 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "Dior Belt",
+   "link": "https://t.me/usfanseu/202320",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.31,
+   "wish": false,
+   "real": true
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
   "item:weidian:7934088477": 1797900619.14418,
-  "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797900619.14418
+  "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797900619.14418,
+  "item:weidian:7700280944": 1797903023.352888,
+  "txt:dior belt|price13.31$": 1797903023.352888
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -37771,7 +37784,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 77,
+ "yupoo_cursor": 38,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
@@ -37931,7 +37944,12 @@
     "usfanseu/202296",
     "usfanseu/202300",
     "usfanseu/202304",
-    "usfanseu/202308"
+    "usfanseu/202308",
+    "usfanseu/202312",
+    "usfanseu/202316",
+    "usfanseu/202320",
+    "usfanseu/202323",
+    "usfanseu/202327"
    ],
    "tg:dress_and_more": [
     "dress_and_more/470963",
@@ -38670,7 +38688,8 @@
     "Borgfind/1440",
     "Borgfind/1441",
     "Borgfind/1442",
-    "Borgfind/1443"
+    "Borgfind/1443",
+    "Borgfind/1444"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2101",
@@ -38690,7 +38709,8 @@
     "cnfans_repscommunity/2115",
     "cnfans_repscommunity/2116",
     "cnfans_repscommunity/2117",
-    "cnfans_repscommunity/2118"
+    "cnfans_repscommunity/2118",
+    "cnfans_repscommunity/2119"
    ],
    "tg:borgfinds": [
     "borgfinds/927651",
@@ -41014,7 +41034,8 @@
    "tg:kakobuyfindd",
    "tg:hacooesp",
    "tg:hacoofam",
-   "tg:cnfansfinds9"
+   "tg:cnfansfinds9",
+   "tg:usfanseu"
   ],
   "blocked": [
    "tg:dress_and_more",
