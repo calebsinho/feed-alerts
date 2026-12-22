@@ -3209,13 +3209,60 @@
    "usd": 5.35,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174685",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174687",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AirPods 5",
+   "link": "https://t.me/hoobuyfinds5/54770",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174696",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.49,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:nike air max metro|nikeairmaxmetro39€5coloresyepexpress": 1797964818.953728
+  "txt:nike air max metro|nikeairmaxmetro39€5coloresyepexpress": 1797964818.953728,
+  "item:weidian:7892455790": 1797967825.062998,
+  "txt:zalerxfinds|price9.58€": 1797967825.062998,
+  "item:weidian:7892503750": 1797967825.062998,
+  "txt:zalerxfinds|price8.11€": 1797967825.062998,
+  "txt:airpods 5|price9$": 1797967825.062998,
+  "item:weidian:7933510480": 1797967825.062998,
+  "txt:zalerxfinds|price7€": 1797967825.062998
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -5319,9 +5366,6 @@
     "212562560",
     "217132757",
     "258584739",
-    "263426059",
-    "263426053",
-    "263426051",
     "213225510",
     "214129219",
     "261362169",
@@ -5421,11 +5465,16 @@
     "254585313",
     "254580796",
     "254581753",
+    "254581921",
+    "254581781",
+    "254581824",
+    "263426059",
+    "263426053",
+    "263426051",
     "254580690",
     "224923824",
     "267464606",
     "267034544",
-    "254581921",
     "266895952",
     "266467276"
    ],
@@ -12971,9 +13020,6 @@
     "218482880",
     "218613361",
     "265186801",
-    "266930525",
-    "266930554",
-    "266930616",
     "218613493",
     "218613514",
     "234970480",
@@ -13089,6 +13135,9 @@
     "252291780",
     "252325182",
     "252324636",
+    "266930525",
+    "266930554",
+    "266930616",
     "252311113",
     "261348258",
     "264546151",
@@ -41204,8 +41253,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 130,
- "tandas": {},
+ "yupoo_cursor": 91,
+ "tandas": {
+  "airpods": [
+   {
+    "start": 1797967825.062998,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -42032,7 +42091,8 @@
     "Borgfind/1455",
     "Borgfind/1456",
     "Borgfind/1457",
-    "Borgfind/1458"
+    "Borgfind/1458",
+    "Borgfind/1459"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -42047,7 +42107,8 @@
     "cnfans_repscommunity/2130",
     "cnfans_repscommunity/2131",
     "cnfans_repscommunity/2132",
-    "cnfans_repscommunity/2133"
+    "cnfans_repscommunity/2133",
+    "cnfans_repscommunity/2134"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
@@ -42072,7 +42133,8 @@
     "borgfinds/927720",
     "borgfinds/927721",
     "borgfinds/927722",
-    "borgfinds/927723"
+    "borgfinds/927723",
+    "borgfinds/927724"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -43836,6 +43898,33 @@
    "yupoo:775180006": [
     "yupoo:775180006:267821150",
     "yupoo:775180006:267821183"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54758",
+    "hoobuyfinds5/54761",
+    "hoobuyfinds5/54764",
+    "hoobuyfinds5/54767",
+    "hoobuyfinds5/54770"
+   ],
+   "tg:hoobuy_links": [
+    "hoobuy_links/174677",
+    "hoobuy_links/174678",
+    "hoobuy_links/174679",
+    "hoobuy_links/174680",
+    "hoobuy_links/174681",
+    "hoobuy_links/174682",
+    "hoobuy_links/174683",
+    "hoobuy_links/174684",
+    "hoobuy_links/174685",
+    "hoobuy_links/174686",
+    "hoobuy_links/174687",
+    "hoobuy_links/174688",
+    "hoobuy_links/174689",
+    "hoobuy_links/174696"
+   ],
+   "yupoo:huskyreps": [
+    "yupoo:huskyreps:254581781",
+    "yupoo:huskyreps:254581824"
    ]
   },
   "sent": [
@@ -43899,7 +43988,9 @@
    "tg:haaco90",
    "tg:cnfansuniversal",
    "tg:cnfanssfind",
-   "yupoo:thethunder"
+   "yupoo:thethunder",
+   "tg:hoobuy_links",
+   "tg:hoobuyfinds5"
   ],
   "blocked": [
    "yupoo:deateath",
