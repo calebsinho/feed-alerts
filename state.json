@@ -3249,6 +3249,26 @@
    "usd": 7.49,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750077",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750080",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3262,7 +3282,10 @@
   "txt:zalerxfinds|price8.11€": 1797967825.062998,
   "txt:airpods 5|price9$": 1797967825.062998,
   "item:weidian:7933510480": 1797967825.062998,
-  "txt:zalerxfinds|price7€": 1797967825.062998
+  "txt:zalerxfinds|price7€": 1797967825.062998,
+  "txt:universal top find|price11.9$": 1797968162.4871826,
+  "item:weidian:7877316050": 1797968162.4871826,
+  "txt:universal top find|price10$": 1797968162.4871826
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -4126,7 +4149,7 @@
      "【ON SALE - WILL UPDATE EVERYDAY】"
     ]
    ],
-   "cats_at": 1797881497.549528,
+   "cats_at": 1797968222.5393324,
    "seen": [
     "239067494",
     "239551072",
@@ -41253,7 +41276,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 91,
+ "yupoo_cursor": 52,
  "tandas": {
   "airpods": [
    {
@@ -43357,7 +43380,14 @@
     "hacoofam/3793",
     "hacoofam/3794",
     "hacoofam/3795",
-    "hacoofam/3796"
+    "hacoofam/3796",
+    "hacoofam/3797",
+    "hacoofam/3798",
+    "hacoofam/3799",
+    "hacoofam/3800",
+    "hacoofam/3801",
+    "hacoofam/3802",
+    "hacoofam/3803"
    ],
    "tg:repfound": [
     "repfound/68125",
