@@ -3199,16 +3199,22 @@
    "usd": 9.82,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "NIKE “Air Max Metro”",
+   "link": "https://t.me/Haaco90/1306",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.35,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7886790204": 1797960620.8480108,
-  "txt:universal top find|price15$": 1797960620.8480108,
-  "item:weidian:7938351800": 1797960620.8480108,
-  "txt:b r price 88cny|brprice88cnydiscountedproductsnorefundnoexchange": 1797960620.8480108,
   "item:weidian:7910463470": 1797961219.1784785,
   "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo alo yoga pants trousers sweatpant|repshubofficialstoreproductrl,ralphlauren,nike,moncler,ess,e": 1797961219.1784785,
   "item:weidian:7840596309": 1797961219.1784785,
@@ -3220,7 +3226,8 @@
   "item:weidian:7924954880": 1797961821.9855301,
   "txt:dior down jackets dior down vest dior sweater|price$16.38": 1797961821.9855301,
   "item:weidian:7924911324": 1797961821.9855301,
-  "txt:lacoste tracksuit hoodie|price$9.82": 1797961821.9855301
+  "txt:lacoste tracksuit hoodie|price$9.82": 1797961821.9855301,
+  "txt:nike air max metro|nikeairmaxmetro39€5coloresyepexpress": 1797964818.953728
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41207,7 +41214,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 125,
+ "yupoo_cursor": 86,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
