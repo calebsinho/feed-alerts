@@ -41349,7 +41349,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 29,
+ "yupoo_cursor": 229,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42179,7 +42179,8 @@
     "Borgfind/1457",
     "Borgfind/1458",
     "Borgfind/1459",
-    "Borgfind/1460"
+    "Borgfind/1460",
+    "Borgfind/1461"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -42196,7 +42197,8 @@
     "cnfans_repscommunity/2132",
     "cnfans_repscommunity/2133",
     "cnfans_repscommunity/2134",
-    "cnfans_repscommunity/2135"
+    "cnfans_repscommunity/2135",
+    "cnfans_repscommunity/2136"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
@@ -42223,7 +42225,8 @@
     "borgfinds/927722",
     "borgfinds/927723",
     "borgfinds/927724",
-    "borgfinds/927725"
+    "borgfinds/927725",
+    "borgfinds/927726"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -44253,7 +44256,8 @@
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfans_official_channel",
    "tg:onlyreeps",
-   "yupoo:hotdog-official"
+   "yupoo:hotdog-official",
+   "tg:borgfinds"
   ]
  }
 }
