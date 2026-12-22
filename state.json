@@ -2419,6 +2419,46 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Burberry LV  cartier miumiu  Prada Supreme sunglasses",
+   "link": "https://t.me/hipobuyfindsesp/111966",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.02,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chanel Earrings",
+   "link": "https://t.me/usfansfindofficial/348581",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.43,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Chanel Gucci YSL Perfume",
+   "link": "https://t.me/usfansfindofficial/348584",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.34,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV coach Gucci prada YSL Saint Laurent Burberry Phone cases phone covers leather(142 models)",
+   "link": "https://t.me/usfansfindofficial/348585",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2464,7 +2504,14 @@
   "item:weidian:7249006292": 1797940289.542915,
   "txt:psd underwear|price8$": 1797940289.542915,
   "item:weidian:7257916072": 1797940289.542915,
-  "txt:van cleef arpels bracelet|price$7": 1797940289.542915
+  "txt:van cleef arpels bracelet|price$7": 1797940289.542915,
+  "txt:burberry lv cartier miumiu prada supreme sunglasses|price7.5€": 1797940822.8900683,
+  "item:weidian:7929944000": 1797940822.8900683,
+  "txt:chanel earrings|price$8.43": 1797940822.8900683,
+  "item:weidian:7929850444": 1797940822.8900683,
+  "txt:dior chanel gucci ysl perfume|price$12.34": 1797940822.8900683,
+  "item:weidian:7926822323": 1797940822.8900683,
+  "txt:lv coach gucci prada ysl saint laurent burberry phone cases phone covers leather 142 models|price$8": 1797940822.8900683
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -8901,6 +8948,10 @@
     "193308201",
     "194365171",
     "228527710",
+    "267785368",
+    "267785326",
+    "267785287",
+    "267785259",
     "267785193",
     "267785103",
     "253315504",
@@ -40424,27 +40475,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 7,
- "tandas": {
-  "moncler-maya/cp company-goggle/ralph lauren-gorham/burberry-house/canada goose-arctic tech/moose knuckles/the north face- retro/corteiz-alcatraz/m": [
-   {
-    "start": 1797939022.077279,
-    "first": "1996",
-    "lo": 1996,
-    "hi": 1996,
-    "src": null
-   }
-  ],
-  "air jordan": [
-   {
-    "start": 1797939022.077279,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 207,
+ "tandas": {},
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -41216,7 +41248,8 @@
     "hypeallie/781237",
     "hypeallie/781243",
     "hypeallie/781248",
-    "hypeallie/781249"
+    "hypeallie/781249",
+    "hypeallie/781254"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -41975,7 +42008,9 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38670",
     "enlaces_hacoo/38679",
-    "enlaces_hacoo/38686"
+    "enlaces_hacoo/38686",
+    "enlaces_hacoo/38691",
+    "enlaces_hacoo/38692"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -42212,7 +42247,8 @@
     "daubuyfinds/138741",
     "daubuyfinds/138742",
     "daubuyfinds/138749",
-    "daubuyfinds/138758"
+    "daubuyfinds/138758",
+    "daubuyfinds/138759"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -42221,7 +42257,8 @@
     "hipobuyfindsesp/111951",
     "hipobuyfindsesp/111952",
     "hipobuyfindsesp/111958",
-    "hipobuyfindsesp/111959"
+    "hipobuyfindsesp/111959",
+    "hipobuyfindsesp/111966"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -42537,11 +42574,34 @@
     "haulvault/1482648",
     "haulvault/1482650",
     "haulvault/1482655",
-    "haulvault/1482660"
+    "haulvault/1482660",
+    "haulvault/1482670",
+    "haulvault/1482675",
+    "haulvault/1482680",
+    "haulvault/1482685"
    ],
    "yupoo:terryqiuyi": [
     "yupoo:terryqiuyi:267785103",
-    "yupoo:terryqiuyi:267785193"
+    "yupoo:terryqiuyi:267785193",
+    "yupoo:terryqiuyi:267785259",
+    "yupoo:terryqiuyi:267785287",
+    "yupoo:terryqiuyi:267785326",
+    "yupoo:terryqiuyi:267785368"
+   ],
+   "tg:allreplica": [
+    "allreplica/12494"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/348566",
+    "usfansfindofficial/348569",
+    "usfansfindofficial/348572",
+    "usfansfindofficial/348575",
+    "usfansfindofficial/348578",
+    "usfansfindofficial/348581",
+    "usfansfindofficial/348582",
+    "usfansfindofficial/348583",
+    "usfansfindofficial/348584",
+    "usfansfindofficial/348585"
    ]
   },
   "sent": [
@@ -42597,7 +42657,8 @@
    "tg:canfansoopbuy",
    "tg:happycnfansabc",
    "tg:w2cfinds",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:usfansfindofficial"
   ],
   "blocked": [
    "yupoo:deateath",
