@@ -2749,15 +2749,22 @@
    "usd": 12.84,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171875",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:balenciaga fuzzy slides|price$21.04": 1797945635.0623143,
-  "txt:camiseta supreme estampada|camisetasupremeestampadasupremecamiseta,camisetasupreme,cami": 1797945635.0623143,
-  "txt:pulsera cartier chic|pulseracartierchicpulseramujer,acerotitanio,pulseraanillo,ca": 1797945635.0623143,
   "item:weidian:7920993049": 1797946223.0866072,
   "txt:louis vuitton lv nike ralph lauren bape a bathing ape ankle socks crew socks knee high socks|louisvuittonlvnikeralphlaurenbapeabathingapeanklesockscrewso": 1797946223.0866072,
   "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetast.island,st.islandhombre,c": 1797946826.1371987,
@@ -2769,7 +2776,9 @@
   "item:weidian:7938204074": 1797949232.404443,
   "txt:dar dar ticle moncler hoodies pants paneled down jacket filled with white duck down canada goose winter down jacket price 12|price€12": 1797949232.404443,
   "item:weidian:7938200214": 1797949232.404443,
-  "txt:dar dar ticle christian louboutin asics gel kayano 14 maison margiela alexander mcqueen numeris pradda dior b22 b30 chanel l|price€12": 1797949232.404443
+  "txt:dar dar ticle christian louboutin asics gel kayano 14 maison margiela alexander mcqueen numeris pradda dior b22 b30 chanel l|price€12": 1797949232.404443,
+  "item:weidian:7894323426": 1797949819.9023066,
+  "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 5 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797949819.9023066
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -26031,6 +26040,7 @@
     "263098741",
     "266753314",
     "224812012",
+    "267798602",
     "267797731",
     "267797729",
     "267679280",
@@ -26053,7 +26063,6 @@
     "266783546",
     "266783543",
     "266783541",
-    "266783540",
     "250165591",
     "250165563",
     "250165533",
@@ -26077,6 +26086,7 @@
     "226477721",
     "226478161",
     "235049404",
+    "266783540",
     "266783535",
     "266783529",
     "265269704",
@@ -40746,7 +40756,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 39,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42126,7 +42136,9 @@
     "USFANS_OOPBUY_LITBUY/171863",
     "USFANS_OOPBUY_LITBUY/171864",
     "USFANS_OOPBUY_LITBUY/171868",
-    "USFANS_OOPBUY_LITBUY/171871"
+    "USFANS_OOPBUY_LITBUY/171871",
+    "USFANS_OOPBUY_LITBUY/171875",
+    "USFANS_OOPBUY_LITBUY/171876"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
@@ -42143,7 +42155,8 @@
     "CNFans_Official_Channel/156676",
     "CNFans_Official_Channel/156677",
     "CNFans_Official_Channel/156681",
-    "CNFans_Official_Channel/156684"
+    "CNFans_Official_Channel/156684",
+    "CNFans_Official_Channel/156688"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -42376,7 +42389,8 @@
     "repplug1/887803",
     "repplug1/887804",
     "repplug1/887805",
-    "repplug1/887806"
+    "repplug1/887806",
+    "repplug1/887807"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/174",
@@ -42610,7 +42624,8 @@
     "daubuyfinds/138761",
     "daubuyfinds/138771",
     "daubuyfinds/138777",
-    "daubuyfinds/138783"
+    "daubuyfinds/138783",
+    "daubuyfinds/138784"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -42625,7 +42640,8 @@
     "hipobuyfindsesp/111968",
     "hipobuyfindsesp/111975",
     "hipobuyfindsesp/111979",
-    "hipobuyfindsesp/111986"
+    "hipobuyfindsesp/111986",
+    "hipobuyfindsesp/111995"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -43040,7 +43056,8 @@
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267797729",
-    "yupoo:lady-mia:267797731"
+    "yupoo:lady-mia:267797731",
+    "yupoo:lady-mia:267798602"
    ],
    "tg:lienrojii": [
     "lienrojii/12748",
