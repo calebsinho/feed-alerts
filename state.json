@@ -3049,16 +3049,22 @@
    "usd": 9.86,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "NIKE “Air Max Metro”",
+   "link": "https://t.me/Haaco90/1306",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.35,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7910463470": 1797950039.1231933,
-  "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo alo yoga pants trousers sweatpant|repshubofficialstoreproductrl,ralphlauren,nike,moncler,ess,e": 1797950039.1231933,
-  "item:weidian:7840596309": 1797950039.1231933,
-  "txt:repshub  repshub official store product gallery dept sweater offer price 10 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductgallerydeptsweaterofferprice10$us": 1797950039.1231933,
   "item:weidian:7934385919": 1797950422.1027703,
   "txt:nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri ma 1 crystal prada america s cup low|price$16.35": 1797950422.1027703,
   "item:weidian:7937420074": 1797950422.1027703,
@@ -3106,7 +3112,8 @@
   "txt:repshub  repshub official store product rayban sunglasses offer price 6 usfans link kakobuy link oopbuy link any trouble follow |repshubofficialstoreproductraybansunglassesofferprice6$usfan": 1797953149.6814413,
   "item:weidian:7809843961": 1797953149.6814413,
   "txt:nike supreme mcm tnf the north face prada cp company bape bag sports backpack duffle bag super pack bag school bag|price$8.00": 1797953149.6814413,
-  "txt:camiseta trendy stone island|camisetatrendystoneislandcamisetaston,camisetabadge,stonbadg": 1797953423.276819
+  "txt:camiseta trendy stone island|camisetatrendystoneislandcamisetaston,camisetabadge,stonbadg": 1797953423.276819,
+  "txt:nike air max metro|nikeairmaxmetro39€5coloresyepexpress": 1797954018.5288708
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41091,7 +41098,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 51,
+ "yupoo_cursor": 7,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42000,7 +42007,8 @@
     "hacoouk/219676",
     "hacoouk/219686",
     "hacoouk/219696",
-    "hacoouk/219706"
+    "hacoouk/219706",
+    "hacoouk/219716"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -42210,7 +42218,8 @@
     "globalfind/614720",
     "globalfind/614724",
     "globalfind/614725",
-    "globalfind/614728"
+    "globalfind/614728",
+    "globalfind/614775"
    ],
    "tg:kakobuy": [
     "kakobuy/121592",
@@ -42352,7 +42361,8 @@
     "daubarfinds/193589",
     "daubarfinds/193590",
     "daubarfinds/193591",
-    "daubarfinds/193592"
+    "daubarfinds/193592",
+    "daubarfinds/193598"
    ],
    "tg:fashionrep": [
     "FashionRep/677578",
@@ -42462,7 +42472,8 @@
     "pandabuysng/5064",
     "pandabuysng/5068",
     "pandabuysng/5078",
-    "pandabuysng/5082"
+    "pandabuysng/5082",
+    "pandabuysng/5087"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171830",
@@ -42990,7 +43001,8 @@
     "daubuyfinds/138821",
     "daubuyfinds/138822",
     "daubuyfinds/138823",
-    "daubuyfinds/138827"
+    "daubuyfinds/138827",
+    "daubuyfinds/138833"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -43013,7 +43025,8 @@
     "hipobuyfindsesp/112027",
     "hipobuyfindsesp/112028",
     "hipobuyfindsesp/112029",
-    "hipobuyfindsesp/112033"
+    "hipobuyfindsesp/112033",
+    "hipobuyfindsesp/112042"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -43561,7 +43574,14 @@
     "onlyreeps/57054"
    ],
    "tg:haaco90": [
-    "Haaco90/1298"
+    "Haaco90/1298",
+    "Haaco90/1301",
+    "Haaco90/1302",
+    "Haaco90/1303",
+    "Haaco90/1304",
+    "Haaco90/1305",
+    "Haaco90/1306",
+    "Haaco90/1309"
    ]
   },
   "sent": [
@@ -43621,7 +43641,8 @@
    "tg:usfansfindofficial",
    "tg:daubuyfinds",
    "tg:bestusfansfind",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:haaco90"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -43688,7 +43709,8 @@
    "tg:haulvault",
    "tg:cnfans_csgg",
    "tg:cssbuyfinds",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:globalfind"
   ]
  }
 }
