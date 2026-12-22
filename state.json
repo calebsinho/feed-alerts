@@ -39,6 +39,76 @@
    "usd": 6.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250269",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.42,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250270",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250273",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.56,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250278",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.4,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250280",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250283",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren socks",
+   "link": "https://t.me/cnbuysheets/831481",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.44,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -50,7 +120,15 @@
   "item:weidian:7549443160": 1797908424.0848181,
   "txt:denim tears hoodies pants 25 colors|price¥70$9.72": 1797908424.0848181,
   "item:weidian:7636336069": 1797908424.0848181,
-  "txt:syna world gloves|price6usd": 1797908424.0848181
+  "txt:syna world gloves|price6usd": 1797908424.0848181,
+  "txt:deepfinds|price5.07€": 1797909035.5129757,
+  "txt:deepfinds|price8.13€": 1797909035.5129757,
+  "txt:deepfinds|price8.00€": 1797909035.5129757,
+  "txt:deepfinds|price20.00€": 1797909035.5129757,
+  "txt:deepfinds|price3.00€": 1797909035.5129757,
+  "txt:deepfinds|price7.83€": 1797909035.5129757,
+  "item:weidian:7444516010": 1797909035.5129757,
+  "txt:ralph lauren socks|price$1.44": 1797909035.5129757
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -37873,17 +37951,23 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 226,
+ "yupoo_cursor": 96,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
   "src": {
    "tg:dress_and_more": [
     "dress_and_more/473216",
-    "dress_and_more/473219"
+    "dress_and_more/473219",
+    "dress_and_more/473223",
+    "dress_and_more/473226",
+    "dress_and_more/473230",
+    "dress_and_more/473232"
    ],
    "tg:fashionrepfind": [
-    "fashionrepfind/600410"
+    "fashionrepfind/600410",
+    "fashionrepfind/600413",
+    "fashionrepfind/600417"
    ],
    "yupoo:441847652": [
     "yupoo:441847652:267717244",
@@ -37909,12 +37993,102 @@
     "yupoo:deateath:267649509",
     "yupoo:deateath:267649521",
     "yupoo:deateath:267649526"
+   ],
+   "tg:oopbuysheets": [
+    "oopbuysheets/351310"
+   ],
+   "tg:repcn": [
+    "RepCN/287638",
+    "RepCN/287644"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/828900",
+    "SGtopluxury/828904"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/650780",
+    "Dr_Stone_480pp1/650783"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/731681",
+    "CNfans_Hoobuy_Find/731685"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/309695",
+    "oopbuy/309701"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/831481",
+    "cnbuysheets/831485",
+    "cnbuysheets/831489"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/502725",
+    "joyagoobuy/502728"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/611231",
+    "cnfansbuyvip/611235"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/438854",
+    "CNfanskakobuyFind/438859"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/249476",
+    "hoobuy/249482"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/473738",
+    "cnfansbuyfinds/473742"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/884765",
+    "yupoochinabuy/884769"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/415332",
+    "Cncnfansnet/415336"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/377167",
+    "oopbuy_official/377170"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/708427",
+    "cnbuyvip/708430"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/715444",
+    "obraz_gentleman/715448"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1320836",
+    "cnbuyfinds/1320841",
+    "cnbuyfinds/1320845",
+    "cnbuyfinds/1320850"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/456599",
+    "cnfansvi/456603"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/636333",
+    "Fashionrepsfind/636336"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/325140"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/424106"
    ]
   },
   "sent": [
    "tg:yupoochinabuy",
    "tg:cnbuyvip",
-   "tg:dress_and_more"
+   "tg:dress_and_more",
+   "tg:cnfansfinds9",
+   "tg:cnbuysheets"
   ],
   "blocked": [
    "yupoo:deateath"
