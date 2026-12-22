@@ -3279,6 +3279,16 @@
    "usd": 12.82,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Trendy Carhartt Camiseta",
+   "link": "https://t.me/hacoolinkfinds/2509",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3295,7 +3305,8 @@
   "txt:universal top find|price11.9$": 1797968162.4871826,
   "item:weidian:7877316050": 1797968162.4871826,
   "txt:universal top find|price10$": 1797968162.4871826,
-  "txt:universal top find|price12.82$": 1797969639.9413629
+  "txt:universal top find|price12.82$": 1797969639.9413629,
+  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797970216.9239736
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41308,7 +41319,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 211,
+ "yupoo_cursor": 172,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -43614,7 +43625,14 @@
     "hacoolinkfinds/2504",
     "hacoolinkfinds/2505",
     "hacoolinkfinds/2506",
-    "hacoolinkfinds/2507"
+    "hacoolinkfinds/2507",
+    "hacoolinkfinds/2508",
+    "hacoolinkfinds/2509",
+    "hacoolinkfinds/2510",
+    "hacoolinkfinds/2511",
+    "hacoolinkfinds/2512",
+    "hacoolinkfinds/2513",
+    "hacoolinkfinds/2514"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7448",
