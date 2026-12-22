@@ -4299,6 +4299,16 @@
    "usd": 10.65,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/172",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.8,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -4306,7 +4316,9 @@
  "paused": false,
  "recent": {
   "txt:chic cinturon miu miu|chiccinturonmiumiumiumiucinturon,cinturonmiumiu,miucinturon,": 1797897755.3541179,
-  "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797897755.3541179
+  "txt:chic mini dumpling bag|chicminidumplingbagbolsalongchamp,minibolso,longchampdumplin": 1797897755.3541179,
+  "item:weidian:7934088477": 1797900619.14418,
+  "txt:  item apple airpods air max apple watch price 13 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price13.8$": 1797900619.14418
  },
  "last_summary": "2026-12-20",
  "yupoo": {
@@ -42072,7 +42084,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 137,
+ "yupoo_cursor": 98,
  "tandas": {},
  "flood": {
   "day": "2026-12-21",
