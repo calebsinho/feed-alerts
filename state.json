@@ -3019,18 +3019,32 @@
    "usd": 8.0,
    "wish": true,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171868",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Supreme MCM TNF The North Face Prada CP Company BAPE Bag sports backpack Duffle Bag Super Pack bag school bag",
+   "link": "https://t.me/smilingggg_Face/322165",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7938051580": 1797949232.404443,
-  "txt:dar dar ticle ralph lauren rl nike fog essentials ess denim tears corteiz crtz under armour ua moncler hoodie set hooded tra|price€9": 1797949232.404443,
-  "item:weidian:7938204074": 1797949232.404443,
-  "txt:dar dar ticle moncler hoodies pants paneled down jacket filled with white duck down canada goose winter down jacket price 12|price€12": 1797949232.404443,
-  "item:weidian:7938200214": 1797949232.404443,
-  "txt:dar dar ticle christian louboutin asics gel kayano 14 maison margiela alexander mcqueen numeris pradda dior b22 b30 chanel l|price€12": 1797949232.404443,
   "item:weidian:7894323426": 1797949819.9023066,
   "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 5 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797949819.9023066,
   "item:weidian:7910463470": 1797950039.1231933,
@@ -3079,7 +3093,11 @@
   "txt:  item adidas samba shoes top 30 styles price 16 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link love|price16.8$": 1797952816.1287436,
   "txt:hermes gucci nike burberry lv louis vuitton yeezy adidas slippers slides sandals|price10.01€": 1797952816.1287436,
   "item:weidian:7935018127": 1797952816.1287436,
-  "txt:football arsenal real madrid psg paris saint germain barcelona bayern chelsea liverpool germany france short tee sleeved long sleeve pants sports shor|price$8.00": 1797952816.1287436
+  "txt:football arsenal real madrid psg paris saint germain barcelona bayern chelsea liverpool germany france short tee sleeved long sleeve pants sports shor|price$8.00": 1797952816.1287436,
+  "item:weidian:7813359883": 1797953149.6814413,
+  "txt:repshub  repshub official store product rayban sunglasses offer price 6 usfans link kakobuy link oopbuy link any trouble follow |repshubofficialstoreproductraybansunglassesofferprice6$usfan": 1797953149.6814413,
+  "item:weidian:7809843961": 1797953149.6814413,
+  "txt:nike supreme mcm tnf the north face prada cp company bape bag sports backpack duffle bag super pack bag school bag|price$8.00": 1797953149.6814413
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41064,7 +41082,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 136,
+ "yupoo_cursor": 90,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42324,7 +42342,8 @@
     "daubarfinds/193588",
     "daubarfinds/193589",
     "daubarfinds/193590",
-    "daubarfinds/193591"
+    "daubarfinds/193591",
+    "daubarfinds/193592"
    ],
    "tg:fashionrep": [
     "FashionRep/677578",
@@ -42690,7 +42709,8 @@
     "enlaces_hacoo/38733",
     "enlaces_hacoo/38734",
     "enlaces_hacoo/38735",
-    "enlaces_hacoo/38736"
+    "enlaces_hacoo/38736",
+    "enlaces_hacoo/38737"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -43481,7 +43501,12 @@
     "smilingggg_Face/322158",
     "smilingggg_Face/322159",
     "smilingggg_Face/322160",
-    "smilingggg_Face/322161"
+    "smilingggg_Face/322161",
+    "smilingggg_Face/322162",
+    "smilingggg_Face/322163",
+    "smilingggg_Face/322164",
+    "smilingggg_Face/322165",
+    "smilingggg_Face/322166"
    ],
    "tg:repreviews0": [
     "repreviews0/108749",
@@ -43503,6 +43528,28 @@
     "repreviews0/108765",
     "repreviews0/108766",
     "repreviews0/108767"
+   ],
+   "tg:onlyreeps": [
+    "onlyreeps/57035",
+    "onlyreeps/57036",
+    "onlyreeps/57037",
+    "onlyreeps/57038",
+    "onlyreeps/57039",
+    "onlyreeps/57040",
+    "onlyreeps/57041",
+    "onlyreeps/57042",
+    "onlyreeps/57043",
+    "onlyreeps/57044",
+    "onlyreeps/57045",
+    "onlyreeps/57046",
+    "onlyreeps/57047",
+    "onlyreeps/57048",
+    "onlyreeps/57049",
+    "onlyreeps/57050",
+    "onlyreeps/57051",
+    "onlyreeps/57052",
+    "onlyreeps/57053",
+    "onlyreeps/57054"
    ]
   },
   "sent": [
@@ -43628,7 +43675,8 @@
    "tg:hypeallie",
    "tg:haulvault",
    "tg:cnfans_csgg",
-   "tg:cssbuyfinds"
+   "tg:cssbuyfinds",
+   "tg:smilingggg_face"
   ]
  }
 }
