@@ -2679,6 +2679,16 @@
    "usd": 1.53,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton LV/Nike/Ralph Lauren/BAPE A BATHING APE Ankle Socks Crew Socks Knee-high socks",
+   "link": "https://t.me/lovegobuyf/553109",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.36,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2703,7 +2713,9 @@
   "txt:calvin klein supreme underwear|price3.03€": 1797945018.5863302,
   "txt:balenciaga fuzzy slides|price$21.04": 1797945635.0623143,
   "txt:camiseta supreme estampada|camisetasupremeestampadasupremecamiseta,camisetasupreme,cami": 1797945635.0623143,
-  "txt:pulsera cartier chic|pulseracartierchicpulseramujer,acerotitanio,pulseraanillo,ca": 1797945635.0623143
+  "txt:pulsera cartier chic|pulseracartierchicpulseramujer,acerotitanio,pulseraanillo,ca": 1797945635.0623143,
+  "item:weidian:7920993049": 1797946223.0866072,
+  "txt:louis vuitton lv nike ralph lauren bape a bathing ape ankle socks crew socks knee high socks|louisvuittonlvnikeralphlaurenbapeabathingapeanklesockscrewso": 1797946223.0866072
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -40677,7 +40689,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 121,
+ "yupoo_cursor": 82,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41455,7 +41467,8 @@
     "hypeallie/781260",
     "hypeallie/781266",
     "hypeallie/781272",
-    "hypeallie/781278"
+    "hypeallie/781278",
+    "hypeallie/781279"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -41497,7 +41510,8 @@
     "Borgfind/1450",
     "Borgfind/1451",
     "Borgfind/1452",
-    "Borgfind/1453"
+    "Borgfind/1453",
+    "Borgfind/1454"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -41507,7 +41521,8 @@
     "cnfans_repscommunity/2125",
     "cnfans_repscommunity/2126",
     "cnfans_repscommunity/2127",
-    "cnfans_repscommunity/2128"
+    "cnfans_repscommunity/2128",
+    "cnfans_repscommunity/2129"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
@@ -41527,7 +41542,8 @@
     "borgfinds/927715",
     "borgfinds/927716",
     "borgfinds/927717",
-    "borgfinds/927718"
+    "borgfinds/927718",
+    "borgfinds/927719"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -41682,7 +41698,14 @@
     "lovegobuyf/553036",
     "lovegobuyf/553037",
     "lovegobuyf/553042",
-    "lovegobuyf/553045"
+    "lovegobuyf/553045",
+    "lovegobuyf/553106",
+    "lovegobuyf/553107",
+    "lovegobuyf/553108",
+    "lovegobuyf/553109",
+    "lovegobuyf/553110",
+    "lovegobuyf/553111",
+    "lovegobuyf/553112"
    ],
    "yupoo:stsa": [
     "yupoo:stsa:267735495",
@@ -42256,7 +42279,8 @@
     "enlaces_hacoo/38692",
     "enlaces_hacoo/38701",
     "enlaces_hacoo/38703",
-    "enlaces_hacoo/38710"
+    "enlaces_hacoo/38710",
+    "enlaces_hacoo/38712"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -43042,7 +43066,8 @@
    "tg:cnfansfranca",
    "tg:usfansfindofficial",
    "tg:w2cfinds",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:lovegobuyf"
   ]
  }
 }
