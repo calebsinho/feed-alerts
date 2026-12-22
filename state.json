@@ -829,6 +829,26 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171839",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171840",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -851,7 +871,11 @@
   "item:weidian:7520432217": 1797924641.9836655,
   "txt:nike bag|price8.13$": 1797924641.9836655,
   "item:weidian:7854863654": 1797925217.069232,
-  "txt:repshub  repshub official store product ralph lauren stone island company lacoste burberry celine hoodie offer price 10 usfans l|repshubofficialstoreproductralphlaurenstoneislandcompanylaco": 1797925217.069232
+  "txt:repshub  repshub official store product ralph lauren stone island company lacoste burberry celine hoodie offer price 10 usfans l|repshubofficialstoreproductralphlaurenstoneislandcompanylaco": 1797925217.069232,
+  "item:weidian:7910493494": 1797925817.4952898,
+  "txt:repshub  repshub official store product louis vuitton lv fendi prada burberry gucci gg dior arc teryx knit beanie headband cashm|repshubofficialstoreproductlouisvuittonlvfendipradaburberryg": 1797925817.4952898,
+  "item:weidian:7807563344": 1797925817.4952898,
+  "txt:repshub  repshub official store product palm angels hoodie offer price 10 usfans link kakobuy link oopbuy link any trouble follo|repshubofficialstoreproductpalmangelshoodieofferprice10$usfa": 1797925817.4952898
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -33975,6 +33999,15 @@
     "267740923",
     "267740918",
     "267740911",
+    "267740903",
+    "267740897",
+    "267740891",
+    "267740882",
+    "267740875",
+    "267740867",
+    "267740857",
+    "267740851",
+    "267740847",
     "267723345",
     "267723340",
     "267723338",
@@ -34139,16 +34172,7 @@
     "267322751",
     "267322721",
     "267322717",
-    "267322712",
-    "267322748",
-    "267322744",
-    "267322742",
-    "267322740",
-    "267322736",
-    "267322731",
-    "267322729",
-    "267322726",
-    "267322724"
+    "267322712"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -34165,6 +34189,10 @@
    ],
    "cats_at": 1797873084.573273,
    "seen": [
+    "119327",
+    "267755107",
+    "267754981",
+    "267754876",
     "267754048",
     "267753883",
     "267753802",
@@ -34174,7 +34202,6 @@
     "267753443",
     "267753357",
     "267753266",
-    "119327",
     "267475447",
     "267475416",
     "267475381",
@@ -38752,7 +38779,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 97,
+ "yupoo_cursor": 58,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -39860,11 +39887,16 @@
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171830",
     "USFANS_OOPBUY_LITBUY/171834",
-    "USFANS_OOPBUY_LITBUY/171838"
+    "USFANS_OOPBUY_LITBUY/171838",
+    "USFANS_OOPBUY_LITBUY/171839",
+    "USFANS_OOPBUY_LITBUY/171840"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
-    "CNFans_Official_Channel/156647"
+    "CNFans_Official_Channel/156647",
+    "CNFans_Official_Channel/156651",
+    "CNFans_Official_Channel/156652",
+    "CNFans_Official_Channel/156653"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -39875,7 +39907,10 @@
     "yupoo:vipno1:267753708",
     "yupoo:vipno1:267753802",
     "yupoo:vipno1:267753883",
-    "yupoo:vipno1:267754048"
+    "yupoo:vipno1:267754048",
+    "yupoo:vipno1:267754876",
+    "yupoo:vipno1:267754981",
+    "yupoo:vipno1:267755107"
    ]
   },
   "sent": [
