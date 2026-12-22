@@ -2759,14 +2759,32 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171881",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171882",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1797946223.0866072,
-  "txt:louis vuitton lv nike ralph lauren bape a bathing ape ankle socks crew socks knee high socks|louisvuittonlvnikeralphlaurenbapeabathingapeanklesockscrewso": 1797946223.0866072,
   "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetast.island,st.islandhombre,c": 1797946826.1371987,
   "item:weidian:7827739582": 1797946979.2573717,
   "txt:lv louis vuitton moncler arc teryx jacquard knit beanie wool hat|lvlouisvuittonmonclerarcteryxjacquardknitbeaniewoolhatcssbuy": 1797946979.2573717,
@@ -2778,7 +2796,11 @@
   "item:weidian:7938200214": 1797949232.404443,
   "txt:dar dar ticle christian louboutin asics gel kayano 14 maison margiela alexander mcqueen numeris pradda dior b22 b30 chanel l|price€12": 1797949232.404443,
   "item:weidian:7894323426": 1797949819.9023066,
-  "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 5 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797949819.9023066
+  "txt:repshub  repshub official store product lacoste tracksuit hoodies sweatshirts down jackets offer price 5 usfans link kakobuy lin|repshubofficialstoreproductlacostetracksuithoodiessweatshirt": 1797949819.9023066,
+  "item:weidian:7910463470": 1797950039.1231933,
+  "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo alo yoga pants trousers sweatpant|repshubofficialstoreproductrl,ralphlauren,nike,moncler,ess,e": 1797950039.1231933,
+  "item:weidian:7840596309": 1797950039.1231933,
+  "txt:repshub  repshub official store product gallery dept sweater offer price 10 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductgallerydeptsweaterofferprice10$us": 1797950039.1231933
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -12593,7 +12615,12 @@
     "265181313",
     "265181306",
     "265179096",
+    "267617682",
+    "267617677",
     "267617673",
+    "267617692",
+    "267617686",
+    "267617667",
     "265117551",
     "264590909",
     "264468441",
@@ -40756,7 +40783,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 39,
+ "yupoo_cursor": 116,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41660,7 +41687,8 @@
     "hacoouk/219656",
     "hacoouk/219666",
     "hacoouk/219676",
-    "hacoouk/219686"
+    "hacoouk/219686",
+    "hacoouk/219696"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -42138,7 +42166,10 @@
     "USFANS_OOPBUY_LITBUY/171868",
     "USFANS_OOPBUY_LITBUY/171871",
     "USFANS_OOPBUY_LITBUY/171875",
-    "USFANS_OOPBUY_LITBUY/171876"
+    "USFANS_OOPBUY_LITBUY/171876",
+    "USFANS_OOPBUY_LITBUY/171877",
+    "USFANS_OOPBUY_LITBUY/171881",
+    "USFANS_OOPBUY_LITBUY/171882"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
@@ -42156,7 +42187,11 @@
     "CNFans_Official_Channel/156677",
     "CNFans_Official_Channel/156681",
     "CNFans_Official_Channel/156684",
-    "CNFans_Official_Channel/156688"
+    "CNFans_Official_Channel/156688",
+    "CNFans_Official_Channel/156689",
+    "CNFans_Official_Channel/156690",
+    "CNFans_Official_Channel/156694",
+    "CNFans_Official_Channel/156695"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -42365,7 +42400,8 @@
     "enlaces_hacoo/38716",
     "enlaces_hacoo/38722",
     "enlaces_hacoo/38724",
-    "enlaces_hacoo/38733"
+    "enlaces_hacoo/38733",
+    "enlaces_hacoo/38734"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -43052,7 +43088,12 @@
     "hoobuyofficial/248089"
    ],
    "yupoo:alaskareps": [
-    "yupoo:alaskareps:267617673"
+    "yupoo:alaskareps:267617673",
+    "yupoo:alaskareps:267617667",
+    "yupoo:alaskareps:267617677",
+    "yupoo:alaskareps:267617682",
+    "yupoo:alaskareps:267617686",
+    "yupoo:alaskareps:267617692"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267797729",
