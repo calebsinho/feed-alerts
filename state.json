@@ -2589,24 +2589,72 @@
    "usd": 5.35,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171853",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171858",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193581",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193583",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.91,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193585",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.4,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Calvin Klein Supreme Underwear",
+   "link": "https://t.me/hipobuyfindsesp/111975",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.24,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7919660649": 1797941417.863175,
-  "txt:  item brooks new balance shose and birken stock price 16 23 weidian link usfans link lovegobuy link hipobuy link kakobuy|price16.23$": 1797941417.863175,
-  "item:weidian:7865471431": 1797941417.863175,
-  "txt:corteiz tracksuit hoodie pants shorts|price12$": 1797941417.863175,
-  "item:weidian:7932484276": 1797941417.863175,
-  "txt:  item lacoste bag price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.8$": 1797941417.863175,
-  "item:weidian:7932516028": 1797941417.863175,
-  "txt:  item new era polo cap price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy wha|price8.5$": 1797941417.863175,
-  "item:weidian:7929398853": 1797941417.863175,
-  "txt:  item gucci lv chanel gallery dept loewe sweatshirts sweater and trousers collection price 12 8 weidian link usfans link|price12.8$": 1797941417.863175,
-  "item:weidian:7931081295": 1797941417.863175,
-  "txt:  item adidas samba shoes top 30 styles price 16 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link love|price16.8$": 1797941417.863175,
   "item:weidian:7486095031": 1797942019.187807,
   "txt:calvin klein underwear|price$4.35": 1797942019.187807,
   "item:weidian:7448189287": 1797942019.187807,
@@ -2617,7 +2665,18 @@
   "txt:chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shirt|chromeheartsmonclernikediorstoneislandhellstarkenzosweatshir": 1797943222.4267683,
   "txt:dior louis vuitton chanel yves saint laurent gucci bags|diorlouisvuittonchanelyvessaintlaurentguccibags$19lienlovego": 1797943222.4267683,
   "item:weidian:7521858538": 1797944427.915825,
-  "txt:calvin kleinck series|price5€": 1797944427.915825
+  "txt:calvin kleinck series|price5€": 1797944427.915825,
+  "item:weidian:7894481638": 1797945018.5863302,
+  "txt:repshub  repshub official store product gucci scarf offer price 4 usfans link kakobuy link oopbuy link any trouble follow our ho|repshubofficialstoreproductgucciscarfofferprice4$usfanslinkk": 1797945018.5863302,
+  "item:weidian:7894461692": 1797945018.5863302,
+  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1797945018.5863302,
+  "item:weidian:7933844276": 1797945018.5863302,
+  "txt:dar dar ticle hellstar cold culture ami paris loewe gothic graphic hoodie big letter back print skull flame pattern streetwe|price€5": 1797945018.5863302,
+  "item:weidian:7854495421": 1797945018.5863302,
+  "txt:dar dar ticle syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren ston|price€13": 1797945018.5863302,
+  "item:weidian:7935041525": 1797945018.5863302,
+  "txt:dar dar ticle dior burberry louis vuitton pradaralph lauren brand down jacket puffer collection price 20 hipobuy link usfans|price€20": 1797945018.5863302,
+  "txt:calvin klein supreme underwear|price3.03€": 1797945018.5863302
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -40591,7 +40650,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 57,
+ "yupoo_cursor": 18,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41486,7 +41545,8 @@
     "hacoouk/219626",
     "hacoouk/219636",
     "hacoouk/219646",
-    "hacoouk/219656"
+    "hacoouk/219656",
+    "hacoouk/219666"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -41771,7 +41831,9 @@
     "w2cFinds/934616",
     "w2cFinds/934620",
     "w2cFinds/934624",
-    "w2cFinds/934628"
+    "w2cFinds/934628",
+    "w2cFinds/934754",
+    "w2cFinds/934758"
    ],
    "tg:agtfind": [
     "agtfind/1001255",
@@ -41817,7 +41879,12 @@
     "daubarfinds/193577",
     "daubarfinds/193578",
     "daubarfinds/193579",
-    "daubarfinds/193580"
+    "daubarfinds/193580",
+    "daubarfinds/193581",
+    "daubarfinds/193582",
+    "daubarfinds/193583",
+    "daubarfinds/193584",
+    "daubarfinds/193585"
    ],
    "tg:fashionrep": [
     "FashionRep/677578",
@@ -42157,7 +42224,8 @@
     "enlaces_hacoo/38691",
     "enlaces_hacoo/38692",
     "enlaces_hacoo/38701",
-    "enlaces_hacoo/38703"
+    "enlaces_hacoo/38703",
+    "enlaces_hacoo/38710"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -42176,7 +42244,10 @@
     "repplug1/887789",
     "repplug1/887790",
     "repplug1/887800",
-    "repplug1/887801"
+    "repplug1/887801",
+    "repplug1/887802",
+    "repplug1/887803",
+    "repplug1/887804"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/174",
@@ -42407,7 +42478,8 @@
     "daubuyfinds/138758",
     "daubuyfinds/138759",
     "daubuyfinds/138760",
-    "daubuyfinds/138761"
+    "daubuyfinds/138761",
+    "daubuyfinds/138771"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -42419,7 +42491,8 @@
     "hipobuyfindsesp/111959",
     "hipobuyfindsesp/111966",
     "hipobuyfindsesp/111967",
-    "hipobuyfindsesp/111968"
+    "hipobuyfindsesp/111968",
+    "hipobuyfindsesp/111975"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -42936,7 +43009,8 @@
    "tg:cnfansofficial",
    "tg:happycnfansabc",
    "tg:cnfansfranca",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:w2cfinds"
   ]
  }
 }
