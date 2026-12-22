@@ -2889,13 +2889,72 @@
    "usd": 16.7,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Zapatillas Adidas",
+   "link": "https://t.me/hacoofam/3796",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.64,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV wallet /Goyard wallet / Goyard Travel Bag/Backpack",
+   "link": "https://t.me/cssbuyfinds/513632",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.24,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV Louis Vuitton Hermes Dior Gucci Burberry Hermès prada Business Tie Casual tie",
+   "link": "https://t.me/smilingggg_Face/322145",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Yeezy Boost 350 V2 500 700 V3 380 Sneakers & Adidas Originals Samba OG Superstar \"Gold Label\" Shell-Toe Skate Shoes slippers(65+styles)",
+   "link": "https://t.me/smilingggg_Face/322146",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Force 1 AF1/ASICS GEL-NYC/Dior B22 B30 B25/LV Louis Vuitton Trainer/Prada/OFF-WHITE/Nike x Nocta Hot Step 2/Alo Yoga/Nike TN/Chanel/Maison Ma",
+   "link": "https://t.me/smilingggg_Face/322148",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/hipobuyfindsesp/112033",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.45,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:miumiu sunglasses pc material eyewear|price3.66€": 1797948038.4492297,
   "item:weidian:7938051580": 1797949232.404443,
   "txt:dar dar ticle ralph lauren rl nike fog essentials ess denim tears corteiz crtz under armour ua moncler hoodie set hooded tra|price€9": 1797949232.404443,
   "item:weidian:7938204074": 1797949232.404443,
@@ -2927,7 +2986,17 @@
   "item:weidian:7924911324": 1797950422.1027703,
   "txt:lacoste tracksuit hoodie|price$9.82": 1797950422.1027703,
   "txt:louis vuitton beanie scarf|precio7.73€": 1797951018.8378425,
-  "txt:dior ysl burberry chanel ralph lauren gucci bvlgari perfume|precio15.61€": 1797951018.8378425
+  "txt:dior ysl burberry chanel ralph lauren gucci bvlgari perfume|precio15.61€": 1797951018.8378425,
+  "txt:chic zapatillas adidas|chiczapatillasadidasadidas1st,cumple1ano,zapatillasadidas,1s": 1797952217.708817,
+  "item:weidian:7704478398": 1797952217.708817,
+  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1797952217.708817,
+  "item:weidian:7931158459": 1797952217.708817,
+  "txt:lv louis vuitton hermes dior gucci burberry hermes prada business tie casual tie|price$16": 1797952217.708817,
+  "item:weidian:7923973996": 1797952217.708817,
+  "txt:adidas yeezy boost 350 v2 500 700 v3 380 sneakers adidas originals samba og superstar gold label shell toe skate shoes slippers 65 styles|price$10.00": 1797952217.708817,
+  "item:weidian:7930003434": 1797952217.708817,
+  "txt:nike air force 1 af1 asics gel nyc dior b22 b30 b25 lv louis vuitton trainer prada off white nike x nocta hot step 2 alo yoga nike tn chanel maison ma|price$17.00": 1797952217.708817,
+  "txt: article burberry sp5der dior cd corteiz alcatraz stone island celine ralph lauren ami paris syna world ess essentials ni|price16.31€": 1797952217.708817
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -40910,7 +40979,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 238,
+ "yupoo_cursor": 175,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41818,7 +41887,8 @@
     "hacoouk/219666",
     "hacoouk/219676",
     "hacoouk/219686",
-    "hacoouk/219696"
+    "hacoouk/219696",
+    "hacoouk/219706"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -42168,7 +42238,8 @@
     "daubarfinds/193587",
     "daubarfinds/193588",
     "daubarfinds/193589",
-    "daubarfinds/193590"
+    "daubarfinds/193590",
+    "daubarfinds/193591"
    ],
    "tg:fashionrep": [
     "FashionRep/677578",
@@ -42533,7 +42604,8 @@
     "enlaces_hacoo/38724",
     "enlaces_hacoo/38733",
     "enlaces_hacoo/38734",
-    "enlaces_hacoo/38735"
+    "enlaces_hacoo/38735",
+    "enlaces_hacoo/38736"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -42558,7 +42630,9 @@
     "repplug1/887804",
     "repplug1/887805",
     "repplug1/887806",
-    "repplug1/887807"
+    "repplug1/887807",
+    "repplug1/887814",
+    "repplug1/887815"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/174",
@@ -42794,7 +42868,14 @@
     "daubuyfinds/138777",
     "daubuyfinds/138783",
     "daubuyfinds/138784",
-    "daubuyfinds/138790"
+    "daubuyfinds/138790",
+    "daubuyfinds/138806",
+    "daubuyfinds/138810",
+    "daubuyfinds/138813",
+    "daubuyfinds/138817",
+    "daubuyfinds/138821",
+    "daubuyfinds/138822",
+    "daubuyfinds/138823"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -42811,7 +42892,13 @@
     "hipobuyfindsesp/111979",
     "hipobuyfindsesp/111986",
     "hipobuyfindsesp/111995",
-    "hipobuyfindsesp/111996"
+    "hipobuyfindsesp/111996",
+    "hipobuyfindsesp/112019",
+    "hipobuyfindsesp/112023",
+    "hipobuyfindsesp/112027",
+    "hipobuyfindsesp/112028",
+    "hipobuyfindsesp/112029",
+    "hipobuyfindsesp/112033"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -43053,7 +43140,9 @@
     "cssbuyfinds/513609",
     "cssbuyfinds/513612",
     "cssbuyfinds/513615",
-    "cssbuyfinds/513618"
+    "cssbuyfinds/513618",
+    "cssbuyfinds/513632",
+    "cssbuyfinds/513638"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/736275",
@@ -43284,14 +43373,38 @@
     "BestUSFansFIND/14601"
    ],
    "tg:smilingggg_face": [
-    "smilingggg_Face/322141"
+    "smilingggg_Face/322141",
+    "smilingggg_Face/322142",
+    "smilingggg_Face/322143",
+    "smilingggg_Face/322144",
+    "smilingggg_Face/322145",
+    "smilingggg_Face/322146",
+    "smilingggg_Face/322147",
+    "smilingggg_Face/322148",
+    "smilingggg_Face/322149",
+    "smilingggg_Face/322150",
+    "smilingggg_Face/322151"
    ],
    "tg:repreviews0": [
     "repreviews0/108749",
     "repreviews0/108750",
     "repreviews0/108751",
     "repreviews0/108752",
-    "repreviews0/108753"
+    "repreviews0/108753",
+    "repreviews0/108754",
+    "repreviews0/108755",
+    "repreviews0/108756",
+    "repreviews0/108757",
+    "repreviews0/108758",
+    "repreviews0/108759",
+    "repreviews0/108760",
+    "repreviews0/108761",
+    "repreviews0/108762",
+    "repreviews0/108763",
+    "repreviews0/108764",
+    "repreviews0/108765",
+    "repreviews0/108766",
+    "repreviews0/108767"
    ]
   },
   "sent": [
@@ -43350,7 +43463,8 @@
    "tg:costpricebuy",
    "tg:usfansfindofficial",
    "tg:daubuyfinds",
-   "tg:bestusfansfind"
+   "tg:bestusfansfind",
+   "tg:smilingggg_face"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -43415,7 +43529,8 @@
    "tg:lovegobuyf",
    "tg:hypeallie",
    "tg:haulvault",
-   "tg:cnfans_csgg"
+   "tg:cnfans_csgg",
+   "tg:cssbuyfinds"
   ]
  }
 }
