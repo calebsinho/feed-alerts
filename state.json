@@ -3159,19 +3159,52 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ESSENTIALS  & Fear of God ESS Set / Hoodie/ trousers/ sweatshirt/ suit/ pants",
+   "link": "https://t.me/BestUSFansFIND/14582",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.56,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RALPH LAUREN Suit",
+   "link": "https://t.me/BestUSFansFIND/14592",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.83,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior down jackets Dior down vest DIOR sweater",
+   "link": "https://t.me/BestUSFansFIND/14600",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Lacoste Tracksuit Hoodie",
+   "link": "https://t.me/BestUSFansFIND/14601",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.82,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:universal top find|price11.9$": 1797957635.3892841,
-  "item:weidian:7877316050": 1797957635.3892841,
-  "txt:universal top find|price10$": 1797957635.3892841,
-  "item:weidian:7851703359": 1797958220.1720936,
-  "txt:repshub  repshub official store product hermes louis vuitton burberry belt offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducthermeslouisvuittonburberrybeltoff": 1797958220.1720936,
-  "item:weidian:7827937814": 1797958220.1720936,
-  "txt:repshub  repshub official store product burberry moncler prada dior hoodie offer price 15 usfans link kakobuy link oopbuy link a|repshubofficialstoreproductburberrymonclerpradadiorhoodieoff": 1797958220.1720936,
   "item:weidian:7886790204": 1797960620.8480108,
   "txt:universal top find|price15$": 1797960620.8480108,
   "item:weidian:7938351800": 1797960620.8480108,
@@ -3179,7 +3212,15 @@
   "item:weidian:7910463470": 1797961219.1784785,
   "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo alo yoga pants trousers sweatpant|repshubofficialstoreproductrl,ralphlauren,nike,moncler,ess,e": 1797961219.1784785,
   "item:weidian:7840596309": 1797961219.1784785,
-  "txt:repshub  repshub official store product gallery dept sweater offer price 10 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductgallerydeptsweaterofferprice10$us": 1797961219.1784785
+  "txt:repshub  repshub official store product gallery dept sweater offer price 10 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductgallerydeptsweaterofferprice10$us": 1797961219.1784785,
+  "item:weidian:7921960283": 1797961821.9855301,
+  "txt:essentials fear of god ess set hoodie trousers sweatshirt suit pants|price$9.56": 1797961821.9855301,
+  "item:weidian:7921866787": 1797961821.9855301,
+  "txt:ralph lauren suit|price$11.83": 1797961821.9855301,
+  "item:weidian:7924954880": 1797961821.9855301,
+  "txt:dior down jackets dior down vest dior sweater|price$16.38": 1797961821.9855301,
+  "item:weidian:7924911324": 1797961821.9855301,
+  "txt:lacoste tracksuit hoodie|price$9.82": 1797961821.9855301
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -35224,7 +35265,7 @@
      "Clothes Sale"
     ]
    ],
-   "cats_at": 1797874870.7002919,
+   "cats_at": 1797961866.1835485,
    "seen": [
     "267290575",
     "267289123",
@@ -41166,7 +41207,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 120,
+ "yupoo_cursor": 81,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
