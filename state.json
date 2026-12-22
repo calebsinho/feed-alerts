@@ -679,6 +679,36 @@
    "usd": 14.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chrome Hearts / Moncler / Nike / Dior / Stone Island / Hellstar / Sudadera Kenzo / camiseta de manga larga",
+   "link": "https://t.me/AlphaFinds/443998",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren / Moncler / Canada Goose / Burberry / The North Face / chaqueta de plumón, chaleco, abrigo (Prada)",
+   "link": "https://t.me/AlphaFinds/444007",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ami Paris, Polo Ralph Lauren (con cremallera completa o media cremallera), Dior, Corteiz (CRTZ), Saint Laurent (YSL/SLP), Cole Buxton (CB), Louis Vuit",
+   "link": "https://t.me/AlphaFinds/444012",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -698,7 +728,13 @@
   "item:weidian:7623529628": 1797919820.5818045,
   "txt:saint louis t shirts vintage graphic tees for men and women|price0$": 1797919820.5818045,
   "txt:60 no 28 budget batch air force 1 black eu42|¥60no.28budgetbatchairforce1blackeu42weidianfinalsaletheexac": 1797919820.5818045,
-  "txt:99 no 29 st batch air force 1 white eu45|¥99no.29stbatchairforce1whiteeu45weidianfinalsaletheexactpai": 1797919820.5818045
+  "txt:99 no 29 st batch air force 1 white eu45|¥99no.29stbatchairforce1whiteeu45weidianfinalsaletheexactpai": 1797919820.5818045,
+  "item:weidian:7912959636": 1797920145.345891,
+  "txt:chrome hearts moncler nike dior stone island hellstar sudadera kenzo camiseta de manga larga|price9.00$": 1797920145.345891,
+  "item:weidian:7909816177": 1797920145.345891,
+  "txt:ralph lauren moncler canada goose burberry the north face chaqueta de plumon chaleco abrigo prada|price19.50$": 1797920145.345891,
+  "item:weidian:7912844304": 1797920145.345891,
+  "txt:ami paris polo ralph lauren con cremallera completa o media cremallera dior corteiz crtz saint laurent ysl slp cole buxton cb louis vuit|price18.00$": 1797920145.345891
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -38570,7 +38606,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 130,
+ "yupoo_cursor": 230,
  "tandas": {
   "【¥60】no.28 budget batch air force 1 - black": [
    {
@@ -39346,11 +39382,13 @@
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
-    "cnfans_repscommunity/2122"
+    "cnfans_repscommunity/2122",
+    "cnfans_repscommunity/2123"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
-    "borgfinds/927702"
+    "borgfinds/927702",
+    "borgfinds/927703"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -39506,7 +39544,8 @@
    "tg:lovegobuyf",
    "yupoo:stsa",
    "tg:modernluxury1",
-   "tg:goodrepsfinds"
+   "tg:goodrepsfinds",
+   "tg:alphafinds"
   ],
   "blocked": [
    "yupoo:deateath",
