@@ -3289,6 +3289,36 @@
    "usd": 9.59,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chaqueta de Lana Canadá Goose",
+   "link": "https://t.me/canfansoopbuy/7455",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.04,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gafas Miu Miu Elegantes",
+   "link": "https://t.me/canfansoopbuy/7460",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.05,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Franca Camiseta Stone Island",
+   "link": "https://t.me/DavidTheTester/2278",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.23,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3306,7 +3336,10 @@
   "item:weidian:7877316050": 1797968162.4871826,
   "txt:universal top find|price10$": 1797968162.4871826,
   "txt:universal top find|price12.82$": 1797969639.9413629,
-  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797970216.9239736
+  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797970216.9239736,
+  "txt:chaqueta de lana canada goose|chaquetadelanacanadagoosegorrocanadagoose,gorrostoneisland,l": 1797971424.5479882,
+  "txt:gafas miu miu elegantes|gafasmiumiuelegantesgafassolmiu,miumiugafas,gafasmiu,miugafa": 1797971424.5479882,
+  "txt:franca camiseta stone island|francacamisetastoneislandcamisetaalgodon,stoneisland,camiset": 1797971424.5479882
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -22443,7 +22476,6 @@
     "256706925",
     "256706905",
     "256706876",
-    "265240491",
     "264233802",
     "264233346",
     "263653719",
@@ -22503,6 +22535,7 @@
     "248454035",
     "245819785",
     "245819019",
+    "265240491",
     "257431798",
     "261325629",
     "262640598",
@@ -41319,7 +41352,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 238,
+ "yupoo_cursor": 199,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -43506,7 +43539,11 @@
     "DavidTheTester/2273",
     "DavidTheTester/2274",
     "DavidTheTester/2275",
-    "DavidTheTester/2276"
+    "DavidTheTester/2276",
+    "DavidTheTester/2277",
+    "DavidTheTester/2278",
+    "DavidTheTester/2279",
+    "DavidTheTester/2280"
    ],
    "tg:hacoo_findss": [
     "hacoo_findss/10482",
@@ -43641,7 +43678,14 @@
     "canfansoopbuy/7451",
     "canfansoopbuy/7452",
     "canfansoopbuy/7453",
-    "canfansoopbuy/7454"
+    "canfansoopbuy/7454",
+    "canfansoopbuy/7455",
+    "canfansoopbuy/7456",
+    "canfansoopbuy/7457",
+    "canfansoopbuy/7458",
+    "canfansoopbuy/7459",
+    "canfansoopbuy/7460",
+    "canfansoopbuy/7461"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1814080",
