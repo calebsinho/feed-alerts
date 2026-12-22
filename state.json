@@ -3269,6 +3269,16 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750181",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.82,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3284,7 +3294,8 @@
   "txt:zalerxfinds|price7€": 1797967825.062998,
   "txt:universal top find|price11.9$": 1797968162.4871826,
   "item:weidian:7877316050": 1797968162.4871826,
-  "txt:universal top find|price10$": 1797968162.4871826
+  "txt:universal top find|price10$": 1797968162.4871826,
+  "txt:universal top find|price12.82$": 1797969639.9413629
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41297,18 +41308,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 116,
- "tandas": {
-  "airpods": [
-   {
-    "start": 1797967825.062998,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 211,
+ "tandas": {},
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -43886,7 +43887,21 @@
     "cnfansuniversal/750081",
     "cnfansuniversal/750082",
     "cnfansuniversal/750085",
-    "cnfansuniversal/750086"
+    "cnfansuniversal/750086",
+    "cnfansuniversal/750176",
+    "cnfansuniversal/750180",
+    "cnfansuniversal/750181",
+    "cnfansuniversal/750182",
+    "cnfansuniversal/750183",
+    "cnfansuniversal/750184",
+    "cnfansuniversal/750185",
+    "cnfansuniversal/750186",
+    "cnfansuniversal/750187",
+    "cnfansuniversal/750188",
+    "cnfansuniversal/750192",
+    "cnfansuniversal/750193",
+    "cnfansuniversal/750194",
+    "cnfansuniversal/750195"
    ],
    "tg:hacoolinks": [
     "hacoolinks/80617",
