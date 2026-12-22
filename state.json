@@ -709,6 +709,26 @@
    "usd": 18.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "【￥30】No.30 Budget batch Air Force 1 - White EU42",
+   "link": "https://stsa.x.yupoo.com/albums/267741203?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.47,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【￥60】No.31 Budget batch Air Force 1 - White EU42",
+   "link": "https://stsa.x.yupoo.com/albums/267742178?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.94,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -734,7 +754,9 @@
   "item:weidian:7909816177": 1797920145.345891,
   "txt:ralph lauren moncler canada goose burberry the north face chaqueta de plumon chaleco abrigo prada|price19.50$": 1797920145.345891,
   "item:weidian:7912844304": 1797920145.345891,
-  "txt:ami paris polo ralph lauren con cremallera completa o media cremallera dior corteiz crtz saint laurent ysl slp cole buxton cb louis vuit|price18.00$": 1797920145.345891
+  "txt:ami paris polo ralph lauren con cremallera completa o media cremallera dior corteiz crtz saint laurent ysl slp cole buxton cb louis vuit|price18.00$": 1797920145.345891,
+  "txt:30 no 30 budget batch air force 1 white eu42|¥30no.30budgetbatchairforce1whiteeu42weidianfinalsaletheexac": 1797921023.1045556,
+  "txt:60 no 31 budget batch air force 1 white eu42|¥60no.31budgetbatchairforce1whiteeu42weidianfinalsaletheexac": 1797921023.1045556
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -31810,6 +31832,8 @@
    ],
    "cats_at": 1797918638.0145075,
    "seen": [
+    "267742178",
+    "267741203",
     "267739229",
     "267738445",
     "267735495",
@@ -38606,7 +38630,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 191,
+ "yupoo_cursor": 152,
  "tandas": {
   "【¥60】no.28 budget batch air force 1 - black": [
    {
@@ -38621,6 +38645,24 @@
    {
     "start": 1797919820.5818045,
     "first": "45",
+    "lo": null,
+    "hi": null,
+    "src": "stsa|Weidian Final Sale - the exact pair you'll receive"
+   }
+  ],
+  "【¥30】no.30 budget batch air force 1 - white": [
+   {
+    "start": 1797921023.1045556,
+    "first": "42",
+    "lo": null,
+    "hi": null,
+    "src": "stsa|Weidian Final Sale - the exact pair you'll receive"
+   }
+  ],
+  "【¥60】no.31 budget batch air force 1 - white": [
+   {
+    "start": 1797921023.1045556,
+    "first": "42",
     "lo": null,
     "hi": null,
     "src": "stsa|Weidian Final Sale - the exact pair you'll receive"
@@ -39298,7 +39340,8 @@
     "kakobuy_officials/325201",
     "kakobuy_officials/325204",
     "kakobuy_officials/325207",
-    "kakobuy_officials/325211"
+    "kakobuy_officials/325211",
+    "kakobuy_officials/325215"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/424106",
@@ -39320,7 +39363,8 @@
     "pandabuyvip/424174",
     "pandabuyvip/424178",
     "pandabuyvip/424183",
-    "pandabuyvip/424187"
+    "pandabuyvip/424187",
+    "pandabuyvip/424193"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267647192",
@@ -39345,7 +39389,8 @@
     "hypeallie/781166",
     "hypeallie/781172",
     "hypeallie/781178",
-    "hypeallie/781184"
+    "hypeallie/781184",
+    "hypeallie/781189"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -39499,7 +39544,9 @@
    "yupoo:stsa": [
     "yupoo:stsa:267735495",
     "yupoo:stsa:267738445",
-    "yupoo:stsa:267739229"
+    "yupoo:stsa:267739229",
+    "yupoo:stsa:267741203",
+    "yupoo:stsa:267742178"
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:253852475",
@@ -39543,6 +39590,9 @@
     "globalfind/614628",
     "globalfind/614629",
     "globalfind/614630"
+   ],
+   "tg:kakobuy": [
+    "kakobuy/121592"
    ]
   },
   "sent": [
