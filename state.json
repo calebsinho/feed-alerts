@@ -2579,26 +2579,22 @@
    "usd": 19.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "￼￼Calvin KleinCK  series",
+   "link": "https://t.me/haulvault/1482709",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.35,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chic zapatillas adidas|chiczapatillasadidasadidas1st,cumple1ano,zapatillasadidas,1s": 1797940289.542915,
-  "item:weidian:7536913833": 1797940289.542915,
-  "txt:pandora ring necklace bracelet|price7.75$": 1797940289.542915,
-  "item:weidian:7249006292": 1797940289.542915,
-  "txt:psd underwear|price8$": 1797940289.542915,
-  "item:weidian:7257916072": 1797940289.542915,
-  "txt:van cleef arpels bracelet|price$7": 1797940289.542915,
-  "txt:burberry lv cartier miumiu prada supreme sunglasses|price7.5€": 1797940822.8900683,
-  "item:weidian:7929944000": 1797940822.8900683,
-  "txt:chanel earrings|price$8.43": 1797940822.8900683,
-  "item:weidian:7929850444": 1797940822.8900683,
-  "txt:dior chanel gucci ysl perfume|price$12.34": 1797940822.8900683,
-  "item:weidian:7926822323": 1797940822.8900683,
-  "txt:lv coach gucci prada ysl saint laurent burberry phone cases phone covers leather 142 models|price$8": 1797940822.8900683,
   "item:weidian:7919660649": 1797941417.863175,
   "txt:  item brooks new balance shose and birken stock price 16 23 weidian link usfans link lovegobuy link hipobuy link kakobuy|price16.23$": 1797941417.863175,
   "item:weidian:7865471431": 1797941417.863175,
@@ -2619,7 +2615,9 @@
   "txt:repshub  repshub official store product rayban sunglasses offer price 6 usfans link kakobuy link oopbuy link any trouble follow |repshubofficialstoreproductraybansunglassesofferprice6$usfan": 1797942019.187807,
   "txt:camiseta trendy stone island|camisetatrendystoneislandcamisetaston,camisetabadge,stonbadg": 1797942623.407001,
   "txt:chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shirt|chromeheartsmonclernikediorstoneislandhellstarkenzosweatshir": 1797943222.4267683,
-  "txt:dior louis vuitton chanel yves saint laurent gucci bags|diorlouisvuittonchanelyvessaintlaurentguccibags$19lienlovego": 1797943222.4267683
+  "txt:dior louis vuitton chanel yves saint laurent gucci bags|diorlouisvuittonchanelyvessaintlaurentguccibags$19lienlovego": 1797943222.4267683,
+  "item:weidian:7521858538": 1797944427.915825,
+  "txt:calvin kleinck series|price5€": 1797944427.915825
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -40593,7 +40591,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 96,
+ "yupoo_cursor": 57,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41369,7 +41367,9 @@
     "hypeallie/781249",
     "hypeallie/781254",
     "hypeallie/781260",
-    "hypeallie/781266"
+    "hypeallie/781266",
+    "hypeallie/781272",
+    "hypeallie/781278"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -42155,7 +42155,9 @@
     "enlaces_hacoo/38679",
     "enlaces_hacoo/38686",
     "enlaces_hacoo/38691",
-    "enlaces_hacoo/38692"
+    "enlaces_hacoo/38692",
+    "enlaces_hacoo/38701",
+    "enlaces_hacoo/38703"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -42752,7 +42754,13 @@
     "haulvault/1482670",
     "haulvault/1482675",
     "haulvault/1482680",
-    "haulvault/1482685"
+    "haulvault/1482685",
+    "haulvault/1482705",
+    "haulvault/1482709",
+    "haulvault/1482713",
+    "haulvault/1482717",
+    "haulvault/1482721",
+    "haulvault/1482726"
    ],
    "yupoo:terryqiuyi": [
     "yupoo:terryqiuyi:267785103",
@@ -42763,7 +42771,8 @@
     "yupoo:terryqiuyi:267785368"
    ],
    "tg:allreplica": [
-    "allreplica/12494"
+    "allreplica/12494",
+    "allreplica/12495"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348566",
@@ -42789,7 +42798,9 @@
     "usfansfindofficial/348858",
     "usfansfindofficial/348861",
     "usfansfindofficial/348864",
-    "usfansfindofficial/348867"
+    "usfansfindofficial/348867",
+    "usfansfindofficial/348870",
+    "usfansfindofficial/348873"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267787371"
@@ -42802,6 +42813,14 @@
     "yupoo:li-jersey:267787568",
     "yupoo:li-jersey:267787647",
     "yupoo:li-jersey:267787678"
+   ],
+   "tg:hoobuyofficial": [
+    "hoobuyofficial/248069",
+    "hoobuyofficial/248073",
+    "hoobuyofficial/248077",
+    "hoobuyofficial/248081",
+    "hoobuyofficial/248085",
+    "hoobuyofficial/248089"
    ]
   },
   "sent": [
@@ -42916,7 +42935,8 @@
    "tg:costpricebuy",
    "tg:cnfansofficial",
    "tg:happycnfansabc",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:usfansfindofficial"
   ]
  }
 }
