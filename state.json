@@ -779,14 +779,52 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Balenciaga Fuzzy Slides",
+   "link": "https://t.me/Borgfind/1449",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.04,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ASICS GEL-KAYANO 14 Nike Air Force 1 Air Jordan 4 AJ4 LV Louis Vuitton Skate Trainer CHANEL Runing Dior B22 B30 Alexander McQueen Amiri MA-1 sneakers ",
+   "link": "https://t.me/ModernLuxury1/344752",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.47,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada Goose Hoodie Pants Set Beanie Sweatpants",
+   "link": "https://t.me/ModernLuxury1/344757",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.6,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "nike bag",
+   "link": "https://t.me/Cnfansofficial/201023",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.13,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:30 no 30 budget batch air force 1 white eu42|¥30no.30budgetbatchairforce1whiteeu42weidianfinalsaletheexac": 1797921023.1045556,
-  "txt:60 no 31 budget batch air force 1 white eu42|¥60no.31budgetbatchairforce1whiteeu42weidianfinalsaletheexac": 1797921023.1045556,
   "item:taobao:1110288233997": 1797922822.2513056,
   "txt:238 c p sweater 61222247 im 170cm 60kg i wear size s in the photo|¥238c.p.sweater61222247im170cm60kgiwearsizesinthephotohotsal": 1797922822.2513056,
   "item:weidian:7937918092": 1797923414.7808962,
@@ -796,7 +834,12 @@
   "item:weidian:7668593046": 1797924018.9299893,
   "txt:darticle moncler lv louis vuitton rl ralph lauren acne studios sweater hoodie|price€9": 1797924018.9299893,
   "item:weidian:7691080311": 1797924018.9299893,
-  "txt:ralph lauren knitted hat|price$8": 1797924018.9299893
+  "txt:ralph lauren knitted hat|price$8": 1797924018.9299893,
+  "txt:balenciaga fuzzy slides|price$21.04": 1797924641.9836655,
+  "txt:asics gel kayano 14 nike air force 1 air jordan 4 aj4 lv louis vuitton skate trainer chanel runing dior b22 b30 alexander mcqueen amiri ma 1 sneakers|pricecny¥12514.47$": 1797924641.9836655,
+  "txt:canada goose hoodie pants set beanie sweatpants|pricecny¥9812.64$": 1797924641.9836655,
+  "item:weidian:7520432217": 1797924641.9836655,
+  "txt:nike bag|price8.13$": 1797924641.9836655
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -33914,6 +33957,7 @@
     "205523826",
     "211499801",
     "214072735",
+    "267740947",
     "267723345",
     "267723340",
     "267723338",
@@ -34092,8 +34136,7 @@
     "267310259",
     "267310249",
     "267310081",
-    "267310066",
-    "267310044"
+    "267310066"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -38688,18 +38731,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 196,
- "tandas": {
-  "🔥¥~238 c.p. sweater (im 170cm 60kg i wear size s in the photo)": [
-   {
-    "start": 1797922822.2513056,
-    "first": "61222247",
-    "lo": 61222247,
-    "hi": 61222247,
-    "src": "rainbowreps|🔥🔥🔥HOT SALES PRODUCTS"
-   }
-  ]
- },
+ "yupoo_cursor": 46,
+ "tandas": {},
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -39408,7 +39441,8 @@
     "pandabuyvip/424197",
     "pandabuyvip/424201",
     "pandabuyvip/424204",
-    "pandabuyvip/424208"
+    "pandabuyvip/424208",
+    "pandabuyvip/424214"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267647192",
@@ -39435,7 +39469,8 @@
     "hypeallie/781178",
     "hypeallie/781184",
     "hypeallie/781189",
-    "hypeallie/781195"
+    "hypeallie/781195",
+    "hypeallie/781201"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -39471,17 +39506,20 @@
    "tg:borgfind": [
     "Borgfind/1446",
     "Borgfind/1447",
-    "Borgfind/1448"
+    "Borgfind/1448",
+    "Borgfind/1449"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
     "cnfans_repscommunity/2122",
-    "cnfans_repscommunity/2123"
+    "cnfans_repscommunity/2123",
+    "cnfans_repscommunity/2124"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
     "borgfinds/927702",
-    "borgfinds/927703"
+    "borgfinds/927703",
+    "borgfinds/927704"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -39610,7 +39648,23 @@
     "ModernLuxury1/344702",
     "ModernLuxury1/344703",
     "ModernLuxury1/344704",
-    "ModernLuxury1/344705"
+    "ModernLuxury1/344705",
+    "ModernLuxury1/344750",
+    "ModernLuxury1/344751",
+    "ModernLuxury1/344752",
+    "ModernLuxury1/344753",
+    "ModernLuxury1/344754",
+    "ModernLuxury1/344755",
+    "ModernLuxury1/344756",
+    "ModernLuxury1/344757",
+    "ModernLuxury1/344758",
+    "ModernLuxury1/344759",
+    "ModernLuxury1/344760",
+    "ModernLuxury1/344761",
+    "ModernLuxury1/344762",
+    "ModernLuxury1/344763",
+    "ModernLuxury1/344764",
+    "ModernLuxury1/344765"
    ],
    "tg:goodrepsfinds": [
     "goodrepsfinds/402846",
@@ -39750,10 +39804,26 @@
     "FashionRep/677582",
     "FashionRep/677586",
     "FashionRep/677590",
-    "FashionRep/677594"
+    "FashionRep/677594",
+    "FashionRep/677684",
+    "FashionRep/677688",
+    "FashionRep/677692",
+    "FashionRep/677695",
+    "FashionRep/677699",
+    "FashionRep/677703"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:267750111"
+   ],
+   "tg:hacooi": [
+    "hacooi/4063"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/201019",
+    "Cnfansofficial/201023",
+    "Cnfansofficial/201027",
+    "Cnfansofficial/201031",
+    "Cnfansofficial/201035"
    ]
   },
   "sent": [
@@ -39778,7 +39848,9 @@
    "yupoo:rainbowreps",
    "yupoo:7eeshop",
    "tg:daubarfinds",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:borgfind",
+   "tg:cnfansofficial"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -39808,7 +39880,9 @@
    "tg:store_premium_replica",
    "yupoo:rainbowreps",
    "tg:oopbuysheets",
-   "tg:kakobuy_officials"
+   "tg:kakobuy_officials",
+   "tg:pandabuyvip",
+   "tg:modernluxury1"
   ]
  }
 }
