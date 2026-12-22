@@ -1869,17 +1869,32 @@
    "usd": 8.52,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171839",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171840",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7929329835": 1797931217.4544673,
-  "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797931217.4544673,
-  "item:weidian:7929273227": 1797931217.4544673,
-  "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1797931217.4544673,
-  "txt:chic zapatillas adidas|chiczapatillasadidasadidas1st,cumple1ano,zapatillasadidas,1s": 1797931217.4544673,
   "item:weidian:7919660649": 1797931384.8062584,
   "txt:  item brooks new balance shose and birken stock price 16 23 weidian link usfans link lovegobuy link hipobuy link kakobuy|price16.23$": 1797931384.8062584,
   "item:weidian:7865471431": 1797931838.0647805,
@@ -1950,7 +1965,11 @@
   "txt:camiseta supreme estampada|camisetasupremeestampadasupremecamiseta,camisetasupreme,cami": 1797934220.0299838,
   "txt:pulsera cartier chic|pulseracartierchicpulseramujer,acerotitanio,pulseraanillo,ca": 1797934220.0299838,
   "txt:lv trainer|lvtrainer17€enlacedirectoregistratedesdeesteenlaceyobten500€": 1797934633.3237612,
-  "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetast.island,st.islandhombre,c": 1797934633.3237612
+  "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetast.island,st.islandhombre,c": 1797934633.3237612,
+  "item:weidian:7910493494": 1797934829.9578295,
+  "txt:repshub  repshub official store product louis vuitton lv fendi prada burberry gucci gg dior arc teryx knit beanie headband cashm|repshubofficialstoreproductlouisvuittonlvfendipradaburberryg": 1797934829.9578295,
+  "item:weidian:7807563344": 1797934829.9578295,
+  "txt:repshub  repshub official store product palm angels hoodie offer price 10 usfans link kakobuy link oopbuy link any trouble follo|repshubofficialstoreproductpalmangelshoodieofferprice10$usfa": 1797934829.9578295
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -39904,7 +39923,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 210,
+ "yupoo_cursor": 80,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41155,7 +41174,8 @@
     "hacooi/4089",
     "hacooi/4090",
     "hacooi/4091",
-    "hacooi/4092"
+    "hacooi/4092",
+    "hacooi/4093"
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/201019",
@@ -41828,7 +41848,8 @@
     "canfansoopbuy/7450",
     "canfansoopbuy/7451",
     "canfansoopbuy/7452",
-    "canfansoopbuy/7453"
+    "canfansoopbuy/7453",
+    "canfansoopbuy/7454"
    ]
   },
   "sent": [
@@ -41924,7 +41945,8 @@
    "yupoo:mook-official",
    "yupoo:akdingji",
    "tg:alphafinds",
-   "tg:hacoo_findss"
+   "tg:hacoo_findss",
+   "tg:hacooi"
   ]
  }
 }
