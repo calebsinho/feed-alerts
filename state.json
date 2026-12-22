@@ -3099,6 +3099,26 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171889",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171895",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3110,7 +3130,11 @@
   "txt:darticle goyard wallet card pack storage bag travel bag 40 styles|price8.68€": 1797955228.9897509,
   "txt:universal top find|price11.9$": 1797957635.3892841,
   "item:weidian:7877316050": 1797957635.3892841,
-  "txt:universal top find|price10$": 1797957635.3892841
+  "txt:universal top find|price10$": 1797957635.3892841,
+  "item:weidian:7851703359": 1797958220.1720936,
+  "txt:repshub  repshub official store product hermes louis vuitton burberry belt offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducthermeslouisvuittonburberrybeltoff": 1797958220.1720936,
+  "item:weidian:7827937814": 1797958220.1720936,
+  "txt:repshub  repshub official store product burberry moncler prada dior hoodie offer price 15 usfans link kakobuy link oopbuy link a|repshubofficialstoreproductburberrymonclerpradadiorhoodieoff": 1797958220.1720936
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -5312,15 +5336,15 @@
     "254612174",
     "254612202",
     "254585313",
-    "254580690",
     "254580796",
+    "254581753",
+    "254580690",
     "224923824",
     "267464606",
     "267034544",
     "254581921",
     "266895952",
-    "266467276",
-    "254581753"
+    "266467276"
    ],
    "init": true,
    "cats_done": [
@@ -41095,7 +41119,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 154,
+ "yupoo_cursor": 115,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -42500,7 +42524,12 @@
     "USFANS_OOPBUY_LITBUY/171876",
     "USFANS_OOPBUY_LITBUY/171877",
     "USFANS_OOPBUY_LITBUY/171881",
-    "USFANS_OOPBUY_LITBUY/171882"
+    "USFANS_OOPBUY_LITBUY/171882",
+    "USFANS_OOPBUY_LITBUY/171885",
+    "USFANS_OOPBUY_LITBUY/171889",
+    "USFANS_OOPBUY_LITBUY/171890",
+    "USFANS_OOPBUY_LITBUY/171891",
+    "USFANS_OOPBUY_LITBUY/171895"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
@@ -42522,7 +42551,12 @@
     "CNFans_Official_Channel/156689",
     "CNFans_Official_Channel/156690",
     "CNFans_Official_Channel/156694",
-    "CNFans_Official_Channel/156695"
+    "CNFans_Official_Channel/156695",
+    "CNFans_Official_Channel/156698",
+    "CNFans_Official_Channel/156702",
+    "CNFans_Official_Channel/156703",
+    "CNFans_Official_Channel/156704",
+    "CNFans_Official_Channel/156708"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -42739,7 +42773,8 @@
     "enlaces_hacoo/38738",
     "enlaces_hacoo/38739",
     "enlaces_hacoo/38740",
-    "enlaces_hacoo/38741"
+    "enlaces_hacoo/38741",
+    "enlaces_hacoo/38742"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -43047,7 +43082,8 @@
     "hipobuyfindsesp/112033",
     "hipobuyfindsesp/112042",
     "hipobuyfindsesp/112046",
-    "hipobuyfindsesp/112052"
+    "hipobuyfindsesp/112052",
+    "hipobuyfindsesp/112053"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -43441,7 +43477,8 @@
    ],
    "tg:allreplica": [
     "allreplica/12494",
-    "allreplica/12495"
+    "allreplica/12495",
+    "allreplica/12496"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348566",
@@ -43635,7 +43672,16 @@
     "hacoolinks/80618",
     "hacoolinks/80619",
     "hacoolinks/80620",
-    "hacoolinks/80621"
+    "hacoolinks/80621",
+    "hacoolinks/80622",
+    "hacoolinks/80623",
+    "hacoolinks/80624",
+    "hacoolinks/80625",
+    "hacoolinks/80626",
+    "hacoolinks/80627",
+    "hacoolinks/80628",
+    "hacoolinks/80629",
+    "hacoolinks/80630"
    ]
   },
   "sent": [
