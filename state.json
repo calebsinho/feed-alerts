@@ -2519,16 +2519,42 @@
    "usd": 16.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Calvin Klein Underwear",
+   "link": "https://t.me/usfansfindofficial/348855",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.35,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Supreme Tee",
+   "link": "https://t.me/usfansfindofficial/348861",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.72,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171868",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7844099628": 1797937820.9292767,
-  "txt:adidas originals handball spezial moral training shoes|price15$": 1797937820.9292767,
-  "item:weidian:7812955091": 1797937820.9292767,
-  "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1797937820.9292767,
   "item:weidian:7920993049": 1797939022.077279,
   "txt:chrome hearts dior ralph lauren stone island hoodie cardigan sweater 40 styles|chromeheartsdiorralphlaurenstoneislandhoodiecardigansweater4": 1797939022.077279,
   "item:weidian:7536024298": 1797939022.077279,
@@ -2568,7 +2594,13 @@
   "item:weidian:7929398853": 1797941417.863175,
   "txt:  item gucci lv chanel gallery dept loewe sweatshirts sweater and trousers collection price 12 8 weidian link usfans link|price12.8$": 1797941417.863175,
   "item:weidian:7931081295": 1797941417.863175,
-  "txt:  item adidas samba shoes top 30 styles price 16 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link love|price16.8$": 1797941417.863175
+  "txt:  item adidas samba shoes top 30 styles price 16 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link love|price16.8$": 1797941417.863175,
+  "item:weidian:7486095031": 1797942019.187807,
+  "txt:calvin klein underwear|price$4.35": 1797942019.187807,
+  "item:weidian:7448189287": 1797942019.187807,
+  "txt:supreme tee|price$9.72": 1797942019.187807,
+  "item:weidian:7813359883": 1797942019.187807,
+  "txt:repshub  repshub official store product rayban sunglasses offer price 6 usfans link kakobuy link oopbuy link any trouble follow |repshubofficialstoreproductraybansunglassesofferprice6$usfan": 1797942019.187807
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -40536,7 +40568,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 168,
+ "yupoo_cursor": 129,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41351,7 +41383,8 @@
     "Borgfind/1449",
     "Borgfind/1450",
     "Borgfind/1451",
-    "Borgfind/1452"
+    "Borgfind/1452",
+    "Borgfind/1453"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -41360,7 +41393,8 @@
     "cnfans_repscommunity/2124",
     "cnfans_repscommunity/2125",
     "cnfans_repscommunity/2126",
-    "cnfans_repscommunity/2127"
+    "cnfans_repscommunity/2127",
+    "cnfans_repscommunity/2128"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
@@ -41379,7 +41413,8 @@
     "borgfinds/927714",
     "borgfinds/927715",
     "borgfinds/927716",
-    "borgfinds/927717"
+    "borgfinds/927717",
+    "borgfinds/927718"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -41848,7 +41883,8 @@
    "tg:pandabuysng": [
     "pandabuysng/5053",
     "pandabuysng/5058",
-    "pandabuysng/5064"
+    "pandabuysng/5064",
+    "pandabuysng/5068"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171830",
@@ -41860,7 +41896,12 @@
     "USFANS_OOPBUY_LITBUY/171849",
     "USFANS_OOPBUY_LITBUY/171853",
     "USFANS_OOPBUY_LITBUY/171857",
-    "USFANS_OOPBUY_LITBUY/171858"
+    "USFANS_OOPBUY_LITBUY/171858",
+    "USFANS_OOPBUY_LITBUY/171859",
+    "USFANS_OOPBUY_LITBUY/171863",
+    "USFANS_OOPBUY_LITBUY/171864",
+    "USFANS_OOPBUY_LITBUY/171868",
+    "USFANS_OOPBUY_LITBUY/171871"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
@@ -41872,7 +41913,12 @@
     "CNFans_Official_Channel/156662",
     "CNFans_Official_Channel/156666",
     "CNFans_Official_Channel/156670",
-    "CNFans_Official_Channel/156671"
+    "CNFans_Official_Channel/156671",
+    "CNFans_Official_Channel/156672",
+    "CNFans_Official_Channel/156676",
+    "CNFans_Official_Channel/156677",
+    "CNFans_Official_Channel/156681",
+    "CNFans_Official_Channel/156684"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -42320,7 +42366,8 @@
     "daubuyfinds/138742",
     "daubuyfinds/138749",
     "daubuyfinds/138758",
-    "daubuyfinds/138759"
+    "daubuyfinds/138759",
+    "daubuyfinds/138760"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -42330,7 +42377,8 @@
     "hipobuyfindsesp/111952",
     "hipobuyfindsesp/111958",
     "hipobuyfindsesp/111959",
-    "hipobuyfindsesp/111966"
+    "hipobuyfindsesp/111966",
+    "hipobuyfindsesp/111967"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -42689,7 +42737,14 @@
     "usfansfindofficial/348831",
     "usfansfindofficial/348834",
     "usfansfindofficial/348837",
-    "usfansfindofficial/348840"
+    "usfansfindofficial/348840",
+    "usfansfindofficial/348849",
+    "usfansfindofficial/348852",
+    "usfansfindofficial/348855",
+    "usfansfindofficial/348858",
+    "usfansfindofficial/348861",
+    "usfansfindofficial/348864",
+    "usfansfindofficial/348867"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267787371"
