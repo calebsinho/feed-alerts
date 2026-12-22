@@ -1449,22 +1449,22 @@
    "usd": 5.64,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68141",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.23,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7926423932": 1797927632.4996223,
-  "txt:  item acne studios long sleeve sweatshirt top quality price 9 9 weidian link usfans link lovegobuy link hipobuy link kak|price9.9$": 1797927632.4996223,
-  "item:weidian:7937543988": 1797927632.4996223,
-  "txt:  item adidas originals handball spezial shoes price 16 28 weidian link usfans link lovegobuy link hipobuy link kakobuy l|price16.28$": 1797927632.4996223,
-  "item:weidian:7847363915": 1797927632.4996223,
-  "txt:groupe de discussion|groupedediscussioncanadagoosemonclerstussymaisonmargielammwi": 1797927632.4996223,
-  "item:weidian:7850388048": 1797927632.4996223,
-  "txt:groupe de discussion|groupedediscussionarcteryxnikemonclerjacketcollection11topqu": 1797927632.4996223,
-  "item:weidian:7847401635": 1797927632.4996223,
-  "txt:groupe de discussion|groupedediscussiondiorlouisvuittonlvchromeheartsguccibucketh": 1797927632.4996223,
   "item:weidian:7877526914": 1797928225.6062243,
   "txt:canada goose moncler maya down jackets|price$12": 1797928225.6062243,
   "item:weidian:7831663508": 1797928225.6062243,
@@ -1504,7 +1504,9 @@
   "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797931217.4544673,
   "item:weidian:7929273227": 1797931217.4544673,
   "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1797931217.4544673,
-  "txt:chic zapatillas adidas|chiczapatillasadidasadidas1st,cumple1ano,zapatillasadidas,1s": 1797931217.4544673
+  "txt:chic zapatillas adidas|chiczapatillasadidasadidas1st,cumple1ano,zapatillasadidas,1s": 1797931217.4544673,
+  "item:weidian:7919660649": 1797931384.8062584,
+  "txt:  item brooks new balance shose and birken stock price 16 23 weidian link usfans link lovegobuy link hipobuy link kakobuy|price16.23$": 1797931384.8062584
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -12230,13 +12232,7 @@
     "257143824",
     "257147137",
     "257144330",
-    "267768101",
-    "267767920",
-    "267767718",
-    "267767563",
-    "267767418",
-    "267767276",
-    "267767100",
+    "267769523",
     "267766801",
     "267766629",
     "267766322",
@@ -12253,6 +12249,12 @@
     "267763569",
     "267763375",
     "267763124",
+    "267762882",
+    "267762486",
+    "267762266",
+    "267761959",
+    "267761692",
+    "267761439",
     "262299678",
     "262269458",
     "261652002",
@@ -12293,12 +12295,13 @@
     "166250033",
     "166249897",
     "166249834",
-    "267762882",
-    "267762486",
-    "267762266",
-    "267761959",
-    "267761692",
-    "267761439",
+    "267768101",
+    "267767920",
+    "267767718",
+    "267767563",
+    "267767418",
+    "267767276",
+    "267767100",
     "267761208",
     "267760998",
     "267760804",
@@ -12341,8 +12344,7 @@
     "267676751",
     "267676378",
     "267675780",
-    "267675111",
-    "267674631"
+    "267675111"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -30512,6 +30514,7 @@
     "255100254",
     "250626912",
     "247758200",
+    "267652018",
     "266717496",
     "265715785",
     "265200333",
@@ -30534,7 +30537,6 @@
     "223653102",
     "217350393",
     "211640977",
-    "201725874",
     "247581878",
     "245484135",
     "231552250",
@@ -30578,6 +30580,7 @@
     "214936134",
     "214936024",
     "214935058",
+    "201725874",
     "214937356"
    ],
    "cats_done": [
@@ -39448,7 +39451,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 117,
+ "yupoo_cursor": 78,
  "tandas": {
   "air jordan": [
    {
@@ -40206,7 +40209,8 @@
     "yupoo:repsmaster:267720513",
     "yupoo:repsmaster:267721766",
     "yupoo:repsmaster:267723223",
-    "yupoo:repsmaster:267724235"
+    "yupoo:repsmaster:267724235",
+    "yupoo:repsmaster:267652018"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:267719533",
@@ -40252,7 +40256,17 @@
     "borgfinds/927702",
     "borgfinds/927703",
     "borgfinds/927704",
-    "borgfinds/927705"
+    "borgfinds/927705",
+    "borgfinds/927706",
+    "borgfinds/927707",
+    "borgfinds/927708",
+    "borgfinds/927709",
+    "borgfinds/927710",
+    "borgfinds/927711",
+    "borgfinds/927712",
+    "borgfinds/927713",
+    "borgfinds/927714",
+    "borgfinds/927715"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267719027",
@@ -41050,6 +41064,23 @@
     "hacoofam/3794",
     "hacoofam/3795",
     "hacoofam/3796"
+   ],
+   "tg:repfound": [
+    "repfound/68125",
+    "repfound/68126",
+    "repfound/68127",
+    "repfound/68128",
+    "repfound/68129",
+    "repfound/68130",
+    "repfound/68136",
+    "repfound/68137",
+    "repfound/68138",
+    "repfound/68139",
+    "repfound/68140",
+    "repfound/68141",
+    "repfound/68142",
+    "repfound/68143",
+    "repfound/68144"
    ]
   },
   "sent": [
@@ -41093,7 +41124,8 @@
    "tg:pandaxhoobuy",
    "tg:cnfansfindsforyouu",
    "tg:hacooesp",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "tg:repfound"
   ],
   "blocked": [
    "yupoo:deateath",
