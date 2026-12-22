@@ -3379,6 +3379,16 @@
    "usd": 12.82,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Trendy Carhartt Camiseta",
+   "link": "https://t.me/hacoolinkfinds/2509",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3392,7 +3402,8 @@
   "txt:airpods 5|price9$": 1797980424.6162572,
   "item:weidian:7933510480": 1797980424.6162572,
   "txt:zalerxfinds|price7€": 1797980424.6162572,
-  "txt:universal top find|price12.82$": 1797982820.7563262
+  "txt:universal top find|price12.82$": 1797982820.7563262,
+  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797983417.6482127
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41405,7 +41416,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 57,
+ "yupoo_cursor": 18,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -44038,7 +44049,8 @@
     "cnfansuniversal/750192",
     "cnfansuniversal/750193",
     "cnfansuniversal/750194",
-    "cnfansuniversal/750195"
+    "cnfansuniversal/750195",
+    "cnfansuniversal/750255"
    ],
    "tg:hacoolinks": [
     "hacoolinks/80617",
@@ -44331,7 +44343,8 @@
    "tg:cnfans_official_channel",
    "tg:onlyreeps",
    "yupoo:hotdog-official",
-   "tg:borgfinds"
+   "tg:borgfinds",
+   "tg:cnfansuniversal"
   ]
  }
 }
