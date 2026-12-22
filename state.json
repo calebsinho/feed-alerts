@@ -1309,6 +1309,116 @@
    "usd": 11.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/261047",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton Beanie & Scarf",
+   "link": "https://t.me/CnFansFindsForYouu/86759",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.27,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior/YSL/Burberry/Chanel/Ralph Lauren/Gucci/Bvlgari Perfume",
+   "link": "https://t.me/CnFansFindsForYouu/86763",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Apple AirPods Max Beats Studio3 Wireless AirPods2 AirPods Pro1 AirPods3 AirPods Pro2 Watch Ultra 2 Watch Series 10 Generic Smart Watch Generic iPad St",
+   "link": "https://t.me/usfans/128741",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada goose/Moncler/Burberry/Ralph Lauren down jacket",
+   "link": "https://t.me/usfans/128743",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.55,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada Goose Moncler Maya Down Jackets",
+   "link": "https://t.me/usfans/128746",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/usfans/128748",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/usfans/128749",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "air Jordan 5",
+   "link": "https://t.me/usfans/128751",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "THE NORTH FACE —-> 9€",
+   "link": "https://t.me/hacooesp/47662",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ESSENTIALS x FEAR OF GOD —-> 9€",
+   "link": "https://t.me/hacooesp/47669",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1403,7 +1513,19 @@
   "txt:ralph lauren sweater|price16$": 1797930025.6551394,
   "txt:lacoste bracelet|price6.32€": 1797930025.6551394,
   "txt:corteiz jacket jeans hoodie sweater vest t shirt set 40 styles|price9.8$": 1797930025.6551394,
-  "txt:nike air force 1 bape shoes off white x nike air force 1 nike x nocta hot step 2 sneakers dunk|price11.9$": 1797930025.6551394
+  "txt:nike air force 1 bape shoes off white x nike air force 1 nike x nocta hot step 2 sneakers dunk|price11.9$": 1797930025.6551394,
+  "item:weidian:7872924559": 1797930619.1235263,
+  "txt:best spread sheet|price12$": 1797930619.1235263,
+  "txt:louis vuitton beanie scarf|precio7.73€": 1797930619.1235263,
+  "txt:dior ysl burberry chanel ralph lauren gucci bvlgari perfume|precio15.61€": 1797930619.1235263,
+  "txt:apple airpods max beats studio3 wireless airpods2 airpods pro1 airpods3 airpods pro2 watch ultra 2 watch series 10 generic smart watch generic ipad st|price12.8$": 1797930619.1235263,
+  "txt:canada goose moncler burberry ralph lauren down jacket|price16.55$": 1797930619.1235263,
+  "txt:canada goose moncler maya down jackets|price12$": 1797930619.1235263,
+  "txt:nike af1 air force 1 shoes sneakers|price7$": 1797930619.1235263,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1797930619.1235263,
+  "txt:air jordan 5|price23$": 1797930619.1235263,
+  "txt:the north face 9|thenorthface9€4colores": 1797930619.1235263,
+  "txt:essentials x fear of god 9|essentialsxfearofgod9€6colores": 1797930619.1235263
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -1953,6 +2075,14 @@
    ],
    "cats_at": 1797926447.0101774,
    "seen": [
+    "267766442",
+    "267766431",
+    "267766423",
+    "267766401",
+    "267766371",
+    "267766236",
+    "267766233",
+    "267766228",
     "267765858",
     "267765850",
     "267763653",
@@ -2244,15 +2374,7 @@
     "265900662",
     "265900660",
     "265900655",
-    "265900418",
-    "265900414",
-    "265900405",
-    "265900404",
-    "265900343",
-    "265900347",
-    "265921289",
-    "265924797",
-    "265924188"
+    "265900418"
    ],
    "init": true,
    "cats_done": [],
@@ -12129,6 +12251,17 @@
     "257143824",
     "257147137",
     "257144330",
+    "267768101",
+    "267767920",
+    "267767718",
+    "267767563",
+    "267767418",
+    "267767276",
+    "267767100",
+    "267766801",
+    "267766629",
+    "267766322",
+    "267766165",
     "267765963",
     "267765679",
     "267765481",
@@ -12141,17 +12274,6 @@
     "267763569",
     "267763375",
     "267763124",
-    "267762882",
-    "267762486",
-    "267762266",
-    "267761959",
-    "267761692",
-    "267761439",
-    "267761208",
-    "267760998",
-    "267760804",
-    "267760526",
-    "267760187",
     "262299678",
     "262269458",
     "261652002",
@@ -12192,6 +12314,17 @@
     "166250033",
     "166249897",
     "166249834",
+    "267762882",
+    "267762486",
+    "267762266",
+    "267761959",
+    "267761692",
+    "267761439",
+    "267761208",
+    "267760998",
+    "267760804",
+    "267760526",
+    "267760187",
     "267759898",
     "267759619",
     "267759331",
@@ -12230,18 +12363,7 @@
     "267676378",
     "267675780",
     "267675111",
-    "267674631",
-    "267673368",
-    "267672351",
-    "267672102",
-    "267671053",
-    "267670858",
-    "267670724",
-    "267670376",
-    "267670170",
-    "267669908",
-    "267669658",
-    "267668931"
+    "267674631"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -20506,6 +20628,7 @@
     "233005052",
     "233001963",
     "231526766",
+    "267767845",
     "261444726",
     "260784568",
     "264018777",
@@ -20528,7 +20651,6 @@
     "261252255",
     "255174417",
     "257431798",
-    "261325629",
     "245819105",
     "248454043",
     "266244546",
@@ -20550,6 +20672,7 @@
     "248454035",
     "245819785",
     "245819019",
+    "261325629",
     "262640598",
     "255174435",
     "266465246",
@@ -35519,10 +35642,6 @@
     "206575816",
     "265036143",
     "259704077",
-    "253367370",
-    "252884905",
-    "244544757",
-    "236866408",
     "232728107",
     "232728027",
     "230964526",
@@ -35532,6 +35651,9 @@
     "263770270",
     "263770250",
     "260102503",
+    "267760150",
+    "267760065",
+    "267759604",
     "267759420",
     "267759222",
     "266692524",
@@ -35541,7 +35663,6 @@
     "266691373",
     "266691245",
     "266691192",
-    "266691015",
     "265868628",
     "265868607",
     "265868580",
@@ -35553,8 +35674,6 @@
     "265868281",
     "265868254",
     "265868203",
-    "265868150",
-    "265868119",
     "263949885",
     "263949853",
     "263949671",
@@ -35601,6 +35720,13 @@
     "260480961",
     "260481030",
     "180992203",
+    "253367370",
+    "252884905",
+    "244544757",
+    "236866408",
+    "266691015",
+    "265868150",
+    "265868119",
     "265868090",
     "265868051"
    ],
@@ -39343,8 +39469,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 195,
- "tandas": {},
+ "yupoo_cursor": 156,
+ "tandas": {
+  "air jordan": [
+   {
+    "start": 1797930619.1235263,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -40172,7 +40308,8 @@
     "hacoouk/219546",
     "hacoouk/219556",
     "hacoouk/219566",
-    "hacoouk/219576"
+    "hacoouk/219576",
+    "hacoouk/219586"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -40219,7 +40356,10 @@
     "yupoo:loganhere:267763431",
     "yupoo:loganhere:267763653",
     "yupoo:loganhere:267765850",
-    "yupoo:loganhere:267765858"
+    "yupoo:loganhere:267765858",
+    "yupoo:loganhere:267766228",
+    "yupoo:loganhere:267766233",
+    "yupoo:loganhere:267766236"
    ],
    "tg:store_premium_replica": [
     "store_premium_replica/186901",
@@ -40413,7 +40553,12 @@
     "w2cFinds/934277",
     "w2cFinds/934281",
     "w2cFinds/934285",
-    "w2cFinds/934289"
+    "w2cFinds/934289",
+    "w2cFinds/934346",
+    "w2cFinds/934350",
+    "w2cFinds/934354",
+    "w2cFinds/934358",
+    "w2cFinds/934362"
    ],
    "tg:agtfind": [
     "agtfind/1001255",
@@ -40439,7 +40584,9 @@
     "agtfind/1001311",
     "agtfind/1001312",
     "agtfind/1001313",
-    "agtfind/1001314"
+    "agtfind/1001314",
+    "agtfind/1001355",
+    "agtfind/1001356"
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:267697693",
@@ -40505,7 +40652,8 @@
     "Cnfansofficial/201073"
    ],
    "tg:pandabuysng": [
-    "pandabuysng/5053"
+    "pandabuysng/5053",
+    "pandabuysng/5058"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171830",
@@ -40667,12 +40815,16 @@
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
-    "yupoo:vx798134596:267759420"
+    "yupoo:vx798134596:267759420",
+    "yupoo:vx798134596:267759604",
+    "yupoo:vx798134596:267760065",
+    "yupoo:vx798134596:267760150"
    ],
    "tg:repplug1": [
     "repplug1/887783",
     "repplug1/887784",
-    "repplug1/887785"
+    "repplug1/887785",
+    "repplug1/887786"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/174",
@@ -40756,7 +40908,14 @@
     "HOOBUY_BUY_TOP_FINDS/1294521",
     "HOOBUY_BUY_TOP_FINDS/1294522",
     "HOOBUY_BUY_TOP_FINDS/1294523",
-    "HOOBUY_BUY_TOP_FINDS/1294530"
+    "HOOBUY_BUY_TOP_FINDS/1294530",
+    "HOOBUY_BUY_TOP_FINDS/1294552",
+    "HOOBUY_BUY_TOP_FINDS/1294557",
+    "HOOBUY_BUY_TOP_FINDS/1294561",
+    "HOOBUY_BUY_TOP_FINDS/1294562",
+    "HOOBUY_BUY_TOP_FINDS/1294563",
+    "HOOBUY_BUY_TOP_FINDS/1294564",
+    "HOOBUY_BUY_TOP_FINDS/1294568"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1307407",
@@ -40768,7 +40927,16 @@
     "PandaBuy_buy_finds_italia/1307442",
     "PandaBuy_buy_finds_italia/1307451",
     "PandaBuy_buy_finds_italia/1307455",
-    "PandaBuy_buy_finds_italia/1307461"
+    "PandaBuy_buy_finds_italia/1307461",
+    "PandaBuy_buy_finds_italia/1307477",
+    "PandaBuy_buy_finds_italia/1307486",
+    "PandaBuy_buy_finds_italia/1307487",
+    "PandaBuy_buy_finds_italia/1307488",
+    "PandaBuy_buy_finds_italia/1307489",
+    "PandaBuy_buy_finds_italia/1307490",
+    "PandaBuy_buy_finds_italia/1307496",
+    "PandaBuy_buy_finds_italia/1307499",
+    "PandaBuy_buy_finds_italia/1307503"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/76669",
@@ -40789,7 +40957,27 @@
    ],
    "tg:hacooesp": [
     "hacooesp/47658",
-    "hacooesp/47659"
+    "hacooesp/47659",
+    "hacooesp/47661",
+    "hacooesp/47662",
+    "hacooesp/47663",
+    "hacooesp/47664",
+    "hacooesp/47665",
+    "hacooesp/47666",
+    "hacooesp/47667",
+    "hacooesp/47668",
+    "hacooesp/47669",
+    "hacooesp/47670",
+    "hacooesp/47671",
+    "hacooesp/47672",
+    "hacooesp/47673",
+    "hacooesp/47674",
+    "hacooesp/47675",
+    "hacooesp/47676",
+    "hacooesp/47677",
+    "hacooesp/47678",
+    "hacooesp/47679",
+    "hacooesp/47680"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/138738"
@@ -40807,7 +40995,55 @@
     "usfans/128660",
     "usfans/128661",
     "usfans/128662",
-    "usfans/128663"
+    "usfans/128663",
+    "usfans/128733",
+    "usfans/128734",
+    "usfans/128737",
+    "usfans/128741",
+    "usfans/128742",
+    "usfans/128743",
+    "usfans/128744",
+    "usfans/128745",
+    "usfans/128746",
+    "usfans/128747",
+    "usfans/128748",
+    "usfans/128749",
+    "usfans/128750",
+    "usfans/128751",
+    "usfans/128752"
+   ],
+   "tg:pandaxhoobuy": [
+    "pandaxhoobuy/261042",
+    "pandaxhoobuy/261047",
+    "pandaxhoobuy/261048",
+    "pandaxhoobuy/261053",
+    "pandaxhoobuy/261057",
+    "pandaxhoobuy/261060",
+    "pandaxhoobuy/261061",
+    "pandaxhoobuy/261062"
+   ],
+   "tg:pelefinds": [
+    "pelefinds/4695",
+    "pelefinds/4700",
+    "pelefinds/4705",
+    "pelefinds/4709",
+    "pelefinds/4713"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34391",
+    "compartiendolinkshacoo/34392",
+    "compartiendolinkshacoo/34393",
+    "compartiendolinkshacoo/34394"
+   ],
+   "tg:cnfansfindsforyouu": [
+    "CnFansFindsForYouu/86755",
+    "CnFansFindsForYouu/86759",
+    "CnFansFindsForYouu/86763",
+    "CnFansFindsForYouu/86767",
+    "CnFansFindsForYouu/86771"
+   ],
+   "yupoo:guangzhouyunying": [
+    "yupoo:guangzhouyunying:267767845"
    ]
   },
   "sent": [
@@ -40847,7 +41083,10 @@
    "tg:tiagoxfinds",
    "tg:globalfind",
    "tg:hipobuyfindsesp",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:pandaxhoobuy",
+   "tg:cnfansfindsforyouu",
+   "tg:hacooesp"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -40880,7 +41119,9 @@
    "tg:kakobuy_officials",
    "tg:pandabuyvip",
    "tg:modernluxury1",
-   "yupoo:andyrep"
+   "yupoo:andyrep",
+   "tg:agtfind",
+   "yupoo:loganhere"
   ]
  }
 }
