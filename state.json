@@ -1849,6 +1849,26 @@
    "usd": 1.53,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV Trainer",
+   "link": "https://t.me/hacoo_findss/10498",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.19,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Trendy Camiseta Stone Island",
+   "link": "https://t.me/canfansoopbuy/7448",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.52,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1928,7 +1948,9 @@
   "item:weidian:7806373957": 1797934220.0299838,
   "txt:dior versace chanel maison francis perfume|price16$": 1797934220.0299838,
   "txt:camiseta supreme estampada|camisetasupremeestampadasupremecamiseta,camisetasupreme,cami": 1797934220.0299838,
-  "txt:pulsera cartier chic|pulseracartierchicpulseramujer,acerotitanio,pulseraanillo,ca": 1797934220.0299838
+  "txt:pulsera cartier chic|pulseracartierchicpulseramujer,acerotitanio,pulseraanillo,ca": 1797934220.0299838,
+  "txt:lv trainer|lvtrainer17€enlacedirectoregistratedesdeesteenlaceyobten500€": 1797934633.3237612,
+  "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetast.island,st.islandhombre,c": 1797934633.3237612
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -39882,7 +39904,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 10,
+ "yupoo_cursor": 210,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41115,7 +41137,25 @@
     "hacooi/4071",
     "hacooi/4072",
     "hacooi/4073",
-    "hacooi/4074"
+    "hacooi/4074",
+    "hacooi/4075",
+    "hacooi/4076",
+    "hacooi/4077",
+    "hacooi/4078",
+    "hacooi/4079",
+    "hacooi/4080",
+    "hacooi/4081",
+    "hacooi/4082",
+    "hacooi/4083",
+    "hacooi/4084",
+    "hacooi/4085",
+    "hacooi/4086",
+    "hacooi/4087",
+    "hacooi/4088",
+    "hacooi/4089",
+    "hacooi/4090",
+    "hacooi/4091",
+    "hacooi/4092"
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/201019",
@@ -41529,12 +41569,14 @@
    "tg:daubuyfinds": [
     "daubuyfinds/138738",
     "daubuyfinds/138739",
-    "daubuyfinds/138740"
+    "daubuyfinds/138740",
+    "daubuyfinds/138741"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
     "hipobuyfindsesp/111944",
-    "hipobuyfindsesp/111945"
+    "hipobuyfindsesp/111945",
+    "hipobuyfindsesp/111951"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -41708,7 +41750,18 @@
     "hacoo_findss/10493",
     "hacoo_findss/10494",
     "hacoo_findss/10495",
-    "hacoo_findss/10496"
+    "hacoo_findss/10496",
+    "hacoo_findss/10497",
+    "hacoo_findss/10498",
+    "hacoo_findss/10501",
+    "hacoo_findss/10502",
+    "hacoo_findss/10503",
+    "hacoo_findss/10504",
+    "hacoo_findss/10505",
+    "hacoo_findss/10506",
+    "hacoo_findss/10507",
+    "hacoo_findss/10508",
+    "hacoo_findss/10509"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513589",
@@ -41768,6 +41821,14 @@
     "hacoolinkfinds/2505",
     "hacoolinkfinds/2506",
     "hacoolinkfinds/2507"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7448",
+    "canfansoopbuy/7449",
+    "canfansoopbuy/7450",
+    "canfansoopbuy/7451",
+    "canfansoopbuy/7452",
+    "canfansoopbuy/7453"
    ]
   },
   "sent": [
@@ -41818,7 +41879,9 @@
    "tg:davidthetester",
    "tg:cssbuyfinds",
    "tg:cnfansfranca",
-   "tg:hacoolinkfinds"
+   "tg:hacoolinkfinds",
+   "tg:hacoo_findss",
+   "tg:canfansoopbuy"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -41860,7 +41923,8 @@
    "tg:hacooesp",
    "yupoo:mook-official",
    "yupoo:akdingji",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:hacoo_findss"
   ]
  }
 }
