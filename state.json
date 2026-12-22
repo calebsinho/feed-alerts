@@ -3329,12 +3329,60 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174685",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174687",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AirPods 5",
+   "link": "https://t.me/hoobuyfinds5/54770",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174696",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.49,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "item:weidian:7892455790": 1797980424.6162572,
+  "txt:zalerxfinds|price9.58€": 1797980424.6162572,
+  "item:weidian:7892503750": 1797980424.6162572,
+  "txt:zalerxfinds|price8.11€": 1797980424.6162572,
+  "txt:airpods 5|price9$": 1797980424.6162572,
+  "item:weidian:7933510480": 1797980424.6162572,
+  "txt:zalerxfinds|price7€": 1797980424.6162572
+ },
  "last_summary": "2026-12-21",
  "yupoo": {
   "775180006": {
@@ -41346,8 +41394,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 156,
- "tandas": {},
+ "yupoo_cursor": 117,
+ "tandas": {
+  "airpods": [
+   {
+    "start": 1797980424.6162572,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -42177,7 +42235,8 @@
     "Borgfind/1458",
     "Borgfind/1459",
     "Borgfind/1460",
-    "Borgfind/1461"
+    "Borgfind/1461",
+    "Borgfind/1462"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -42195,7 +42254,8 @@
     "cnfans_repscommunity/2133",
     "cnfans_repscommunity/2134",
     "cnfans_repscommunity/2135",
-    "cnfans_repscommunity/2136"
+    "cnfans_repscommunity/2136",
+    "cnfans_repscommunity/2137"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
