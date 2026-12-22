@@ -2709,14 +2709,22 @@
    "usd": 9.35,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "MiuMiu sunglasses PC material eyewear",
+   "link": "https://t.me/daubuyfinds/138783",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.92,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7521858538": 1797944427.915825,
-  "txt:calvin kleinck series|price5€": 1797944427.915825,
   "item:weidian:7894481638": 1797945018.5863302,
   "txt:repshub  repshub official store product gucci scarf offer price 4 usfans link kakobuy link oopbuy link any trouble follow our ho|repshubofficialstoreproductgucciscarfofferprice4$usfanslinkk": 1797945018.5863302,
   "item:weidian:7894461692": 1797945018.5863302,
@@ -2735,7 +2743,8 @@
   "txt:louis vuitton lv nike ralph lauren bape a bathing ape ankle socks crew socks knee high socks|louisvuittonlvnikeralphlaurenbapeabathingapeanklesockscrewso": 1797946223.0866072,
   "txt:trendy camiseta stone island|trendycamisetastoneislandcamisetast.island,st.islandhombre,c": 1797946826.1371987,
   "item:weidian:7827739582": 1797946979.2573717,
-  "txt:lv louis vuitton moncler arc teryx jacquard knit beanie wool hat|lvlouisvuittonmonclerarcteryxjacquardknitbeaniewoolhatcssbuy": 1797946979.2573717
+  "txt:lv louis vuitton moncler arc teryx jacquard knit beanie wool hat|lvlouisvuittonmonclerarcteryxjacquardknitbeaniewoolhatcssbuy": 1797946979.2573717,
+  "txt:miumiu sunglasses pc material eyewear|price3.66€": 1797948038.4492297
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -40712,7 +40721,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 200,
+ "yupoo_cursor": 38,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -41491,7 +41500,9 @@
     "hypeallie/781266",
     "hypeallie/781272",
     "hypeallie/781278",
-    "hypeallie/781279"
+    "hypeallie/781279",
+    "hypeallie/781285",
+    "hypeallie/781286"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -42306,7 +42317,8 @@
     "enlaces_hacoo/38703",
     "enlaces_hacoo/38710",
     "enlaces_hacoo/38712",
-    "enlaces_hacoo/38714"
+    "enlaces_hacoo/38714",
+    "enlaces_hacoo/38716"
    ],
    "yupoo:vx798134596": [
     "yupoo:vx798134596:267759222",
@@ -42561,7 +42573,8 @@
     "daubuyfinds/138760",
     "daubuyfinds/138761",
     "daubuyfinds/138771",
-    "daubuyfinds/138777"
+    "daubuyfinds/138777",
+    "daubuyfinds/138783"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/111939",
@@ -42575,7 +42588,8 @@
     "hipobuyfindsesp/111967",
     "hipobuyfindsesp/111968",
     "hipobuyfindsesp/111975",
-    "hipobuyfindsesp/111979"
+    "hipobuyfindsesp/111979",
+    "hipobuyfindsesp/111986"
    ],
    "tg:usfans": [
     "usfans/128654",
@@ -42984,6 +42998,11 @@
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267797729",
     "yupoo:lady-mia:267797731"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12748",
+    "lienrojii/12757",
+    "lienrojii/12766"
    ]
   },
   "sent": [
@@ -43040,7 +43059,8 @@
    "tg:happycnfansabc",
    "tg:w2cfinds",
    "tg:costpricebuy",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:daubuyfinds"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -43102,7 +43122,8 @@
    "tg:usfansfindofficial",
    "tg:w2cfinds",
    "tg:fashionrep",
-   "tg:lovegobuyf"
+   "tg:lovegobuyf",
+   "tg:hypeallie"
   ]
  }
 }
