@@ -629,6 +629,56 @@
    "usd": 15.34,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402854",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402855",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Saint Louis T-Shirts - Vintage Graphic Tees for Men and Women",
+   "link": "https://t.me/oopbuysheets/351416",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【￥60】No.28 Budget batch Air Force 1 - Black EU42",
+   "link": "https://stsa.x.yupoo.com/albums/267738445?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.94,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【￥99】No.29 ST batch Air Force 1 - White EU45",
+   "link": "https://stsa.x.yupoo.com/albums/267739229?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.75,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -640,7 +690,15 @@
   "txt:100 no 27 m um u tiny backpack red|¥100no.27mumutinybackpackredweidianfinalsaletheexactpairyoul": 1797918019.3586903,
   "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1797919222.8056316,
   "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1797919222.8056316,
-  "txt:moncler  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |pricecny13415.34$": 1797919222.8056316
+  "txt:moncler  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |pricecny13415.34$": 1797919222.8056316,
+  "item:weidian:7929329835": 1797919820.5818045,
+  "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1797919820.5818045,
+  "item:weidian:7929273227": 1797919820.5818045,
+  "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1797919820.5818045,
+  "item:weidian:7623529628": 1797919820.5818045,
+  "txt:saint louis t shirts vintage graphic tees for men and women|price0$": 1797919820.5818045,
+  "txt:60 no 28 budget batch air force 1 black eu42|¥60no.28budgetbatchairforce1blackeu42weidianfinalsaletheexac": 1797919820.5818045,
+  "txt:99 no 29 st batch air force 1 white eu45|¥99no.29stbatchairforce1whiteeu45weidianfinalsaletheexactpai": 1797919820.5818045
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -31716,6 +31774,8 @@
    ],
    "cats_at": 1797918638.0145075,
    "seen": [
+    "267739229",
+    "267738445",
     "267735495",
     "200830992",
     "231855975",
@@ -33737,6 +33797,21 @@
     "211499801",
     "214072735",
     "267723345",
+    "267723340",
+    "267723338",
+    "267723335",
+    "267723330",
+    "267723324",
+    "267723322",
+    "267723317",
+    "267723315",
+    "267723310",
+    "267723308",
+    "267723304",
+    "267723302",
+    "267723297",
+    "267723290",
+    "267723281",
     "267719046",
     "267719041",
     "267719036",
@@ -33900,22 +33975,7 @@
     "267310249",
     "267310081",
     "267310066",
-    "267310044",
-    "267310033",
-    "267310021",
-    "267310014",
-    "267310007",
-    "267309998",
-    "267309747",
-    "267309738",
-    "267309730",
-    "267309715",
-    "267309708",
-    "243639829",
-    "267322733",
-    "244377939",
-    "243639835",
-    "244377974"
+    "267310044"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -38510,8 +38570,27 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 169,
- "tandas": {},
+ "yupoo_cursor": 130,
+ "tandas": {
+  "【¥60】no.28 budget batch air force 1 - black": [
+   {
+    "start": 1797919820.5818045,
+    "first": "42",
+    "lo": null,
+    "hi": null,
+    "src": "stsa|Weidian Final Sale - the exact pair you'll receive"
+   }
+  ],
+  "【¥99】no.29 st batch air force 1 - white": [
+   {
+    "start": 1797919820.5818045,
+    "first": "45",
+    "lo": null,
+    "hi": null,
+    "src": "stsa|Weidian Final Sale - the exact pair you'll receive"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-22",
   "src": {
@@ -38627,7 +38706,8 @@
     "oopbuysheets/351401",
     "oopbuysheets/351405",
     "oopbuysheets/351410",
-    "oopbuysheets/351413"
+    "oopbuysheets/351413",
+    "oopbuysheets/351416"
    ],
    "tg:repcn": [
     "RepCN/287638",
@@ -39179,7 +39259,8 @@
     "kakobuy_officials/325194",
     "kakobuy_officials/325197",
     "kakobuy_officials/325201",
-    "kakobuy_officials/325204"
+    "kakobuy_officials/325204",
+    "kakobuy_officials/325207"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/424106",
@@ -39199,7 +39280,8 @@
     "pandabuyvip/424163",
     "pandabuyvip/424169",
     "pandabuyvip/424174",
-    "pandabuyvip/424178"
+    "pandabuyvip/424178",
+    "pandabuyvip/424183"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267647192",
@@ -39259,7 +39341,8 @@
    ],
    "tg:borgfind": [
     "Borgfind/1446",
-    "Borgfind/1447"
+    "Borgfind/1447",
+    "Borgfind/1448"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -39296,7 +39379,8 @@
    "tg:hacoouk": [
     "hacoouk/219506",
     "hacoouk/219516",
-    "hacoouk/219526"
+    "hacoouk/219526",
+    "hacoouk/219536"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26205",
@@ -39343,7 +39427,12 @@
     "store_premium_replica/187136",
     "store_premium_replica/187140",
     "store_premium_replica/187144",
-    "store_premium_replica/187150"
+    "store_premium_replica/187150",
+    "store_premium_replica/187198",
+    "store_premium_replica/187202",
+    "store_premium_replica/187208",
+    "store_premium_replica/187212",
+    "store_premium_replica/187216"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/552978",
@@ -39367,7 +39456,9 @@
     "lovegobuyf/553045"
    ],
    "yupoo:stsa": [
-    "yupoo:stsa:267735495"
+    "yupoo:stsa:267735495",
+    "yupoo:stsa:267738445",
+    "yupoo:stsa:267739229"
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:253852475",
@@ -39384,6 +39475,18 @@
     "ModernLuxury1/344703",
     "ModernLuxury1/344704",
     "ModernLuxury1/344705"
+   ],
+   "tg:goodrepsfinds": [
+    "goodrepsfinds/402846",
+    "goodrepsfinds/402847",
+    "goodrepsfinds/402848",
+    "goodrepsfinds/402849",
+    "goodrepsfinds/402850",
+    "goodrepsfinds/402851",
+    "goodrepsfinds/402852",
+    "goodrepsfinds/402853",
+    "goodrepsfinds/402854",
+    "goodrepsfinds/402855"
    ]
   },
   "sent": [
@@ -39402,7 +39505,8 @@
    "tg:oopbuysheets",
    "tg:lovegobuyf",
    "yupoo:stsa",
-   "tg:modernluxury1"
+   "tg:modernluxury1",
+   "tg:goodrepsfinds"
   ],
   "blocked": [
    "yupoo:deateath",
@@ -39428,7 +39532,8 @@
    "tg:cnfansvi",
    "tg:repcn",
    "tg:oopbuy",
-   "tg:hoobuy"
+   "tg:hoobuy",
+   "tg:store_premium_replica"
   ]
  }
 }
