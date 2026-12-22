@@ -1549,6 +1549,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171843",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171853",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171858",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1596,7 +1626,13 @@
   "item:weidian:7938163788": 1797933019.296428,
   "txt:110 140y cy batch n k af 1 special offers|110140ycybatchnkaf1specialoffers": 1797933019.296428,
   "item:weidian:7935010679": 1797933019.296428,
-  "txt:110y wm batch ad evo sl special offers|110ywmbatchadevoslspecialoffers": 1797933019.296428
+  "txt:110y wm batch ad evo sl special offers|110ywmbatchadevoslspecialoffers": 1797933019.296428,
+  "item:weidian:7891371803": 1797933623.6969254,
+  "txt:repshub  repshub official store product ralph lauren moncler lacoste nike ess essentialsdt denim tears corteiz hoodie sweat shir|repshubofficialstoreproductralphlaurenmonclerlacostenikeesse": 1797933623.6969254,
+  "item:weidian:7894481638": 1797933623.6969254,
+  "txt:repshub  repshub official store product gucci scarf offer price 4 usfans link kakobuy link oopbuy link any trouble follow our ho|repshubofficialstoreproductgucciscarfofferprice4$usfanslinkk": 1797933623.6969254,
+  "item:weidian:7894461692": 1797933623.6969254,
+  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1797933623.6969254
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -18557,6 +18593,7 @@
     "247613218",
     "247613020",
     "244799838",
+    "267771837",
     "267771282",
     "267771266",
     "267771214",
@@ -18577,7 +18614,6 @@
     "258980221",
     "265093280",
     "265093526",
-    "259204852",
     "267206451",
     "267206236",
     "267052274",
@@ -18601,6 +18637,7 @@
     "265792402",
     "265691457",
     "265489505",
+    "259204852",
     "258285885",
     "258517834",
     "244799939",
@@ -39549,7 +39586,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 88,
+ "yupoo_cursor": 49,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -40317,7 +40354,8 @@
     "hypeallie/781207",
     "hypeallie/781213",
     "hypeallie/781219",
-    "hypeallie/781225"
+    "hypeallie/781225",
+    "hypeallie/781231"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:267720513",
@@ -40736,7 +40774,12 @@
     "FashionRep/677692",
     "FashionRep/677695",
     "FashionRep/677699",
-    "FashionRep/677703"
+    "FashionRep/677703",
+    "FashionRep/677743",
+    "FashionRep/677747",
+    "FashionRep/677751",
+    "FashionRep/677755",
+    "FashionRep/677759"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:267750111",
@@ -40787,14 +40830,24 @@
     "USFANS_OOPBUY_LITBUY/171834",
     "USFANS_OOPBUY_LITBUY/171838",
     "USFANS_OOPBUY_LITBUY/171839",
-    "USFANS_OOPBUY_LITBUY/171840"
+    "USFANS_OOPBUY_LITBUY/171840",
+    "USFANS_OOPBUY_LITBUY/171843",
+    "USFANS_OOPBUY_LITBUY/171849",
+    "USFANS_OOPBUY_LITBUY/171853",
+    "USFANS_OOPBUY_LITBUY/171857",
+    "USFANS_OOPBUY_LITBUY/171858"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156643",
     "CNFans_Official_Channel/156647",
     "CNFans_Official_Channel/156651",
     "CNFans_Official_Channel/156652",
-    "CNFans_Official_Channel/156653"
+    "CNFans_Official_Channel/156653",
+    "CNFans_Official_Channel/156656",
+    "CNFans_Official_Channel/156662",
+    "CNFans_Official_Channel/156666",
+    "CNFans_Official_Channel/156670",
+    "CNFans_Official_Channel/156671"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:267753266",
@@ -40832,7 +40885,8 @@
     "yupoo:eliterep:267758625",
     "yupoo:eliterep:267771214",
     "yupoo:eliterep:267771266",
-    "yupoo:eliterep:267771282"
+    "yupoo:eliterep:267771282",
+    "yupoo:eliterep:267771837"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1311978",
@@ -41196,7 +41250,9 @@
     "compartiendolinkshacoo/34395",
     "compartiendolinkshacoo/34396",
     "compartiendolinkshacoo/34397",
-    "compartiendolinkshacoo/34398"
+    "compartiendolinkshacoo/34398",
+    "compartiendolinkshacoo/34399",
+    "compartiendolinkshacoo/34400"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86755",
@@ -41231,7 +41287,13 @@
     "repfound/68141",
     "repfound/68142",
     "repfound/68143",
-    "repfound/68144"
+    "repfound/68144",
+    "repfound/68145",
+    "repfound/68146",
+    "repfound/68147",
+    "repfound/68148",
+    "repfound/68149",
+    "repfound/68150"
    ],
    "tg:cnfans_csgg": [
     "cnfans_CSGG/97139",
