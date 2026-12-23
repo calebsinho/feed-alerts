@@ -3231,11 +3231,11 @@
     "124669886",
     "144939112",
     "144938938",
-    "267880577",
     "267721878",
     "267719669",
     "267719128",
     "267718301",
+    "267716281",
     "267618614",
     "267630810",
     "267629214",
@@ -3351,6 +3351,7 @@
     "267168394",
     "267168256",
     "267168180",
+    "267880577",
     "267168066",
     "267167966",
     "267167832",
@@ -3490,8 +3491,7 @@
     "267020276",
     "267020035",
     "267019922",
-    "267019807",
-    "267019689"
+    "267019807"
    ],
    "init": true,
    "cats_done": [
@@ -6042,6 +6042,7 @@
     "261303321",
     "261302948",
     "261302619",
+    "267883478",
     "267631032",
     "267629068",
     "267627636",
@@ -6064,7 +6065,6 @@
     "267176783",
     "267176524",
     "267176125",
-    "267175631",
     "225751209",
     "250885710",
     "220548263",
@@ -6124,6 +6124,7 @@
     "261048167",
     "261047869",
     "261047540",
+    "267175631",
     "267174889",
     "267038717",
     "267038113",
@@ -19390,7 +19391,7 @@
      "特价区"
     ]
    ],
-   "cats_at": 1797872854.0787606,
+   "cats_at": 1798006838.0685499,
    "seen": [
     "169619502"
    ],
@@ -33953,6 +33954,22 @@
     "205523826",
     "211499801",
     "214072735",
+    "267879702",
+    "267879699",
+    "267879694",
+    "267879688",
+    "267879681",
+    "267879674",
+    "267879671",
+    "267879665",
+    "267879662",
+    "267879658",
+    "267879652",
+    "267879645",
+    "267879642",
+    "267879626",
+    "267879615",
+    "267879612",
     "267862014",
     "267862010",
     "267861998",
@@ -34116,23 +34133,7 @@
     "241333902",
     "247126018",
     "247126133",
-    "243639585",
-    "241333819",
-    "241334016",
-    "197727760",
-    "238150914",
-    "210488557",
-    "247126128",
-    "239438026",
-    "239586259",
-    "239437988",
-    "267340853",
-    "267340851",
-    "267340844",
-    "267340836",
-    "267340830",
-    "267340827",
-    "267340824"
+    "243639585"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -38823,7 +38824,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 167,
+ "yupoo_cursor": 121,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39289,7 +39290,8 @@
     "kakobuy_officials/325677",
     "kakobuy_officials/325682",
     "kakobuy_officials/325686",
-    "kakobuy_officials/325690"
+    "kakobuy_officials/325690",
+    "kakobuy_officials/325694"
    ],
    "tg:oopbuy": [
     "oopbuy/310935",
@@ -39489,7 +39491,8 @@
     "pandabuyvip/424738",
     "pandabuyvip/424742",
     "pandabuyvip/424744",
-    "pandabuyvip/424747"
+    "pandabuyvip/424747",
+    "pandabuyvip/424749"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43258",
@@ -39507,7 +39510,8 @@
     "findslovegobuyy97/43328",
     "findslovegobuyy97/43329",
     "findslovegobuyy97/43330",
-    "findslovegobuyy97/43331"
+    "findslovegobuyy97/43331",
+    "findslovegobuyy97/43335"
    ],
    "yupoo:copyaaa": [
     "yupoo:copyaaa:267859153",
@@ -39655,7 +39659,8 @@
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2141",
-    "cnfans_repscommunity/2142"
+    "cnfans_repscommunity/2142",
+    "cnfans_repscommunity/2143"
    ],
    "tg:borgfinds": [
     "borgfinds/927731",
@@ -39697,7 +39702,8 @@
     "yupoo:mook-official:267719128",
     "yupoo:mook-official:267719669",
     "yupoo:mook-official:267721878",
-    "yupoo:mook-official:267880577"
+    "yupoo:mook-official:267880577",
+    "yupoo:mook-official:267716281"
    ],
    "tg:kakobuy": [
     "kakobuy/121759",
@@ -39707,10 +39713,40 @@
     "kakobuy/121775",
     "kakobuy/121779",
     "kakobuy/121783",
-    "kakobuy/121788"
+    "kakobuy/121788",
+    "kakobuy/121819",
+    "kakobuy/121824",
+    "kakobuy/121828",
+    "kakobuy/121832",
+    "kakobuy/121836"
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:267874825"
+   ],
+   "tg:pandabuy_buy_finds_italia": [
+    "PandaBuy_buy_finds_italia/1308128",
+    "PandaBuy_buy_finds_italia/1308129",
+    "PandaBuy_buy_finds_italia/1308130",
+    "PandaBuy_buy_finds_italia/1308136",
+    "PandaBuy_buy_finds_italia/1308142",
+    "PandaBuy_buy_finds_italia/1308143",
+    "PandaBuy_buy_finds_italia/1308147"
+   ],
+   "tg:hoobuy_buy_top_finds": [
+    "HOOBUY_BUY_TOP_FINDS/1295214",
+    "HOOBUY_BUY_TOP_FINDS/1295220",
+    "HOOBUY_BUY_TOP_FINDS/1295221",
+    "HOOBUY_BUY_TOP_FINDS/1295222",
+    "HOOBUY_BUY_TOP_FINDS/1295228"
+   ],
+   "tg:ericwatch": [
+    "ericwatch/2023",
+    "ericwatch/2024",
+    "ericwatch/2025",
+    "ericwatch/2026"
+   ],
+   "yupoo:lol2021": [
+    "yupoo:lol2021:267883478"
    ]
   },
   "sent": [
