@@ -2719,18 +2719,32 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193854",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Apple AirPods Max auriculares",
+   "link": "https://t.me/hacooeu/28992",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.11,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7238763566": 1798030824.0880592,
-  "txt:palm angels cap|price$7": 1798030824.0880592,
-  "item:weidian:7688796673": 1798031419.431813,
-  "txt:dior shorts|price$10.35": 1798031419.431813,
-  "item:weidian:7689089921": 1798031419.431813,
-  "txt:balenciaga hoodie|price$13.35": 1798031419.431813,
   "item:taobao:1108904154999": 1798032017.5200539,
   "txt:dior homme ss02 addict tee|diorhommess02addictteekairos129¥": 1798032017.5200539,
   "item:weidian:7907526897": 1798032017.5200539,
@@ -2761,7 +2775,10 @@
   "item:weidian:7854579066": 1798033818.985107,
   "txt:goyard goyard dior louis vuitton lv hermes gucci bags cssbuy kakobuy 21 high version top version |goyarddiorlouisvuittonlvhermesguccibagscssbuykakobuy21$highv": 1798033818.985107,
   "item:weidian:7870318740": 1798033818.985107,
-  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1798033818.985107
+  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1798033818.985107,
+  "item:weidian:7700365683": 1798035037.2466104,
+  "txt:darticle|price€9": 1798035037.2466104,
+  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798035037.2466104
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -41298,7 +41315,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 209,
+ "yupoo_cursor": 72,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -42303,7 +42320,8 @@
     "hacoouk/219943",
     "hacoouk/219948",
     "hacoouk/219958",
-    "hacoouk/219968"
+    "hacoouk/219968",
+    "hacoouk/219978"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -43561,7 +43579,8 @@
     "enlaces_hacoo/38769",
     "enlaces_hacoo/38770",
     "enlaces_hacoo/38771",
-    "enlaces_hacoo/38772"
+    "enlaces_hacoo/38772",
+    "enlaces_hacoo/38773"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -43668,7 +43687,8 @@
     "hacooeu/28987",
     "hacooeu/28988",
     "hacooeu/28990",
-    "hacooeu/28991"
+    "hacooeu/28991",
+    "hacooeu/28992"
    ],
    "tg:hacooi": [
     "hacooi/4285",
@@ -43914,7 +43934,8 @@
    "tg:borgfind",
    "tg:usfansfindofficial",
    "tg:hipobuyfindsesp",
-   "tg:cnfans_findsss"
+   "tg:cnfans_findsss",
+   "tg:hacooeu"
   ],
   "blocked": [
    "yupoo:copyaaa",
