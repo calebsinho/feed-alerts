@@ -3049,6 +3049,16 @@
    "usd": 6.42,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171966",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3066,7 +3076,9 @@
   "txt:essentials t shirt tee shorts suit hoodie|price9€": 1798039437.2195873,
   "item:weidian:7894453038": 1798040422.15133,
   "txt:repshub  repshub official store product moncler ralph lauren burberry canada goose down jacket vest cotton jacket coat offer pri|repshubofficialstoreproductmonclerralphlaurenburberrycanadag": 1798040422.15133,
-  "txt:calcetines adidas|calcetinesadidas6€": 1798042218.6514163
+  "txt:calcetines adidas|calcetinesadidas6€": 1798042218.6514163,
+  "item:weidian:7827909960": 1798042602.735879,
+  "txt:repshub  repshub official store product palm angels hoodie offer price 10 usfans link kakobuy link oopbuy link any trouble follo|repshubofficialstoreproductpalmangelshoodieofferprice10$usfa": 1798042602.735879
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -32574,6 +32586,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267955165",
+    "267954882",
     "267954606",
     "267954393",
     "267954151",
@@ -32595,8 +32609,6 @@
     "267941300",
     "267939805",
     "267938982",
-    "267938405",
-    "267938117",
     "190833797",
     "183049891",
     "183049563",
@@ -32657,6 +32669,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267938405",
+    "267938117",
     "267937710",
     "267937321",
     "267936792",
@@ -32853,9 +32867,7 @@
     "267276760",
     "267275349",
     "267274857",
-    "267274496",
-    "267274089",
-    "267273582"
+    "267274496"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41630,7 +41642,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 50,
+ "yupoo_cursor": 237,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44410,7 +44422,8 @@
     "zhenskiy_vybor_stil/326104",
     "zhenskiy_vybor_stil/326107",
     "zhenskiy_vybor_stil/326111",
-    "zhenskiy_vybor_stil/326115"
+    "zhenskiy_vybor_stil/326115",
+    "zhenskiy_vybor_stil/326119"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57170",
