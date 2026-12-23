@@ -9,17 +9,26 @@
    "usd": 5.35,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Earphone",
+   "link": "https://t.me/usfanseu/202484",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.99,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:deepfinds|price9.8€": 1797987018.6249363,
-  "txt:deepfinds|price9.6€": 1797987018.6249363,
-  "txt:deepfinds|price6.6€": 1797987018.6249363,
   "item:weidian:7911920946": 1797989417.6928725,
-  "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1797989417.6928725
+  "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1797989417.6928725,
+  "item:weidian:7697275243": 1797991221.5107484,
+  "txt:earphone|price7.99$": 1797991221.5107484
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -294,6 +303,8 @@
     "214307184",
     "168086605",
     "169042337",
+    "267851785",
+    "267851734",
     "267141339",
     "267141261",
     "267141216",
@@ -315,8 +326,6 @@
     "266719479",
     "266413477",
     "266413416",
-    "266413359",
-    "266413307",
     "266384861",
     "266384838",
     "266384808",
@@ -386,6 +395,8 @@
     "258276235",
     "258275370",
     "258275327",
+    "266413359",
+    "266413307",
     "267147610",
     "266719423",
     "266413248",
@@ -31985,6 +31996,10 @@
     "219583976",
     "219505975",
     "245016625",
+    "267851394",
+    "267851345",
+    "267851312",
+    "267851205",
     "247152266",
     "216211527",
     "211278005",
@@ -38044,7 +38059,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 150,
+ "yupoo_cursor": 111,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -40893,6 +40908,20 @@
     "yupoo:suplook:267849458",
     "yupoo:suplook:267850115",
     "yupoo:suplook:267850289"
+   ],
+   "tg:usfanseu": [
+    "usfanseu/202480",
+    "usfanseu/202484"
+   ],
+   "yupoo:tianjin-no1": [
+    "yupoo:tianjin-no1:267851205",
+    "yupoo:tianjin-no1:267851312",
+    "yupoo:tianjin-no1:267851345",
+    "yupoo:tianjin-no1:267851394"
+   ],
+   "yupoo:boostmasterlin": [
+    "yupoo:boostmasterlin:267851734",
+    "yupoo:boostmasterlin:267851785"
    ]
   },
   "sent": [
@@ -40960,7 +40989,8 @@
    "tg:hoobuy_links",
    "tg:hoobuyfinds5",
    "tg:bullfinds",
-   "tg:hoobuyofficial"
+   "tg:hoobuyofficial",
+   "tg:usfanseu"
   ],
   "blocked": [
    "yupoo:deateath",
