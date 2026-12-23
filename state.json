@@ -3239,15 +3239,22 @@
    "usd": 12.13,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/202",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:balenciaga fur slides|price$27.69": 1798043422.8036373,
-  "item:weidian:7650939169": 1798043422.8036373,
-  "txt:darticle|price€9": 1798043422.8036373,
   "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798045688.7606378,
   "item:weidian:7873788678": 1798045688.7606378,
   "txt:amiri baseball cap|price9usd": 1798045688.7606378,
@@ -3277,7 +3284,9 @@
   "item:weidian:7937433942": 1798047022.512006,
   "txt:moncler louis vuitton st stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami|price$8.63": 1798047022.512006,
   "item:weidian:7937348406": 1798047022.512006,
-  "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798047022.512006
+  "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798047022.512006,
+  "item:weidian:7925643670": 1798047620.6380239,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798047620.6380239
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -24103,7 +24112,7 @@
      "Promotional and discounted products"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "177988311",
     "177988622",
@@ -24722,15 +24731,15 @@
   "jessieyeezy": {
    "cats": [
     [
-     "4359644",
-     "Special Sale!!!"
-    ],
-    [
      "129055",
      "$52 700 Sale"
+    ],
+    [
+     "4359644",
+     "Special Sale!!!"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "267828421",
     "267861570",
@@ -28202,7 +28211,7 @@
      "Clearance"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "239440914",
     "173520481",
@@ -32785,6 +32794,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267961682",
     "267961105",
     "267960599",
     "267960272",
@@ -32807,7 +32817,6 @@
     "267954151",
     "267953888",
     "267953620",
-    "267953204",
     "190833797",
     "183049891",
     "183049563",
@@ -32868,6 +32877,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267953204",
     "267952860",
     "267949457",
     "267948461",
@@ -33065,8 +33075,7 @@
     "267411299",
     "267411143",
     "267410395",
-    "267409822",
-    "267409359"
+    "267409822"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -38245,7 +38254,7 @@
      "Special Discount"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "245820299",
     "245706646",
@@ -39381,7 +39390,7 @@
      "clothing-outlet-trade.x.yupoo.com | qiqiyg whatsap"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "195945196",
     "195945095",
@@ -39437,7 +39446,7 @@
      "Factory special offer promotion"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "267634361",
     "267634316",
@@ -40129,7 +40138,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "102196047",
     "102194949",
@@ -40358,7 +40367,7 @@
      "clothing-outlet-trade.x.yupoo.com"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "83544543",
     "71745276",
@@ -40496,7 +40505,7 @@
      "空军热卖配色选款低价头层36-45带半码"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "137379408",
     "151391033",
@@ -40566,7 +40575,7 @@
      "2024 Christmas Promotion"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "213072447",
     "202309534",
@@ -40672,7 +40681,7 @@
      "New Brand & Top Original Hot Sale Authentic"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "255942213",
     "255941842",
@@ -40878,7 +40887,7 @@
      "万斯特价"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "257370387",
     "257370270",
@@ -40944,7 +40953,7 @@
      "清货福利"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "250303609",
     "200200992",
@@ -41031,7 +41040,7 @@
      "Products on Special Offer"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "238626059",
     "238626026",
@@ -41158,7 +41167,7 @@
      "Cheap Shoes"
     ]
    ],
-   "cats_at": 1797960672.9915557,
+   "cats_at": 1798047654.4313269,
    "seen": [
     "121170414",
     "120930390",
@@ -41842,7 +41851,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 111,
+ "yupoo_cursor": 72,
  "tandas": {
   "new balance miu×530 204 530 550 9060 327 r 990 v3 minimus m10 sneakers casual shoes running shoes": [
    {
@@ -43021,7 +43030,8 @@
     "USFANS_OOPBUY_LITBUY/171976",
     "USFANS_OOPBUY_LITBUY/171977",
     "USFANS_OOPBUY_LITBUY/171978",
-    "USFANS_OOPBUY_LITBUY/171983"
+    "USFANS_OOPBUY_LITBUY/171983",
+    "USFANS_OOPBUY_LITBUY/171987"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156733",
@@ -43048,7 +43058,8 @@
     "CNFans_Official_Channel/156789",
     "CNFans_Official_Channel/156790",
     "CNFans_Official_Channel/156791",
-    "CNFans_Official_Channel/156796"
+    "CNFans_Official_Channel/156796",
+    "CNFans_Official_Channel/156800"
    ],
    "tg:china_buyer_luxe_replica": [
     "china_buyer_luxe_replica/132451"
@@ -44905,7 +44916,9 @@
    "tg:daubuyfinds",
    "tg:cssbuyfinds",
    "tg:cnfans_csgg",
-   "tg:zhenskiy_vybor_stil"
+   "tg:zhenskiy_vybor_stil",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfans_official_channel"
   ]
  }
 }
