@@ -3029,17 +3029,22 @@
    "usd": 9.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171976",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:nike tracksuit set|precio7.73€": 1798036334.8846684,
-  "txt:essentials|precio9.31€": 1798036334.8846684,
-  "txt:corteiz pulsera amistad|corteizpulseraamistadcorteizpulsera,pulseraamistad,pulseraco": 1798036334.8846684,
-  "item:weidian:7290064110": 1798036334.8846684,
-  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1798036334.8846684,
   "txt:cinturon letter mujer|cinturonlettermujercinturonmujer,cinturonjeans,cinturonvesti": 1798037423.027017,
   "item:weidian:7922485083": 1798037423.027017,
   "txt:  item burberry t shirt shorts price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798037423.027017,
@@ -3081,7 +3086,9 @@
   "txt:polo ralph lauren hoodie crew neck sweatshirt zip up|price$12.00": 1798039218.3986437,
   "item:weidian:7635782346": 1798039437.2195873,
   "txt:cp c p company ralph lauren canada goose moncler cardigan parajumpers maya puffer hoodies down jackets|price$24.00": 1798039437.2195873,
-  "txt:essentials t shirt tee shorts suit hoodie|price9€": 1798039437.2195873
+  "txt:essentials t shirt tee shorts suit hoodie|price9€": 1798039437.2195873,
+  "item:weidian:7894453038": 1798040422.15133,
+  "txt:repshub  repshub official store product moncler ralph lauren burberry canada goose down jacket vest cotton jacket coat offer pri|repshubofficialstoreproductmonclerralphlaurenburberrycanadag": 1798040422.15133
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -41637,7 +41644,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 80,
+ "yupoo_cursor": 41,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -42652,7 +42659,8 @@
     "hacoouk/219968",
     "hacoouk/219978",
     "hacoouk/219988",
-    "hacoouk/219998"
+    "hacoouk/219998",
+    "hacoouk/220005"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -42788,7 +42796,12 @@
     "USFANS_OOPBUY_LITBUY/171959",
     "USFANS_OOPBUY_LITBUY/171965",
     "USFANS_OOPBUY_LITBUY/171966",
-    "USFANS_OOPBUY_LITBUY/171969"
+    "USFANS_OOPBUY_LITBUY/171969",
+    "USFANS_OOPBUY_LITBUY/171970",
+    "USFANS_OOPBUY_LITBUY/171976",
+    "USFANS_OOPBUY_LITBUY/171977",
+    "USFANS_OOPBUY_LITBUY/171978",
+    "USFANS_OOPBUY_LITBUY/171983"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156733",
@@ -42810,7 +42823,12 @@
     "CNFans_Official_Channel/156772",
     "CNFans_Official_Channel/156778",
     "CNFans_Official_Channel/156779",
-    "CNFans_Official_Channel/156782"
+    "CNFans_Official_Channel/156782",
+    "CNFans_Official_Channel/156783",
+    "CNFans_Official_Channel/156789",
+    "CNFans_Official_Channel/156790",
+    "CNFans_Official_Channel/156791",
+    "CNFans_Official_Channel/156796"
    ],
    "tg:china_buyer_luxe_replica": [
     "china_buyer_luxe_replica/132451"
@@ -43206,7 +43224,8 @@
     "pandabuysng/5105",
     "pandabuysng/5110",
     "pandabuysng/5115",
-    "pandabuysng/5121"
+    "pandabuysng/5121",
+    "pandabuysng/5125"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267897002",
@@ -43740,7 +43759,8 @@
     "daubuyfinds/138990",
     "daubuyfinds/138994",
     "daubuyfinds/138999",
-    "daubuyfinds/139000"
+    "daubuyfinds/139000",
+    "daubuyfinds/139004"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
@@ -43764,7 +43784,8 @@
     "hipobuyfindsesp/112197",
     "hipobuyfindsesp/112201",
     "hipobuyfindsesp/112206",
-    "hipobuyfindsesp/112207"
+    "hipobuyfindsesp/112207",
+    "hipobuyfindsesp/112211"
    ],
    "yupoo:pandazone": [
     "yupoo:pandazone:267909605"
@@ -44006,7 +44027,8 @@
     "enlaces_hacoo/38774",
     "enlaces_hacoo/38775",
     "enlaces_hacoo/38776",
-    "enlaces_hacoo/38777"
+    "enlaces_hacoo/38777",
+    "enlaces_hacoo/38778"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -44381,7 +44403,15 @@
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/326078",
     "zhenskiy_vybor_stil/326081",
-    "zhenskiy_vybor_stil/326085"
+    "zhenskiy_vybor_stil/326085",
+    "zhenskiy_vybor_stil/326089",
+    "zhenskiy_vybor_stil/326093"
+   ],
+   "tg:onlyreeps": [
+    "onlyreeps/57170",
+    "onlyreeps/57175",
+    "onlyreeps/57180",
+    "onlyreeps/57185"
    ]
   },
   "sent": [
