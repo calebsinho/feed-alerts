@@ -2339,6 +2339,46 @@
    "usd": 25.77,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Tracksuit Set",
+   "link": "https://t.me/CnFansFindsForYouu/86799",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.27,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Essentials",
+   "link": "https://t.me/CnFansFindsForYouu/86803",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.96,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Corteiz Pulsera Amistad",
+   "link": "https://t.me/DavidTheTester/2287",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Moncler Maya With NFC",
+   "link": "https://t.me/cssbuyfinds/513678",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 31.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2400,7 +2440,12 @@
   "item:weidian:7910811110": 1798024821.5926325,
   "txt:apple watch full range|price6$": 1798024821.5926325,
   "item:weidian:7771349612": 1798025424.092392,
-  "txt:articolo|price$25.77": 1798025424.092392
+  "txt:articolo|price$25.77": 1798025424.092392,
+  "txt:nike tracksuit set|precio7.73€": 1798026616.1997566,
+  "txt:essentials|precio9.31€": 1798026616.1997566,
+  "txt:corteiz pulsera amistad|corteizpulseraamistadcorteizpulsera,pulseraamistad,pulseraco": 1798026616.1997566,
+  "item:weidian:7290064110": 1798026616.1997566,
+  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1798026616.1997566
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -17663,6 +17708,8 @@
     "165455191",
     "165455250",
     "165459630",
+    "267929253",
+    "267928382",
     "267925476",
     "266381858",
     "250146704",
@@ -40905,12 +40952,21 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 53,
+ "yupoo_cursor": 14,
  "tandas": {
   "air jordan": [
    {
     "start": 1798024821.5926325,
     "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "apple airpods": [
+   {
+    "start": 1798026616.1997566,
+    "first": "3",
     "lo": null,
     "hi": null,
     "src": null
@@ -42783,7 +42839,13 @@
     "COSTPRICEBUY/170806",
     "COSTPRICEBUY/170811",
     "COSTPRICEBUY/170814",
-    "COSTPRICEBUY/170818"
+    "COSTPRICEBUY/170818",
+    "COSTPRICEBUY/170822",
+    "COSTPRICEBUY/170826",
+    "COSTPRICEBUY/170829",
+    "COSTPRICEBUY/170833",
+    "COSTPRICEBUY/170837",
+    "COSTPRICEBUY/170841"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:249471750"
@@ -43132,7 +43194,8 @@
     "hacooeu/28983",
     "hacooeu/28984",
     "hacooeu/28985",
-    "hacooeu/28986"
+    "hacooeu/28986",
+    "hacooeu/28987"
    ],
    "tg:hacooi": [
     "hacooi/4285",
@@ -43154,7 +43217,13 @@
     "hacooi/4301",
     "hacooi/4302",
     "hacooi/4303",
-    "hacooi/4304"
+    "hacooi/4304",
+    "hacooi/4305",
+    "hacooi/4306",
+    "hacooi/4307",
+    "hacooi/4308",
+    "hacooi/4309",
+    "hacooi/4310"
    ],
    "tg:saramarthacoolinks": [
     "SaramartHacooLinks/13721",
@@ -43197,7 +43266,9 @@
     "yupoo:baymaxcloth:267927012"
    ],
    "yupoo:crestbuy": [
-    "yupoo:crestbuy:267925476"
+    "yupoo:crestbuy:267925476",
+    "yupoo:crestbuy:267928382",
+    "yupoo:crestbuy:267929253"
    ]
   },
   "sent": [
@@ -43315,7 +43386,8 @@
    "tg:allchinabuyfinds",
    "tg:globalfind",
    "tg:usfans",
-   "yupoo:jinlaifu888"
+   "yupoo:jinlaifu888",
+   "tg:hacooi"
   ]
  }
 }
