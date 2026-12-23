@@ -3559,6 +3559,16 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BG price：188CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/145489468?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 28.01,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3596,7 +3606,9 @@
   "item:weidian:7937543988": 1798059017.4720533,
   "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798059017.4720533,
   "item:weidian:7886790204": 1798059575.3631296,
-  "txt:universal top find|price15$": 1798059575.3631296
+  "txt:universal top find|price15$": 1798059575.3631296,
+  "item:weidian:7938351866": 1798059742.5595386,
+  "txt:bg price 188cny|bgprice188cnydiscountedproductsnorefundnoexchange": 1798059742.5595386
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -10150,6 +10162,7 @@
    ],
    "cats_at": 1798014059.0015259,
    "seen": [
+    "145489468",
     "223262870",
     "223263595",
     "230607465",
@@ -42165,7 +42178,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 212,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44552,7 +44565,8 @@
     "allreplica/12500",
     "allreplica/12501",
     "allreplica/12502",
-    "allreplica/12503"
+    "allreplica/12503",
+    "allreplica/12504"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267912657"
@@ -45196,7 +45210,8 @@
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:223435958",
-    "yupoo:thethunder:223436794"
+    "yupoo:thethunder:223436794",
+    "yupoo:thethunder:145489468"
    ]
   },
   "sent": [
@@ -45267,7 +45282,8 @@
    "tg:haaco90",
    "tg:zhenskiy_vybor_stil",
    "yupoo:tmf001",
-   "tg:hoobuyfinds5"
+   "tg:hoobuyfinds5",
+   "yupoo:thethunder"
   ],
   "blocked": [
    "yupoo:copyaaa",
