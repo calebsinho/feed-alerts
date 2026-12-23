@@ -2525,11 +2525,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:nike tracksuit set|precio7.73€": 1798026616.1997566,
-  "txt:essentials|precio9.31€": 1798026616.1997566,
-  "txt:corteiz pulsera amistad|corteizpulseraamistadcorteizpulsera,pulseraamistad,pulseraco": 1798026616.1997566,
-  "item:weidian:7290064110": 1798026616.1997566,
-  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1798026616.1997566,
   "item:weidian:7436888125": 1798027226.5403616,
   "txt:dior cardholder|price$4.16": 1798027226.5403616,
   "txt:cinturon letter mujer|cinturonlettermujercinturonmujer,cinturonjeans,cinturonvesti": 1798027820.5351322,
@@ -25426,6 +25421,7 @@
     "264190404",
     "264190079",
     "264189706",
+    "259574774",
     "259217833",
     "256930895",
     "254151824",
@@ -41064,7 +41060,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 210,
+ "yupoo_cursor": 171,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -43036,7 +43032,8 @@
     "daubuyfinds/138930",
     "daubuyfinds/138931",
     "daubuyfinds/138937",
-    "daubuyfinds/138938"
+    "daubuyfinds/138938",
+    "daubuyfinds/138939"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
@@ -43047,7 +43044,8 @@
     "hipobuyfindsesp/112122",
     "hipobuyfindsesp/112131",
     "hipobuyfindsesp/112137",
-    "hipobuyfindsesp/112138"
+    "hipobuyfindsesp/112138",
+    "hipobuyfindsesp/112144"
    ],
    "yupoo:pandazone": [
     "yupoo:pandazone:267909605"
@@ -43240,7 +43238,8 @@
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38766",
-    "enlaces_hacoo/38767"
+    "enlaces_hacoo/38767",
+    "enlaces_hacoo/38768"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -43459,6 +43458,9 @@
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:267933164"
+   ],
+   "yupoo:kara2018": [
+    "yupoo:kara2018:259574774"
    ]
   },
   "sent": [
