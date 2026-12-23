@@ -589,6 +589,16 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43328",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -598,7 +608,9 @@
   "item:weidian:7629457512": 1798002635.261232,
   "txt:ralph lauren hat|price9.56$": 1798002635.261232,
   "item:weidian:7622171319": 1798002635.261232,
-  "txt:prada ribbed knit beanie hat in white cream pink and lavender|price10$": 1798002635.261232
+  "txt:prada ribbed knit beanie hat in white cream pink and lavender|price10$": 1798002635.261232,
+  "item:weidian:7829779087": 1798005623.821161,
+  "txt:groupe de discussion|groupedediscussionnikeairforce1af19$lovegobuylinklitbuylinkh": 1798005623.821161
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -38799,7 +38811,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 13,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39073,7 +39085,8 @@
     "oopbuysheets/352176",
     "oopbuysheets/352181",
     "oopbuysheets/352187",
-    "oopbuysheets/352191"
+    "oopbuysheets/352191",
+    "oopbuysheets/352196"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/474766",
@@ -39260,7 +39273,8 @@
     "kakobuy_officials/325672",
     "kakobuy_officials/325673",
     "kakobuy_officials/325677",
-    "kakobuy_officials/325682"
+    "kakobuy_officials/325682",
+    "kakobuy_officials/325686"
    ],
    "tg:oopbuy": [
     "oopbuy/310935",
@@ -39458,10 +39472,26 @@
     "pandabuyvip/424731",
     "pandabuyvip/424735",
     "pandabuyvip/424738",
-    "pandabuyvip/424742"
+    "pandabuyvip/424742",
+    "pandabuyvip/424744"
    ],
    "tg:findslovegobuyy97": [
-    "findslovegobuyy97/43258"
+    "findslovegobuyy97/43258",
+    "findslovegobuyy97/43315",
+    "findslovegobuyy97/43316",
+    "findslovegobuyy97/43317",
+    "findslovegobuyy97/43318",
+    "findslovegobuyy97/43319",
+    "findslovegobuyy97/43320",
+    "findslovegobuyy97/43321",
+    "findslovegobuyy97/43322",
+    "findslovegobuyy97/43325",
+    "findslovegobuyy97/43326",
+    "findslovegobuyy97/43327",
+    "findslovegobuyy97/43328",
+    "findslovegobuyy97/43329",
+    "findslovegobuyy97/43330",
+    "findslovegobuyy97/43331"
    ],
    "yupoo:copyaaa": [
     "yupoo:copyaaa:267859153",
@@ -39541,7 +39571,8 @@
     "hypeallie/781465",
     "hypeallie/781470",
     "hypeallie/781480",
-    "hypeallie/781485"
+    "hypeallie/781485",
+    "hypeallie/781490"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267762043",
@@ -39662,7 +39693,8 @@
    "tg:cnfansfinds9",
    "tg:hoobuyofficial",
    "tg:oopbuysheets",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:findslovegobuyy97"
   ],
   "blocked": [
    "yupoo:copyaaa",
