@@ -3409,6 +3409,66 @@
    "usd": 6.37,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193898",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.42,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193899",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.05,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193900",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.05,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193901",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193902",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.98,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "New Balance miu×530 204 530 550 9060 327 2002R 990 V3 Minimus M10 sneakers Casual shoes running shoes",
+   "link": "https://t.me/kakobuyfindd/207",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 22.68,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3419,7 +3479,19 @@
   "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798054397.1873527,
   "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798055417.1713398,
   "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798056632.214464,
-  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798056632.214464
+  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798056632.214464,
+  "item:weidian:7935983869": 1798056970.502464,
+  "txt:dar dar ticle hellstar studios corteiz enfants riches deprimes purple brand rick owens drkshdw hoodie jeans price 6 hipobuy |price€6": 1798056970.502464,
+  "item:weidian:7939028022": 1798056970.502464,
+  "txt:dar dar ticle purple brand jeans price 15 hipobuy link usfans link kakobuy link 25 descuento aqui |price€15": 1798056970.502464,
+  "item:weidian:7810086065": 1798056970.502464,
+  "txt:dar dar ticle asics onitsuka tiger mexico 66 sneakers shoes price 15 hipobuy link usfans link kakobuy link 25 descuento aqui|price€15": 1798056970.502464,
+  "item:weidian:7855585723": 1798056970.502464,
+  "txt:dar dar ticle burberry ralph lauren moncler nike corteiz essentials hoodie pants set suit price 3 hipobuy link usfans link k|price€3": 1798056970.502464,
+  "item:weidian:7866354895": 1798056970.502464,
+  "txt:dar dar ticle c p company ralph lauren canada goose moncler burberry parajumpers puffer down jackets price 14 hipobuy link u|price€14": 1798056970.502464,
+  "item:weidian:7316139139": 1798056970.502464,
+  "txt:new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes|prix22.68$": 1798056970.502464
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -32927,6 +32999,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267972993",
     "267972836",
     "267972658",
     "267972393",
@@ -32949,7 +33022,6 @@
     "267967229",
     "267966956",
     "267966718",
-    "267966512",
     "190833797",
     "183049891",
     "183049563",
@@ -33010,6 +33082,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267966512",
     "267966298",
     "267966036",
     "267965908",
@@ -33207,8 +33280,7 @@
     "262032911",
     "262032899",
     "262032883",
-    "262032878",
-    "262032869"
+    "262032878"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41984,8 +42056,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 7,
- "tandas": {},
+ "yupoo_cursor": 207,
+ "tandas": {
+  "new balance miu×530 204 530 550 9060 327 r 990 v3 minimus m10 sneakers casual shoes running shoes": [
+   {
+    "start": 1798056970.502464,
+    "first": "2002",
+    "lo": 2002,
+    "hi": 2002,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-23",
   "src": {
