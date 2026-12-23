@@ -2449,6 +2449,46 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Fresca Camiseta Hoka",
+   "link": "https://t.me/hacoofam/3805",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Reloj Chic Cartier",
+   "link": "https://t.me/canfansoopbuy/7464",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.46,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Corteiz",
+   "link": "https://t.me/lovegobuyf/553658",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.45,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Jordan T-shirt",
+   "link": "https://t.me/haulvault/1483165",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2474,7 +2514,13 @@
   "item:weidian:7652835329": 1798028422.2397745,
   "txt:article  article nike ski maskhip hop masknike gloves price 5 kakobuy litbuy hipobuy cssbuy oopbuy usfans itaobuy lovegobuy qb |price5$": 1798028422.2397745,
   "item:weidian:7650755011": 1798028422.2397745,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798028422.2397745
+  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798028422.2397745,
+  "txt:fresca camiseta hoka|frescacamisetahokahokacamiseta,camisetadeporte,camisetaveran": 1798028586.2495341,
+  "txt:reloj chic cartier|relojchiccartierrelojmujer,relojcuadrado,cartierreloj,relojd": 1798028586.2495341,
+  "item:weidian:7920993049": 1798028586.2495341,
+  "txt:corteiz  corteiz knit zip up fleece corteiz vvs velour jacket alcatraz bomber jacket corteiz guerillaz cargos pullover zip up ho|corteizknitzipupfleececorteizvvsvelourjacketalcatrazbomberja": 1798028586.2495341,
+  "item:weidian:7406436196": 1798028586.2495341,
+  "txt:jordan t shirt|price13$": 1798028586.2495341
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -30303,6 +30349,7 @@
     "189781461",
     "189263001",
     "252475198",
+    "267704150",
     "266567266",
     "265969581",
     "265307499",
@@ -40982,7 +41029,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 136,
+ "yupoo_cursor": 97,
  "tandas": {
   "new balance miu×530 204 530 550 9060 327 r 990 v3 minimus m10 sneakers casual shoes running shoes": [
    {
@@ -42529,7 +42576,14 @@
     "lovegobuyf/553620",
     "lovegobuyf/553621",
     "lovegobuyf/553622",
-    "lovegobuyf/553623"
+    "lovegobuyf/553623",
+    "lovegobuyf/553658",
+    "lovegobuyf/553659",
+    "lovegobuyf/553660",
+    "lovegobuyf/553661",
+    "lovegobuyf/553669",
+    "lovegobuyf/553670",
+    "lovegobuyf/553671"
    ],
    "tg:haulvault": [
     "haulvault/1483063",
@@ -42543,7 +42597,13 @@
     "haulvault/1483110",
     "haulvault/1483114",
     "haulvault/1483119",
-    "haulvault/1483123"
+    "haulvault/1483123",
+    "haulvault/1483146",
+    "haulvault/1483151",
+    "haulvault/1483155",
+    "haulvault/1483160",
+    "haulvault/1483165",
+    "haulvault/1483167"
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:264352179",
@@ -43337,7 +43397,8 @@
     "JEWELRY_REPLICA/5126",
     "JEWELRY_REPLICA/5127",
     "JEWELRY_REPLICA/5128",
-    "JEWELRY_REPLICA/5129"
+    "JEWELRY_REPLICA/5129",
+    "JEWELRY_REPLICA/5130"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348889",
@@ -43355,6 +43416,9 @@
     "usfansfindofficial/349202",
     "usfansfindofficial/349205",
     "usfansfindofficial/349208"
+   ],
+   "yupoo:pengreps": [
+    "yupoo:pengreps:267704150"
    ]
   },
   "sent": [
