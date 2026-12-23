@@ -2659,6 +2659,16 @@
    "usd": 12.66,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Essentials Hoodie T-shirt Shorts Pants Sets (40 Styles)",
+   "link": "https://t.me/hipobuyfindsesp/112146",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.11,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2697,7 +2707,8 @@
   "txt:van cleef arpels bracelet|price$7.48": 1798032631.0765016,
   "txt:rolex carteir casio g shock pp patek philippe nautilus rm richard mille omega watch wristwatch mechanical watch quartz watch automatic watc|rolexcarteircasiogshockpppatekphilippenautilusrmrichardmille": 1798032631.0765016,
   "item:weidian:7929374253": 1798032631.0765016,
-  "txt:stone island ralph lauren polo hoodie half zip sweatshirt|stoneislandralphlaurenpolohoodiehalfzipsweatshirt12.66$lienl": 1798032631.0765016
+  "txt:stone island ralph lauren polo hoodie half zip sweatshirt|stoneislandralphlaurenpolohoodiehalfzipsweatshirt12.66$lienl": 1798032631.0765016,
+  "txt:essentials hoodie t shirt shorts pants sets 40 styles|price7.58€": 1798032850.404805
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -12621,6 +12632,10 @@
     "265181313",
     "265181306",
     "265179096",
+    "267715761",
+    "267715755",
+    "267715747",
+    "267715716",
     "264590909",
     "264468441",
     "264467025",
@@ -32176,6 +32191,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267938982",
+    "267938405",
     "267938117",
     "267937710",
     "267937321",
@@ -32197,8 +32214,6 @@
     "267696685",
     "267696508",
     "267696321",
-    "267696176",
-    "267696022",
     "190833797",
     "183049891",
     "183049563",
@@ -32259,6 +32274,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267696176",
+    "267696022",
     "267695843",
     "267695691",
     "267695525",
@@ -32455,9 +32472,7 @@
     "267252637",
     "267250985",
     "267250272",
-    "267248766",
-    "267247483",
-    "267245702"
+    "267248766"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41224,7 +41239,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 155,
+ "yupoo_cursor": 116,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -42571,7 +42586,11 @@
     "yupoo:alaskareps:261456311",
     "yupoo:alaskareps:261456330",
     "yupoo:alaskareps:261456381",
-    "yupoo:alaskareps:264577347"
+    "yupoo:alaskareps:264577347",
+    "yupoo:alaskareps:267715716",
+    "yupoo:alaskareps:267715747",
+    "yupoo:alaskareps:267715755",
+    "yupoo:alaskareps:267715761"
    ],
    "yupoo:andymade": [
     "yupoo:andymade:218888818",
@@ -42748,7 +42767,8 @@
     "pandabuysng/5099",
     "pandabuysng/5102",
     "pandabuysng/5105",
-    "pandabuysng/5110"
+    "pandabuysng/5110",
+    "pandabuysng/5115"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267897002",
@@ -43227,7 +43247,8 @@
     "daubuyfinds/138937",
     "daubuyfinds/138938",
     "daubuyfinds/138939",
-    "daubuyfinds/138940"
+    "daubuyfinds/138940",
+    "daubuyfinds/138946"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
@@ -43240,7 +43261,8 @@
     "hipobuyfindsesp/112137",
     "hipobuyfindsesp/112138",
     "hipobuyfindsesp/112144",
-    "hipobuyfindsesp/112145"
+    "hipobuyfindsesp/112145",
+    "hipobuyfindsesp/112146"
    ],
    "yupoo:pandazone": [
     "yupoo:pandazone:267909605"
@@ -43436,7 +43458,8 @@
     "enlaces_hacoo/38767",
     "enlaces_hacoo/38768",
     "enlaces_hacoo/38769",
-    "enlaces_hacoo/38770"
+    "enlaces_hacoo/38770",
+    "enlaces_hacoo/38771"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -43700,7 +43723,9 @@
     "yupoo:repsunofficial:267936792",
     "yupoo:repsunofficial:267937321",
     "yupoo:repsunofficial:267937710",
-    "yupoo:repsunofficial:267938117"
+    "yupoo:repsunofficial:267938117",
+    "yupoo:repsunofficial:267938405",
+    "yupoo:repsunofficial:267938982"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6842"
@@ -43762,7 +43787,8 @@
    "yupoo:andyrep",
    "tg:cnfansfranca",
    "tg:borgfind",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:hipobuyfindsesp"
   ],
   "blocked": [
    "yupoo:copyaaa",
