@@ -3509,13 +3509,42 @@
    "usd": 10.6,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250378",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.49,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250384",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.27,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250385",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.06,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797983417.6482127,
   "txt:chaqueta de lana canada goose|chaquetadelanacanadagoosegorrocanadagoose,gorrostoneisland,l": 1797985819.8275802,
   "txt:gafas miu miu elegantes|gafasmiumiuelegantesgafassolmiu,miumiugafas,gafasmiu,miugafa": 1797985819.8275802,
   "txt:franca camiseta stone island|francacamisetastoneislandcamisetaalgodon,stoneisland,camiset": 1797985819.8275802,
@@ -3527,7 +3556,10 @@
   "txt:bullfinds|price4.07€": 1797986419.6390753,
   "txt:bullfinds|price10.25€": 1797986419.6390753,
   "txt:bullfinds|price7.9€": 1797986419.6390753,
-  "txt:bullfinds|price9.9€": 1797986419.6390753
+  "txt:bullfinds|price9.9€": 1797986419.6390753,
+  "txt:deepfinds|price9.8€": 1797987018.6249363,
+  "txt:deepfinds|price9.6€": 1797987018.6249363,
+  "txt:deepfinds|price6.6€": 1797987018.6249363
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -13367,14 +13399,6 @@
     "265181313",
     "265181306",
     "265179096",
-    "267617682",
-    "267617677",
-    "267617673",
-    "267617663",
-    "267617700",
-    "267617692",
-    "267617686",
-    "267617667",
     "265117551",
     "264590909",
     "264468441",
@@ -13422,14 +13446,25 @@
     "252291780",
     "252325182",
     "252324636",
-    "266930525",
-    "266930554",
-    "266930616",
     "252311113",
     "261348258",
     "264546151",
     "254784637",
     "265202802",
+    "257073790",
+    "234308241",
+    "232621008",
+    "267617682",
+    "267617677",
+    "267617673",
+    "267617663",
+    "267617700",
+    "267617692",
+    "267617686",
+    "267617667",
+    "266930525",
+    "266930554",
+    "266930616",
     "267471473",
     "267471469",
     "267471461",
@@ -13442,7 +13477,6 @@
     "267468016",
     "267467580",
     "266828433",
-    "234308241",
     "267146805",
     "267146795",
     "267146783",
@@ -41541,7 +41575,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 223,
+ "yupoo_cursor": 184,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -44027,7 +44061,9 @@
     "yupoo:alaskareps:267617686",
     "yupoo:alaskareps:267617692",
     "yupoo:alaskareps:267617663",
-    "yupoo:alaskareps:267617700"
+    "yupoo:alaskareps:267617700",
+    "yupoo:alaskareps:232621008",
+    "yupoo:alaskareps:257073790"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:267797729",
@@ -44354,6 +44390,20 @@
     "bullfinds/476089",
     "bullfinds/476090",
     "bullfinds/476094"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250363",
+    "cnfansfinds9/250367",
+    "cnfansfinds9/250368",
+    "cnfansfinds9/250369",
+    "cnfansfinds9/250370",
+    "cnfansfinds9/250373",
+    "cnfansfinds9/250374",
+    "cnfansfinds9/250378",
+    "cnfansfinds9/250379",
+    "cnfansfinds9/250380",
+    "cnfansfinds9/250384",
+    "cnfansfinds9/250385"
    ]
   },
   "sent": [
