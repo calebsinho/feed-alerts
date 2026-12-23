@@ -15,18 +15,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta de lana canada goose|chaquetadelanacanadagoosegorrocanadagoose,gorrostoneisland,l": 1797985819.8275802,
-  "txt:gafas miu miu elegantes|gafasmiumiuelegantesgafassolmiu,miumiugafas,gafasmiu,miugafa": 1797985819.8275802,
-  "txt:franca camiseta stone island|francacamisetastoneislandcamisetaalgodon,stoneisland,camiset": 1797985819.8275802,
-  "txt:bullfinds|price3.75€": 1797986419.6390753,
-  "txt:bullfinds|price14€": 1797986419.6390753,
-  "txt:bullfinds|price4.28€": 1797986419.6390753,
-  "txt:bullfinds|price10.28€": 1797986419.6390753,
-  "txt:bullfinds|price4€": 1797986419.6390753,
-  "txt:bullfinds|price4.07€": 1797986419.6390753,
-  "txt:bullfinds|price10.25€": 1797986419.6390753,
-  "txt:bullfinds|price7.9€": 1797986419.6390753,
-  "txt:bullfinds|price9.9€": 1797986419.6390753,
   "txt:deepfinds|price9.8€": 1797987018.6249363,
   "txt:deepfinds|price9.6€": 1797987018.6249363,
   "txt:deepfinds|price6.6€": 1797987018.6249363,
@@ -31378,6 +31366,11 @@
     "74550443",
     "74550436",
     "74550426",
+    "267849458",
+    "267849085",
+    "267848996",
+    "267848891",
+    "267848787",
     "267848654",
     "267591965",
     "267309699",
@@ -38048,7 +38041,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 28,
+ "yupoo_cursor": 228,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -40737,7 +40730,8 @@
    "tg:kakobuyfinds": [
     "kakobuyfinds/6835",
     "kakobuyfinds/6836",
-    "kakobuyfinds/6840"
+    "kakobuyfinds/6840",
+    "kakobuyfinds/6841"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/178049",
@@ -40888,7 +40882,12 @@
     "cnfansfinds9/250385"
    ],
    "yupoo:suplook": [
-    "yupoo:suplook:267848654"
+    "yupoo:suplook:267848654",
+    "yupoo:suplook:267848787",
+    "yupoo:suplook:267848891",
+    "yupoo:suplook:267848996",
+    "yupoo:suplook:267849085",
+    "yupoo:suplook:267849458"
    ]
   },
   "sent": [
