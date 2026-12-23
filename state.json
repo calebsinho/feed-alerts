@@ -3389,17 +3389,37 @@
    "usd": 32.11,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chaqueta de Lana Stone Island",
+   "link": "https://t.me/DavidTheTester/2292",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.81,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Cinturón Ralph Lauren",
+   "link": "https://t.me/DavidTheTester/2293",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.37,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta lana the north face|chaquetalanathenorthfacegorrolana,gorroinvierno,tnfgorro,gor": 1798053016.2018406,
-  "txt:calido gorro moncler|calidogorromonclermonclertricotin,gorroinvierno,monclergorro": 1798053016.2018406,
   "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798054397.1873527,
   "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798054397.1873527,
-  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798055417.1713398
+  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798055417.1713398,
+  "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798056632.214464,
+  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798056632.214464
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -32907,6 +32927,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267972836",
+    "267972658",
+    "267972393",
     "267972203",
     "267971967",
     "267971519",
@@ -32927,9 +32950,6 @@
     "267966956",
     "267966718",
     "267966512",
-    "267966298",
-    "267966036",
-    "267965908",
     "190833797",
     "183049891",
     "183049563",
@@ -32990,6 +33010,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "267966298",
+    "267966036",
+    "267965908",
     "267965652",
     "267965285",
     "267965006",
@@ -33185,10 +33208,7 @@
     "262032899",
     "262032883",
     "262032878",
-    "262032869",
-    "267433073",
-    "267432800",
-    "267432467"
+    "262032869"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41964,7 +41984,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 7,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44281,7 +44301,14 @@
     "DavidTheTester/2288",
     "DavidTheTester/2289",
     "DavidTheTester/2290",
-    "DavidTheTester/2291"
+    "DavidTheTester/2291",
+    "DavidTheTester/2292",
+    "DavidTheTester/2293",
+    "DavidTheTester/2294",
+    "DavidTheTester/2295",
+    "DavidTheTester/2296",
+    "DavidTheTester/2297",
+    "DavidTheTester/2298"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513675",
