@@ -3309,6 +3309,16 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750468",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3328,7 +3338,8 @@
   "item:weidian:7937543988": 1798048234.9813364,
   "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798048234.9813364,
   "item:weidian:7886790204": 1798048394.719402,
-  "txt:universal top find|price15$": 1798048394.719402
+  "txt:universal top find|price15$": 1798048394.719402,
+  "txt:universal top find|price3$": 1798051195.0793579
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -32836,6 +32847,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267966512",
+    "267966298",
+    "267966036",
     "267965908",
     "267965652",
     "267965285",
@@ -32856,9 +32870,6 @@
     "267957401",
     "267957190",
     "267956904",
-    "267955796",
-    "267955423",
-    "267955165",
     "190833797",
     "183049891",
     "183049563",
@@ -32919,6 +32930,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "267955796",
+    "267955423",
+    "267955165",
     "267954882",
     "267954606",
     "267954393",
@@ -33114,10 +33128,7 @@
     "267418126",
     "267417692",
     "267417253",
-    "267416793",
-    "267415920",
-    "267415016",
-    "267412732"
+    "267416793"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41893,7 +41904,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 77,
+ "yupoo_cursor": 38,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44364,7 +44375,8 @@
     "enlaces_hacoo/38793",
     "enlaces_hacoo/38795",
     "enlaces_hacoo/38797",
-    "enlaces_hacoo/38799"
+    "enlaces_hacoo/38799",
+    "enlaces_hacoo/38801"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -44824,6 +44836,13 @@
     "Designer_Outlet_UK_Stock/178095",
     "Designer_Outlet_UK_Stock/178096",
     "Designer_Outlet_UK_Stock/178097"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/750452",
+    "cnfansuniversal/750456",
+    "cnfansuniversal/750461",
+    "cnfansuniversal/750464",
+    "cnfansuniversal/750468"
    ]
   },
   "sent": [
