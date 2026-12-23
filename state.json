@@ -1409,6 +1409,26 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "carhartt cap",
+   "link": "https://t.me/Cnfansofficial/201198",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.82,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "￥148 / NO.4573218-379WM",
+   "link": "https://windvane168.x.yupoo.com/albums/249471750?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 22.05,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1492,7 +1512,10 @@
   "item:weidian:7870599630": 1798014243.3100028,
   "txt:louis vuitton jeans|price$10.06": 1798014243.3100028,
   "item:weidian:7863799968": 1798014627.93964,
-  "txt:burberry short sleeved shirt shorts polo shirt 40 style|price10$": 1798014627.93964
+  "txt:burberry short sleeved shirt shorts polo shirt 40 style|price10$": 1798014627.93964,
+  "item:weidian:7621019454": 1798015218.4939175,
+  "txt:carhartt cap|price8.82$": 1798015218.4939175,
+  "txt:148 no 4573218 379wm|¥148no.4573218379wm12.1712.29limitedtimespecialpromotion": 1798015218.4939175
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -36578,7 +36601,6 @@
     "264860023",
     "264860034",
     "264860056",
-    "264860083",
     "264860099",
     "265767235",
     "265767245",
@@ -36612,6 +36634,7 @@
     "244211930",
     "244211944",
     "249471691",
+    "249471750",
     "192029766",
     "219854798",
     "187039162",
@@ -36650,6 +36673,7 @@
     "267780945",
     "267780984",
     "266726002",
+    "264860083",
     "264695277",
     "264163599",
     "267780966",
@@ -36732,8 +36756,7 @@
     "267628070",
     "267628053",
     "267628049",
-    "267628041",
-    "267628037"
+    "267628041"
    ],
    "cats_done": [
     "⏳BIG SALE 🏷️ / 大折扣",
@@ -39889,8 +39912,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
- "tandas": {},
+ "yupoo_cursor": 224,
+ "tandas": {
+  "¥148 / no. -379wm": [
+   {
+    "start": 1798015218.4939175,
+    "first": "4573218",
+    "lo": 4573218,
+    "hi": 4573218,
+    "src": "windvane168|🔥12.17-12.29 ⌚ Limited-time special promotion"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-23",
   "src": {
@@ -40764,19 +40797,22 @@
     "Borgfind/1466",
     "Borgfind/1467",
     "Borgfind/1468",
-    "Borgfind/1469"
+    "Borgfind/1469",
+    "Borgfind/1470"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2141",
     "cnfans_repscommunity/2142",
     "cnfans_repscommunity/2143",
-    "cnfans_repscommunity/2144"
+    "cnfans_repscommunity/2144",
+    "cnfans_repscommunity/2145"
    ],
    "tg:borgfinds": [
     "borgfinds/927731",
     "borgfinds/927732",
     "borgfinds/927733",
-    "borgfinds/927734"
+    "borgfinds/927734",
+    "borgfinds/927735"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267862010",
@@ -41192,7 +41228,14 @@
     "Cnfansofficial/201159",
     "Cnfansofficial/201162",
     "Cnfansofficial/201163",
-    "Cnfansofficial/201166"
+    "Cnfansofficial/201166",
+    "Cnfansofficial/201180",
+    "Cnfansofficial/201184",
+    "Cnfansofficial/201188",
+    "Cnfansofficial/201193",
+    "Cnfansofficial/201197",
+    "Cnfansofficial/201198",
+    "Cnfansofficial/201202"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5095"
@@ -41522,6 +41565,9 @@
     "COSTPRICEBUY/170754",
     "COSTPRICEBUY/170759",
     "COSTPRICEBUY/170763"
+   ],
+   "yupoo:windvane168": [
+    "yupoo:windvane168:249471750"
    ]
   },
   "sent": [
@@ -41563,7 +41609,8 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "yupoo:windvane168"
   ],
   "blocked": [
    "yupoo:copyaaa",
