@@ -2739,26 +2739,32 @@
    "usd": 32.11,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/76900",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 25.77,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Training T-Shirt Pants",
+   "link": "https://t.me/haulvault/1483213",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.2,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:taobao:1108904154999": 1798032017.5200539,
-  "txt:dior homme ss02 addict tee|diorhommess02addictteekairos129¥": 1798032017.5200539,
-  "item:weidian:7907526897": 1798032017.5200539,
-  "txt:repshub  repshub official store product polo ralph lauren sweater down jacket offer price 8 usfans link kakobuy link oopbuy link|repshubofficialstoreproductpoloralphlaurensweater,downjacket": 1798032017.5200539,
-  "item:weidian:7843040767": 1798032017.5200539,
-  "txt:balenciaga lv birkenstock slippers sandals casual shoes nike mind 001 slide light|price14.72$": 1798032017.5200539,
-  "item:weidian:7840250119": 1798032017.5200539,
-  "txt:ralph lauren burberry canada goose moncler down jacket prada cp company puffer jacket vest|price21.72$": 1798032017.5200539,
-  "item:weidian:7816821402": 1798032017.5200539,
-  "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price$7.91": 1798032017.5200539,
-  "item:weidian:7812107946": 1798032017.5200539,
-  "txt:ralph lauren nike prada moncler casablance burberry t shirt tee short sleeved shirts polo graphic tee|price$7.23": 1798032017.5200539,
-  "item:weidian:7690461117": 1798032017.5200539,
-  "txt:nike t shirt vest nike suit pants short set|price$6.8": 1798032017.5200539,
   "item:weidian:7827909960": 1798032631.0765016,
   "txt:repshub  repshub official store product palm angels hoodie offer price 10 usfans link kakobuy link oopbuy link any trouble follo|repshubofficialstoreproductpalmangelshoodieofferprice10$usfa": 1798032631.0765016,
   "item:weidian:7482107864": 1798032631.0765016,
@@ -2778,7 +2784,11 @@
   "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1798033818.985107,
   "item:weidian:7700365683": 1798035037.2466104,
   "txt:darticle|price€9": 1798035037.2466104,
-  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798035037.2466104
+  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798035037.2466104,
+  "item:weidian:7771349612": 1798035623.2887833,
+  "txt:articolo|price$25.77": 1798035623.2887833,
+  "item:weidian:7391428571": 1798035623.2887833,
+  "txt:nike training t shirt pants|price$8.2": 1798035623.2887833
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -22512,6 +22522,8 @@
     "235967950",
     "235967880",
     "235967817",
+    "267943738",
+    "267943111",
     "267941611",
     "267941295",
     "267940958",
@@ -26316,6 +26328,8 @@
     "263098741",
     "266753314",
     "224812012",
+    "267942326",
+    "267942323",
     "267798602",
     "267797731",
     "267797729",
@@ -26337,8 +26351,6 @@
     "266928322",
     "266928321",
     "266783546",
-    "266783543",
-    "266783541",
     "250165591",
     "250165563",
     "250165533",
@@ -26362,6 +26374,8 @@
     "226477721",
     "226478161",
     "235049404",
+    "266783543",
+    "266783541",
     "261166763",
     "267638087",
     "267482641",
@@ -32267,6 +32281,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267944027",
+    "267942798",
+    "267942119",
     "267941300",
     "267939805",
     "267938982",
@@ -32287,9 +32304,6 @@
     "267697727",
     "267697497",
     "267697241",
-    "267697056",
-    "267696805",
-    "267696685",
     "190833797",
     "183049891",
     "183049563",
@@ -32350,6 +32364,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "267697056",
+    "267696805",
+    "267696685",
     "267696508",
     "267696321",
     "267696176",
@@ -32545,10 +32562,7 @@
     "267260866",
     "267260090",
     "267256765",
-    "267256162",
-    "267255615",
-    "267252637",
-    "267250985"
+    "267256162"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41315,7 +41329,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 72,
+ "yupoo_cursor": 33,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -42931,7 +42945,13 @@
     "haulvault/1483155",
     "haulvault/1483160",
     "haulvault/1483165",
-    "haulvault/1483167"
+    "haulvault/1483167",
+    "haulvault/1483193",
+    "haulvault/1483198",
+    "haulvault/1483203",
+    "haulvault/1483207",
+    "haulvault/1483208",
+    "haulvault/1483213"
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:264352179",
@@ -43485,7 +43505,9 @@
     "yupoo:lady-mia:265775187",
     "yupoo:lady-mia:267056586",
     "yupoo:lady-mia:267482641",
-    "yupoo:lady-mia:267638087"
+    "yupoo:lady-mia:267638087",
+    "yupoo:lady-mia:267942323",
+    "yupoo:lady-mia:267942326"
    ],
    "yupoo:replux": [
     "yupoo:replux:267911498"
@@ -43854,7 +43876,10 @@
     "yupoo:repsunofficial:267938405",
     "yupoo:repsunofficial:267938982",
     "yupoo:repsunofficial:267939805",
-    "yupoo:repsunofficial:267941300"
+    "yupoo:repsunofficial:267941300",
+    "yupoo:repsunofficial:267942119",
+    "yupoo:repsunofficial:267942798",
+    "yupoo:repsunofficial:267944027"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6842"
@@ -43873,7 +43898,9 @@
    "yupoo:hanfei001-011": [
     "yupoo:hanfei001-011:267940958",
     "yupoo:hanfei001-011:267941295",
-    "yupoo:hanfei001-011:267941611"
+    "yupoo:hanfei001-011:267941611",
+    "yupoo:hanfei001-011:267943111",
+    "yupoo:hanfei001-011:267943738"
    ]
   },
   "sent": [
