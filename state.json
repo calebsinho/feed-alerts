@@ -2519,6 +2519,16 @@
    "usd": 6.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "palm angels cap",
+   "link": "https://t.me/COSTPRICEBUY/170857",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2549,7 +2559,9 @@
   "item:weidian:7809558483": 1798029630.5523446,
   "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798029630.5523446,
   "item:weidian:7907904199": 1798029630.5523446,
-  "txt:apple watch full range|price$6": 1798029630.5523446
+  "txt:apple watch full range|price$6": 1798029630.5523446,
+  "item:weidian:7238763566": 1798030824.0880592,
+  "txt:palm angels cap|price$7": 1798030824.0880592
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -31910,6 +31922,7 @@
     "255100254",
     "250626912",
     "247758200",
+    "267935264",
     "267652018",
     "266717496",
     "265715785",
@@ -31932,7 +31945,6 @@
     "224070899",
     "223653102",
     "217350393",
-    "211640977",
     "247581878",
     "245484135",
     "231552250",
@@ -31976,6 +31988,7 @@
     "214936134",
     "214936024",
     "214935058",
+    "211640977",
     "201725874",
     "214937356"
    ],
@@ -32012,6 +32025,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "267936792",
+    "267936304",
     "267700493",
     "267700312",
     "267700112",
@@ -32033,8 +32048,6 @@
     "267695843",
     "267695691",
     "267695525",
-    "267695353",
-    "267695187",
     "190833797",
     "183049891",
     "183049563",
@@ -32095,6 +32108,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267695353",
+    "267695187",
     "267695029",
     "267693588",
     "267693225",
@@ -32291,9 +32306,7 @@
     "267245702",
     "267245517",
     "267244871",
-    "267241093",
-    "267240437",
-    "267239796"
+    "267241093"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41060,7 +41073,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 171,
+ "yupoo_cursor": 132,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -41873,7 +41886,8 @@
     "hypeallie/781547",
     "hypeallie/781552",
     "hypeallie/781557",
-    "hypeallie/781562"
+    "hypeallie/781562",
+    "hypeallie/781567"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267762043",
@@ -42979,7 +42993,11 @@
     "COSTPRICEBUY/170829",
     "COSTPRICEBUY/170833",
     "COSTPRICEBUY/170837",
-    "COSTPRICEBUY/170841"
+    "COSTPRICEBUY/170841",
+    "COSTPRICEBUY/170857",
+    "COSTPRICEBUY/170860",
+    "COSTPRICEBUY/170863",
+    "COSTPRICEBUY/170867"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:249471750"
@@ -43337,7 +43355,8 @@
     "hacooeu/28985",
     "hacooeu/28986",
     "hacooeu/28987",
-    "hacooeu/28988"
+    "hacooeu/28988",
+    "hacooeu/28990"
    ],
    "tg:hacooi": [
     "hacooi/4285",
@@ -43461,6 +43480,13 @@
    ],
    "yupoo:kara2018": [
     "yupoo:kara2018:259574774"
+   ],
+   "yupoo:repsmaster": [
+    "yupoo:repsmaster:267935264"
+   ],
+   "yupoo:repsunofficial": [
+    "yupoo:repsunofficial:267936304",
+    "yupoo:repsunofficial:267936792"
    ]
   },
   "sent": [
@@ -43582,7 +43608,8 @@
    "yupoo:jinlaifu888",
    "tg:hacooi",
    "tg:findslovegobuyy97",
-   "tg:lovegobuyf"
+   "tg:lovegobuyf",
+   "tg:costpricebuy"
   ]
  }
 }
