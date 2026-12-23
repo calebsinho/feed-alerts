@@ -1399,6 +1399,16 @@
    "usd": 10.06,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Burberry short-sleeved shirt, shorts, polo shirt（40 STYLE ）",
+   "link": "https://t.me/allchinabuyfinds/258112",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1480,7 +1490,9 @@
   "item:weidian:7870121283": 1798014243.3100028,
   "txt:the north face moncler ralph lauren canada goose burberry prada down jacket vest|price14$": 1798014243.3100028,
   "item:weidian:7870599630": 1798014243.3100028,
-  "txt:louis vuitton jeans|price$10.06": 1798014243.3100028
+  "txt:louis vuitton jeans|price$10.06": 1798014243.3100028,
+  "item:weidian:7863799968": 1798014627.93964,
+  "txt:burberry short sleeved shirt shorts polo shirt 40 style|price10$": 1798014627.93964
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -39877,7 +39889,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 122,
+ "yupoo_cursor": 78,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -40670,7 +40682,8 @@
     "hypeallie/781495",
     "hypeallie/781500",
     "hypeallie/781505",
-    "hypeallie/781510"
+    "hypeallie/781510",
+    "hypeallie/781515"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267762043",
@@ -40791,7 +40804,8 @@
     "hacoouk/219846",
     "hacoouk/219856",
     "hacoouk/219865",
-    "hacoouk/219875"
+    "hacoouk/219875",
+    "hacoouk/219885"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -41466,7 +41480,48 @@
     "generalfind/231822",
     "generalfind/231823",
     "generalfind/231824",
-    "generalfind/231825"
+    "generalfind/231825",
+    "generalfind/231826",
+    "generalfind/231827",
+    "generalfind/231828",
+    "generalfind/231829",
+    "generalfind/231830",
+    "generalfind/231831",
+    "generalfind/231832",
+    "generalfind/231833",
+    "generalfind/231834",
+    "generalfind/231835",
+    "generalfind/231836"
+   ],
+   "tg:allchinabuyfinds": [
+    "allchinabuyfinds/258109",
+    "allchinabuyfinds/258110",
+    "allchinabuyfinds/258111",
+    "allchinabuyfinds/258112",
+    "allchinabuyfinds/258113",
+    "allchinabuyfinds/258114",
+    "allchinabuyfinds/258115",
+    "allchinabuyfinds/258116",
+    "allchinabuyfinds/258117",
+    "allchinabuyfinds/258118",
+    "allchinabuyfinds/258119",
+    "allchinabuyfinds/258120",
+    "allchinabuyfinds/258121",
+    "allchinabuyfinds/258122",
+    "allchinabuyfinds/258123",
+    "allchinabuyfinds/258124",
+    "allchinabuyfinds/258125",
+    "allchinabuyfinds/258126",
+    "allchinabuyfinds/258127",
+    "allchinabuyfinds/258128"
+   ],
+   "tg:costpricebuy": [
+    "COSTPRICEBUY/170739",
+    "COSTPRICEBUY/170748",
+    "COSTPRICEBUY/170751",
+    "COSTPRICEBUY/170754",
+    "COSTPRICEBUY/170759",
+    "COSTPRICEBUY/170763"
    ]
   },
   "sent": [
@@ -41507,7 +41562,8 @@
    "tg:pandabuyfind",
    "tg:universalfind",
    "tg:hoobuy_find",
-   "tg:generalfind"
+   "tg:generalfind",
+   "tg:allchinabuyfinds"
   ],
   "blocked": [
    "yupoo:copyaaa",
@@ -41546,7 +41602,8 @@
    "tg:pandabuyvip",
    "yupoo:loganhere",
    "yupoo:abcmart",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:generalfind"
   ]
  }
 }
