@@ -3009,16 +3009,32 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "CP C.P Company Ralph Lauren Canada Goose Moncler cardigan Parajumpers Maya Puffer Hoodies Down Jackets",
+   "link": "https://t.me/smilingggg_Face/322470",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 24.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ESSENTIALS T-shirt tee shorts suit hoodie",
+   "link": "https://t.me/daubuyfinds/138986",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7771349612": 1798035623.2887833,
-  "txt:articolo|price$25.77": 1798035623.2887833,
-  "item:weidian:7391428571": 1798035623.2887833,
-  "txt:nike training t shirt pants|price$8.2": 1798035623.2887833,
   "txt:nike tracksuit set|precio7.73€": 1798036334.8846684,
   "txt:essentials|precio9.31€": 1798036334.8846684,
   "txt:corteiz pulsera amistad|corteizpulseraamistadcorteizpulsera,pulseraamistad,pulseraco": 1798036334.8846684,
@@ -3062,7 +3078,10 @@
   "item:weidian:7886790204": 1798039218.3986437,
   "txt:universal top find|price15$": 1798039218.3986437,
   "item:weidian:7672131256": 1798039218.3986437,
-  "txt:polo ralph lauren hoodie crew neck sweatshirt zip up|price$12.00": 1798039218.3986437
+  "txt:polo ralph lauren hoodie crew neck sweatshirt zip up|price$12.00": 1798039218.3986437,
+  "item:weidian:7635782346": 1798039437.2195873,
+  "txt:cp c p company ralph lauren canada goose moncler cardigan parajumpers maya puffer hoodies down jackets|price$24.00": 1798039437.2195873,
+  "txt:essentials t shirt tee shorts suit hoodie|price9€": 1798039437.2195873
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -12992,6 +13011,7 @@
     "265181306",
     "265179096",
     "267715822",
+    "267715814",
     "267715774",
     "267715739",
     "267715761",
@@ -32568,6 +32588,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267949457",
     "267948461",
     "267947487",
     "267946487",
@@ -32590,7 +32611,6 @@
     "267700493",
     "267700312",
     "267700112",
-    "267699862",
     "190833797",
     "183049891",
     "183049563",
@@ -32651,6 +32671,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267699862",
     "267698889",
     "267698499",
     "267698279",
@@ -32848,8 +32869,7 @@
     "267270394",
     "267269780",
     "267269079",
-    "267265553",
-    "267264944"
+    "267265553"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41617,7 +41637,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 158,
+ "yupoo_cursor": 119,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -43714,7 +43734,13 @@
     "daubuyfinds/138947",
     "daubuyfinds/138948",
     "daubuyfinds/138954",
-    "daubuyfinds/138955"
+    "daubuyfinds/138955",
+    "daubuyfinds/138979",
+    "daubuyfinds/138986",
+    "daubuyfinds/138990",
+    "daubuyfinds/138994",
+    "daubuyfinds/138999",
+    "daubuyfinds/139000"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
@@ -44332,7 +44358,11 @@
     "smilingggg_Face/322465",
     "smilingggg_Face/322466",
     "smilingggg_Face/322467",
-    "smilingggg_Face/322468"
+    "smilingggg_Face/322468",
+    "smilingggg_Face/322469",
+    "smilingggg_Face/322470",
+    "smilingggg_Face/322471",
+    "smilingggg_Face/322472"
    ],
    "tg:cnfanssfind": [
     "cnfanssfind/401818",
@@ -44408,7 +44438,8 @@
    "tg:kakobuyfindd",
    "tg:bestusfansfind",
    "tg:smilingggg_face",
-   "tg:cnfanssfind"
+   "tg:cnfanssfind",
+   "tg:daubuyfinds"
   ],
   "blocked": [
    "yupoo:copyaaa",
