@@ -2759,19 +2759,52 @@
    "usd": 8.2,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Tracksuit Set",
+   "link": "https://t.me/CnFansFindsForYouu/86799",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.27,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Essentials",
+   "link": "https://t.me/CnFansFindsForYouu/86803",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.96,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Corteiz Pulsera Amistad",
+   "link": "https://t.me/DavidTheTester/2287",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Moncler Maya With NFC",
+   "link": "https://t.me/cssbuyfinds/513678",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 31.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7827909960": 1798032631.0765016,
-  "txt:repshub  repshub official store product palm angels hoodie offer price 10 usfans link kakobuy link oopbuy link any trouble follo|repshubofficialstoreproductpalmangelshoodieofferprice10$usfa": 1798032631.0765016,
-  "item:weidian:7482107864": 1798032631.0765016,
-  "txt:van cleef arpels bracelet|price$7.48": 1798032631.0765016,
-  "txt:rolex carteir casio g shock pp patek philippe nautilus rm richard mille omega watch wristwatch mechanical watch quartz watch automatic watc|rolexcarteircasiogshockpppatekphilippenautilusrmrichardmille": 1798032631.0765016,
-  "item:weidian:7929374253": 1798032631.0765016,
-  "txt:stone island ralph lauren polo hoodie half zip sweatshirt|stoneislandralphlaurenpolohoodiehalfzipsweatshirt12.66$lienl": 1798032631.0765016,
   "txt:essentials hoodie t shirt shorts pants sets 40 styles|price7.58€": 1798032850.404805,
   "item:weidian:7938574602": 1798033217.0780437,
   "txt:  item burberry yeezy and balenciaga slides price 10 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price10.8$": 1798033217.0780437,
@@ -2788,7 +2821,12 @@
   "item:weidian:7771349612": 1798035623.2887833,
   "txt:articolo|price$25.77": 1798035623.2887833,
   "item:weidian:7391428571": 1798035623.2887833,
-  "txt:nike training t shirt pants|price$8.2": 1798035623.2887833
+  "txt:nike training t shirt pants|price$8.2": 1798035623.2887833,
+  "txt:nike tracksuit set|precio7.73€": 1798036334.8846684,
+  "txt:essentials|precio9.31€": 1798036334.8846684,
+  "txt:corteiz pulsera amistad|corteizpulseraamistadcorteizpulsera,pulseraamistad,pulseraco": 1798036334.8846684,
+  "item:weidian:7290064110": 1798036334.8846684,
+  "txt:moncler maya with nfc|monclermayawithnfccssbuykakobuy31$highversiontopversion": 1798036334.8846684
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -22527,6 +22565,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "267945205",
     "267945011",
     "267944775",
     "267943738",
@@ -28490,6 +28529,16 @@
     "83918195",
     "83917868",
     "83917926",
+    "267944269",
+    "267944469",
+    "267944476",
+    "267944486",
+    "267944493",
+    "267944502",
+    "267944515",
+    "267944524",
+    "267944528",
+    "267944542",
     "267944550",
     "267944555",
     "267944569",
@@ -28503,16 +28552,6 @@
     "267911925",
     "267912027",
     "267912043",
-    "267912077",
-    "267912084",
-    "267912106",
-    "267912120",
-    "267912133",
-    "267912148",
-    "267912162",
-    "267912196",
-    "267912213",
-    "267912224",
     "263393656",
     "263393369",
     "263393352",
@@ -28536,6 +28575,9 @@
     "263392835",
     "263392805",
     "263398385",
+    "267912077",
+    "267912162",
+    "267912196",
     "267912454",
     "267912468",
     "267912474",
@@ -28555,6 +28597,13 @@
     "267500729",
     "267500819",
     "267500827",
+    "267912084",
+    "267912106",
+    "267912120",
+    "267912133",
+    "267912148",
+    "267912213",
+    "267912224",
     "267500830",
     "267912246",
     "267912265",
@@ -28674,17 +28723,7 @@
     "267501602",
     "267501623",
     "267501635",
-    "267501649",
-    "267501681",
-    "266748494",
-    "266749314",
-    "266634043",
-    "266634058",
-    "266634071",
-    "266634088",
-    "266634106",
-    "266634124",
-    "266634261"
+    "267501649"
    ],
    "cats_done": [
     "🔥 Clearance Sale: $9/PCS, Minimum Order 5PCS 🔥"
@@ -41336,8 +41375,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 233,
- "tandas": {},
+ "yupoo_cursor": 181,
+ "tandas": {
+  "apple airpods": [
+   {
+    "start": 1798036334.8846684,
+    "first": "3",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-23",
   "src": {
@@ -42343,7 +42392,8 @@
     "hacoouk/219948",
     "hacoouk/219958",
     "hacoouk/219968",
-    "hacoouk/219978"
+    "hacoouk/219978",
+    "hacoouk/219988"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -43508,7 +43558,10 @@
     "cssbuyfinds/513693",
     "cssbuyfinds/513694",
     "cssbuyfinds/513695",
-    "cssbuyfinds/513696"
+    "cssbuyfinds/513696",
+    "cssbuyfinds/513697",
+    "cssbuyfinds/513698",
+    "cssbuyfinds/513699"
    ],
    "yupoo:cn--made": [
     "yupoo:cn--made:267911217"
@@ -43920,7 +43973,8 @@
     "yupoo:hanfei001-011:267943111",
     "yupoo:hanfei001-011:267943738",
     "yupoo:hanfei001-011:267944775",
-    "yupoo:hanfei001-011:267945011"
+    "yupoo:hanfei001-011:267945011",
+    "yupoo:hanfei001-011:267945205"
    ]
   },
   "sent": [
