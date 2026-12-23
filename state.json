@@ -729,6 +729,16 @@
    "usd": 16.2,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "【190Y】【GOOD Batch】Bal*enci*aga 25th generation Special Offers",
+   "link": "https://7eeshop.x.yupoo.com/albums/267888886?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -756,7 +766,9 @@
   "txt:rl ralph lauren nike ess essential lac lacpste corteiz alo yoga moncler pants trousers sweatpants joggers wide leg pants|price10$": 1798008019.46277,
   "txt:supreme umbro jordan pants sweatpants shorts short sleeves t shirt tee hoodie sweatshirt zipper cardigan windproof full zip jacket wool sweater coat|price18.08$": 1798008019.46277,
   "txt:chrome hearts belts 40 styles|price8.86$": 1798008019.46277,
-  "txt:chrome hearts dior ralph lauren stone island hoodie top 1 1 top quality|price$16.2": 1798008019.46277
+  "txt:chrome hearts dior ralph lauren stone island hoodie top 1 1 top quality|price$16.2": 1798008019.46277,
+  "item:weidian:7938457574": 1798008617.7422087,
+  "txt:190y good batch bal enci aga 25th generation special offers|190ygoodbatchbalenciaga25thgenerationspecialoffers": 1798008617.7422087
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -9410,6 +9422,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "267888886",
     "267769963",
     "267766283",
     "265091075",
@@ -38975,7 +38988,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 43,
+ "yupoo_cursor": 4,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39257,7 +39270,8 @@
     "oopbuysheets/352226",
     "oopbuysheets/352236",
     "oopbuysheets/352244",
-    "oopbuysheets/352252"
+    "oopbuysheets/352252",
+    "oopbuysheets/352260"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/474766",
@@ -39449,7 +39463,8 @@
     "kakobuy_officials/325690",
     "kakobuy_officials/325694",
     "kakobuy_officials/325697",
-    "kakobuy_officials/325702"
+    "kakobuy_officials/325702",
+    "kakobuy_officials/325706"
    ],
    "tg:oopbuy": [
     "oopbuy/310935",
@@ -39652,7 +39667,8 @@
     "pandabuyvip/424747",
     "pandabuyvip/424749",
     "pandabuyvip/424752",
-    "pandabuyvip/424756"
+    "pandabuyvip/424756",
+    "pandabuyvip/424759"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43258",
@@ -39918,7 +39934,10 @@
     "PandaBuy_buy_finds_italia/1308179",
     "PandaBuy_buy_finds_italia/1308185",
     "PandaBuy_buy_finds_italia/1308191",
-    "PandaBuy_buy_finds_italia/1308192"
+    "PandaBuy_buy_finds_italia/1308192",
+    "PandaBuy_buy_finds_italia/1308202",
+    "PandaBuy_buy_finds_italia/1308203",
+    "PandaBuy_buy_finds_italia/1308212"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1295214",
@@ -40029,10 +40048,19 @@
     "globalfind/615164",
     "globalfind/615169",
     "globalfind/615173",
-    "globalfind/615177"
+    "globalfind/615177",
+    "globalfind/615203",
+    "globalfind/615208",
+    "globalfind/615213",
+    "globalfind/615216",
+    "globalfind/615218",
+    "globalfind/615219"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:267887508"
+   ],
+   "yupoo:7eeshop": [
+    "yupoo:7eeshop:267888886"
    ]
   },
   "sent": [
@@ -40056,7 +40084,8 @@
    "tg:usfans_oopbuy_litbuy",
    "yupoo:huali-1837",
    "tg:goodrepsfinds",
-   "tg:modernluxury1"
+   "tg:modernluxury1",
+   "yupoo:7eeshop"
   ],
   "blocked": [
    "yupoo:copyaaa",
@@ -40085,7 +40114,9 @@
    "tg:repcn",
    "tg:oopbuy",
    "tg:hoobuy",
-   "tg:hoobuy_buy_top_finds"
+   "tg:hoobuy_buy_top_finds",
+   "tg:oopbuysheets",
+   "tg:pandabuy_buy_finds_italia"
   ]
  }
 }
