@@ -3579,6 +3579,16 @@
    "usd": 28.01,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750468",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3602,7 +3612,8 @@
   "item:weidian:7938351866": 1798059742.5595386,
   "txt:bg price 188cny|bgprice188cnydiscountedproductsnorefundnoexchange": 1798059742.5595386,
   "item:weidian:7936091785": 1798060835.530136,
-  "txt:ac price 188cny|acprice188cnydiscountedproductsnorefundnoexchange": 1798060835.530136
+  "txt:ac price 188cny|acprice188cnydiscountedproductsnorefundnoexchange": 1798060835.530136,
+  "txt:universal top find|price3$": 1798062015.431037
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -42173,7 +42184,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 56,
+ "yupoo_cursor": 17,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
