@@ -2329,26 +2329,22 @@
    "usd": 6.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/76900",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 25.77,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1798021221.6328437,
-  "txt:ralph lauren nike prada moncler casablance burberry t shirt tee polo 1 1 top quality|ralphlaurennikepradamonclercasablanceburberrytshirtteepolo11": 1798021221.6328437,
-  "item:weidian:7929329835": 1798021821.2266862,
-  "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1798021821.2266862,
-  "item:weidian:7929273227": 1798021821.2266862,
-  "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1798021821.2266862,
-  "item:weidian:7917648742": 1798021821.2266862,
-  "txt:chaqueta chaleco de plumas burberry moncler canada goose ralph lauren prada|price20.71$": 1798021821.2266862,
-  "txt:corteiz hat|corteizhat$7.56lienlovegobuycreeruncompteicipouravoir40surlo": 1798021821.2266862,
-  "txt:dior scarf|diorscarf$10.56lienlovegobuycreeruncompteicipouravoir40surlo": 1798021821.2266862,
-  "txt:nike fanny pack|nikefannypack$9.52lienlovegobuycreeruncompteicipouravoir40su": 1798021821.2266862,
-  "txt:dior  dior b22 dior b30 christian louboutin shoes 22 lien lovegobuy creer un compte ici pour avoir 40 sur lovegobuy besoin d |diorb22diorb30christianlouboutinshoes$22lienlovegobuycreerun": 1798021821.2266862,
-  "txt:galaxy  galaxy buds3 pro airpods pro airpods max earphone apple pencil jbl series apple watch 5 lien lovegobuy creer un compte |galaxybuds3proairpodsproairpodsmaxearphoneapplepenciljblseri": 1798021821.2266862,
-  "txt:adidas samba shoes|adidassambashoes$19lienlovegobuycreeruncompteicipouravoir40s": 1798021821.2266862,
   "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1798022418.3291457,
   "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798022418.3291457,
   "item:weidian:7898730638": 1798022418.3291457,
@@ -2408,7 +2404,9 @@
   "item:weidian:7812778440": 1798024821.5926325,
   "txt:nike ski maskhip hop masknike gloves|price2$": 1798024821.5926325,
   "item:weidian:7910811110": 1798024821.5926325,
-  "txt:apple watch full range|price6$": 1798024821.5926325
+  "txt:apple watch full range|price6$": 1798024821.5926325,
+  "item:weidian:7771349612": 1798025424.092392,
+  "txt:articolo|price$25.77": 1798025424.092392
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -14052,6 +14050,8 @@
     "210613109",
     "176999667",
     "226758364",
+    "267927012",
+    "267926973",
     "263864465",
     "261999350",
     "261071840",
@@ -14073,8 +14073,6 @@
     "240225203",
     "209074347",
     "225993207",
-    "213613822",
-    "231394283",
     "241637820",
     "241493383",
     "234983257",
@@ -14100,7 +14098,9 @@
     "133633592",
     "133633587",
     "133633581",
-    "133633579"
+    "133633579",
+    "213613822",
+    "231394283"
    ],
    "cats_done": [
     "BEST SALES"
@@ -17669,6 +17669,7 @@
     "165455191",
     "165455250",
     "165459630",
+    "267925476",
     "266381858",
     "250146704",
     "238539331",
@@ -40910,7 +40911,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 7,
  "tandas": {
   "nike x nocta hot step 2 sneakers & nike air force 1 bape shoes & off-white x nike air force": [
    {
@@ -41730,7 +41731,8 @@
     "hypeallie/781530",
     "hypeallie/781535",
     "hypeallie/781542",
-    "hypeallie/781547"
+    "hypeallie/781547",
+    "hypeallie/781552"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267762043",
@@ -42844,7 +42846,8 @@
     "daubuyfinds/138910",
     "daubuyfinds/138919",
     "daubuyfinds/138926",
-    "daubuyfinds/138930"
+    "daubuyfinds/138930",
+    "daubuyfinds/138931"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
@@ -42852,7 +42855,8 @@
     "hipobuyfindsesp/112115",
     "hipobuyfindsesp/112120",
     "hipobuyfindsesp/112121",
-    "hipobuyfindsesp/112122"
+    "hipobuyfindsesp/112122",
+    "hipobuyfindsesp/112131"
    ],
    "yupoo:pandazone": [
     "yupoo:pandazone:267909605"
@@ -43139,7 +43143,8 @@
     "hacooeu/28982",
     "hacooeu/28983",
     "hacooeu/28984",
-    "hacooeu/28985"
+    "hacooeu/28985",
+    "hacooeu/28986"
    ],
    "tg:hacooi": [
     "hacooi/4285",
@@ -43187,6 +43192,18 @@
    ],
    "yupoo:huskyreps": [
     "yupoo:huskyreps:267926443"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12786",
+    "lienrojii/12792",
+    "lienrojii/12798"
+   ],
+   "yupoo:baymaxcloth": [
+    "yupoo:baymaxcloth:267926973",
+    "yupoo:baymaxcloth:267927012"
+   ],
+   "yupoo:crestbuy": [
+    "yupoo:crestbuy:267925476"
    ]
   },
   "sent": [
