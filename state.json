@@ -3419,6 +3419,96 @@
    "usd": 8.23,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475778",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.01,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475780",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.98,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475785",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.58,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475786",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475787",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475789",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.36,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475790",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.97,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475791",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.45,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/475795",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.6,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3429,7 +3519,16 @@
   "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797983417.6482127,
   "txt:chaqueta de lana canada goose|chaquetadelanacanadagoosegorrocanadagoose,gorrostoneisland,l": 1797985819.8275802,
   "txt:gafas miu miu elegantes|gafasmiumiuelegantesgafassolmiu,miumiugafas,gafasmiu,miugafa": 1797985819.8275802,
-  "txt:franca camiseta stone island|francacamisetastoneislandcamisetaalgodon,stoneisland,camiset": 1797985819.8275802
+  "txt:franca camiseta stone island|francacamisetastoneislandcamisetaalgodon,stoneisland,camiset": 1797985819.8275802,
+  "txt:bullfinds|price3.75€": 1797986419.6390753,
+  "txt:bullfinds|price14€": 1797986419.6390753,
+  "txt:bullfinds|price4.28€": 1797986419.6390753,
+  "txt:bullfinds|price10.28€": 1797986419.6390753,
+  "txt:bullfinds|price4€": 1797986419.6390753,
+  "txt:bullfinds|price4.07€": 1797986419.6390753,
+  "txt:bullfinds|price10.25€": 1797986419.6390753,
+  "txt:bullfinds|price7.9€": 1797986419.6390753,
+  "txt:bullfinds|price9.9€": 1797986419.6390753
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41443,7 +41542,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 23,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -44234,6 +44333,22 @@
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:267842581"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/475777",
+    "bullfinds/475778",
+    "bullfinds/475779",
+    "bullfinds/475780",
+    "bullfinds/475784",
+    "bullfinds/475785",
+    "bullfinds/475786",
+    "bullfinds/475787",
+    "bullfinds/475788",
+    "bullfinds/475789",
+    "bullfinds/475790",
+    "bullfinds/475791",
+    "bullfinds/475795",
+    "bullfinds/475796"
    ]
   },
   "sent": [
@@ -44299,7 +44414,8 @@
    "tg:cnfanssfind",
    "yupoo:thethunder",
    "tg:hoobuy_links",
-   "tg:hoobuyfinds5"
+   "tg:hoobuyfinds5",
+   "tg:bullfinds"
   ],
   "blocked": [
    "yupoo:deateath",
