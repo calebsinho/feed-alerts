@@ -2419,32 +2419,42 @@
    "usd": 10.01,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Burberry Cap（15+ Styles）",
+   "link": "https://t.me/haulvault/1483105",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/cnfans_CSGG/97169",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Airpods pro /AirPods Max/JBL/Razer/Beats  BEOPLAY HX Auricolare Bluetooth",
+   "link": "https://t.me/cnfans_CSGG/97174",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7700365683": 1798024821.5926325,
-  "txt:darticle|price€9": 1798024821.5926325,
-  "item:weidian:7891407707": 1798024821.5926325,
-  "txt:repshub  repshub official store product ralph lauren essentials chrome hearts sweatshirts pants long sleeve shirts hoodies pants|repshubofficialstoreproductralphlaurenessentialschromehearts": 1798024821.5926325,
-  "item:weidian:7874518469": 1798024821.5926325,
-  "txt:canada goose moncler maya down jackets|price12$": 1798024821.5926325,
-  "item:weidian:7831705232": 1798024821.5926325,
-  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798024821.5926325,
-  "item:weidian:7833488866": 1798024821.5926325,
-  "txt:adidas originals handball spezial moral training shoes|price15$": 1798024821.5926325,
-  "item:weidian:7813975310": 1798024821.5926325,
-  "txt:air jordan 5|price23$": 1798024821.5926325,
-  "item:weidian:7823326192": 1798024821.5926325,
-  "txt:lacoste bag|price9$": 1798024821.5926325,
-  "item:weidian:7822313827": 1798024821.5926325,
-  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1798024821.5926325,
-  "item:weidian:7812778440": 1798024821.5926325,
-  "txt:nike ski maskhip hop masknike gloves|price2$": 1798024821.5926325,
-  "item:weidian:7910811110": 1798024821.5926325,
-  "txt:apple watch full range|price6$": 1798024821.5926325,
   "item:weidian:7771349612": 1798025424.092392,
   "txt:articolo|price$25.77": 1798025424.092392,
   "txt:nike tracksuit set|precio7.73€": 1798026616.1997566,
@@ -2458,7 +2468,13 @@
   "item:weidian:7316139139": 1798027820.5351322,
   "txt:new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes|prix22.68$": 1798027820.5351322,
   "item:weidian:7881799344": 1798027820.5351322,
-  "txt:groupe de discussion|groupedediscussionralphlaurendownjacketsuitssweatshirtpantsb": 1798027820.5351322
+  "txt:groupe de discussion|groupedediscussionralphlaurendownjacketsuitssweatshirtpantsb": 1798027820.5351322,
+  "item:weidian:7390789929": 1798028422.2397745,
+  "txt:burberry cap 15 styles|price9$": 1798028422.2397745,
+  "item:weidian:7652835329": 1798028422.2397745,
+  "txt:article  article nike ski maskhip hop masknike gloves price 5 kakobuy litbuy hipobuy cssbuy oopbuy usfans itaobuy lovegobuy qb |price5$": 1798028422.2397745,
+  "item:weidian:7650755011": 1798028422.2397745,
+  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798028422.2397745
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -7595,7 +7611,6 @@
     "267539766",
     "267539758",
     "267397422",
-    "267397286",
     "267397280",
     "267397219",
     "267237047",
@@ -7609,6 +7624,7 @@
     "267236802",
     "267236798",
     "267236790",
+    "267236785",
     "267927474",
     "267927398",
     "267927308",
@@ -7629,6 +7645,29 @@
     "256939461",
     "256939458",
     "256939454",
+    "267397286",
+    "258293197",
+    "258293192",
+    "258293191",
+    "258293186",
+    "258293182",
+    "258293139",
+    "258026940",
+    "257877682",
+    "257633538",
+    "256381035",
+    "256309431",
+    "255669492",
+    "249718877",
+    "267670492",
+    "267670484",
+    "267670478",
+    "267670472",
+    "267670469",
+    "267670466",
+    "267670446",
+    "267670429",
+    "267670424",
     "267915781",
     "267915777",
     "267915770",
@@ -7706,15 +7745,6 @@
     "265115247",
     "265115239",
     "265115228",
-    "267670492",
-    "267670484",
-    "267670478",
-    "267670472",
-    "267670469",
-    "267670466",
-    "267670446",
-    "267670429",
-    "267670424",
     "267669580",
     "267539721",
     "267539714",
@@ -7730,7 +7760,6 @@
     "267397270",
     "267397267",
     "267915788",
-    "267236785",
     "267236778",
     "267374177",
     "267374169",
@@ -7864,20 +7893,7 @@
     "266919043",
     "266919037",
     "265001754",
-    "265001745",
-    "267670503",
-    "267539938",
-    "267539934",
-    "267539922",
-    "267539917",
-    "267539909",
-    "267236907",
-    "267236904",
-    "267236902",
-    "267236895",
-    "267236891",
-    "267236844",
-    "267236833"
+    "265001745"
    ],
    "init": true,
    "cats_done": [
@@ -40966,17 +40982,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 175,
+ "yupoo_cursor": 136,
  "tandas": {
-  "apple airpods": [
-   {
-    "start": 1798026616.1997566,
-    "first": "3",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
   "new balance miu×530 204 530 550 9060 327 r 990 v3 minimus m10 sneakers casual shoes running shoes": [
    {
     "start": 1798027820.5351322,
@@ -41901,7 +41908,8 @@
     "Borgfind/1469",
     "Borgfind/1470",
     "Borgfind/1471",
-    "Borgfind/1472"
+    "Borgfind/1472",
+    "Borgfind/1473"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2141",
@@ -41910,7 +41918,8 @@
     "cnfans_repscommunity/2144",
     "cnfans_repscommunity/2145",
     "cnfans_repscommunity/2146",
-    "cnfans_repscommunity/2147"
+    "cnfans_repscommunity/2147",
+    "cnfans_repscommunity/2148"
    ],
    "tg:borgfinds": [
     "borgfinds/927731",
@@ -41929,7 +41938,8 @@
     "borgfinds/927744",
     "borgfinds/927745",
     "borgfinds/927746",
-    "borgfinds/927747"
+    "borgfinds/927747",
+    "borgfinds/927748"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267862010",
@@ -42933,7 +42943,8 @@
     "daubuyfinds/138926",
     "daubuyfinds/138930",
     "daubuyfinds/138931",
-    "daubuyfinds/138937"
+    "daubuyfinds/138937",
+    "daubuyfinds/138938"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
@@ -42943,7 +42954,8 @@
     "hipobuyfindsesp/112121",
     "hipobuyfindsesp/112122",
     "hipobuyfindsesp/112131",
-    "hipobuyfindsesp/112137"
+    "hipobuyfindsesp/112137",
+    "hipobuyfindsesp/112138"
    ],
    "yupoo:pandazone": [
     "yupoo:pandazone:267909605"
@@ -43320,7 +43332,12 @@
     "JEWELRY_REPLICA/5120",
     "JEWELRY_REPLICA/5121",
     "JEWELRY_REPLICA/5122",
-    "JEWELRY_REPLICA/5124"
+    "JEWELRY_REPLICA/5124",
+    "JEWELRY_REPLICA/5125",
+    "JEWELRY_REPLICA/5126",
+    "JEWELRY_REPLICA/5127",
+    "JEWELRY_REPLICA/5128",
+    "JEWELRY_REPLICA/5129"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348889",
