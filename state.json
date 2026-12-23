@@ -595,14 +595,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7444693575": 1798000224.7574418,
-  "txt:nike jordan slippers high quality|price$6.70": 1798000224.7574418,
-  "item:weidian:7444775789": 1798000817.7795086,
-  "txt:nike socks 18 styles|price$1.02": 1798000817.7795086,
-  "item:weidian:7444752019": 1798000817.7795086,
-  "txt:yeezy slippers 10 styles|price$8.59": 1798000817.7795086,
-  "item:weidian:7852818034": 1798000817.7795086,
-  "txt:chrome hearts leather airpods case|price$5.67": 1798000817.7795086,
   "item:weidian:7911920946": 1798001418.0715158,
   "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1798001418.0715158,
   "item:weidian:7623493748": 1798001418.0715158,
@@ -38811,7 +38803,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 204,
+ "yupoo_cursor": 165,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39083,7 +39075,8 @@
     "oopbuysheets/352161",
     "oopbuysheets/352171",
     "oopbuysheets/352176",
-    "oopbuysheets/352181"
+    "oopbuysheets/352181",
+    "oopbuysheets/352187"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/474766",
@@ -39192,7 +39185,8 @@
     "RepCN/288988",
     "RepCN/288993",
     "RepCN/288999",
-    "RepCN/289005"
+    "RepCN/289005",
+    "RepCN/289010"
    ],
    "tg:dress_and_more": [
     "dress_and_more/475432",
@@ -39265,7 +39259,8 @@
     "kakobuy_officials/325667",
     "kakobuy_officials/325669",
     "kakobuy_officials/325672",
-    "kakobuy_officials/325673"
+    "kakobuy_officials/325673",
+    "kakobuy_officials/325677"
    ],
    "tg:oopbuy": [
     "oopbuy/310935",
@@ -39290,7 +39285,8 @@
     "oopbuy/311045",
     "oopbuy/311050",
     "oopbuy/311056",
-    "oopbuy/311062"
+    "oopbuy/311062",
+    "oopbuy/311067"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/637363",
@@ -39438,7 +39434,8 @@
     "hoobuy/250826",
     "hoobuy/250831",
     "hoobuy/250837",
-    "hoobuy/250843"
+    "hoobuy/250843",
+    "hoobuy/250848"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/424682",
@@ -39455,7 +39452,8 @@
     "pandabuyvip/424723",
     "pandabuyvip/424728",
     "pandabuyvip/424731",
-    "pandabuyvip/424735"
+    "pandabuyvip/424735",
+    "pandabuyvip/424738"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43258"
@@ -39627,7 +39625,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/219806",
-    "hacoouk/219816"
+    "hacoouk/219816",
+    "hacoouk/219826"
    ]
   },
   "sent": [
