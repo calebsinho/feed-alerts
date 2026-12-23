@@ -32877,6 +32877,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267970330",
+    "267969791",
+    "267968847",
     "267968660",
     "267968482",
     "267968284",
@@ -32897,9 +32900,6 @@
     "267964718",
     "267964449",
     "267961682",
-    "267961105",
-    "267960599",
-    "267960272",
     "190833797",
     "183049891",
     "183049563",
@@ -32960,6 +32960,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "267961105",
+    "267960599",
+    "267960272",
     "267959760",
     "267959487",
     "267959135",
@@ -33155,10 +33158,7 @@
     "267431485",
     "267430622",
     "267430184",
-    "267429600",
-    "267429270",
-    "267428897",
-    "267428499"
+    "267429600"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41934,7 +41934,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 82,
+ "yupoo_cursor": 43,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -42891,7 +42891,8 @@
     "Borgfind/1475",
     "Borgfind/1476",
     "Borgfind/1477",
-    "Borgfind/1478"
+    "Borgfind/1478",
+    "Borgfind/1479"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2141",
@@ -42906,7 +42907,8 @@
     "cnfans_repscommunity/2150",
     "cnfans_repscommunity/2151",
     "cnfans_repscommunity/2152",
-    "cnfans_repscommunity/2153"
+    "cnfans_repscommunity/2153",
+    "cnfans_repscommunity/2154"
    ],
    "tg:borgfinds": [
     "borgfinds/927731",
@@ -42931,7 +42933,8 @@
     "borgfinds/927750",
     "borgfinds/927751",
     "borgfinds/927752",
-    "borgfinds/927753"
+    "borgfinds/927753",
+    "borgfinds/927754"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267862010",
@@ -44420,7 +44423,8 @@
     "enlaces_hacoo/38801",
     "enlaces_hacoo/38802",
     "enlaces_hacoo/38803",
-    "enlaces_hacoo/38804"
+    "enlaces_hacoo/38804",
+    "enlaces_hacoo/38806"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -45049,7 +45053,8 @@
    "tg:cnfans_csgg",
    "tg:zhenskiy_vybor_stil",
    "tg:usfans_oopbuy_litbuy",
-   "tg:cnfans_official_channel"
+   "tg:cnfans_official_channel",
+   "tg:enlaces_hacoo"
   ]
  }
 }
