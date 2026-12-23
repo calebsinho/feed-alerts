@@ -1849,6 +1849,56 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior shorts",
+   "link": "https://t.me/FashionRep/678682",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Hoodie",
+   "link": "https://t.me/FashionRep/678688",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(299CNY) vest Item ID:112022-LJ",
+   "link": "https://andymade.x.yupoo.com/albums/267900384?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 44.54,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(299CNY) black Label Vest Item ID:10005128",
+   "link": "https://andymade.x.yupoo.com/albums/267900828?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 44.54,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(199CNY) Vest down jacket Item ID:111439",
+   "link": "https://andymade.x.yupoo.com/albums/267901013?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 29.65,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1902,7 +1952,17 @@
   "txt:u u hot sale |uhotsale": 1798020022.6120806,
   "txt:i i hot sale |ihotsale": 1798020022.6120806,
   "txt:o o hot sale |ohotsale": 1798020022.6120806,
-  "txt:p p hot sale |photsale": 1798020022.6120806
+  "txt:p p hot sale |photsale": 1798020022.6120806,
+  "item:weidian:7688796673": 1798020517.4578173,
+  "txt:dior shorts|price$10.35": 1798020517.4578173,
+  "item:weidian:7689089921": 1798020517.4578173,
+  "txt:balenciaga hoodie|price$13.35": 1798020517.4578173,
+  "item:weidian:7883188560": 1798020517.4578173,
+  "txt:299cny vest item id 112022 lj|299cnyvestitemid112022ljdiscountedstock": 1798020517.4578173,
+  "item:weidian:7578935128": 1798020517.4578173,
+  "txt:299cny black label vest item id 10005128|299cnyblacklabelvestitemid10005128discountedstock": 1798020517.4578173,
+  "item:weidian:7849476457": 1798020517.4578173,
+  "txt:199cny vest down jacket item id 111439|199cnyvestdownjacketitemid111439discountedstock": 1798020517.4578173
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -7029,6 +7089,21 @@
     "249059484",
     "81533869",
     "86381703",
+    "267915788",
+    "267915781",
+    "267915777",
+    "267915770",
+    "267915765",
+    "267915757",
+    "267915749",
+    "267915730",
+    "267915724",
+    "267915716",
+    "267915715",
+    "267915707",
+    "267915698",
+    "267915692",
+    "267915683",
     "266661887",
     "266661884",
     "267539804",
@@ -7037,21 +7112,6 @@
     "267539758",
     "267397422",
     "267397286",
-    "267397280",
-    "267397219",
-    "267237047",
-    "267237027",
-    "267236964",
-    "267236960",
-    "267236928",
-    "267236923",
-    "267236918",
-    "267236911",
-    "267236802",
-    "267236798",
-    "267236790",
-    "267236785",
-    "267236778",
     "267397415",
     "267397410",
     "267397404",
@@ -7121,6 +7181,21 @@
     "267397274",
     "267397270",
     "267397267",
+    "267397280",
+    "267397219",
+    "267237047",
+    "267237027",
+    "267236964",
+    "267236960",
+    "267236928",
+    "267236923",
+    "267236918",
+    "267236911",
+    "267236802",
+    "267236798",
+    "267236790",
+    "267236785",
+    "267236778",
     "267374177",
     "267374169",
     "267374161",
@@ -7305,22 +7380,7 @@
     "267539613",
     "267539604",
     "267539596",
-    "264326863",
-    "254845412",
-    "254845409",
-    "254845407",
-    "254845400",
-    "254845386",
-    "254845379",
-    "254845375",
-    "254845370",
-    "254845360",
-    "254845321",
-    "254845308",
-    "254845304",
-    "254845297",
-    "254663927",
-    "264712191"
+    "264326863"
    ],
    "init": true,
    "cats_done": [
@@ -12210,15 +12270,6 @@
     "173153543",
     "267659553",
     "172736396",
-    "258705659",
-    "226126358",
-    "198641837",
-    "172682056",
-    "173223190",
-    "189263440",
-    "173221031",
-    "172694157",
-    "172693024",
     "255496470",
     "212459734",
     "214318780",
@@ -12242,6 +12293,15 @@
     "172978761",
     "172735563",
     "172989660",
+    "258705659",
+    "226126358",
+    "198641837",
+    "172682056",
+    "173223190",
+    "189263440",
+    "173221031",
+    "172694157",
+    "172693024",
     "266468009",
     "266466993",
     "266466608",
@@ -12293,6 +12353,13 @@
     "258375658",
     "258375515",
     "258375235",
+    "267904592",
+    "267901254",
+    "267901137",
+    "267901013",
+    "267900828",
+    "267900696",
+    "267900384",
     "264557526",
     "264557542",
     "260583009",
@@ -12384,13 +12451,6 @@
     "236249862",
     "236251773",
     "236250497",
-    "236251395",
-    "218888926",
-    "218888879",
-    "218888869",
-    "218888856",
-    "218888851",
-    "218888818",
     "260974071",
     "250866741",
     "216409272",
@@ -12467,6 +12527,13 @@
     "255639391",
     "241090580",
     "240087375",
+    "236251395",
+    "218888926",
+    "218888879",
+    "218888869",
+    "218888856",
+    "218888851",
+    "218888818",
     "264957596",
     "264957579",
     "265216617",
@@ -25280,7 +25347,6 @@
     "259526087",
     "261180063",
     "261167913",
-    "261166763",
     "261166179",
     "259525901",
     "261164608",
@@ -25393,8 +25459,6 @@
     "190717539",
     "190717079",
     "254274278",
-    "267638087",
-    "267482641",
     "266755599",
     "265775187",
     "257386896",
@@ -25448,6 +25512,9 @@
     "226477721",
     "226478161",
     "235049404",
+    "261166763",
+    "267638087",
+    "267482641",
     "254990915",
     "254990887",
     "254990957",
@@ -40395,8 +40462,36 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 14,
- "tandas": {},
+ "yupoo_cursor": 214,
+ "tandas": {
+  "💰(299cny) vest item id: -lj": [
+   {
+    "start": 1798020517.4578173,
+    "first": "112021",
+    "lo": 112021,
+    "hi": 112022,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(299cny) black label vest item id:": [
+   {
+    "start": 1798020517.4578173,
+    "first": "10005128",
+    "lo": 10005128,
+    "hi": 10005128,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "💰(199cny) vest down jacket item id:": [
+   {
+    "start": 1798020517.4578173,
+    "first": "111441",
+    "lo": 111439,
+    "hi": 111441,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-23",
   "src": {
@@ -41332,7 +41427,8 @@
     "hacoouk/219865",
     "hacoouk/219875",
     "hacoouk/219885",
-    "hacoouk/219895"
+    "hacoouk/219895",
+    "hacoouk/219905"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -41659,7 +41755,14 @@
     "yupoo:andymade:218888926",
     "yupoo:andymade:236250497",
     "yupoo:andymade:236251395",
-    "yupoo:andymade:240087375"
+    "yupoo:andymade:240087375",
+    "yupoo:andymade:267900384",
+    "yupoo:andymade:267900696",
+    "yupoo:andymade:267900828",
+    "yupoo:andymade:267901013",
+    "yupoo:andymade:267901137",
+    "yupoo:andymade:267901254",
+    "yupoo:andymade:267904592"
    ],
    "yupoo:bscf": [
     "yupoo:bscf:258808020",
@@ -41752,7 +41855,14 @@
     "FashionRep/678525",
     "FashionRep/678529",
     "FashionRep/678533",
-    "FashionRep/678537"
+    "FashionRep/678537",
+    "FashionRep/678682",
+    "FashionRep/678685",
+    "FashionRep/678688",
+    "FashionRep/678691",
+    "FashionRep/678694",
+    "FashionRep/678697",
+    "FashionRep/678700"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248241",
@@ -42202,7 +42312,17 @@
     "pandaxhoobuy/261512",
     "pandaxhoobuy/261513",
     "pandaxhoobuy/261518",
-    "pandaxhoobuy/261519"
+    "pandaxhoobuy/261519",
+    "pandaxhoobuy/261524",
+    "pandaxhoobuy/261525",
+    "pandaxhoobuy/261526",
+    "pandaxhoobuy/261527",
+    "pandaxhoobuy/261528",
+    "pandaxhoobuy/261529",
+    "pandaxhoobuy/261530",
+    "pandaxhoobuy/261531",
+    "pandaxhoobuy/261532",
+    "pandaxhoobuy/261533"
    ],
    "tg:usfans": [
     "usfans/129406",
@@ -42296,7 +42416,8 @@
    ],
    "tg:allreplica": [
     "allreplica/12499",
-    "allreplica/12500"
+    "allreplica/12500",
+    "allreplica/12501"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267912657"
@@ -42361,6 +42482,34 @@
     "yupoo:tianjin-no1:267916301",
     "yupoo:tianjin-no1:267916315",
     "yupoo:tianjin-no1:267916320"
+   ],
+   "tg:hacoo_findss": [
+    "hacoo_findss/10521",
+    "hacoo_findss/10522",
+    "hacoo_findss/10523",
+    "hacoo_findss/10524",
+    "hacoo_findss/10525",
+    "hacoo_findss/10526",
+    "hacoo_findss/10527",
+    "hacoo_findss/10528",
+    "hacoo_findss/10529"
+   ],
+   "yupoo:jinlaifu888": [
+    "yupoo:jinlaifu888:267915683",
+    "yupoo:jinlaifu888:267915692",
+    "yupoo:jinlaifu888:267915698",
+    "yupoo:jinlaifu888:267915707",
+    "yupoo:jinlaifu888:267915715",
+    "yupoo:jinlaifu888:267915716",
+    "yupoo:jinlaifu888:267915724",
+    "yupoo:jinlaifu888:267915730",
+    "yupoo:jinlaifu888:267915749",
+    "yupoo:jinlaifu888:267915757",
+    "yupoo:jinlaifu888:267915765",
+    "yupoo:jinlaifu888:267915770",
+    "yupoo:jinlaifu888:267915777",
+    "yupoo:jinlaifu888:267915781",
+    "yupoo:jinlaifu888:267915788"
    ]
   },
   "sent": [
@@ -42461,7 +42610,8 @@
    "yupoo:premium888",
    "yupoo:minkang",
    "yupoo:mook-official",
-   "yupoo:akdingji"
+   "yupoo:akdingji",
+   "yupoo:andymade"
   ]
  }
 }
