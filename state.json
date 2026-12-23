@@ -979,6 +979,66 @@
    "usd": 2.9,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "sp5der hoodie",
+   "link": "https://t.me/Cnfansofficial/201163",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior Homme SS02 \"Addict\" Tee от",
+   "link": "https://t.me/pandabuysng/5095",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.22,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "26-27 Cadiz Away Kids Yupoo Cheap Soccer Jerseys",
+   "link": "https://hotclubjersey.x.yupoo.com/albums/267892437?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "26-27 Girona Away Kids Yupoo Cheap Soccer Jerseys",
+   "link": "https://hotclubjersey.x.yupoo.com/albums/267892655?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "26-27 Girona Third Kids Yupoo Cheap Soccer Jerseys",
+   "link": "https://hotclubjersey.x.yupoo.com/albums/267892863?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "26-27 Cruz Azul Yupoo Cheap Soccer Jerseys",
+   "link": "https://hotclubjersey.x.yupoo.com/albums/267893018?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1039,7 +1099,15 @@
   "item:weidian:7480524771": 1798010418.366918,
   "txt:nike socks|price$1.05": 1798010418.366918,
   "item:weidian:7482094106": 1798010418.366918,
-  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798010418.366918
+  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798010418.366918,
+  "item:weidian:7311019346": 1798011619.1885533,
+  "txt:sp5der hoodie|price12.38$": 1798011619.1885533,
+  "item:taobao:1108904154999": 1798011619.1885533,
+  "txt:dior homme ss02 addict tee|diorhommess02addictteekairos129¥": 1798011619.1885533,
+  "txt:26 27 cadiz away kids yupoo cheap soccer jerseys|2627cadizawaykidsyupoocheapsoccerjerseys": 1798011619.1885533,
+  "txt:26 27 girona away kids yupoo cheap soccer jerseys|2627gironaawaykidsyupoocheapsoccerjerseys": 1798011619.1885533,
+  "txt:26 27 girona third kids yupoo cheap soccer jerseys|2627gironathirdkidsyupoocheapsoccerjerseys": 1798011619.1885533,
+  "txt:26 27 cruz azul yupoo cheap soccer jerseys|2627cruzazulyupoocheapsoccerjerseys": 1798011619.1885533
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -6495,6 +6563,8 @@
     "261303321",
     "261302948",
     "261302619",
+    "267896734",
+    "267896107",
     "267883478",
     "267631032",
     "267629068",
@@ -6516,8 +6586,6 @@
     "267179345",
     "267176996",
     "267176783",
-    "267176524",
-    "267176125",
     "225751209",
     "250885710",
     "220548263",
@@ -6577,6 +6645,8 @@
     "261048167",
     "261047869",
     "261047540",
+    "267176524",
+    "267176125",
     "267175631",
     "267174889",
     "267038717",
@@ -19649,6 +19719,12 @@
     "147608904",
     "147608727",
     "147608534",
+    "267897610",
+    "267897366",
+    "267897277",
+    "267897174",
+    "267897101",
+    "267897002",
     "267650029",
     "267649873",
     "267649785",
@@ -21411,6 +21487,11 @@
     "18542591",
     "18545605",
     "214796521",
+    "267893018",
+    "267892863",
+    "267892655",
+    "267892437",
+    "267892239",
     "267671069",
     "267670952",
     "267670831",
@@ -21429,11 +21510,6 @@
     "267669200",
     "267669088",
     "267668957",
-    "267668850",
-    "267668736",
-    "267668624",
-    "267668498",
-    "267668374",
     "246923047",
     "246922866",
     "230330636",
@@ -21457,6 +21533,8 @@
     "212545153",
     "218000333",
     "210166581",
+    "267668624",
+    "267668498",
     "267222733",
     "267221393",
     "267221241",
@@ -21474,6 +21552,9 @@
     "265912126",
     "265911969",
     "265911371",
+    "267668850",
+    "267668736",
+    "267668374",
     "265605408",
     "267223173",
     "267223068",
@@ -39388,7 +39469,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 222,
+ "yupoo_cursor": 183,
  "tandas": {
   "🔥¥~top 175 pants 158 c⭐rt⭐⭐z hoodie trousers (im 170cm 60kg i wear size m in the photo)": [
    {
@@ -40327,7 +40408,8 @@
     "hacoouk/219826",
     "hacoouk/219836",
     "hacoouk/219846",
-    "hacoouk/219856"
+    "hacoouk/219856",
+    "hacoouk/219865"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -40434,7 +40516,9 @@
     "ericwatch/2026"
    ],
    "yupoo:lol2021": [
-    "yupoo:lol2021:267883478"
+    "yupoo:lol2021:267883478",
+    "yupoo:lol2021:267896107",
+    "yupoo:lol2021:267896734"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171920",
@@ -40684,6 +40768,33 @@
     "hoobuyofficial/248242",
     "hoobuyofficial/248247",
     "hoobuyofficial/248254"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/201146",
+    "Cnfansofficial/201151",
+    "Cnfansofficial/201155",
+    "Cnfansofficial/201159",
+    "Cnfansofficial/201162",
+    "Cnfansofficial/201163",
+    "Cnfansofficial/201166"
+   ],
+   "tg:pandabuysng": [
+    "pandabuysng/5095"
+   ],
+   "yupoo:funny1": [
+    "yupoo:funny1:267897002",
+    "yupoo:funny1:267897101",
+    "yupoo:funny1:267897174",
+    "yupoo:funny1:267897277",
+    "yupoo:funny1:267897366",
+    "yupoo:funny1:267897610"
+   ],
+   "yupoo:hotclubjersey": [
+    "yupoo:hotclubjersey:267892239",
+    "yupoo:hotclubjersey:267892437",
+    "yupoo:hotclubjersey:267892655",
+    "yupoo:hotclubjersey:267892863",
+    "yupoo:hotclubjersey:267893018"
    ]
   },
   "sent": [
@@ -40713,7 +40824,10 @@
    "yupoo:sinoshirt",
    "yupoo:rainbowreps",
    "yupoo:cheap-soccerjerseys",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:cnfansofficial",
+   "tg:pandabuysng",
+   "yupoo:hotclubjersey"
   ],
   "blocked": [
    "yupoo:copyaaa",
