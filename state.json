@@ -3079,6 +3079,26 @@
    "usd": 9.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Apple AirPods Max auriculares",
+   "link": "https://t.me/hacooeu/28992",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.11,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Amiri Baseball Cap",
+   "link": "https://t.me/zhenskiy_vybor_stil/326158",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3090,7 +3110,10 @@
   "txt:repshub  repshub official store product palm angels hoodie offer price 10 usfans link kakobuy link oopbuy link any trouble follo|repshubofficialstoreproductpalmangelshoodieofferprice10$usfa": 1798042602.735879,
   "txt:balenciaga fur slides|price$27.69": 1798043422.8036373,
   "item:weidian:7650939169": 1798043422.8036373,
-  "txt:darticle|price€9": 1798043422.8036373
+  "txt:darticle|price€9": 1798043422.8036373,
+  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798045688.7606378,
+  "item:weidian:7873788678": 1798045688.7606378,
+  "txt:amiri baseball cap|price9usd": 1798045688.7606378
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -32598,6 +32621,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "267959135",
+    "267958767",
+    "267958445",
     "267957951",
     "267957639",
     "267957401",
@@ -32618,9 +32644,6 @@
     "267948461",
     "267947487",
     "267946487",
-    "267946110",
-    "267945385",
-    "267945160",
     "190833797",
     "183049891",
     "183049563",
@@ -32681,6 +32704,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "267946110",
+    "267945385",
+    "267945160",
     "267944876",
     "267944027",
     "267942798",
@@ -32876,10 +32902,7 @@
     "267404154",
     "267403234",
     "267402641",
-    "267401614",
-    "267279801",
-    "267278603",
-    "267278237"
+    "267401614"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41654,7 +41677,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 28,
+ "yupoo_cursor": 228,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44068,7 +44091,8 @@
     "enlaces_hacoo/38777",
     "enlaces_hacoo/38778",
     "enlaces_hacoo/38780",
-    "enlaces_hacoo/38782"
+    "enlaces_hacoo/38782",
+    "enlaces_hacoo/38783"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
@@ -44353,7 +44377,8 @@
     "yupoo:repsunofficial:267946110"
    ],
    "tg:kakobuyfinds": [
-    "kakobuyfinds/6842"
+    "kakobuyfinds/6842",
+    "kakobuyfinds/6843"
    ],
    "yupoo:13714543537": [
     "yupoo:13714543537:267938977",
@@ -44463,7 +44488,8 @@
     "zhenskiy_vybor_stil/326143",
     "zhenskiy_vybor_stil/326147",
     "zhenskiy_vybor_stil/326150",
-    "zhenskiy_vybor_stil/326154"
+    "zhenskiy_vybor_stil/326154",
+    "zhenskiy_vybor_stil/326158"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57170",
@@ -44490,6 +44516,11 @@
     "hoobuy_links/174767",
     "hoobuy_links/174768",
     "hoobuy_links/174774"
+   ],
+   "tg:hacoolinks": [
+    "hacoolinks/80631",
+    "hacoolinks/80632",
+    "hacoolinks/80633"
    ]
   },
   "sent": [
@@ -44557,7 +44588,8 @@
    "tg:smilingggg_face",
    "tg:cnfanssfind",
    "tg:daubuyfinds",
-   "tg:haaco90"
+   "tg:haaco90",
+   "tg:zhenskiy_vybor_stil"
   ],
   "blocked": [
    "yupoo:copyaaa",
