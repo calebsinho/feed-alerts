@@ -595,11 +595,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:deepfinds|price9.8€": 1797999617.5417216,
-  "txt:deepfinds|price9.6€": 1797999617.5417216,
-  "txt:deepfinds|price6.6€": 1797999617.5417216,
-  "item:weidian:7847785109": 1797999617.5417216,
-  "txt:porseejie leather wallet|price$3.28": 1797999617.5417216,
   "item:weidian:7445588484": 1797999800.905879,
   "txt:dior suits 27 styles|price$16.89": 1797999800.905879,
   "item:weidian:7847791087": 1797999800.905879,
@@ -38820,7 +38815,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 44,
+ "yupoo_cursor": 5,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39198,7 +39193,8 @@
     "RepCN/288977",
     "RepCN/288983",
     "RepCN/288988",
-    "RepCN/288993"
+    "RepCN/288993",
+    "RepCN/288999"
    ],
    "tg:dress_and_more": [
     "dress_and_more/475432",
@@ -39293,7 +39289,8 @@
     "oopbuy/311034",
     "oopbuy/311040",
     "oopbuy/311045",
-    "oopbuy/311050"
+    "oopbuy/311050",
+    "oopbuy/311056"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/637363",
