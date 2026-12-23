@@ -3339,6 +3339,26 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chaqueta Lana The North Face",
+   "link": "https://t.me/canfansoopbuy/7469",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.82,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Calido Gorro Moncler",
+   "link": "https://t.me/canfansoopbuy/7472",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.54,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3347,7 +3367,9 @@
  "recent": {
   "txt:universal top find|price3$": 1798051195.0793579,
   "txt:calcetines adidas|calcetinesadidas6€": 1798052428.7547936,
-  "txt:calvin klein briefs|price5$": 1798052428.7547936
+  "txt:calvin klein briefs|price5$": 1798052428.7547936,
+  "txt:chaqueta lana the north face|chaquetalanathenorthfacegorrolana,gorroinvierno,tnfgorro,gor": 1798053016.2018406,
+  "txt:calido gorro moncler|calidogorromonclermonclertricotin,gorroinvierno,monclergorro": 1798053016.2018406
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -32855,6 +32877,12 @@
     "166143191",
     "166142727",
     "166237495",
+    "267968660",
+    "267968482",
+    "267968284",
+    "267968056",
+    "267967809",
+    "267967605",
     "267967422",
     "267967229",
     "267966956",
@@ -32872,12 +32900,6 @@
     "267961105",
     "267960599",
     "267960272",
-    "267959760",
-    "267959487",
-    "267959135",
-    "267958767",
-    "267958445",
-    "267957951",
     "190833797",
     "183049891",
     "183049563",
@@ -32938,6 +32960,12 @@
     "267484918",
     "267484904",
     "267484902",
+    "267959760",
+    "267959487",
+    "267959135",
+    "267958767",
+    "267958445",
+    "267957951",
     "267957639",
     "267957401",
     "267957190",
@@ -33130,13 +33158,7 @@
     "267429600",
     "267429270",
     "267428897",
-    "267428499",
-    "267423013",
-    "267422242",
-    "267421432",
-    "267420658",
-    "267419760",
-    "267418678"
+    "267428499"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41912,7 +41934,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 160,
+ "yupoo_cursor": 121,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44364,7 +44386,14 @@
     "canfansoopbuy/7465",
     "canfansoopbuy/7466",
     "canfansoopbuy/7467",
-    "canfansoopbuy/7468"
+    "canfansoopbuy/7468",
+    "canfansoopbuy/7469",
+    "canfansoopbuy/7470",
+    "canfansoopbuy/7471",
+    "canfansoopbuy/7472",
+    "canfansoopbuy/7473",
+    "canfansoopbuy/7474",
+    "canfansoopbuy/7475"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/38766",
@@ -44389,7 +44418,8 @@
     "enlaces_hacoo/38797",
     "enlaces_hacoo/38799",
     "enlaces_hacoo/38801",
-    "enlaces_hacoo/38802"
+    "enlaces_hacoo/38802",
+    "enlaces_hacoo/38803"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
