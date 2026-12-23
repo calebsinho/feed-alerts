@@ -3649,16 +3649,36 @@
    "usd": 3.95,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chaqueta de Lana Stone Island",
+   "link": "https://t.me/DavidTheTester/2292",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.81,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Cinturón Ralph Lauren",
+   "link": "https://t.me/DavidTheTester/2293",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.37,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta lana the north face|chaquetalanathenorthfacegorrolana,gorroinvierno,tnfgorro,gor": 1798063836.5088844,
-  "txt:calido gorro moncler|calidogorromonclermonclertricotin,gorroinvierno,monclergorro": 1798063836.5088844,
   "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798066234.6720374,
-  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798066234.6720374
+  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798066234.6720374,
+  "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798068017.8971403,
+  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798068017.8971403
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -42230,7 +42250,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 188,
+ "yupoo_cursor": 149,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
