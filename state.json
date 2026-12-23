@@ -2049,21 +2049,42 @@
    "usd": 6.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior hoodie",
+   "link": "https://t.me/Cnfansofficial/201245",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402973",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.34,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler/  Canada Goose/ Burberry / The North Face / prada down Jacket / vest / coat",
+   "link": "https://t.me/ModernLuxury1/345027",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:cinturon letter mujer|cinturonlettermujercinturonmujer,cinturonjeans,cinturonvesti": 1798018818.498632,
-  "item:weidian:7390789929": 1798019417.1576366,
-  "txt:burberry cap 15 styles|price9$": 1798019417.1576366,
-  "item:weidian:7652835329": 1798019417.1576366,
-  "txt:article  article nike ski maskhip hop masknike gloves price 5 kakobuy litbuy hipobuy cssbuy oopbuy usfans itaobuy lovegobuy qb |price5$": 1798019417.1576366,
-  "item:weidian:7650755011": 1798019417.1576366,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798019417.1576366,
-  "txt:fresca camiseta hoka|frescacamisetahokahokacamiseta,camisetadeporte,camisetaveran": 1798019417.1576366,
-  "txt:reloj chic cartier|relojchiccartierrelojmujer,relojcuadrado,cartierreloj,relojd": 1798019417.1576366,
   "item:weidian:7822175575": 1798020022.6120806,
   "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798020022.6120806,
   "item:weidian:7809558483": 1798020022.6120806,
@@ -2111,7 +2132,12 @@
   "item:weidian:7898730638": 1798022418.3291457,
   "txt:nike air force 1|price$9": 1798022418.3291457,
   "item:weidian:7287936424": 1798022418.3291457,
-  "txt:adidas socks|price6$": 1798022418.3291457
+  "txt:adidas socks|price6$": 1798022418.3291457,
+  "item:weidian:7544423629": 1798023017.897999,
+  "txt:dior hoodie|price17.50$": 1798023017.897999,
+  "item:weidian:7929325883": 1798023017.897999,
+  "txt:article  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |price15.34$": 1798023017.897999,
+  "txt:moncler canada goose burberry the north face prada down jacket vest coat|pricecny¥13017$": 1798023017.897999
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -40611,7 +40637,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 53,
+ "yupoo_cursor": 14,
  "tandas": {
   "nike air force": [
    {
@@ -41761,7 +41787,13 @@
     "goodrepsfinds/402969",
     "goodrepsfinds/402970",
     "goodrepsfinds/402971",
-    "goodrepsfinds/402972"
+    "goodrepsfinds/402972",
+    "goodrepsfinds/402973",
+    "goodrepsfinds/402974",
+    "goodrepsfinds/402975",
+    "goodrepsfinds/402976",
+    "goodrepsfinds/402977",
+    "goodrepsfinds/402978"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/344972",
@@ -41783,7 +41815,13 @@
     "ModernLuxury1/344988",
     "ModernLuxury1/344989",
     "ModernLuxury1/344990",
-    "ModernLuxury1/344991"
+    "ModernLuxury1/344991",
+    "ModernLuxury1/345026",
+    "ModernLuxury1/345027",
+    "ModernLuxury1/345028",
+    "ModernLuxury1/345029",
+    "ModernLuxury1/345030",
+    "ModernLuxury1/345031"
    ],
    "tg:globalfind": [
     "globalfind/615160",
@@ -42037,7 +42075,10 @@
     "Cnfansofficial/201221",
     "Cnfansofficial/201225",
     "Cnfansofficial/201229",
-    "Cnfansofficial/201232"
+    "Cnfansofficial/201232",
+    "Cnfansofficial/201245",
+    "Cnfansofficial/201249",
+    "Cnfansofficial/201253"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5095",
@@ -42556,7 +42597,12 @@
     "cssbuyfinds/513675",
     "cssbuyfinds/513678",
     "cssbuyfinds/513681",
-    "cssbuyfinds/513684"
+    "cssbuyfinds/513684",
+    "cssbuyfinds/513687",
+    "cssbuyfinds/513688",
+    "cssbuyfinds/513689",
+    "cssbuyfinds/513690",
+    "cssbuyfinds/513691"
    ],
    "yupoo:cn--made": [
     "yupoo:cn--made:267911217"
@@ -42717,7 +42763,38 @@
     "hacooeu/28971",
     "hacooeu/28972",
     "hacooeu/28973",
-    "hacooeu/28974"
+    "hacooeu/28974",
+    "hacooeu/28975",
+    "hacooeu/28976",
+    "hacooeu/28977",
+    "hacooeu/28978",
+    "hacooeu/28979",
+    "hacooeu/28980",
+    "hacooeu/28981",
+    "hacooeu/28982",
+    "hacooeu/28983"
+   ],
+   "tg:hacooi": [
+    "hacooi/4285",
+    "hacooi/4286",
+    "hacooi/4287",
+    "hacooi/4288",
+    "hacooi/4289",
+    "hacooi/4290",
+    "hacooi/4291",
+    "hacooi/4292",
+    "hacooi/4293",
+    "hacooi/4294",
+    "hacooi/4295",
+    "hacooi/4296",
+    "hacooi/4297",
+    "hacooi/4298",
+    "hacooi/4299",
+    "hacooi/4300",
+    "hacooi/4301",
+    "hacooi/4302",
+    "hacooi/4303",
+    "hacooi/4304"
    ]
   },
   "sent": [
@@ -42822,7 +42899,10 @@
    "yupoo:akdingji",
    "yupoo:andymade",
    "tg:hacoo_findss",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:cnfansofficial",
+   "tg:goodrepsfinds",
+   "tg:modernluxury1"
   ]
  }
 }
