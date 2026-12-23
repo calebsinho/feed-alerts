@@ -3379,6 +3379,16 @@
    "usd": 3.95,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple AirPods Max auriculares",
+   "link": "https://t.me/hacooeu/28992",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.11,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3390,7 +3400,8 @@
   "txt:chaqueta lana the north face|chaquetalanathenorthfacegorrolana,gorroinvierno,tnfgorro,gor": 1798053016.2018406,
   "txt:calido gorro moncler|calidogorromonclermonclertricotin,gorroinvierno,monclergorro": 1798053016.2018406,
   "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798054397.1873527,
-  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798054397.1873527
+  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798054397.1873527,
+  "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798055417.1713398
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -41955,7 +41966,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 204,
+ "yupoo_cursor": 165,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
