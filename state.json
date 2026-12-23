@@ -2229,14 +2229,112 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193854",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171938",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada Goose Moncler Maya Down Jackets",
+   "link": "https://t.me/ItaliaUniversal/533596",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/ItaliaUniversal/533598",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/ItaliaUniversal/533599",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "air Jordan 5",
+   "link": "https://t.me/ItaliaUniversal/533601",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LACOSTE bag",
+   "link": "https://t.me/ItaliaUniversal/533604",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/ItaliaUniversal/533609",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Ski MaskHip Hop MaskNike gloves",
+   "link": "https://t.me/ItaliaUniversal/533613",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Apple watch Full range",
+   "link": "https://t.me/ItaliaUniversal/533614",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:taobao:1108904154999": 1798020667.8670099,
-  "txt:dior homme ss02 addict tee|diorhommess02addictteekairos129¥": 1798020667.8670099,
   "item:weidian:7920993049": 1798021221.6328437,
   "txt:ralph lauren nike prada moncler casablance burberry t shirt tee polo 1 1 top quality|ralphlaurennikepradamonclercasablanceburberrytshirtteepolo11": 1798021221.6328437,
   "item:weidian:7929329835": 1798021821.2266862,
@@ -2290,7 +2388,27 @@
   "item:weidian:7937441874": 1798024220.0657694,
   "txt:ralph  article ralph lauren polo nike socks price 5 weidian link usfans link uidbuy link usfans 40 off uidbuy 40 off |price5$": 1798024220.0657694,
   "item:weidian:7929252985": 1798024220.0657694,
-  "txt:nike x nocta hot step 2 sneakers nike air force 1 bape shoes off white x nike air force 1|price12$": 1798024220.0657694
+  "txt:nike x nocta hot step 2 sneakers nike air force 1 bape shoes off white x nike air force 1|price12$": 1798024220.0657694,
+  "item:weidian:7700365683": 1798024821.5926325,
+  "txt:darticle|price€9": 1798024821.5926325,
+  "item:weidian:7891407707": 1798024821.5926325,
+  "txt:repshub  repshub official store product ralph lauren essentials chrome hearts sweatshirts pants long sleeve shirts hoodies pants|repshubofficialstoreproductralphlaurenessentialschromehearts": 1798024821.5926325,
+  "item:weidian:7874518469": 1798024821.5926325,
+  "txt:canada goose moncler maya down jackets|price12$": 1798024821.5926325,
+  "item:weidian:7831705232": 1798024821.5926325,
+  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798024821.5926325,
+  "item:weidian:7833488866": 1798024821.5926325,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1798024821.5926325,
+  "item:weidian:7813975310": 1798024821.5926325,
+  "txt:air jordan 5|price23$": 1798024821.5926325,
+  "item:weidian:7823326192": 1798024821.5926325,
+  "txt:lacoste bag|price9$": 1798024821.5926325,
+  "item:weidian:7822313827": 1798024821.5926325,
+  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1798024821.5926325,
+  "item:weidian:7812778440": 1798024821.5926325,
+  "txt:nike ski maskhip hop masknike gloves|price2$": 1798024821.5926325,
+  "item:weidian:7910811110": 1798024821.5926325,
+  "txt:apple watch full range|price6$": 1798024821.5926325
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -4416,6 +4534,7 @@
     "244194627",
     "217485985",
     "220636489",
+    "267926443",
     "212562560",
     "217132757",
     "258584739",
@@ -40791,12 +40910,21 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 109,
+ "yupoo_cursor": 46,
  "tandas": {
   "nike x nocta hot step 2 sneakers & nike air force 1 bape shoes & off-white x nike air force": [
    {
     "start": 1798024220.0657694,
     "first": "1",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "air jordan": [
+   {
+    "start": 1798024821.5926325,
+    "first": "5",
     "lo": null,
     "hi": null,
     "src": null
@@ -41674,7 +41802,27 @@
     "ItaliaUniversal/533571",
     "ItaliaUniversal/533572",
     "ItaliaUniversal/533573",
-    "ItaliaUniversal/533574"
+    "ItaliaUniversal/533574",
+    "ItaliaUniversal/533595",
+    "ItaliaUniversal/533596",
+    "ItaliaUniversal/533597",
+    "ItaliaUniversal/533598",
+    "ItaliaUniversal/533599",
+    "ItaliaUniversal/533600",
+    "ItaliaUniversal/533601",
+    "ItaliaUniversal/533602",
+    "ItaliaUniversal/533603",
+    "ItaliaUniversal/533604",
+    "ItaliaUniversal/533605",
+    "ItaliaUniversal/533606",
+    "ItaliaUniversal/533607",
+    "ItaliaUniversal/533608",
+    "ItaliaUniversal/533609",
+    "ItaliaUniversal/533610",
+    "ItaliaUniversal/533611",
+    "ItaliaUniversal/533612",
+    "ItaliaUniversal/533613",
+    "ItaliaUniversal/533614"
    ],
    "yupoo:suplook": [
     "yupoo:suplook:267864466"
@@ -42011,7 +42159,14 @@
     "globalfind/615285",
     "globalfind/615289",
     "globalfind/615290",
-    "globalfind/615292"
+    "globalfind/615292",
+    "globalfind/615345",
+    "globalfind/615348",
+    "globalfind/615352",
+    "globalfind/615355",
+    "globalfind/615356",
+    "globalfind/615359",
+    "globalfind/615362"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:267887508",
@@ -42750,13 +42905,20 @@
     "usfans/129422",
     "usfans/129423",
     "usfans/129424",
-    "usfans/129425"
+    "usfans/129425",
+    "usfans/129509",
+    "usfans/129510",
+    "usfans/129511",
+    "usfans/129512",
+    "usfans/129513",
+    "usfans/129514"
    ],
    "tg:hacooesp": [
     "hacooesp/47737",
     "hacooesp/47738",
     "hacooesp/47739",
-    "hacooesp/47740"
+    "hacooesp/47740",
+    "hacooesp/47742"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86775",
@@ -42975,7 +43137,9 @@
     "hacooeu/28980",
     "hacooeu/28981",
     "hacooeu/28982",
-    "hacooeu/28983"
+    "hacooeu/28983",
+    "hacooeu/28984",
+    "hacooeu/28985"
    ],
    "tg:hacooi": [
     "hacooi/4285",
@@ -43020,6 +43184,9 @@
     "brand_copies_replicas_repliki/8304",
     "brand_copies_replicas_repliki/8307",
     "brand_copies_replicas_repliki/8310"
+   ],
+   "yupoo:huskyreps": [
+    "yupoo:huskyreps:267926443"
    ]
   },
   "sent": [
@@ -43134,7 +43301,9 @@
    "tg:pandaxhoobuy",
    "tg:universalfind",
    "tg:hoobuy_find",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:globalfind",
+   "tg:usfans"
   ]
  }
 }
