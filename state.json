@@ -3469,6 +3469,26 @@
    "usd": 22.68,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193906",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.84,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DAr",
+   "link": "https://t.me/daubarfinds/193907",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.84,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3491,7 +3511,11 @@
   "item:weidian:7866354895": 1798056970.502464,
   "txt:dar dar ticle c p company ralph lauren canada goose moncler burberry parajumpers puffer down jackets price 14 hipobuy link u|price€14": 1798056970.502464,
   "item:weidian:7316139139": 1798056970.502464,
-  "txt:new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes|prix22.68$": 1798056970.502464
+  "txt:new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes|prix22.68$": 1798056970.502464,
+  "item:weidian:7848131915": 1798057219.1583188,
+  "txt:dar dar ticle syna world x nike angel palm celine philip plein hoodie suits price 12 hipobuy link usfans link kakobuy link 2|price€12": 1798057219.1583188,
+  "item:weidian:7938246288": 1798057219.1583188,
+  "txt:dar dar ticle christian louboutin lanvin alexander mcqueen dior sneakers collection price 12 hipobuy link usfans link kakobu|price€12": 1798057219.1583188
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -42056,7 +42080,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 168,
  "tandas": {
   "new balance miu×530 204 530 550 9060 327 r 990 v3 minimus m10 sneakers casual shoes running shoes": [
    {
