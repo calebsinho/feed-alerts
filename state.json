@@ -2009,6 +2009,46 @@
    "usd": 19.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV Polo Ralph Lauren /RL/ Nike / A Bathing Ape Bape / Socks / Athletic Socks / Knee-High Socks / Ankle Socks Sock Gift Box socks",
+   "link": "https://t.me/ModernLuxury1/344989",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada Goose Hoodie Pants Set Beanie Sweatpants",
+   "link": "https://t.me/ModernLuxury1/344990",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Force 1",
+   "link": "https://t.me/COSTPRICEBUY/170814",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Adidas Socks",
+   "link": "https://t.me/COSTPRICEBUY/170818",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2065,7 +2105,13 @@
   "txt:nike fanny pack|nikefannypack$9.52lienlovegobuycreeruncompteicipouravoir40su": 1798021821.2266862,
   "txt:dior  dior b22 dior b30 christian louboutin shoes 22 lien lovegobuy creer un compte ici pour avoir 40 sur lovegobuy besoin d |diorb22diorb30christianlouboutinshoes$22lienlovegobuycreerun": 1798021821.2266862,
   "txt:galaxy  galaxy buds3 pro airpods pro airpods max earphone apple pencil jbl series apple watch 5 lien lovegobuy creer un compte |galaxybuds3proairpodsproairpodsmaxearphoneapplepenciljblseri": 1798021821.2266862,
-  "txt:adidas samba shoes|adidassambashoes$19lienlovegobuycreeruncompteicipouravoir40s": 1798021821.2266862
+  "txt:adidas samba shoes|adidassambashoes$19lienlovegobuycreeruncompteicipouravoir40s": 1798021821.2266862,
+  "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1798022418.3291457,
+  "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798022418.3291457,
+  "item:weidian:7898730638": 1798022418.3291457,
+  "txt:nike air force 1|price$9": 1798022418.3291457,
+  "item:weidian:7287936424": 1798022418.3291457,
+  "txt:adidas socks|price6$": 1798022418.3291457
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -40565,33 +40611,15 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 97,
+ "yupoo_cursor": 53,
  "tandas": {
-  "💰(299cny) vest item id: -lj": [
+  "nike air force": [
    {
-    "start": 1798020517.4578173,
-    "first": "112021",
-    "lo": 112021,
-    "hi": 112022,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(299cny) black label vest item id:": [
-   {
-    "start": 1798020517.4578173,
-    "first": "10005128",
-    "lo": 10005128,
-    "hi": 10005128,
-    "src": "andymade|🔥Discounted stock🔥"
-   }
-  ],
-  "💰(199cny) vest down jacket item id:": [
-   {
-    "start": 1798020517.4578173,
-    "first": "111441",
-    "lo": 111439,
-    "hi": 111441,
-    "src": "andymade|🔥Discounted stock🔥"
+    "start": 1798022418.3291457,
+    "first": "1",
+    "lo": null,
+    "hi": null,
+    "src": null
    }
   ]
  },
@@ -41533,7 +41561,8 @@
     "hacoouk/219875",
     "hacoouk/219885",
     "hacoouk/219895",
-    "hacoouk/219905"
+    "hacoouk/219905",
+    "hacoouk/219915"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -42012,7 +42041,8 @@
    ],
    "tg:pandabuysng": [
     "pandabuysng/5095",
-    "pandabuysng/5099"
+    "pandabuysng/5099",
+    "pandabuysng/5102"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:267897002",
@@ -42373,7 +42403,12 @@
     "COSTPRICEBUY/170777",
     "COSTPRICEBUY/170781",
     "COSTPRICEBUY/170785",
-    "COSTPRICEBUY/170789"
+    "COSTPRICEBUY/170789",
+    "COSTPRICEBUY/170802",
+    "COSTPRICEBUY/170806",
+    "COSTPRICEBUY/170811",
+    "COSTPRICEBUY/170814",
+    "COSTPRICEBUY/170818"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:249471750"
@@ -42421,13 +42456,15 @@
     "daubuyfinds/138903",
     "daubuyfinds/138904",
     "daubuyfinds/138910",
-    "daubuyfinds/138919"
+    "daubuyfinds/138919",
+    "daubuyfinds/138926"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112100",
     "hipobuyfindsesp/112109",
     "hipobuyfindsesp/112115",
-    "hipobuyfindsesp/112120"
+    "hipobuyfindsesp/112120",
+    "hipobuyfindsesp/112121"
    ],
    "yupoo:pandazone": [
     "yupoo:pandazone:267909605"
@@ -42675,6 +42712,12 @@
     "cnfansfranca/736577",
     "cnfansfranca/736578",
     "cnfansfranca/736579"
+   ],
+   "tg:hacooeu": [
+    "hacooeu/28971",
+    "hacooeu/28972",
+    "hacooeu/28973",
+    "hacooeu/28974"
    ]
   },
   "sent": [
