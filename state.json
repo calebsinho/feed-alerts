@@ -595,10 +595,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7911920946": 1798001418.0715158,
-  "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1798001418.0715158,
-  "item:weidian:7623493748": 1798001418.0715158,
-  "txt:dior men s underwear boxer briefs with spider logo|price4$": 1798001418.0715158,
   "item:weidian:7629457512": 1798002635.261232,
   "txt:ralph lauren hat|price9.56$": 1798002635.261232,
   "item:weidian:7622171319": 1798002635.261232,
@@ -3215,9 +3211,20 @@
     "124669886",
     "144939112",
     "144938938",
+    "267880577",
+    "267721878",
+    "267719669",
+    "267719128",
+    "267718301",
     "267618614",
     "267630810",
+    "267629214",
+    "267627359",
+    "267627231",
     "267626914",
+    "267626719",
+    "267624161",
+    "267618731",
     "267600401",
     "267353381",
     "267337822",
@@ -3464,18 +3471,7 @@
     "267020035",
     "267019922",
     "267019807",
-    "267019689",
-    "267019593",
-    "267019300",
-    "267019024",
-    "267018052",
-    "267018020",
-    "267017922",
-    "267017864",
-    "267017777",
-    "267017581",
-    "267001798",
-    "267001707"
+    "267019689"
    ],
    "init": true,
    "cats_done": [
@@ -31893,7 +31889,7 @@
      "Weidian Final Sale - the exact pair you'll receive"
     ]
    ],
-   "cats_at": 1797918638.0145075,
+   "cats_at": 1798005044.0553749,
    "seen": [
     "267742178",
     "267741203",
@@ -38803,7 +38799,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 165,
+ "yupoo_cursor": 64,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39076,7 +39072,8 @@
     "oopbuysheets/352171",
     "oopbuysheets/352176",
     "oopbuysheets/352181",
-    "oopbuysheets/352187"
+    "oopbuysheets/352187",
+    "oopbuysheets/352191"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/474766",
@@ -39186,7 +39183,9 @@
     "RepCN/288993",
     "RepCN/288999",
     "RepCN/289005",
-    "RepCN/289010"
+    "RepCN/289010",
+    "RepCN/289016",
+    "RepCN/289022"
    ],
    "tg:dress_and_more": [
     "dress_and_more/475432",
@@ -39260,7 +39259,8 @@
     "kakobuy_officials/325669",
     "kakobuy_officials/325672",
     "kakobuy_officials/325673",
-    "kakobuy_officials/325677"
+    "kakobuy_officials/325677",
+    "kakobuy_officials/325682"
    ],
    "tg:oopbuy": [
     "oopbuy/310935",
@@ -39286,7 +39286,9 @@
     "oopbuy/311050",
     "oopbuy/311056",
     "oopbuy/311062",
-    "oopbuy/311067"
+    "oopbuy/311067",
+    "oopbuy/311073",
+    "oopbuy/311079"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/637363",
@@ -39435,7 +39437,9 @@
     "hoobuy/250831",
     "hoobuy/250837",
     "hoobuy/250843",
-    "hoobuy/250848"
+    "hoobuy/250848",
+    "hoobuy/250854",
+    "hoobuy/250860"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/424682",
@@ -39453,7 +39457,8 @@
     "pandabuyvip/424728",
     "pandabuyvip/424731",
     "pandabuyvip/424735",
-    "pandabuyvip/424738"
+    "pandabuyvip/424738",
+    "pandabuyvip/424742"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43258"
@@ -39627,6 +39632,19 @@
     "hacoouk/219806",
     "hacoouk/219816",
     "hacoouk/219826"
+   ],
+   "yupoo:mook-official": [
+    "yupoo:mook-official:267618731",
+    "yupoo:mook-official:267624161",
+    "yupoo:mook-official:267626719",
+    "yupoo:mook-official:267627231",
+    "yupoo:mook-official:267627359",
+    "yupoo:mook-official:267629214",
+    "yupoo:mook-official:267718301",
+    "yupoo:mook-official:267719128",
+    "yupoo:mook-official:267719669",
+    "yupoo:mook-official:267721878",
+    "yupoo:mook-official:267880577"
    ]
   },
   "sent": [
@@ -39669,7 +39687,10 @@
    "tg:sgtopluxury",
    "tg:joyagoobuy",
    "tg:cnfansvi",
-   "tg:cnfans_hoobuy_find"
+   "tg:cnfans_hoobuy_find",
+   "tg:repcn",
+   "tg:oopbuy",
+   "tg:hoobuy"
   ]
  }
 }
