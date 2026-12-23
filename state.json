@@ -1179,23 +1179,32 @@
    "usd": 9.88,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior Perfume",
+   "link": "https://t.me/pelefinds/4729",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Corteiz Cap",
+   "link": "https://t.me/pelefinds/4733",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:taobao:1110568765730": 1798009820.7304423,
-  "txt:top 175 pants 158 c rt z hoodie trousers 61223505 im 170cm 60kg i wear size m in the photo|¥top175pants158crtzhoodietrousers61223505im170cm60kgiwearsiz": 1798009820.7304423,
-  "item:taobao:1108461895359": 1798009820.7304423,
-  "txt:top 228 pants 198 c rt z jacket trousers 61223506 im 170cm 60kg i wear size m in the photo|¥top228pants198crtzjackettrousers61223506im170cm60kgiwearsiz": 1798009820.7304423,
-  "item:taobao:1111679360099": 1798009820.7304423,
-  "txt:118 choooself t shirt 61223504 im 170cm 60kg i wear size s in the photo|¥118choooselftshirt61223504im170cm60kgiwearsizesinthephotoho": 1798009820.7304423,
-  "txt:26 27 man united windbreaker jackets yupoo|2627manunitedwindbreakerjacketsyupoopremierleaguecheapsoccer": 1798009820.7304423,
-  "txt:26 27 cadiz away kids cheap soccer jerseys yupoo|2627cadizawaykidscheapsoccerjerseysyupoolaligaleaguecheapsoc": 1798009820.7304423,
-  "txt:26 27 girona away kids cheap soccer jerseys yupoo|2627gironaawaykidscheapsoccerjerseysyupoolaligaleaguecheapso": 1798009820.7304423,
-  "txt:26 27 girona third kids cheap soccer jerseys yupoo|2627gironathirdkidscheapsoccerjerseysyupoolaligaleaguecheaps": 1798009820.7304423,
-  "txt:26 27 cruz azul cheap soccer jerseys yupoo|2627cruzazulcheapsoccerjerseysyupoo": 1798009820.7304423,
   "item:weidian:7828615785": 1798009982.544932,
   "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 kakobuy link hipobuy link hoobuy link oopbuy link usfan|price$21": 1798009982.544932,
   "item:weidian:7870115256": 1798009982.544932,
@@ -1247,7 +1256,9 @@
   "item:weidian:7929273227": 1798012840.2802925,
   "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1798012840.2802925,
   "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1798012840.2802925,
-  "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798012840.2802925
+  "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798012840.2802925,
+  "txt:dior perfume|price10$": 1798013423.2926922,
+  "txt:corteiz cap|price9$": 1798013423.2926922
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -1258,7 +1269,7 @@
      "大跳水特价区（处理结束随时更新下架）"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "206445671",
     "179977338",
@@ -1815,8 +1826,25 @@
      "On Sale"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
+    "267900389",
+    "267900338",
+    "267900203",
+    "267900159",
+    "267900117",
+    "267900104",
+    "267900096",
+    "267900087",
+    "267900079",
+    "267900069",
+    "267900058",
+    "267900050",
+    "267900040",
+    "267900030",
+    "267900018",
+    "267900013",
+    "267899372",
     "267898509",
     "267898251",
     "267897888",
@@ -2099,24 +2127,7 @@
     "266088153",
     "266088148",
     "266088141",
-    "266090654",
-    "266091248",
-    "266090210",
-    "266089742",
-    "266088674",
-    "266087973",
-    "266087112",
-    "265922553",
-    "265922546",
-    "265922499",
-    "265922402",
-    "265922338",
-    "265922206",
-    "265922050",
-    "265922023",
-    "265900781",
-    "265900778",
-    "265900662"
+    "266090654"
    ],
    "init": true,
    "cats_done": [],
@@ -2395,7 +2406,7 @@
      "热卖款与特价"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "262936171",
     "262935942",
@@ -2570,7 +2581,7 @@
      "Big 2026 Discount for thanks"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "215950135",
     "215950152",
@@ -2991,7 +3002,7 @@
      "🔥🔥ON SALE!!🔥🔥"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "205622926",
     "120630597",
@@ -3505,7 +3516,7 @@
      "Anti Promo"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "265645291",
     "265645275",
@@ -3826,7 +3837,7 @@
      "🔥SALE"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "251009503",
     "251009488",
@@ -4460,7 +4471,7 @@
      "50% off"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "220548812",
     "220548763",
@@ -4476,6 +4487,7 @@
     "220547936",
     "220547691",
     "223885910",
+    "267902643",
     "265677089",
     "260741341",
     "260732008",
@@ -4610,7 +4622,7 @@
      "New Release 15TH (10% OFF)"
     ]
    ],
-   "cats_at": 1797926447.0101774,
+   "cats_at": 1798013444.9381888,
    "seen": [
     "224931968",
     "266900297",
@@ -7235,6 +7247,15 @@
    ],
    "cats_at": 1797927049.7272692,
    "seen": [
+    "267845876",
+    "267845833",
+    "267845869",
+    "267845850",
+    "267845847",
+    "267845813",
+    "267845805",
+    "267845812",
+    "267845710",
     "267845699",
     "267845694",
     "267845696",
@@ -7346,15 +7367,6 @@
     "265196206",
     "265196182",
     "265196174",
-    "265196176",
-    "265196179",
-    "265196204",
-    "265196217",
-    "264927572",
-    "264927579",
-    "264927561",
-    "264927530",
-    "264927539",
     "253751488",
     "195709789",
     "231900079",
@@ -7475,39 +7487,6 @@
     "213803512",
     "209019205",
     "189470809",
-    "267845842",
-    "267845833",
-    "267845838",
-    "267845824",
-    "267845890",
-    "267845886",
-    "267845877",
-    "267845876",
-    "267845869",
-    "267845862",
-    "267845861",
-    "267845856",
-    "267845850",
-    "267845847",
-    "267845827",
-    "267845821",
-    "267845813",
-    "267845812",
-    "267845810",
-    "267845805",
-    "267845803",
-    "267845710",
-    "267845792",
-    "267845765",
-    "267845801",
-    "267845798",
-    "267845788",
-    "267845782",
-    "267845774",
-    "267845717",
-    "267845708",
-    "267845705",
-    "267845698",
     "263211252",
     "263211237",
     "263211225",
@@ -7521,6 +7500,40 @@
     "212624869",
     "191779779",
     "193738362",
+    "267845842",
+    "267845838",
+    "267845824",
+    "267845890",
+    "267845886",
+    "267845877",
+    "267845862",
+    "267845861",
+    "267845856",
+    "267845827",
+    "267845821",
+    "267845810",
+    "267845803",
+    "267845792",
+    "267845765",
+    "267845801",
+    "267845798",
+    "267845788",
+    "267845782",
+    "267845774",
+    "267845770",
+    "267845767",
+    "267845758",
+    "267845754",
+    "267845744",
+    "267845741",
+    "267845729",
+    "267845752",
+    "267845740",
+    "267845720",
+    "267845717",
+    "267845708",
+    "267845705",
+    "267845698",
     "188664610",
     "233302857",
     "229721205",
@@ -7578,6 +7591,15 @@
     "190831452",
     "190829421",
     "191990880",
+    "265196176",
+    "265196179",
+    "265196204",
+    "265196217",
+    "264927572",
+    "264927579",
+    "264927561",
+    "264927530",
+    "264927539",
     "223054395",
     "223053584",
     "188664569",
@@ -7618,26 +7640,7 @@
     "213011062",
     "211423087",
     "211423092",
-    "220760667",
-    "213877949",
-    "267709741",
-    "267709739",
-    "267709720",
-    "267709730",
-    "267709727",
-    "267709725",
-    "267709723",
-    "267709716",
-    "267709708",
-    "267709706",
-    "267709702",
-    "267709700",
-    "267709697",
-    "267709696",
-    "267709694",
-    "267709691",
-    "267709688",
-    "267709683"
+    "220760667"
    ],
    "init": true,
    "cats_done": [
@@ -10259,6 +10262,23 @@
     "241594649",
     "241594567",
     "240762031",
+    "267902893",
+    "267902885",
+    "267902877",
+    "267902871",
+    "267902865",
+    "267902709",
+    "267902701",
+    "267902698",
+    "267902688",
+    "267902675",
+    "267902669",
+    "267902664",
+    "267902652",
+    "267902646",
+    "267902635",
+    "267902631",
+    "267902623",
     "254653825",
     "254653814",
     "254653809",
@@ -12097,6 +12117,8 @@
     "257143824",
     "257147137",
     "257144330",
+    "267902809",
+    "267902581",
     "267770505",
     "267770404",
     "267770219",
@@ -12118,8 +12140,6 @@
     "267764025",
     "267763842",
     "267763569",
-    "267763375",
-    "267763124",
     "262299678",
     "262269458",
     "261652002",
@@ -12160,6 +12180,8 @@
     "166250033",
     "166249897",
     "166249834",
+    "267763375",
+    "267763124",
     "267762882",
     "267762486",
     "267762266",
@@ -12207,9 +12229,7 @@
     "267679649",
     "267679232",
     "267678844",
-    "267678537",
-    "267678111",
-    "267677741"
+    "267678537"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -39635,7 +39655,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 0,
+ "yupoo_cursor": 200,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -40548,7 +40568,8 @@
     "hacoouk/219836",
     "hacoouk/219846",
     "hacoouk/219856",
-    "hacoouk/219865"
+    "hacoouk/219865",
+    "hacoouk/219875"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -40995,7 +41016,20 @@
    "yupoo:loganhere": [
     "yupoo:loganhere:267897888",
     "yupoo:loganhere:267898251",
-    "yupoo:loganhere:267898509"
+    "yupoo:loganhere:267898509",
+    "yupoo:loganhere:267899372",
+    "yupoo:loganhere:267900013",
+    "yupoo:loganhere:267900018",
+    "yupoo:loganhere:267900030",
+    "yupoo:loganhere:267900040",
+    "yupoo:loganhere:267900050",
+    "yupoo:loganhere:267900058",
+    "yupoo:loganhere:267900069",
+    "yupoo:loganhere:267900079",
+    "yupoo:loganhere:267900087",
+    "yupoo:loganhere:267900096",
+    "yupoo:loganhere:267900104",
+    "yupoo:loganhere:267900117"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1814474",
@@ -41024,7 +41058,11 @@
     "store_premium_replica/187290",
     "store_premium_replica/187296",
     "store_premium_replica/187298",
-    "store_premium_replica/187300"
+    "store_premium_replica/187300",
+    "store_premium_replica/187305",
+    "store_premium_replica/187310",
+    "store_premium_replica/187318",
+    "store_premium_replica/187323"
    ],
    "yupoo:minkang": [
     "yupoo:minkang:267897590",
@@ -41041,6 +41079,36 @@
     "yupoo:minkang:267898163",
     "yupoo:minkang:267898187",
     "yupoo:minkang:267898211"
+   ],
+   "tg:pelefinds": [
+    "pelefinds/4729",
+    "pelefinds/4733",
+    "pelefinds/4737"
+   ],
+   "yupoo:repsbrothers": [
+    "yupoo:repsbrothers:267902643"
+   ],
+   "yupoo:abcmart": [
+    "yupoo:abcmart:267902623",
+    "yupoo:abcmart:267902631",
+    "yupoo:abcmart:267902635",
+    "yupoo:abcmart:267902646",
+    "yupoo:abcmart:267902652",
+    "yupoo:abcmart:267902664",
+    "yupoo:abcmart:267902669",
+    "yupoo:abcmart:267902675",
+    "yupoo:abcmart:267902688",
+    "yupoo:abcmart:267902698",
+    "yupoo:abcmart:267902701",
+    "yupoo:abcmart:267902709",
+    "yupoo:abcmart:267902865",
+    "yupoo:abcmart:267902871",
+    "yupoo:abcmart:267902877",
+    "yupoo:abcmart:267902885"
+   ],
+   "yupoo:andyrep": [
+    "yupoo:andyrep:267902581",
+    "yupoo:andyrep:267902809"
    ]
   },
   "sent": [
@@ -41075,7 +41143,8 @@
    "tg:pandabuysng",
    "yupoo:hotclubjersey",
    "tg:lovegobuyf",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:pelefinds"
   ],
   "blocked": [
    "yupoo:copyaaa",
@@ -41111,7 +41180,9 @@
    "yupoo:sinoshirt",
    "yupoo:rainbowreps",
    "tg:kakobuy_officials",
-   "tg:pandabuyvip"
+   "tg:pandabuyvip",
+   "yupoo:loganhere",
+   "yupoo:abcmart"
   ]
  }
 }
