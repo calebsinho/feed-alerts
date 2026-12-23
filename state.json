@@ -3569,30 +3569,22 @@
    "usd": 28.01,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "AC price：188CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/229408794?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 28.01,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798056632.214464,
-  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798056632.214464,
-  "item:weidian:7935983869": 1798056970.502464,
-  "txt:dar dar ticle hellstar studios corteiz enfants riches deprimes purple brand rick owens drkshdw hoodie jeans price 6 hipobuy |price€6": 1798056970.502464,
-  "item:weidian:7939028022": 1798056970.502464,
-  "txt:dar dar ticle purple brand jeans price 15 hipobuy link usfans link kakobuy link 25 descuento aqui |price€15": 1798056970.502464,
-  "item:weidian:7810086065": 1798056970.502464,
-  "txt:dar dar ticle asics onitsuka tiger mexico 66 sneakers shoes price 15 hipobuy link usfans link kakobuy link 25 descuento aqui|price€15": 1798056970.502464,
-  "item:weidian:7855585723": 1798056970.502464,
-  "txt:dar dar ticle burberry ralph lauren moncler nike corteiz essentials hoodie pants set suit price 3 hipobuy link usfans link k|price€3": 1798056970.502464,
-  "item:weidian:7866354895": 1798056970.502464,
-  "txt:dar dar ticle c p company ralph lauren canada goose moncler burberry parajumpers puffer down jackets price 14 hipobuy link u|price€14": 1798056970.502464,
-  "item:weidian:7316139139": 1798056970.502464,
-  "txt:new balance miu 530 204 530 550 9060 327 2002r 990 v3 minimus m10 sneakers casual shoes running shoes|prix22.68$": 1798056970.502464,
-  "item:weidian:7848131915": 1798057219.1583188,
-  "txt:dar dar ticle syna world x nike angel palm celine philip plein hoodie suits price 12 hipobuy link usfans link kakobuy link 2|price€12": 1798057219.1583188,
-  "item:weidian:7938246288": 1798057219.1583188,
-  "txt:dar dar ticle christian louboutin lanvin alexander mcqueen dior sneakers collection price 12 hipobuy link usfans link kakobu|price€12": 1798057219.1583188,
   "item:weidian:7925643670": 1798058415.8670964,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798058415.8670964,
   "item:weidian:7918253024": 1798059017.4720533,
@@ -3608,7 +3600,9 @@
   "item:weidian:7886790204": 1798059575.3631296,
   "txt:universal top find|price15$": 1798059575.3631296,
   "item:weidian:7938351866": 1798059742.5595386,
-  "txt:bg price 188cny|bgprice188cnydiscountedproductsnorefundnoexchange": 1798059742.5595386
+  "txt:bg price 188cny|bgprice188cnydiscountedproductsnorefundnoexchange": 1798059742.5595386,
+  "item:weidian:7936091785": 1798060835.530136,
+  "txt:ac price 188cny|acprice188cnydiscountedproductsnorefundnoexchange": 1798060835.530136
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -10162,6 +10156,7 @@
    ],
    "cats_at": 1798014059.0015259,
    "seen": [
+    "229408794",
     "145489468",
     "223262870",
     "223263595",
@@ -42178,7 +42173,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 173,
+ "yupoo_cursor": 134,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -45212,7 +45207,8 @@
    "yupoo:thethunder": [
     "yupoo:thethunder:223435958",
     "yupoo:thethunder:223436794",
-    "yupoo:thethunder:145489468"
+    "yupoo:thethunder:145489468",
+    "yupoo:thethunder:229408794"
    ]
   },
   "sent": [
