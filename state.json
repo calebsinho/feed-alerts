@@ -2079,6 +2079,36 @@
    "usd": 17.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68156",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68162",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.8,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior down jacketsDior down vestDIOR sweater",
+   "link": "https://t.me/pandabuyfind/1312520",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.63,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2137,7 +2167,13 @@
   "txt:dior hoodie|price17.50$": 1798023017.897999,
   "item:weidian:7929325883": 1798023017.897999,
   "txt:article  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |price15.34$": 1798023017.897999,
-  "txt:moncler canada goose burberry the north face prada down jacket vest coat|pricecny¥13017$": 1798023017.897999
+  "txt:moncler canada goose burberry the north face prada down jacket vest coat|pricecny¥13017$": 1798023017.897999,
+  "item:weidian:7938574602": 1798023255.6949942,
+  "txt:  item burberry yeezy and balenciaga slides price 10 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price10.8$": 1798023255.6949942,
+  "item:weidian:7935572377": 1798023255.6949942,
+  "txt:  item kaws figure premium home collection price 6 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price6.8$": 1798023255.6949942,
+  "item:weidian:7832310125": 1798023255.6949942,
+  "txt:dior down jacketsdior down vestdior sweater|price15.63$": 1798023255.6949942
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -35050,6 +35086,7 @@
     "259071099",
     "259197750",
     "259189380",
+    "267489321",
     "267651333",
     "267647055",
     "267647048",
@@ -40637,7 +40674,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 14,
+ "yupoo_cursor": 214,
  "tandas": {
   "nike air force": [
    {
@@ -42140,7 +42177,8 @@
     "haulvault/1483123"
    ],
    "yupoo:tophotfashion": [
-    "yupoo:tophotfashion:264352179"
+    "yupoo:tophotfashion:264352179",
+    "yupoo:tophotfashion:267489321"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:267897888",
@@ -42680,7 +42718,8 @@
     "canfansoopbuy/7468"
    ],
    "tg:enlaces_hacoo": [
-    "enlaces_hacoo/38766"
+    "enlaces_hacoo/38766",
+    "enlaces_hacoo/38767"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:267916149",
