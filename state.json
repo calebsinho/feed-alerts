@@ -3669,6 +3669,16 @@
    "usd": 6.37,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/193908",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.56,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3678,7 +3688,9 @@
   "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798066234.6720374,
   "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798066234.6720374,
   "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798068017.8971403,
-  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798068017.8971403
+  "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798068017.8971403,
+  "item:weidian:7906928514": 1798069218.2841547,
+  "txt:darticle|price€8": 1798069218.2841547
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -42250,7 +42262,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 71,
+ "yupoo_cursor": 32,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44400,7 +44412,15 @@
     "daubarfinds/193904",
     "daubarfinds/193905",
     "daubarfinds/193906",
-    "daubarfinds/193907"
+    "daubarfinds/193907",
+    "daubarfinds/193908",
+    "daubarfinds/193909",
+    "daubarfinds/193910",
+    "daubarfinds/193911",
+    "daubarfinds/193912",
+    "daubarfinds/193913",
+    "daubarfinds/193914",
+    "daubarfinds/193915"
    ],
    "tg:alphafinds": [
     "AlphaFinds/444322",
@@ -45495,7 +45515,8 @@
    "tg:enlaces_hacoo",
    "tg:repplug1",
    "tg:borgfinds",
-   "tg:compartiendolinkshacoo"
+   "tg:compartiendolinkshacoo",
+   "tg:daubarfinds"
   ]
  }
 }
