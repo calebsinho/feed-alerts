@@ -1,5 +1,16 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "AirPods Pro 5 Air pods/ Airpods pro / AirPods2 / AirPods4 / AirPods Max/JBL Filp 7 /earphone/headphone /Apple Watch/Samsung Galaxy Watch Ultra",
+   "link": "https://t.me/hoobuyofficial/248221",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.35,
+   "wish": false,
+   "real": true
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
@@ -18,7 +29,9 @@
   "txt:bullfinds|price9.9€": 1797986419.6390753,
   "txt:deepfinds|price9.8€": 1797987018.6249363,
   "txt:deepfinds|price9.6€": 1797987018.6249363,
-  "txt:deepfinds|price6.6€": 1797987018.6249363
+  "txt:deepfinds|price6.6€": 1797987018.6249363,
+  "item:weidian:7911920946": 1797989417.6928725,
+  "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1797989417.6928725
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -31365,6 +31378,7 @@
     "74550443",
     "74550436",
     "74550426",
+    "267848654",
     "267591965",
     "267309699",
     "267309623",
@@ -38034,7 +38048,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 67,
+ "yupoo_cursor": 28,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -38867,7 +38881,8 @@
     "Borgfind/1460",
     "Borgfind/1461",
     "Borgfind/1462",
-    "Borgfind/1463"
+    "Borgfind/1463",
+    "Borgfind/1464"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2121",
@@ -38887,7 +38902,8 @@
     "cnfans_repscommunity/2135",
     "cnfans_repscommunity/2136",
     "cnfans_repscommunity/2137",
-    "cnfans_repscommunity/2138"
+    "cnfans_repscommunity/2138",
+    "cnfans_repscommunity/2139"
    ],
    "tg:borgfinds": [
     "borgfinds/927701",
@@ -40510,7 +40526,13 @@
     "hoobuyofficial/248158",
     "hoobuyofficial/248159",
     "hoobuyofficial/248160",
-    "hoobuyofficial/248161"
+    "hoobuyofficial/248161",
+    "hoobuyofficial/248220",
+    "hoobuyofficial/248221",
+    "hoobuyofficial/248222",
+    "hoobuyofficial/248226",
+    "hoobuyofficial/248230",
+    "hoobuyofficial/248235"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:267617673",
@@ -40864,6 +40886,9 @@
     "cnfansfinds9/250380",
     "cnfansfinds9/250384",
     "cnfansfinds9/250385"
+   ],
+   "yupoo:suplook": [
+    "yupoo:suplook:267848654"
    ]
   },
   "sent": [
@@ -40930,7 +40955,8 @@
    "yupoo:thethunder",
    "tg:hoobuy_links",
    "tg:hoobuyfinds5",
-   "tg:bullfinds"
+   "tg:bullfinds",
+   "tg:hoobuyofficial"
   ],
   "blocked": [
    "yupoo:deateath",
