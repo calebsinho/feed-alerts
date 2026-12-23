@@ -3489,14 +3489,22 @@
    "usd": 12.84,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/202",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798054397.1873527,
-  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798054397.1873527,
   "txt:apple airpods max auriculares|appleairpodsmaxauricularesdesde30€10colores": 1798055417.1713398,
   "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798056632.214464,
   "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798056632.214464,
@@ -3515,7 +3523,9 @@
   "item:weidian:7848131915": 1798057219.1583188,
   "txt:dar dar ticle syna world x nike angel palm celine philip plein hoodie suits price 12 hipobuy link usfans link kakobuy link 2|price€12": 1798057219.1583188,
   "item:weidian:7938246288": 1798057219.1583188,
-  "txt:dar dar ticle christian louboutin lanvin alexander mcqueen dior sneakers collection price 12 hipobuy link usfans link kakobu|price€12": 1798057219.1583188
+  "txt:dar dar ticle christian louboutin lanvin alexander mcqueen dior sneakers collection price 12 hipobuy link usfans link kakobu|price€12": 1798057219.1583188,
+  "item:weidian:7925643670": 1798058415.8670964,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798058415.8670964
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -12477,6 +12487,8 @@
     "179775289",
     "179775268",
     "187552905",
+    "267974294",
+    "267974144",
     "267951059",
     "267701409",
     "267701258",
@@ -12498,8 +12510,6 @@
     "266582532",
     "266581600",
     "266581421",
-    "266488556",
-    "266173521",
     "228926831",
     "228731456",
     "227355851",
@@ -12549,6 +12559,8 @@
     "267902664",
     "267902652",
     "267902646",
+    "266488556",
+    "266173521",
     "266173319",
     "267902635",
     "267902631",
@@ -42080,7 +42092,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 129,
+ "yupoo_cursor": 90,
  "tandas": {
   "new balance miu×530 204 530 550 9060 327 r 990 v3 minimus m10 sneakers casual shoes running shoes": [
    {
@@ -43052,7 +43064,8 @@
     "Borgfind/1476",
     "Borgfind/1477",
     "Borgfind/1478",
-    "Borgfind/1479"
+    "Borgfind/1479",
+    "Borgfind/1480"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2141",
@@ -43068,7 +43081,8 @@
     "cnfans_repscommunity/2151",
     "cnfans_repscommunity/2152",
     "cnfans_repscommunity/2153",
-    "cnfans_repscommunity/2154"
+    "cnfans_repscommunity/2154",
+    "cnfans_repscommunity/2155"
    ],
    "tg:borgfinds": [
     "borgfinds/927731",
@@ -43094,7 +43108,8 @@
     "borgfinds/927751",
     "borgfinds/927752",
     "borgfinds/927753",
-    "borgfinds/927754"
+    "borgfinds/927754",
+    "borgfinds/927755"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:267862010",
@@ -45108,6 +45123,9 @@
     "thecnfindz/1169",
     "thecnfindz/1170",
     "thecnfindz/1171"
+   ],
+   "tg:ganguillas": [
+    "ganguillas/8672"
    ]
   },
   "sent": [
