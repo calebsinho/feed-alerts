@@ -3389,6 +3389,36 @@
    "usd": 9.59,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chaqueta de Lana Canadá Goose",
+   "link": "https://t.me/canfansoopbuy/7455",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.04,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gafas Miu Miu Elegantes",
+   "link": "https://t.me/canfansoopbuy/7460",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.05,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Franca Camiseta Stone Island",
+   "link": "https://t.me/DavidTheTester/2278",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.23,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3396,7 +3426,10 @@
  "paused": false,
  "recent": {
   "txt:universal top find|price12.82$": 1797982820.7563262,
-  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797983417.6482127
+  "txt:trendy carhartt camiseta|trendycarharttcamisetacarharttts,carharttcamiseta,tscarhartt": 1797983417.6482127,
+  "txt:chaqueta de lana canada goose|chaquetadelanacanadagoosegorrocanadagoose,gorrostoneisland,l": 1797985819.8275802,
+  "txt:gafas miu miu elegantes|gafasmiumiuelegantesgafassolmiu,miumiugafas,gafasmiu,miugafa": 1797985819.8275802,
+  "txt:franca camiseta stone island|francacamisetastoneislandcamisetaalgodon,stoneisland,camiset": 1797985819.8275802
  },
  "last_summary": "2026-12-21",
  "yupoo": {
@@ -41410,7 +41443,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 101,
+ "yupoo_cursor": 62,
  "tandas": {},
  "flood": {
   "day": "2026-12-22",
@@ -44020,7 +44053,9 @@
     "Haaco90/1311",
     "Haaco90/1312",
     "Haaco90/1313",
-    "Haaco90/1314"
+    "Haaco90/1314",
+    "Haaco90/1315",
+    "Haaco90/1316"
    ],
    "tg:cnfansuniversal": [
     "cnfansuniversal/750068",
