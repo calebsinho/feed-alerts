@@ -1479,14 +1479,22 @@
    "usd": 8.99,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/76900",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 25.77,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1798012219.8841288,
-  "txt:ralph lauren nike prada moncler casablance burberry t shirt tee polo 1 1 top quality|ralphlaurennikepradamonclercasablanceburberrytshirtteepolo11": 1798012219.8841288,
   "item:weidian:7937348406": 1798012840.2802925,
   "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798012840.2802925,
   "item:weidian:7934392483": 1798012840.2802925,
@@ -1567,7 +1575,9 @@
   "item:weidian:7913138831": 1798015819.009869,
   "txt:sudadera moncler sudadera con capucha cardigan con cremallera sueteres camisas pantalones chaquetas acolchadas de plumas sueter de punto chale|price12.74$": 1798015819.009869,
   "item:weidian:7913126391": 1798015819.009869,
-  "txt:louis vuitton lv neo petit damier beanie arc teryx bird head toque burberry logo intarsia cashmere|price8.99$": 1798015819.009869
+  "txt:louis vuitton lv neo petit damier beanie arc teryx bird head toque burberry logo intarsia cashmere|price8.99$": 1798015819.009869,
+  "item:weidian:7771349612": 1798016422.4333143,
+  "txt:articolo|price$25.77": 1798016422.4333143
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -3649,7 +3659,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1797928469.9037158,
+   "cats_at": 1798016442.4473364,
    "seen": [
     "215181711",
     "257573210",
@@ -10571,6 +10581,8 @@
     "241594649",
     "241594567",
     "240762031",
+    "267909800",
+    "267909797",
     "267908724",
     "267908698",
     "267908694",
@@ -28949,6 +28961,7 @@
     "243428984",
     "241016938",
     "241129866",
+    "267909605",
     "248609716",
     "241129832",
     "266002566",
@@ -39968,7 +39981,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 150,
+ "yupoo_cursor": 76,
  "tandas": {
   "¥148 / no. -379wm": [
    {
@@ -40772,7 +40785,8 @@
     "hypeallie/781500",
     "hypeallie/781505",
     "hypeallie/781510",
-    "hypeallie/781515"
+    "hypeallie/781515",
+    "hypeallie/781520"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:267762043",
@@ -41120,7 +41134,15 @@
     "globalfind/615213",
     "globalfind/615216",
     "globalfind/615218",
-    "globalfind/615219"
+    "globalfind/615219",
+    "globalfind/615270",
+    "globalfind/615275",
+    "globalfind/615280",
+    "globalfind/615284",
+    "globalfind/615285",
+    "globalfind/615289",
+    "globalfind/615290",
+    "globalfind/615292"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:267887508",
@@ -41146,7 +41168,12 @@
     "w2cFinds/935357",
     "w2cFinds/935361",
     "w2cFinds/935365",
-    "w2cFinds/935369"
+    "w2cFinds/935369",
+    "w2cFinds/935373",
+    "w2cFinds/935377",
+    "w2cFinds/935381",
+    "w2cFinds/935385",
+    "w2cFinds/935389"
    ],
    "yupoo:351164": [
     "yupoo:351164:267889963",
@@ -41656,6 +41683,23 @@
     "AlphaFinds/444339",
     "AlphaFinds/444340",
     "AlphaFinds/444341"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/76890",
+    "tiagoxfinds/76892",
+    "tiagoxfinds/76896",
+    "tiagoxfinds/76900",
+    "tiagoxfinds/76904",
+    "tiagoxfinds/76907"
+   ],
+   "tg:daubuyfinds": [
+    "daubuyfinds/138903"
+   ],
+   "tg:hipobuyfindsesp": [
+    "hipobuyfindsesp/112100"
+   ],
+   "yupoo:pandazone": [
+    "yupoo:pandazone:267909605"
    ]
   },
   "sent": [
@@ -41699,7 +41743,8 @@
    "tg:generalfind",
    "tg:allchinabuyfinds",
    "yupoo:windvane168",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:tiagoxfinds"
   ],
   "blocked": [
    "yupoo:copyaaa",
