@@ -649,6 +649,86 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/171930",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402960",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402961",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.08,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/402962",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.61,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RL/Ralph Lauren/Nike/ESS/Essential/LAC/Lacpste/Corteiz/Alo Yoga/Moncler Pants Trousers Sweatpants Joggers Wide-leg Pants",
+   "link": "https://t.me/ModernLuxury1/344974",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Supreme × Umbro Jordan pants sweatpants shorts short sleeves t-shirt tee Hoodie sweatshirt Zipper cardigan windproof full zip jacket wool sweater coat",
+   "link": "https://t.me/ModernLuxury1/344975",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 18.08,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chrome hearts belts (40 styles)",
+   "link": "https://t.me/ModernLuxury1/344979",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.86,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chrome Hearts Dior Ralph Lauren Stone Island Hoodie（ TOP 1:1 Top quality）",
+   "link": "https://t.me/ModernLuxury1/344981",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.2,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -664,7 +744,19 @@
   "item:weidian:7907465409": 1798007427.0602715,
   "txt:repshub  repshub official store product chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry |repshubofficialstoreproductchanelthenorthfacecanadagooseloui": 1798007427.0602715,
   "txt:hl77a40新品发售 爱马仕皮绳手环最新款纯手工皮材质档次更高明星同款anger forest系列爱马仕手链 经典款系列18k金手链手绳 细节对版做旧处理 非市面沙面版型 这款一直在|hl77a40angerforest18k": 1798007427.0602715,
-  "txt:hl77a50新品发售 爱马仕皮绳手环最新款纯手工皮材质档次更高明星同款anger forest系列爱马仕手链 经典款系列18k金手链手绳 细节对版做旧处理 非市面沙面版型 这款一直在|hl77a50angerforest18k": 1798007427.0602715
+  "txt:hl77a50新品发售 爱马仕皮绳手环最新款纯手工皮材质档次更高明星同款anger forest系列爱马仕手链 经典款系列18k金手链手绳 细节对版做旧处理 非市面沙面版型 这款一直在|hl77a50angerforest18k": 1798007427.0602715,
+  "item:weidian:7824845281": 1798008019.46277,
+  "txt:repshub  repshub official store product calvin klein underwear offer price 5 usfans link kakobuy link oopbuy link any trouble fo|repshubofficialstoreproductcalvinkleinunderwearofferprice5$u": 1798008019.46277,
+  "item:weidian:7932705299": 1798008019.46277,
+  "txt:article  article rl ralph lauren nike ess essential lac lacpste corteiz alo yoga moncler pants trousers sweatpants joggers wide |price10$": 1798008019.46277,
+  "item:weidian:7935743548": 1798008019.46277,
+  "txt:article  article supreme umbro jordan pants sweatpants shorts short sleeves t shirt tee hoodie sweatshirt zipper cardigan windpr|price18.08$": 1798008019.46277,
+  "item:weidian:7932687551": 1798008019.46277,
+  "txt:article  article ralph lauren hoodie zip hoodie pants sweater v neck sweater zip sweater full zip sweater set price 14 61 litbuy|price14.61$": 1798008019.46277,
+  "txt:rl ralph lauren nike ess essential lac lacpste corteiz alo yoga moncler pants trousers sweatpants joggers wide leg pants|price10$": 1798008019.46277,
+  "txt:supreme umbro jordan pants sweatpants shorts short sleeves t shirt tee hoodie sweatshirt zipper cardigan windproof full zip jacket wool sweater coat|price18.08$": 1798008019.46277,
+  "txt:chrome hearts belts 40 styles|price8.86$": 1798008019.46277,
+  "txt:chrome hearts dior ralph lauren stone island hoodie top 1 1 top quality|price$16.2": 1798008019.46277
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -1829,6 +1921,7 @@
     "245105006",
     "245804695",
     "211462610",
+    "267887508",
     "267629147",
     "267486556",
     "267486276",
@@ -38882,7 +38975,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 82,
+ "yupoo_cursor": 43,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -39161,7 +39254,10 @@
     "oopbuysheets/352201",
     "oopbuysheets/352211",
     "oopbuysheets/352216",
-    "oopbuysheets/352226"
+    "oopbuysheets/352226",
+    "oopbuysheets/352236",
+    "oopbuysheets/352244",
+    "oopbuysheets/352252"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/474766",
@@ -39352,7 +39448,8 @@
     "kakobuy_officials/325686",
     "kakobuy_officials/325690",
     "kakobuy_officials/325694",
-    "kakobuy_officials/325697"
+    "kakobuy_officials/325697",
+    "kakobuy_officials/325702"
    ],
    "tg:oopbuy": [
     "oopbuy/310935",
@@ -39554,7 +39651,8 @@
     "pandabuyvip/424744",
     "pandabuyvip/424747",
     "pandabuyvip/424749",
-    "pandabuyvip/424752"
+    "pandabuyvip/424752",
+    "pandabuyvip/424756"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43258",
@@ -39752,7 +39850,8 @@
     "hacoouk/219806",
     "hacoouk/219816",
     "hacoouk/219826",
-    "hacoouk/219836"
+    "hacoouk/219836",
+    "hacoouk/219846"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -39786,7 +39885,12 @@
     "kakobuy/121877",
     "kakobuy/121881",
     "kakobuy/121885",
-    "kakobuy/121889"
+    "kakobuy/121889",
+    "kakobuy/121905",
+    "kakobuy/121909",
+    "kakobuy/121913",
+    "kakobuy/121917",
+    "kakobuy/121921"
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:267874825"
@@ -39808,7 +39912,13 @@
     "PandaBuy_buy_finds_italia/1308154",
     "PandaBuy_buy_finds_italia/1308155",
     "PandaBuy_buy_finds_italia/1308159",
-    "PandaBuy_buy_finds_italia/1308160"
+    "PandaBuy_buy_finds_italia/1308160",
+    "PandaBuy_buy_finds_italia/1308168",
+    "PandaBuy_buy_finds_italia/1308178",
+    "PandaBuy_buy_finds_italia/1308179",
+    "PandaBuy_buy_finds_italia/1308185",
+    "PandaBuy_buy_finds_italia/1308191",
+    "PandaBuy_buy_finds_italia/1308192"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1295214",
@@ -39826,7 +39936,17 @@
     "HOOBUY_BUY_TOP_FINDS/1295252",
     "HOOBUY_BUY_TOP_FINDS/1295253",
     "HOOBUY_BUY_TOP_FINDS/1295254",
-    "HOOBUY_BUY_TOP_FINDS/1295255"
+    "HOOBUY_BUY_TOP_FINDS/1295255",
+    "HOOBUY_BUY_TOP_FINDS/1295257",
+    "HOOBUY_BUY_TOP_FINDS/1295266",
+    "HOOBUY_BUY_TOP_FINDS/1295267",
+    "HOOBUY_BUY_TOP_FINDS/1295268",
+    "HOOBUY_BUY_TOP_FINDS/1295269",
+    "HOOBUY_BUY_TOP_FINDS/1295273",
+    "HOOBUY_BUY_TOP_FINDS/1295274",
+    "HOOBUY_BUY_TOP_FINDS/1295275",
+    "HOOBUY_BUY_TOP_FINDS/1295276",
+    "HOOBUY_BUY_TOP_FINDS/1295277"
    ],
    "tg:ericwatch": [
     "ericwatch/2023",
@@ -39839,11 +39959,17 @@
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/171920",
-    "USFANS_OOPBUY_LITBUY/171921"
+    "USFANS_OOPBUY_LITBUY/171921",
+    "USFANS_OOPBUY_LITBUY/171922",
+    "USFANS_OOPBUY_LITBUY/171930",
+    "USFANS_OOPBUY_LITBUY/171931"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156733",
-    "CNFans_Official_Channel/156734"
+    "CNFans_Official_Channel/156734",
+    "CNFans_Official_Channel/156735",
+    "CNFans_Official_Channel/156743",
+    "CNFans_Official_Channel/156744"
    ],
    "tg:china_buyer_luxe_replica": [
     "china_buyer_luxe_replica/132451"
@@ -39873,6 +39999,40 @@
     "yupoo:akdingji:267721640",
     "yupoo:akdingji:267721691",
     "yupoo:akdingji:267857404"
+   ],
+   "tg:goodrepsfinds": [
+    "goodrepsfinds/402953",
+    "goodrepsfinds/402954",
+    "goodrepsfinds/402955",
+    "goodrepsfinds/402956",
+    "goodrepsfinds/402957",
+    "goodrepsfinds/402958",
+    "goodrepsfinds/402959",
+    "goodrepsfinds/402960",
+    "goodrepsfinds/402961",
+    "goodrepsfinds/402962"
+   ],
+   "tg:modernluxury1": [
+    "ModernLuxury1/344972",
+    "ModernLuxury1/344973",
+    "ModernLuxury1/344974",
+    "ModernLuxury1/344975",
+    "ModernLuxury1/344976",
+    "ModernLuxury1/344977",
+    "ModernLuxury1/344978",
+    "ModernLuxury1/344979",
+    "ModernLuxury1/344980",
+    "ModernLuxury1/344981"
+   ],
+   "tg:globalfind": [
+    "globalfind/615160",
+    "globalfind/615164",
+    "globalfind/615169",
+    "globalfind/615173",
+    "globalfind/615177"
+   ],
+   "yupoo:yunnan0594": [
+    "yupoo:yunnan0594:267887508"
    ]
   },
   "sent": [
@@ -39894,7 +40054,9 @@
    "tg:findslovegobuyy97",
    "tg:cssbuyfinds",
    "tg:usfans_oopbuy_litbuy",
-   "yupoo:huali-1837"
+   "yupoo:huali-1837",
+   "tg:goodrepsfinds",
+   "tg:modernluxury1"
   ],
   "blocked": [
    "yupoo:copyaaa",
@@ -39922,7 +40084,8 @@
    "tg:cnfans_hoobuy_find",
    "tg:repcn",
    "tg:oopbuy",
-   "tg:hoobuy"
+   "tg:hoobuy",
+   "tg:hoobuy_buy_top_finds"
   ]
  }
 }
