@@ -2669,6 +2669,26 @@
    "usd": 8.11,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89087",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89093",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.8,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2708,7 +2728,11 @@
   "txt:rolex carteir casio g shock pp patek philippe nautilus rm richard mille omega watch wristwatch mechanical watch quartz watch automatic watc|rolexcarteircasiogshockpppatekphilippenautilusrmrichardmille": 1798032631.0765016,
   "item:weidian:7929374253": 1798032631.0765016,
   "txt:stone island ralph lauren polo hoodie half zip sweatshirt|stoneislandralphlaurenpolohoodiehalfzipsweatshirt12.66$lienl": 1798032631.0765016,
-  "txt:essentials hoodie t shirt shorts pants sets 40 styles|price7.58€": 1798032850.404805
+  "txt:essentials hoodie t shirt shorts pants sets 40 styles|price7.58€": 1798032850.404805,
+  "item:weidian:7938574602": 1798033217.0780437,
+  "txt:  item burberry yeezy and balenciaga slides price 10 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price10.8$": 1798033217.0780437,
+  "item:weidian:7935572377": 1798033217.0780437,
+  "txt:  item kaws figure premium home collection price 6 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price6.8$": 1798033217.0780437
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -10149,6 +10173,9 @@
     "255240340",
     "255239954",
     "255239423",
+    "267939925",
+    "267939782",
+    "267938977",
     "266930416",
     "266928932",
     "266298330",
@@ -10169,9 +10196,6 @@
     "238874721",
     "238871916",
     "236785965",
-    "236784854",
-    "236784370",
-    "236773835",
     "187257780",
     "187257598",
     "187257361",
@@ -10220,7 +10244,10 @@
     "115296961",
     "115296746",
     "115296401",
-    "115295634"
+    "115295634",
+    "236784854",
+    "236784370",
+    "236773835"
    ],
    "cats_done": [
     "Inventory clearance"
@@ -32191,6 +32218,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "267939805",
     "267938982",
     "267938405",
     "267938117",
@@ -32213,7 +32241,6 @@
     "267696805",
     "267696685",
     "267696508",
-    "267696321",
     "190833797",
     "183049891",
     "183049563",
@@ -32274,6 +32301,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267696321",
     "267696176",
     "267696022",
     "267695843",
@@ -32471,8 +32499,7 @@
     "267255615",
     "267252637",
     "267250985",
-    "267250272",
-    "267248766"
+    "267250272"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41239,7 +41266,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 116,
+ "yupoo_cursor": 48,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -42230,7 +42257,8 @@
     "hacoouk/219935",
     "hacoouk/219943",
     "hacoouk/219948",
-    "hacoouk/219958"
+    "hacoouk/219958",
+    "hacoouk/219968"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267618731",
@@ -43725,10 +43753,16 @@
     "yupoo:repsunofficial:267937710",
     "yupoo:repsunofficial:267938117",
     "yupoo:repsunofficial:267938405",
-    "yupoo:repsunofficial:267938982"
+    "yupoo:repsunofficial:267938982",
+    "yupoo:repsunofficial:267939805"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6842"
+   ],
+   "yupoo:13714543537": [
+    "yupoo:13714543537:267938977",
+    "yupoo:13714543537:267939782",
+    "yupoo:13714543537:267939925"
    ]
   },
   "sent": [
@@ -43788,7 +43822,8 @@
    "tg:cnfansfranca",
    "tg:borgfind",
    "tg:usfansfindofficial",
-   "tg:hipobuyfindsesp"
+   "tg:hipobuyfindsesp",
+   "tg:cnfans_findsss"
   ],
   "blocked": [
    "yupoo:copyaaa",
