@@ -3629,6 +3629,26 @@
    "usd": 4.54,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Camiseta Carhartt",
+   "link": "https://t.me/hacoofam/3810",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.05,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Pulsera Elegante Mujer",
+   "link": "https://t.me/hacoofam/3814",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.95,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3638,7 +3658,9 @@
   "txt:calcetines adidas|calcetinesadidas6€": 1798063222.0279195,
   "txt:calvin klein briefs|price5$": 1798063222.0279195,
   "txt:chaqueta lana the north face|chaquetalanathenorthfacegorrolana,gorroinvierno,tnfgorro,gor": 1798063836.5088844,
-  "txt:calido gorro moncler|calidogorromonclermonclertricotin,gorroinvierno,monclergorro": 1798063836.5088844
+  "txt:calido gorro moncler|calidogorromonclermonclertricotin,gorroinvierno,monclergorro": 1798063836.5088844,
+  "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798066234.6720374,
+  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798066234.6720374
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -42210,7 +42232,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 201,
+ "yupoo_cursor": 66,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44633,7 +44655,8 @@
     "allreplica/12505",
     "allreplica/12506",
     "allreplica/12507",
-    "allreplica/12508"
+    "allreplica/12508",
+    "allreplica/12509"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:267912657"
