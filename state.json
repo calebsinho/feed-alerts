@@ -2689,18 +2689,42 @@
    "usd": 6.8,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Balenciaga Fur Slides",
+   "link": "https://t.me/Borgfind/1472",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 27.69,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard",
+   "link": "https://t.me/cssbuyfinds/513693",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hermes Louis Vuitton Gucci AMIRI Diesel",
+   "link": "https://t.me/cssbuyfinds/513695",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7822175575": 1798029630.5523446,
-  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798029630.5523446,
-  "item:weidian:7809558483": 1798029630.5523446,
-  "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798029630.5523446,
-  "item:weidian:7907904199": 1798029630.5523446,
-  "txt:apple watch full range|price$6": 1798029630.5523446,
   "item:weidian:7238763566": 1798030824.0880592,
   "txt:palm angels cap|price$7": 1798030824.0880592,
   "item:weidian:7688796673": 1798031419.431813,
@@ -2732,7 +2756,12 @@
   "item:weidian:7938574602": 1798033217.0780437,
   "txt:  item burberry yeezy and balenciaga slides price 10 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price10.8$": 1798033217.0780437,
   "item:weidian:7935572377": 1798033217.0780437,
-  "txt:  item kaws figure premium home collection price 6 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price6.8$": 1798033217.0780437
+  "txt:  item kaws figure premium home collection price 6 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price6.8$": 1798033217.0780437,
+  "txt:balenciaga fur slides|price$27.69": 1798033818.985107,
+  "item:weidian:7854579066": 1798033818.985107,
+  "txt:goyard goyard dior louis vuitton lv hermes gucci bags cssbuy kakobuy 21 high version top version |goyarddiorlouisvuittonlvhermesguccibagscssbuykakobuy21$highv": 1798033818.985107,
+  "item:weidian:7870318740": 1798033818.985107,
+  "txt:hermes louis vuitton gucci amiri diesel|hermeslouisvuittongucciamiridieselbalenciagaferragamoburberr": 1798033818.985107
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -22466,6 +22495,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "267940958",
     "267691750",
     "267691198",
     "267690580",
@@ -41266,7 +41296,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 48,
+ "yupoo_cursor": 9,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -43404,7 +43434,12 @@
     "cssbuyfinds/513688",
     "cssbuyfinds/513689",
     "cssbuyfinds/513690",
-    "cssbuyfinds/513691"
+    "cssbuyfinds/513691",
+    "cssbuyfinds/513692",
+    "cssbuyfinds/513693",
+    "cssbuyfinds/513694",
+    "cssbuyfinds/513695",
+    "cssbuyfinds/513696"
    ],
    "yupoo:cn--made": [
     "yupoo:cn--made:267911217"
@@ -43693,7 +43728,11 @@
     "JEWELRY_REPLICA/5132",
     "JEWELRY_REPLICA/5134",
     "JEWELRY_REPLICA/5135",
-    "JEWELRY_REPLICA/5136"
+    "JEWELRY_REPLICA/5136",
+    "JEWELRY_REPLICA/5139",
+    "JEWELRY_REPLICA/5141",
+    "JEWELRY_REPLICA/5143",
+    "JEWELRY_REPLICA/5145"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/348889",
@@ -43763,6 +43802,13 @@
     "yupoo:13714543537:267938977",
     "yupoo:13714543537:267939782",
     "yupoo:13714543537:267939925"
+   ],
+   "tg:haaco90": [
+    "Haaco90/1318",
+    "Haaco90/1319"
+   ],
+   "yupoo:hanfei001-011": [
+    "yupoo:hanfei001-011:267940958"
    ]
   },
   "sent": [
