@@ -89,14 +89,132 @@
    "usd": 12.37,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Corteiz Suit",
+   "link": "https://t.me/cnbuysheets/832765",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": ":New Era Cap",
+   "link": "https://t.me/dress_and_more/475436",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": ":Ray Ban GLASSES",
+   "link": "https://t.me/dress_and_more/475443",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Toy",
+   "link": "https://t.me/cnfansvi/457740",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.06,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton Monogram ID Card Holder",
+   "link": "https://t.me/yupoochinabuy/886125",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.81,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "YUPOO-Luxury Cheap down jacket Code: CCC1153",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859226?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Buy High Quality 7 Star down jacket Code: CCC1155",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859267?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Shop For Quality Louis Vuitton down jacket LV Code: CCC1156",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859504?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Cheap High Quality down jacket Code: CCC1157",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859517?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Buy Luxury in Bulk from China down jacket Code: CCC1159",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859611?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Code: CCC1160",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859672?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-High Quality down jacket Code: CCC1162",
+   "link": "https://copyaaa.x.yupoo.com/albums/267859691?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7697292987": 1797991816.3569977,
-  "txt:armani  product armani price 6 66 weidian link usfans link boonbuy link oopbuy link kakobuy link hipobuy link litbuy link |price6.66$": 1797991816.3569977,
   "txt:yupoo maxmara down jacket code ccc1150|yupoomaxmaradownjacketcodeccc1150downjacketsale": 1797993019.5916533,
   "txt:yupoo top quality online store down jacket code ccc1152|yupootopqualityonlinestoredownjacketcodeccc1152downjacketsal": 1797993019.5916533,
   "txt:code ccc1153|codeccc1153downjacketsale": 1797993019.5916533,
@@ -105,7 +223,24 @@
   "item:weidian:7436932179": 1797994823.5296578,
   "txt:gallery dept tee|price$7.28": 1797994823.5296578,
   "item:weidian:7841641167": 1797994823.5296578,
-  "txt:trucker cap chrome hearts logo patch red white 35 styles|price¥83$12.34": 1797994823.5296578
+  "txt:trucker cap chrome hearts logo patch red white 35 styles|price¥83$12.34": 1797994823.5296578,
+  "item:weidian:7438879496": 1797995419.6881359,
+  "txt:corteiz suit|price$11.50": 1797995419.6881359,
+  "item:weidian:7667602190": 1797995419.6881359,
+  "txt:new era cap|price6usd": 1797995419.6881359,
+  "item:weidian:7667610158": 1797995419.6881359,
+  "txt:ray ban glasses|price7usd": 1797995419.6881359,
+  "item:weidian:7567272437": 1797995419.6881359,
+  "txt:toy  article toy price 22 3 06 weidian link acbuy link hoobuy link mulebuy link kakobuy link allchinabuy link oopbuy link us|price¥22$3.06": 1797995419.6881359,
+  "item:weidian:7848392217": 1797995419.6881359,
+  "txt:louis vuitton monogram id card holder|price$5.81": 1797995419.6881359,
+  "txt:yupoo luxury cheap down jacket code ccc1153|yupooluxurycheapdownjacketcodeccc1153downjacketsale": 1797995419.6881359,
+  "txt:yupoo buy high quality 7 star down jacket code ccc1155|yupoobuyhighquality7stardownjacketcodeccc1155downjacketsale": 1797995419.6881359,
+  "txt:yupoo shop for quality louis vuitton down jacket lv code ccc1156|yupooshopforqualitylouisvuittondownjacketlvcodeccc1156downja": 1797995419.6881359,
+  "txt:yupoo cheap high quality down jacket code ccc1157|yupoocheaphighqualitydownjacketcodeccc1157downjacketsale": 1797995419.6881359,
+  "txt:yupoo buy luxury in bulk from china down jacket code ccc1159|yupoobuyluxuryinbulkfromchinadownjacketcodeccc1159downjacket": 1797995419.6881359,
+  "txt:code ccc1160|codeccc1160downjacketsale": 1797995419.6881359,
+  "txt:yupoo high quality down jacket code ccc1162|yupoohighqualitydownjacketcodeccc1162downjacketsale": 1797995419.6881359
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -14988,6 +15123,22 @@
     "262614030",
     "262614023",
     "262614011",
+    "267859892",
+    "267859882",
+    "267859742",
+    "267859698",
+    "267859691",
+    "267859672",
+    "267859611",
+    "267859586",
+    "267859517",
+    "267859504",
+    "267859267",
+    "267859236",
+    "267859226",
+    "267859185",
+    "267859171",
+    "267859153",
     "267721046",
     "267721005",
     "267720993",
@@ -15076,22 +15227,6 @@
     "266047734",
     "266047727",
     "250843616",
-    "250843605",
-    "250843596",
-    "250843592",
-    "250843580",
-    "250843565",
-    "250843554",
-    "250843542",
-    "250843509",
-    "250843498",
-    "250843485",
-    "250843477",
-    "250843458",
-    "245188744",
-    "245188732",
-    "245188719",
-    "245188710",
     "108141570",
     "108141566",
     "108141563",
@@ -15167,6 +15302,22 @@
     "108315682",
     "142881095",
     "108315878",
+    "250843605",
+    "250843596",
+    "250843592",
+    "250843580",
+    "250843565",
+    "250843554",
+    "250843542",
+    "250843509",
+    "250843498",
+    "250843485",
+    "250843477",
+    "250843458",
+    "245188744",
+    "245188732",
+    "245188719",
+    "245188710",
     "245188700",
     "245188689",
     "245188680",
@@ -15200,23 +15351,7 @@
     "245188237",
     "245188230",
     "262614007",
-    "262614002",
-    "262613997",
-    "262613992",
-    "262613985",
-    "262613976",
-    "262613968",
-    "262613864",
-    "262613857",
-    "262613840",
-    "262613832",
-    "262613794",
-    "262613787",
-    "262613735",
-    "262613725",
-    "262613716",
-    "245188215",
-    "245188204"
+    "262614002"
    ],
    "cats_done": [
     "》》Black Friday SALE",
@@ -15538,6 +15673,55 @@
     "183842484",
     "183842724",
     "183842727",
+    "267780386",
+    "267779966",
+    "267777944",
+    "267777472",
+    "267773189",
+    "267773179",
+    "267773172",
+    "267773164",
+    "267773154",
+    "267773149",
+    "267772541",
+    "267772529",
+    "267772525",
+    "267772519",
+    "267772514",
+    "267772502",
+    "267772498",
+    "267772497",
+    "267771860",
+    "267771858",
+    "267771852",
+    "267771847",
+    "267771843",
+    "267771840",
+    "267771836",
+    "267771828",
+    "267771821",
+    "267771813",
+    "267768347",
+    "267768343",
+    "267768339",
+    "267768334",
+    "267768328",
+    "267768325",
+    "267768314",
+    "267768305",
+    "267768258",
+    "267768254",
+    "267768246",
+    "267768241",
+    "267768227",
+    "267768220",
+    "267768213",
+    "267768207",
+    "267768201",
+    "267768194",
+    "267768188",
+    "267768176",
+    "267768173",
     "267649485",
     "267649449",
     "267649440",
@@ -15766,56 +15950,7 @@
     "267351646",
     "267351640",
     "267351632",
-    "267351626",
-    "267351623",
-    "267351621",
-    "267351611",
-    "267351720",
-    "267351712",
-    "267351753",
-    "267351736",
-    "267351781",
-    "267351763",
-    "267351758",
-    "267351756",
-    "267351813",
-    "267351816",
-    "267351805",
-    "267351803",
-    "267351856",
-    "267351848",
-    "267351842",
-    "267363815",
-    "267363811",
-    "267363800",
-    "267363792",
-    "267363790",
-    "267363782",
-    "267363777",
-    "267363767",
-    "267363758",
-    "267363751",
-    "267363743",
-    "267363734",
-    "256287909",
-    "266640570",
-    "260606429",
-    "261769587",
-    "264314349",
-    "267044619",
-    "267044552",
-    "267044579",
-    "267197565",
-    "267197634",
-    "267197604",
-    "267197642",
-    "267197673",
-    "267197617",
-    "267197688",
-    "267197707",
-    "267197591",
-    "267197721",
-    "267197731"
+    "267351626"
    ],
    "cats_done": [
     "🔥SALE"
@@ -21396,6 +21531,8 @@
    ],
    "cats_at": 1797960672.9915557,
    "seen": [
+    "267861570",
+    "267860896",
     "267036303",
     "266998259",
     "266997666",
@@ -21417,8 +21554,6 @@
     "266830061",
     "266829689",
     "266829383",
-    "266828854",
-    "266751207",
     "215903444",
     "215902650",
     "146644813",
@@ -21500,6 +21635,8 @@
     "267831001",
     "267830976",
     "267830974",
+    "266828854",
+    "266751207",
     "267002286",
     "267002259",
     "267002209",
@@ -38278,21 +38415,257 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 76,
- "tandas": {},
+ "yupoo_cursor": 37,
+ "tandas": {
+  "yupoo-maxmara down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1158",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-top quality online store down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1152",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-luxury cheap down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1153",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-buy high quality 7 star down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1155",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-shop for quality louis vuitton down jacket lv code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1156",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-cheap high quality down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1157",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-buy luxury in bulk from china down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1159",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1165",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-high quality down jacket code:": [
+   {
+    "start": 1797995419.6881359,
+    "first": "1162",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-23",
   "src": {
    "tg:cnbuyfinds": [
-    "cnbuyfinds/1323433"
+    "cnbuyfinds/1323433",
+    "cnbuyfinds/1323437",
+    "cnbuyfinds/1323441",
+    "cnbuyfinds/1323444"
    ],
    "tg:fashionrepfind": [
-    "fashionrepfind/601533"
+    "fashionrepfind/601533",
+    "fashionrepfind/601536",
+    "fashionrepfind/601539"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/439956",
+    "CNfanskakobuyFind/439961"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/612357",
+    "cnfansbuyvip/612361"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/378184",
+    "oopbuy_official/378188"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/832765",
+    "cnbuysheets/832768",
+    "cnbuysheets/832771"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/709702",
+    "cnbuyvip/709706",
+    "cnbuyvip/709710"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/716719",
+    "obraz_gentleman/716723"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/651942",
+    "Dr_Stone_480pp1/651947"
+   ],
+   "tg:oopbuysheets": [
+    "oopbuysheets/352103"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/474766",
+    "cnfansbuyfinds/474770"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/886117",
+    "yupoochinabuy/886121",
+    "yupoochinabuy/886125"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/416475",
+    "Cncnfansnet/416481"
+   ],
+   "tg:repcn": [
+    "RepCN/288878"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/475432",
+    "dress_and_more/475436",
+    "dress_and_more/475439",
+    "dress_and_more/475443"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/830179",
+    "SGtopluxury/830183"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/325622"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/310935"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/637363",
+    "Fashionrepsfind/637367"
+   ],
+   "tg:goatfindss": [
+    "goatfindss/414311",
+    "goatfindss/414314",
+    "goatfindss/414317",
+    "goatfindss/414321",
+    "goatfindss/414324",
+    "goatfindss/414328"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/504000",
+    "joyagoobuy/504004"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/457737",
+    "cnfansvi/457740"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/732839",
+    "CNfans_Hoobuy_Find/732843"
+   ],
+   "tg:repplug1": [
+    "repplug1/888015"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/250716"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/424682"
+   ],
+   "tg:findslovegobuyy97": [
+    "findslovegobuyy97/43258"
+   ],
+   "yupoo:copyaaa": [
+    "yupoo:copyaaa:267859153",
+    "yupoo:copyaaa:267859171",
+    "yupoo:copyaaa:267859185",
+    "yupoo:copyaaa:267859226",
+    "yupoo:copyaaa:267859236",
+    "yupoo:copyaaa:267859267",
+    "yupoo:copyaaa:267859504",
+    "yupoo:copyaaa:267859517",
+    "yupoo:copyaaa:267859586",
+    "yupoo:copyaaa:267859611",
+    "yupoo:copyaaa:267859672",
+    "yupoo:copyaaa:267859691",
+    "yupoo:copyaaa:267859698",
+    "yupoo:copyaaa:267859742",
+    "yupoo:copyaaa:267859882",
+    "yupoo:copyaaa:267859892"
+   ],
+   "yupoo:deateath": [
+    "yupoo:deateath:267768173",
+    "yupoo:deateath:267768176",
+    "yupoo:deateath:267768188",
+    "yupoo:deateath:267768194",
+    "yupoo:deateath:267768201",
+    "yupoo:deateath:267768207",
+    "yupoo:deateath:267768213",
+    "yupoo:deateath:267768220",
+    "yupoo:deateath:267768227",
+    "yupoo:deateath:267768241",
+    "yupoo:deateath:267768246",
+    "yupoo:deateath:267768254",
+    "yupoo:deateath:267768258",
+    "yupoo:deateath:267768305",
+    "yupoo:deateath:267768314",
+    "yupoo:deateath:267768325"
+   ],
+   "yupoo:jessieyeezy": [
+    "yupoo:jessieyeezy:267860896",
+    "yupoo:jessieyeezy:267861570"
    ]
   },
   "sent": [
    "tg:cnbuysheets",
-   "tg:cnbuyfinds"
+   "tg:cnbuyfinds",
+   "tg:dress_and_more",
+   "tg:cnfansvi",
+   "tg:yupoochinabuy",
+   "yupoo:copyaaa"
+  ],
+  "blocked": [
+   "yupoo:copyaaa",
+   "yupoo:deateath"
   ]
  }
 }
