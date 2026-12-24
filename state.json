@@ -3415,7 +3415,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:billetera chic mujer|billeterachicmujermonedero,tarjetero,bolsollaves,bolsomujer5": 1798151531.5037317,
   "txt:gorra deportiva 2026|gorradeportiva2026gorrayoga,gorraprotectora,gorradepareja,go": 1798153831.463327,
   "txt:genial auriculares iphone|genialauricularesiphoneauricularesiphone,auriculareslightnin": 1798153831.463327,
   "txt:clasicas adidas samba|clasicasadidassambaadidassamba,adisamba,samba,zapatillasadid": 1798153831.463327
@@ -42524,18 +42523,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 25,
- "tandas": {
-  "gorra deportiva": [
-   {
-    "start": 1798153831.463327,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 225,
+ "tandas": {},
  "flood": {
   "day": "2026-12-24",
   "src": {
