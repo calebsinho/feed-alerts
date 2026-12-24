@@ -2119,29 +2119,22 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/261893",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.34,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7891439623": 1798106427.903439,
-  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798106427.903439,
-  "item:weidian:7891379799": 1798106427.903439,
-  "txt:repshub  repshub official store product moncler saint alexander prada celine burberry gucci dior supreme sweater hoodie coat zip|repshubofficialstoreproductmonclersaintalexanderpradacelineb": 1798106427.903439,
-  "item:weidian:7851839827": 1798106427.903439,
-  "txt:repshub  repshub official store product nike tokyo running collection offer price 7 usfans link kakobuy link oopbuy link any tro|repshubofficialstoreproductniketokyorunningcollectionofferpr": 1798106427.903439,
-  "item:weidian:7854593580": 1798106427.903439,
-  "txt:repshub  repshub official store product ralph laurennike stone island company lacoste burberry under armour celine hoodie offer |repshubofficialstoreproductralphlaurennikestoneislandcompany": 1798106427.903439,
-  "item:weidian:7519616243": 1798106427.903439,
-  "txt:goyard card|price7.06$": 1798106427.903439,
-  "item:weidian:7270933818": 1798106427.903439,
-  "txt:stussy hat|price5.75$": 1798106427.903439,
-  "item:weidian:7689101141": 1798106427.903439,
-  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798106427.903439,
-  "txt:chaqueta silicona stone island|chaquetasiliconastoneislandfundamovil,fundasilicona,stoneisl": 1798106427.903439,
-  "item:weidian:7918856333": 1798106427.903439,
-  "txt:  item chanel and ysl perfumes price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798106427.903439,
   "item:weidian:7930835041": 1798106883.1838133,
   "txt:ugg moncler lv louis vuitton ralph lauren cap hat scarf gloves|price$8": 1798106883.1838133,
   "item:weidian:7879649617": 1798106883.1838133,
@@ -2177,7 +2170,9 @@
   "txt:burberry lv gucci dior scarf|price8$": 1798108220.110747,
   "txt:merry christmas discount now|merrychristmasdiscountnow": 1798108820.7980204,
   "item:weidian:7840618991": 1798109852.398322,
-  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798109852.398322
+  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798109852.398322,
+  "item:weidian:7872924559": 1798110063.2435594,
+  "txt:best spread sheet|price5.34$": 1798110063.2435594
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -31417,6 +31412,20 @@
     "201182912",
     "201182898",
     "209735844",
+    "268059404",
+    "268059387",
+    "268059358",
+    "268059333",
+    "268059307",
+    "268059220",
+    "268059192",
+    "268059179",
+    "268059154",
+    "268059128",
+    "268059093",
+    "268059027",
+    "268059009",
+    "268058980",
     "267660289",
     "267660267",
     "267660254",
@@ -41008,27 +41017,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
- "tandas": {
-  "new balance 530 9060 740 574 new balance x stone island": [
-   {
-    "start": 1798108220.110747,
-    "first": "530",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
-  "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
-   {
-    "start": 1798108220.110747,
-    "first": "100",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 7,
+ "tandas": {},
  "flood": {
   "day": "2026-12-24",
   "src": {
@@ -41922,7 +41912,8 @@
     "Borgfind/1488",
     "Borgfind/1489",
     "Borgfind/1490",
-    "Borgfind/1491"
+    "Borgfind/1491",
+    "Borgfind/1492"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2161",
@@ -41930,7 +41921,8 @@
     "cnfans_repscommunity/2163",
     "cnfans_repscommunity/2164",
     "cnfans_repscommunity/2165",
-    "cnfans_repscommunity/2166"
+    "cnfans_repscommunity/2166",
+    "cnfans_repscommunity/2167"
    ],
    "tg:borgfinds": [
     "borgfinds/927761",
@@ -41938,7 +41930,8 @@
     "borgfinds/927763",
     "borgfinds/927764",
     "borgfinds/927765",
-    "borgfinds/927766"
+    "borgfinds/927766",
+    "borgfinds/927767"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:267882997",
@@ -42113,7 +42106,13 @@
     "HappycnfansABC/1815007",
     "HappycnfansABC/1815008",
     "HappycnfansABC/1815009",
-    "HappycnfansABC/1815010"
+    "HappycnfansABC/1815010",
+    "HappycnfansABC/1815011",
+    "HappycnfansABC/1815012",
+    "HappycnfansABC/1815013",
+    "HappycnfansABC/1815014",
+    "HappycnfansABC/1815015",
+    "HappycnfansABC/1815016"
    ],
    "tg:goodrepsfinds": [
     "goodrepsfinds/403070",
@@ -42222,7 +42221,13 @@
     "findslovegobuyy97/43505",
     "findslovegobuyy97/43506",
     "findslovegobuyy97/43507",
-    "findslovegobuyy97/43508"
+    "findslovegobuyy97/43508",
+    "findslovegobuyy97/43514",
+    "findslovegobuyy97/43515",
+    "findslovegobuyy97/43516",
+    "findslovegobuyy97/43517",
+    "findslovegobuyy97/43518",
+    "findslovegobuyy97/43519"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513750",
@@ -42258,7 +42263,12 @@
     "w2cFinds/936798",
     "w2cFinds/936802",
     "w2cFinds/936806",
-    "w2cFinds/936810"
+    "w2cFinds/936810",
+    "w2cFinds/936893",
+    "w2cFinds/936897",
+    "w2cFinds/936901",
+    "w2cFinds/936905",
+    "w2cFinds/936909"
    ],
    "tg:agtfind": [
     "agtfind/1002319",
@@ -42882,7 +42892,14 @@
     "pandaxhoobuy/261886",
     "pandaxhoobuy/261887",
     "pandaxhoobuy/261888",
-    "pandaxhoobuy/261889"
+    "pandaxhoobuy/261889",
+    "pandaxhoobuy/261890",
+    "pandaxhoobuy/261893",
+    "pandaxhoobuy/261894",
+    "pandaxhoobuy/261895",
+    "pandaxhoobuy/261896",
+    "pandaxhoobuy/261897",
+    "pandaxhoobuy/261898"
    ],
    "tg:hacoofam": [
     "hacoofam/3816",
@@ -43017,6 +43034,22 @@
    "tg:allreplica": [
     "allreplica/12510",
     "allreplica/12511"
+   ],
+   "yupoo:repbox": [
+    "yupoo:repbox:268058980",
+    "yupoo:repbox:268059009",
+    "yupoo:repbox:268059027",
+    "yupoo:repbox:268059093",
+    "yupoo:repbox:268059128",
+    "yupoo:repbox:268059154",
+    "yupoo:repbox:268059179",
+    "yupoo:repbox:268059192",
+    "yupoo:repbox:268059220",
+    "yupoo:repbox:268059307",
+    "yupoo:repbox:268059333",
+    "yupoo:repbox:268059358",
+    "yupoo:repbox:268059387",
+    "yupoo:repbox:268059404"
    ]
   },
   "sent": [
@@ -43115,7 +43148,9 @@
    "yupoo:3125tiger",
    "tg:hacooi",
    "yupoo:mook-official",
-   "tg:pandabuyfind"
+   "tg:pandabuyfind",
+   "tg:happycnfansabc",
+   "tg:findslovegobuyy97"
   ]
  }
 }
