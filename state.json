@@ -3329,6 +3329,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54799",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3339,7 +3349,8 @@
   "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798144222.9166331,
   "txt:70y pf batch j3 36 47 5 blind box shipped randomly no returns or exchanges|70ypfbatchj33647.5blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602,
   "txt:70y pf batch 312 36 47 5 blind box shipped randomly no returns or exchanges|70ypfbatch3123647.5blindbox,shippedrandomly,noreturnsorexcha": 1798146620.5498602,
-  "txt:50y cs batch sl 72 36 45 blind box shipped randomly no returns or exchanges|50ycsbatchsl723645blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602
+  "txt:50y cs batch sl 72 36 45 blind box shipped randomly no returns or exchanges|50ycsbatchsl723645blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602,
+  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1798146906.710182
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42444,7 +42455,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 74,
+ "yupoo_cursor": 35,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
