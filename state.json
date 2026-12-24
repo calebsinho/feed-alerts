@@ -3079,6 +3079,16 @@
    "usd": 12.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750730",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3092,7 +3102,8 @@
   "item:weidian:7933402754": 1798129823.8523612,
   "txt:zalerxfinds|price14€": 1798129823.8523612,
   "item:weidian:7933510158": 1798129823.8523612,
-  "txt:zalerxfinds|price12€": 1798129823.8523612
+  "txt:zalerxfinds|price12€": 1798129823.8523612,
+  "txt:universal top find|price11.28$": 1798130434.6061003
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42054,7 +42065,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 64,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -43109,7 +43120,8 @@
     "hacoouk/220156",
     "hacoouk/220166",
     "hacoouk/220176",
-    "hacoouk/220186"
+    "hacoouk/220186",
+    "hacoouk/220196"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -44737,6 +44749,20 @@
     "hoobuy_links/174838",
     "hoobuy_links/174839",
     "hoobuy_links/174843"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/750714",
+    "cnfansuniversal/750718",
+    "cnfansuniversal/750719",
+    "cnfansuniversal/750723",
+    "cnfansuniversal/750724",
+    "cnfansuniversal/750725",
+    "cnfansuniversal/750726",
+    "cnfansuniversal/750727",
+    "cnfansuniversal/750728",
+    "cnfansuniversal/750729",
+    "cnfansuniversal/750730",
+    "cnfansuniversal/750731"
    ]
   },
   "sent": [
@@ -44794,7 +44820,8 @@
    "tg:haaco90",
    "tg:lovegobuyf",
    "tg:smilingggg_face",
-   "tg:hoobuy_links"
+   "tg:hoobuy_links",
+   "tg:cnfansuniversal"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
