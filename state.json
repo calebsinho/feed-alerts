@@ -3139,22 +3139,23 @@
    "usd": 8.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54799",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7891436931": 1798131020.620108,
-  "txt:repshub  repshub official store product cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie burberry pra|repshubofficialstoreproductcpcompanycorteizmonclerstoneislan": 1798131020.620108,
-  "item:weidian:7851833843": 1798131020.620108,
-  "txt:repshub  repshub official store product rl nikestone islandcp burberry sp5der cdg hoodie offer price 10 usfans link kakobuy link|repshubofficialstoreproductrlnikestoneislandcpburberrysp5der": 1798131020.620108,
-  "item:weidian:7932424474": 1798131622.6776402,
-  "txt:  item nike zoom kobe 6 kobe 8 protro shoes sneaker price 23 5 weidian link usfans link lovegobuy link hipobuy link kakob|price23.5$": 1798131622.6776402,
-  "item:weidian:7925643670": 1798131622.6776402,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798131622.6776402,
-  "item:weidian:7932484276": 1798131622.6776402,
-  "txt:  item lacoste bag price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.5$": 1798131622.6776402
+  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1798135241.862158
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -36201,7 +36202,7 @@
      "【Y3】 Special Offer AJ1 OG Low Help"
     ]
    ],
-   "cats_at": 1798048427.1834128,
+   "cats_at": 1798135270.2159429,
    "seen": [
     "233857141",
     "267608067",
@@ -36908,7 +36909,7 @@
      "【YC SALE】定制DUNK"
     ]
    ],
-   "cats_at": 1798048427.1834128,
+   "cats_at": 1798135270.2159429,
    "seen": [
     "250985165",
     "250386342",
@@ -38629,7 +38630,7 @@
      "Special Discount"
     ]
    ],
-   "cats_at": 1798047654.4313269,
+   "cats_at": 1798135270.2159429,
    "seen": [
     "245820299",
     "245706646",
@@ -42249,7 +42250,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 182,
+ "yupoo_cursor": 78,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -45019,6 +45020,15 @@
    "yupoo:775180006": [
     "yupoo:775180006:268088204",
     "yupoo:775180006:268088225"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54799",
+    "hoobuyfinds5/54802",
+    "hoobuyfinds5/54805",
+    "hoobuyfinds5/54809",
+    "hoobuyfinds5/54812",
+    "hoobuyfinds5/54815",
+    "hoobuyfinds5/54819"
    ]
   },
   "sent": [
@@ -45077,7 +45087,8 @@
    "tg:lovegobuyf",
    "tg:smilingggg_face",
    "tg:hoobuy_links",
-   "tg:cnfansuniversal"
+   "tg:cnfansuniversal",
+   "tg:hoobuyfinds5"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
