@@ -1159,6 +1159,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/401842",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1196,7 +1206,9 @@
   "item:weidian:7910525288": 1798098019.4669561,
   "txt:repshub  repshub official store product travis scott x air jordan 1 shoes offer price 15 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducttravisscottxairjordan1shoesofferp": 1798098019.4669561,
   "item:weidian:7936240353": 1798099225.8157694,
-  "txt:160y gs aj4 aj5 sale|160ygsaj4aj5salesale": 1798099225.8157694
+  "txt:160y gs aj4 aj5 sale|160ygsaj4aj5salesale": 1798099225.8157694,
+  "item:weidian:7886790204": 1798099821.4915528,
+  "txt:universal top find|price9$": 1798099821.4915528
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -4686,6 +4698,7 @@
    "cats_at": 1798015843.5790687,
    "seen": [
     "77508127",
+    "268031005",
     "267890385",
     "267890208",
     "267890067",
@@ -8071,7 +8084,6 @@
     "189190074",
     "211190434",
     "184950751",
-    "172325544",
     "180569956",
     "148186358",
     "176552453",
@@ -8172,6 +8184,7 @@
     "241095977",
     "234725554",
     "234099373",
+    "172325544",
     "232633432",
     "264002874",
     "263593210",
@@ -39921,7 +39934,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 237,
+ "yupoo_cursor": 198,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -40858,7 +40871,8 @@
     "hacoouk/220026",
     "hacoouk/220036",
     "hacoouk/220046",
-    "hacoouk/220056"
+    "hacoouk/220056",
+    "hacoouk/220066"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -41173,7 +41187,12 @@
     "HOOBUY_BUY_TOP_FINDS/1296244",
     "HOOBUY_BUY_TOP_FINDS/1296250",
     "HOOBUY_BUY_TOP_FINDS/1296251",
-    "HOOBUY_BUY_TOP_FINDS/1296255"
+    "HOOBUY_BUY_TOP_FINDS/1296255",
+    "HOOBUY_BUY_TOP_FINDS/1296279",
+    "HOOBUY_BUY_TOP_FINDS/1296286",
+    "HOOBUY_BUY_TOP_FINDS/1296287",
+    "HOOBUY_BUY_TOP_FINDS/1296288",
+    "HOOBUY_BUY_TOP_FINDS/1296289"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1309134",
@@ -41187,7 +41206,10 @@
     "PandaBuy_buy_finds_italia/1309181",
     "PandaBuy_buy_finds_italia/1309182",
     "PandaBuy_buy_finds_italia/1309183",
-    "PandaBuy_buy_finds_italia/1309188"
+    "PandaBuy_buy_finds_italia/1309188",
+    "PandaBuy_buy_finds_italia/1309248",
+    "PandaBuy_buy_finds_italia/1309258",
+    "PandaBuy_buy_finds_italia/1309259"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268027158",
@@ -41215,10 +41237,25 @@
     "pelefinds/4775",
     "pelefinds/4779",
     "pelefinds/4784",
-    "pelefinds/4788"
+    "pelefinds/4788",
+    "pelefinds/4792",
+    "pelefinds/4796",
+    "pelefinds/4800",
+    "pelefinds/4804",
+    "pelefinds/4808"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268029251"
+   ],
+   "tg:cnfanssfind": [
+    "cnfanssfind/401838",
+    "cnfanssfind/401842",
+    "cnfanssfind/401846",
+    "cnfanssfind/401850",
+    "cnfanssfind/401854"
+   ],
+   "yupoo:351164": [
+    "yupoo:351164:268031005"
    ]
   },
   "sent": [
@@ -41246,7 +41283,8 @@
    "tg:fashionrep",
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfansofficial",
-   "yupoo:tianjin-no1"
+   "yupoo:tianjin-no1",
+   "tg:cnfanssfind"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
