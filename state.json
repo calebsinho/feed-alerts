@@ -3339,18 +3339,28 @@
    "usd": 7.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "60Y【CS Batch】DUNK 36-46 Blind box, shipped randomly, no returns or exchanges",
+   "link": "https://yolo66.x.yupoo.com/albums/268101332?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:camiseta a bathing ape verano|camisetaabathingapeveranocamisetabape,abathingape,camisetaho": 1798143617.6352446,
   "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798144222.9166331,
   "txt:70y pf batch j3 36 47 5 blind box shipped randomly no returns or exchanges|70ypfbatchj33647.5blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602,
   "txt:70y pf batch 312 36 47 5 blind box shipped randomly no returns or exchanges|70ypfbatch3123647.5blindbox,shippedrandomly,noreturnsorexcha": 1798146620.5498602,
   "txt:50y cs batch sl 72 36 45 blind box shipped randomly no returns or exchanges|50ycsbatchsl723645blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602,
-  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1798146906.710182
+  "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1798146906.710182,
+  "txt:60y cs batch dunk 36 46 blind box shipped randomly no returns or exchanges|60ycsbatchdunk3646blindbox,shippedrandomly,noreturnsorexchan": 1798147219.0580583
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -40026,6 +40036,7 @@
    ],
    "cats_at": 1798134637.7082653,
    "seen": [
+    "268101332",
     "268101272",
     "268101174",
     "268101132",
@@ -40145,7 +40156,6 @@
     "258914229",
     "258914220",
     "258914199",
-    "258913602",
     "266972260",
     "266972164",
     "266971995",
@@ -40187,6 +40197,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258913602",
     "258913587",
     "258913578",
     "258913565",
@@ -42455,7 +42466,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 35,
+ "yupoo_cursor": 235,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -45311,7 +45322,8 @@
    "yupoo:yolo66": [
     "yupoo:yolo66:268101132",
     "yupoo:yolo66:268101174",
-    "yupoo:yolo66:268101272"
+    "yupoo:yolo66:268101272",
+    "yupoo:yolo66:268101332"
    ]
   },
   "sent": [
