@@ -3159,6 +3159,16 @@
    "usd": 9.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gorra NYK",
+   "link": "https://t.me/Haaco90/1338",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.47,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3167,7 +3177,8 @@
  "recent": {
   "txt:find  find gucci prada burberry hat price 7 litbuy link here reddit |price7$": 1798135241.862158,
   "item:weidian:7886790204": 1798135816.4561665,
-  "txt:universal top find|price9$": 1798135816.4561665
+  "txt:universal top find|price9$": 1798135816.4561665,
+  "txt:gorra nyk|gorranyk7€": 1798138824.7579536
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42264,7 +42275,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 83,
+ "yupoo_cursor": 44,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -44655,7 +44666,10 @@
     "hacoolinkfinds/2531",
     "hacoolinkfinds/2532",
     "hacoolinkfinds/2533",
-    "hacoolinkfinds/2534"
+    "hacoolinkfinds/2534",
+    "hacoolinkfinds/2535",
+    "hacoolinkfinds/2536",
+    "hacoolinkfinds/2537"
    ],
    "tg:allreplica": [
     "allreplica/12510",
