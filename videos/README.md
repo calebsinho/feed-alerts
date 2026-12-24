@@ -115,3 +115,18 @@ node tanda.mjs ofertas/tanda1/tanda.json
 En Windows usa la placa (`--gl=angle`) por defecto. Los videos quedan en `salida\`. Para uno solo: `--solo=af1-podio-en`.
 
 La etiqueta "FIND #N" ya no aparece: solo se muestra si el JSON tiene `"mostrar_find": true`. La parte del precio tiene un golpe de zoom con tic cada 0,75 s para que haya un cambio con sonido cada 0,5 a 1 s.
+
+## Videos de situación del Radar de Ofertas (composición "Radar")
+
+Dibujo animado 2D (no necesita placa): un personaje con un problema, el radar encuentra la oferta, cae el descuento y final feliz con llamado al perfil. Seis partes que siguen a la voz: contexto, precio de lista, el radar lo encuentra, el descuento, final y CTA.
+
+1. `git pull` y `npm install`.
+2. Generá la voz (Enzo, Google AI Studio) con los textos de `ofertas/radar1/voces.txt`: un audio por video, guardado como `public/voz-<nombre>.wav` (ej. `public/voz-radar-01-samsung.wav`).
+3. Renderizá la tanda:
+   ```
+   node radar.mjs ofertas/radar1/lista.json
+   ```
+   Para uno solo: `--solo=radar-01-samsung`. Sin voz renderiza igual, con tiempos estimados. Con voz, `radar.mjs` estira o achica cada parte a la duración real del audio.
+4. Los videos quedan en `salida\`. Las descripciones están en `ofertas/radar1/descripciones.txt`.
+
+Los precios son del 30/11 (se ven en pantalla como "Precio del 30/11"): verificalos en la web antes de publicar. Para armar otro video copiá un JSON de `ofertas/radar1/`, cambiá los datos y la foto (`public/radar/`) y agregalo a `lista.json`.

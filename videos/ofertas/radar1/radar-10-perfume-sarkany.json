@@ -1,0 +1,61 @@
+{
+  "id": "radar-10-perfume-sarkany",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Nacho",
+    "mujer": false,
+    "pelo": "#6b3a1a",
+    "remera": "#e0245e",
+    "piel": "#e8b88a"
+  },
+  "icono": "🧴",
+  "producto": {
+    "nombre": "Perfume Sarkany Why Not",
+    "tienda": "Farmacity",
+    "precio_ahora": 33793,
+    "precio_antes": 51990,
+    "pct": 35,
+    "foto": "radar/foto-perfume-sarkany.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 4.25,
+      "textos": [
+        "Nacho tiene una cita",
+        "a ciegas, y",
+        "quiere llegar oliendo bien"
+      ]
+    },
+    {
+      "t0": 4.25,
+      "t1": 10.41,
+      "textos": []
+    },
+    {
+      "t0": 10.41,
+      "t1": 19.7,
+      "textos": []
+    },
+    {
+      "t0": 19.7,
+      "t1": 22.05,
+      "textos": []
+    },
+    {
+      "t0": 22.05,
+      "t1": 26.59,
+      "textos": [
+        "La cita salió genial"
+      ]
+    },
+    {
+      "t0": 26.59,
+      "t1": 30.88,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-10-perfume-sarkany.wav",
+  "total_s": 30.88
+}

@@ -1,0 +1,63 @@
+{
+  "id": "radar-04-mochila-asics",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Cami",
+    "mujer": true,
+    "pelo": "#c9791e",
+    "remera": "#19c3a3",
+    "piel": "#f6d0a8"
+  },
+  "icono": "🎒",
+  "producto": {
+    "nombre": "Mochila Asics",
+    "tienda": "Sporting",
+    "precio_ahora": 44999,
+    "precio_antes": 114900,
+    "pct": 61,
+    "foto": "radar/foto-mochila-asics.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.0,
+      "textos": [
+        "Cami se anotó",
+        "en un trail",
+        "running, pero no tiene",
+        "mochila de hidratación"
+      ]
+    },
+    {
+      "t0": 5.0,
+      "t1": 10.29,
+      "textos": []
+    },
+    {
+      "t0": 10.29,
+      "t1": 19.14,
+      "textos": []
+    },
+    {
+      "t0": 19.14,
+      "t1": 21.36,
+      "textos": []
+    },
+    {
+      "t0": 21.36,
+      "t1": 26.27,
+      "textos": [
+        "Cami corrió el trail",
+        "con su mochila nueva"
+      ]
+    },
+    {
+      "t0": 26.27,
+      "t1": 30.56,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-04-mochila-asics.wav",
+  "total_s": 30.56
+}

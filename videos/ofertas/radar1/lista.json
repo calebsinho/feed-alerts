@@ -1,0 +1,52 @@
+[
+  {
+    "nombre": "radar-01-samsung",
+    "json": "ofertas/radar1/radar-01-samsung.json",
+    "voz": "public/voz-radar-01-samsung.wav"
+  },
+  {
+    "nombre": "radar-02-mochila-hp",
+    "json": "ofertas/radar1/radar-02-mochila-hp.json",
+    "voz": "public/voz-radar-02-mochila-hp.wav"
+  },
+  {
+    "nombre": "radar-03-tablet-lenovo",
+    "json": "ofertas/radar1/radar-03-tablet-lenovo.json",
+    "voz": "public/voz-radar-03-tablet-lenovo.wav"
+  },
+  {
+    "nombre": "radar-04-mochila-asics",
+    "json": "ofertas/radar1/radar-04-mochila-asics.json",
+    "voz": "public/voz-radar-04-mochila-asics.wav"
+  },
+  {
+    "nombre": "radar-05-base-perfect-fluid",
+    "json": "ofertas/radar1/radar-05-base-perfect-fluid.json",
+    "voz": "public/voz-radar-05-base-perfect-fluid.wav"
+  },
+  {
+    "nombre": "radar-06-perfume-clean-reserve",
+    "json": "ofertas/radar1/radar-06-perfume-clean-reserve.json",
+    "voz": "public/voz-radar-06-perfume-clean-reserve.wav"
+  },
+  {
+    "nombre": "radar-07-buzo-puma-melo",
+    "json": "ofertas/radar1/radar-07-buzo-puma-melo.json",
+    "voz": "public/voz-radar-07-buzo-puma-melo.wav"
+  },
+  {
+    "nombre": "radar-08-pantalon-fila-cargo",
+    "json": "ofertas/radar1/radar-08-pantalon-fila-cargo.json",
+    "voz": "public/voz-radar-08-pantalon-fila-cargo.wav"
+  },
+  {
+    "nombre": "radar-09-zapatillas-fila-tennis",
+    "json": "ofertas/radar1/radar-09-zapatillas-fila-tennis.json",
+    "voz": "public/voz-radar-09-zapatillas-fila-tennis.wav"
+  },
+  {
+    "nombre": "radar-10-perfume-sarkany",
+    "json": "ofertas/radar1/radar-10-perfume-sarkany.json",
+    "voz": "public/voz-radar-10-perfume-sarkany.wav"
+  }
+]

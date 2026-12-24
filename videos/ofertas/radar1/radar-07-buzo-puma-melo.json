@@ -1,0 +1,64 @@
+{
+  "id": "radar-07-buzo-puma-melo",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Brisa",
+    "mujer": true,
+    "pelo": "#5a2d82",
+    "remera": "#ff5a4e",
+    "piel": "#e8b88a"
+  },
+  "icono": "🧥",
+  "producto": {
+    "nombre": "Buzo Puma Melo",
+    "tienda": "Grid",
+    "precio_ahora": 89999,
+    "precio_antes": 179999,
+    "pct": 50,
+    "foto": "radar/foto-buzo-puma-melo.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "A Brisa le",
+        "toca madrugar en la",
+        "facu, y se",
+        "muere de frío con",
+        "su buzo viejo"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Brisa fue calentita",
+        "a la facu"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-07-buzo-puma-melo.wav",
+  "total_s": 30.62
+}

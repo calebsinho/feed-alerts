@@ -3,6 +3,7 @@ import { Composition } from "remotion";
 import { Find } from "./Find";
 import type { Oferta } from "./tipos";
 import ejemplo from "../ofertas/ejemplo-es.json";
+import radarEjemplo from "../ofertas/radar1/radar-01-samsung.json";
 import comp from "../ofertas/comparacion-es.json";
 import { ComparacionVideo, T } from "./Comparacion";
 import { BloquesVideo } from "./Bloques";
@@ -10,6 +11,7 @@ import { PodioVideo, PODIO_CUADROS } from "./escenas/Podio";
 import { CalleVideo, CALLE_CUADROS } from "./escenas/Calle";
 import { ContadorVideo, CONTADOR_CUADROS } from "./escenas/Contador";
 import { AscensorVideo, ASCENSOR_CUADROS } from "./escenas/Ascensor";
+import { RadarVideo, duracionRadar, type RadarProps } from "./Radar";
 import { Completo, duracionCompleto, type CompletoProps } from "./Completo";
 
 export const FPS = 24;
@@ -79,6 +81,16 @@ export const Root: React.FC = () => (
     durationInFrames={FPS * 20}
     defaultProps={{ intro: { comp: "Podio", props: { hook: "¿Sabías que…?", find_n: 1 } }, find: ejemplo } as unknown as Record<string, unknown>}
     calculateMetadata={({ props }) => ({ durationInFrames: duracionCompleto(props as unknown as CompletoProps, FPS) })}
+  />
+  <Composition
+    id="Radar"
+    component={RadarVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={FPS * 30}
+    defaultProps={{ ...radarEjemplo, voz: "" } as unknown as Record<string, unknown>}
+    calculateMetadata={({ props }) => ({ durationInFrames: duracionRadar(props as unknown as RadarProps, FPS) })}
   />
   <Composition
     id="Find"

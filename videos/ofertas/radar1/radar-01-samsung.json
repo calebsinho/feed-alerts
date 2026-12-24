@@ -1,0 +1,62 @@
+{
+  "id": "radar-01-samsung",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Nahuel",
+    "mujer": false,
+    "pelo": "#2b2b2b",
+    "remera": "#ff7a1a",
+    "piel": "#f1c27d"
+  },
+  "icono": "📱",
+  "producto": {
+    "nombre": "Celular Samsung Galaxy A07",
+    "tienda": "Naldo",
+    "precio_ahora": 299999,
+    "precio_antes": 649999,
+    "pct": 54,
+    "foto": "radar/foto-samsung.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 3.75,
+      "textos": [
+        "A Nahuel se le",
+        "rompió el celular",
+        "y necesita uno ya"
+      ]
+    },
+    {
+      "t0": 3.75,
+      "t1": 11.97,
+      "textos": []
+    },
+    {
+      "t0": 11.97,
+      "t1": 22.01,
+      "textos": []
+    },
+    {
+      "t0": 22.01,
+      "t1": 24.55,
+      "textos": []
+    },
+    {
+      "t0": 24.55,
+      "t1": 29.71,
+      "textos": [
+        "Nahuel estrenó",
+        "su celular nuevo"
+      ]
+    },
+    {
+      "t0": 29.71,
+      "t1": 34.0,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-01-samsung.wav",
+  "total_s": 34.0
+}

@@ -1,0 +1,64 @@
+{
+  "id": "radar-08-pantalon-fila-cargo",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Bruno",
+    "mujer": false,
+    "pelo": "#1c1c1c",
+    "remera": "#19c37a",
+    "piel": "#c68642"
+  },
+  "icono": "👖",
+  "producto": {
+    "nombre": "Pantalón Fila cargo",
+    "tienda": "Grid",
+    "precio_ahora": 48999,
+    "precio_antes": 86999,
+    "pct": 44,
+    "foto": "radar/foto-pantalon-fila-cargo.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 6.5,
+      "textos": [
+        "Bruno quiere regalarle algo",
+        "a su mejor",
+        "amigo por su cumple",
+        "y su amigo",
+        "ama los pantalones cargo"
+      ]
+    },
+    {
+      "t0": 6.5,
+      "t1": 12.85,
+      "textos": []
+    },
+    {
+      "t0": 12.85,
+      "t1": 21.7,
+      "textos": []
+    },
+    {
+      "t0": 21.7,
+      "t1": 24.18,
+      "textos": []
+    },
+    {
+      "t0": 24.18,
+      "t1": 29.52,
+      "textos": [
+        "Su amigo lo estrenó",
+        "esa misma noche"
+      ]
+    },
+    {
+      "t0": 29.52,
+      "t1": 33.81,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-08-pantalon-fila-cargo.wav",
+  "total_s": 33.81
+}

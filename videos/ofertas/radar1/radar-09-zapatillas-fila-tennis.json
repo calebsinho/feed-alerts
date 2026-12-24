@@ -1,0 +1,66 @@
+{
+  "id": "radar-09-zapatillas-fila-tennis",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Vale",
+    "mujer": true,
+    "pelo": "#8a4b1b",
+    "remera": "#2fa8ff",
+    "piel": "#f6d0a8"
+  },
+  "icono": "👟",
+  "producto": {
+    "nombre": "Zapatillas Fila Tennis 88",
+    "tienda": "Sporting",
+    "precio_ahora": 50999,
+    "precio_antes": 119998,
+    "pct": 58,
+    "foto": "radar/foto-zapatillas-fila-tennis.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.62,
+      "textos": [
+        "Vale arranca su",
+        "primera pasantía, y",
+        "quiere unas zapatillas blancas",
+        "para ir cómoda"
+      ]
+    },
+    {
+      "t0": 5.62,
+      "t1": 12.04,
+      "textos": []
+    },
+    {
+      "t0": 12.04,
+      "t1": 21.2,
+      "textos": []
+    },
+    {
+      "t0": 21.2,
+      "t1": 23.61,
+      "textos": []
+    },
+    {
+      "t0": 23.61,
+      "t1": 29.21,
+      "textos": [
+        "Vale arrancó la pasantía",
+        "con zapatillas nuevas",
+        "y le dieron",
+        "la bienvenida al equipo"
+      ]
+    },
+    {
+      "t0": 29.21,
+      "t1": 33.5,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-09-zapatillas-fila-tennis.wav",
+  "total_s": 33.5,
+  "sello": "¡BIENVENIDA!"
+}

@@ -1,0 +1,66 @@
+{
+  "id": "radar-02-mochila-hp",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Lau",
+    "mujer": true,
+    "pelo": "#7a3b1e",
+    "remera": "#7c4dff",
+    "piel": "#e8b88a"
+  },
+  "icono": "🎒",
+  "producto": {
+    "nombre": "Mochila HP convertible",
+    "tienda": "Carrefour",
+    "precio_ahora": 98999,
+    "precio_antes": 219999,
+    "pct": 55,
+    "foto": "radar/foto-mochila-hp.jpg"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.06,
+      "textos": [
+        "Lau arranca un",
+        "trabajo nuevo, y",
+        "no tiene mochila para",
+        "llevar la notebook"
+      ]
+    },
+    {
+      "t0": 5.06,
+      "t1": 11.79,
+      "textos": []
+    },
+    {
+      "t0": 11.79,
+      "t1": 21.07,
+      "textos": []
+    },
+    {
+      "t0": 21.07,
+      "t1": 23.55,
+      "textos": []
+    },
+    {
+      "t0": 23.55,
+      "t1": 28.15,
+      "textos": [
+        "Lau llegó con",
+        "su mochila nueva",
+        "y le dieron la",
+        "bienvenida al equipo"
+      ]
+    },
+    {
+      "t0": 28.15,
+      "t1": 32.44,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-02-mochila-hp.wav",
+  "total_s": 32.44,
+  "sello": "¡BIENVENIDA!"
+}
