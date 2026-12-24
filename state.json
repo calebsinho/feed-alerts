@@ -2839,6 +2839,46 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Stone",
+   "link": "https://t.me/CnFansFindsForYouu/86829",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.95,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Casablanca",
+   "link": "https://t.me/CnFansFindsForYouu/86837",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Calvin",
+   "link": "https://t.me/CnFansFindsForYouu/86841",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.95,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RALPH",
+   "link": "https://t.me/cssbuyfinds/513781",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2858,7 +2898,12 @@
   "item:weidian:7932484276": 1798122017.947225,
   "txt:  item lacoste bag price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.5$": 1798122017.947225,
   "item:weidian:7809114556": 1798123820.6608016,
-  "txt:repshub  repshub official store product prada lacoste diesel burberry waist bag shoulder bag offer price 10 usfans link kakobuy |repshubofficialstoreproductpradalacostedieselburberrywaistba": 1798123820.6608016
+  "txt:repshub  repshub official store product prada lacoste diesel burberry waist bag shoulder bag offer price 10 usfans link kakobuy |repshubofficialstoreproductpradalacostedieselburberrywaistba": 1798123820.6608016,
+  "txt:stone  articulo stone island tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798124425.6835663,
+  "txt:casablanca|precio7.74€": 1798124425.6835663,
+  "txt:calvin  articulo calvin klein tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798124425.6835663,
+  "item:weidian:7508364110": 1798124425.6835663,
+  "txt:ralph ralph lauren polo nike socks cssbuy kakobuy 5 high version top version |ralphlaurenpolonikesockscssbuykakobuy5$highversiontopversion": 1798124425.6835663
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -41808,7 +41853,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 172,
+ "yupoo_cursor": 133,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -42653,7 +42698,13 @@
     "hoobuyfindsw/820251",
     "hoobuyfindsw/820252",
     "hoobuyfindsw/820253",
-    "hoobuyfindsw/820254"
+    "hoobuyfindsw/820254",
+    "hoobuyfindsw/820255",
+    "hoobuyfindsw/820256",
+    "hoobuyfindsw/820257",
+    "hoobuyfindsw/820258",
+    "hoobuyfindsw/820259",
+    "hoobuyfindsw/820260"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/105076",
@@ -42675,7 +42726,13 @@
     "cnfansssfinds/105092",
     "cnfansssfinds/105093",
     "cnfansssfinds/105094",
-    "cnfansssfinds/105095"
+    "cnfansssfinds/105095",
+    "cnfansssfinds/105096",
+    "cnfansssfinds/105097",
+    "cnfansssfinds/105098",
+    "cnfansssfinds/105099",
+    "cnfansssfinds/105100",
+    "cnfansssfinds/105101"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/533686",
@@ -43106,7 +43163,9 @@
     "cssbuyfinds/513774",
     "cssbuyfinds/513777",
     "cssbuyfinds/513778",
-    "cssbuyfinds/513779"
+    "cssbuyfinds/513779",
+    "cssbuyfinds/513780",
+    "cssbuyfinds/513781"
    ],
    "tg:w2cfinds": [
     "w2cFinds/936683",
@@ -43792,7 +43851,8 @@
    "tg:hacooesp": [
     "hacooesp/47759",
     "hacooesp/47760",
-    "hacooesp/47761"
+    "hacooesp/47761",
+    "hacooesp/47767"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/258543",
@@ -44001,7 +44061,8 @@
     "enlaces_hacoo/38943",
     "enlaces_hacoo/38952",
     "enlaces_hacoo/38961",
-    "enlaces_hacoo/38969"
+    "enlaces_hacoo/38969",
+    "enlaces_hacoo/38978"
    ],
    "tg:mensinspo": [
     "mensinspo/10174"
@@ -44327,6 +44388,9 @@
    ],
    "yupoo:andymade": [
     "yupoo:andymade:268074924"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/322671"
    ]
   },
   "sent": [
@@ -44455,7 +44519,9 @@
    "yupoo:kara2018",
    "yupoo:minkang",
    "tg:italiauniversal",
-   "tg:repfound"
+   "tg:repfound",
+   "tg:hoobuyfindsw",
+   "tg:cnfansssfinds"
   ]
  }
 }
