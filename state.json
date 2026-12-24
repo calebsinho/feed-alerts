@@ -2109,17 +2109,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Moncler& LV Louis Vuitton& Stone Island& RL Ralph Lauren& Saint Alexander& Burberry& Gucci& YSL Saint Laurent& CB Cole Buxton& Dior AMI Studios sweate",
+   "link": "https://t.me/pandabuyfind/1313040",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7393354302": 1798105819.150882,
-  "txt:ralph lauren cap|price8$": 1798105819.150882,
-  "item:weidian:7393498626": 1798105819.150882,
-  "txt:animal cap 40 cp|price5$": 1798105819.150882,
-  "txt:articulo stone island si ralph lauren polo hoodie half zip sweatshirt|price10.01€": 1798105819.150882,
   "item:weidian:7891439623": 1798106427.903439,
   "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798106427.903439,
   "item:weidian:7891379799": 1798106427.903439,
@@ -2170,7 +2175,9 @@
   "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1798108220.110747,
   "item:weidian:7888820777": 1798108220.110747,
   "txt:burberry lv gucci dior scarf|price8$": 1798108220.110747,
-  "txt:merry christmas discount now|merrychristmasdiscountnow": 1798108820.7980204
+  "txt:merry christmas discount now|merrychristmasdiscountnow": 1798108820.7980204,
+  "item:weidian:7840618991": 1798109852.398322,
+  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798109852.398322
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -41001,7 +41008,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 196,
+ "yupoo_cursor": 46,
  "tandas": {
   "new balance 530 9060 740 574 new balance x stone island": [
    {
@@ -42407,7 +42414,13 @@
     "Cnfansofficial/201378",
     "Cnfansofficial/201381",
     "Cnfansofficial/201385",
-    "Cnfansofficial/201389"
+    "Cnfansofficial/201389",
+    "Cnfansofficial/201396",
+    "Cnfansofficial/201397",
+    "Cnfansofficial/201401",
+    "Cnfansofficial/201405",
+    "Cnfansofficial/201408",
+    "Cnfansofficial/201412"
    ],
    "yupoo:hema168": [
     "yupoo:hema168:268025694"
@@ -42660,7 +42673,13 @@
     "pandabuyfind/1313029",
     "pandabuyfind/1313030",
     "pandabuyfind/1313031",
-    "pandabuyfind/1313032"
+    "pandabuyfind/1313032",
+    "pandabuyfind/1313036",
+    "pandabuyfind/1313037",
+    "pandabuyfind/1313038",
+    "pandabuyfind/1313039",
+    "pandabuyfind/1313040",
+    "pandabuyfind/1313041"
    ],
    "tg:universalfind": [
     "Universalfind/828949",
@@ -42916,7 +42935,8 @@
     "enlaces_hacoo/38830",
     "enlaces_hacoo/38838",
     "enlaces_hacoo/38846",
-    "enlaces_hacoo/38851"
+    "enlaces_hacoo/38851",
+    "enlaces_hacoo/38856"
    ],
    "tg:mensinspo": [
     "mensinspo/10174"
@@ -43045,7 +43065,8 @@
    "tg:davidthetester",
    "tg:kakobuyfindd",
    "tg:ztshopofficefind",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:pandabuyfind"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -43093,7 +43114,8 @@
    "yupoo:351164",
    "yupoo:3125tiger",
    "tg:hacooi",
-   "yupoo:mook-official"
+   "yupoo:mook-official",
+   "tg:pandabuyfind"
   ]
  }
 }
