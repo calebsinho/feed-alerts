@@ -3369,6 +3369,16 @@
    "usd": 4.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Billetera Chic Mujer",
+   "link": "https://t.me/hacoolinkfinds/2538",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.37,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3377,7 +3387,8 @@
  "recent": {
   "item:weidian:7889054053": 1798150230.5224726,
   "txt:universal top find|price17.9$": 1798150230.5224726,
-  "txt:universal top find|price4$": 1798150230.5224726
+  "txt:universal top find|price4$": 1798150230.5224726,
+  "txt:billetera chic mujer|billeterachicmujermonedero,tarjetero,bolsollaves,bolsomujer5": 1798151531.5037317
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42483,7 +42494,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 162,
+ "yupoo_cursor": 123,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
