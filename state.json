@@ -1629,6 +1629,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Air Force 1/Air Jordan 1 x Travis Scott Low/Jordan 4 AJ4/NIKE SHOX TL/R4 x Supreme/Air Max 95 x Corteiz shoes",
+   "link": "https://t.me/HappycnfansABC/1815004",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.99,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler/LV Louis Vuitton/ST Stone Island/RL Ralph Lauren/Burberry/Gucci/YSL Saint Laurent/CB Cole Buxton/Dior/Corteiz/Balenciaga/Acne Studios/MM Maiso",
+   "link": "https://t.me/HappycnfansABC/1815009",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/261872",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1716,7 +1746,13 @@
   "txt:nike aj4 af1 asics gel nyc dior b22 b30 b25 lv trainer prada off white new balance 9060 530|price18.05$": 1798102828.6635625,
   "txt:rimowa phone case goyard coach stone island phone case|price5.69€": 1798102828.6635625,
   "txt:x x hot sale |xhotsale": 1798102828.6635625,
-  "txt:c c hot sale |chotsale": 1798102828.6635625
+  "txt:c c hot sale |chotsale": 1798102828.6635625,
+  "item:weidian:7846352727": 1798103419.2915504,
+  "txt:nike air force 1 air jordan 1 x travis scott low jordan 4 aj4 nike shox tl r4 x supreme air max 95 x corteiz shoes|price13.99$": 1798103419.2915504,
+  "item:weidian:7862527750": 1798103419.2915504,
+  "txt:moncler lv louis vuitton st stone island rl ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga acne studios mm maiso|price14.15$": 1798103419.2915504,
+  "item:weidian:7872924559": 1798103419.2915504,
+  "txt:best spread sheet|price5$": 1798103419.2915504
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -5519,7 +5555,7 @@
      "特价"
     ]
    ],
-   "cats_at": 1798015843.5790687,
+   "cats_at": 1798103443.9542642,
    "seen": [
     "267890612",
     "267889766",
@@ -5706,6 +5742,7 @@
     "192203024",
     "192203448",
     "192203718",
+    "268040979",
     "192722663",
     "192721816",
     "192721421",
@@ -5728,7 +5765,6 @@
     "192707970",
     "192707916",
     "192707871",
-    "192707696",
     "256210708",
     "256210661",
     "256210602",
@@ -5775,6 +5811,7 @@
     "160901912",
     "160899547",
     "160900788",
+    "192707696",
     "267526150",
     "267526120",
     "267526101",
@@ -21165,6 +21202,7 @@
     "233005052",
     "233001963",
     "231526766",
+    "268040840",
     "261444726",
     "260784568",
     "264018777",
@@ -21187,7 +21225,6 @@
     "261985040",
     "255173403",
     "261252255",
-    "255174417",
     "245819105",
     "248454043",
     "266244546",
@@ -21209,6 +21246,7 @@
     "248454035",
     "245819785",
     "245819019",
+    "255174417",
     "265240491",
     "257431798",
     "261325629",
@@ -23290,29 +23328,6 @@
    "cats_at": 1798047654.4313269,
    "seen": [
     "268026222",
-    "267828362",
-    "267828345",
-    "267003253",
-    "267828421",
-    "267861570",
-    "267860896",
-    "267036303",
-    "266998259",
-    "266997666",
-    "266992846",
-    "266992794",
-    "266992766",
-    "266992644",
-    "266992604",
-    "266992420",
-    "266833469",
-    "266832973",
-    "266832228",
-    "266831947",
-    "266831703",
-    "266831112",
-    "266830790",
-    "266830061",
     "215903444",
     "215902650",
     "146644813",
@@ -23340,6 +23355,7 @@
     "267856002",
     "267652831",
     "267652657",
+    "267036303",
     "266829689",
     "267030567",
     "267004141",
@@ -23349,6 +23365,28 @@
     "267003502",
     "267003434",
     "267003357",
+    "267828362",
+    "267828345",
+    "267003253",
+    "267828421",
+    "267861570",
+    "267860896",
+    "266998259",
+    "266997666",
+    "266992846",
+    "266992794",
+    "266992766",
+    "266992644",
+    "266992604",
+    "266992420",
+    "266833469",
+    "266832973",
+    "266832228",
+    "266831947",
+    "266831703",
+    "266831112",
+    "266830790",
+    "266830061",
     "262869080",
     "262869008",
     "262868721",
@@ -38937,6 +38975,7 @@
     "99136353",
     "152083510",
     "152083505",
+    "268043267",
     "267912657",
     "267787371",
     "267654904",
@@ -38959,7 +38998,6 @@
     "264980662",
     "264701956",
     "264609305",
-    "264346602",
     "101441230",
     "97914589",
     "97914474",
@@ -39006,6 +39044,7 @@
     "98138623",
     "98138568",
     "98138506",
+    "264346602",
     "264345920",
     "264344578",
     "263919192",
@@ -40530,17 +40569,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 84,
+ "yupoo_cursor": 45,
  "tandas": {
-  "new balance sports shoes": [
-   {
-    "start": 1798101618.4167938,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ],
   "¥78 lili- uy": [
    {
     "start": 1798102218.2542217,
@@ -41406,7 +41436,8 @@
     "repplug1/888300",
     "repplug1/888301",
     "repplug1/888302",
-    "repplug1/888303"
+    "repplug1/888303",
+    "repplug1/888313"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/326143",
@@ -41617,7 +41648,8 @@
     "hacoouk/220046",
     "hacoouk/220056",
     "hacoouk/220066",
-    "hacoouk/220076"
+    "hacoouk/220076",
+    "hacoouk/220086"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -41840,7 +41872,13 @@
     "w2cFinds/936732",
     "w2cFinds/936736",
     "w2cFinds/936739",
-    "w2cFinds/936742"
+    "w2cFinds/936742",
+    "w2cFinds/936791",
+    "w2cFinds/936795",
+    "w2cFinds/936798",
+    "w2cFinds/936802",
+    "w2cFinds/936806",
+    "w2cFinds/936810"
    ],
    "tg:agtfind": [
     "agtfind/1002319",
@@ -41931,7 +41969,8 @@
     "compartiendolinkshacoo/34485"
    ],
    "tg:pandabuysng": [
-    "pandabuysng/5134"
+    "pandabuysng/5134",
+    "pandabuysng/5139"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172004",
@@ -42359,6 +42398,33 @@
    "yupoo:andyrep": [
     "yupoo:andyrep:268039839",
     "yupoo:andyrep:268039885"
+   ],
+   "tg:pandaxhoobuy": [
+    "pandaxhoobuy/261858",
+    "pandaxhoobuy/261862",
+    "pandaxhoobuy/261868",
+    "pandaxhoobuy/261871",
+    "pandaxhoobuy/261872",
+    "pandaxhoobuy/261873",
+    "pandaxhoobuy/261876"
+   ],
+   "tg:hacoofam": [
+    "hacoofam/3816",
+    "hacoofam/3817",
+    "hacoofam/3818",
+    "hacoofam/3819",
+    "hacoofam/3820",
+    "hacoofam/3821",
+    "hacoofam/3822"
+   ],
+   "yupoo:guangzhouyunying": [
+    "yupoo:guangzhouyunying:268040840"
+   ],
+   "yupoo:yupoolyp": [
+    "yupoo:yupoolyp:268043267"
+   ],
+   "yupoo:justinluxury": [
+    "yupoo:justinluxury:268040979"
    ]
   },
   "sent": [
@@ -42398,7 +42464,8 @@
    "tg:goodrepsfinds",
    "yupoo:3125tiger",
    "tg:daubuyfinds",
-   "yupoo:andyrep"
+   "yupoo:andyrep",
+   "tg:pandaxhoobuy"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
