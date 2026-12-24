@@ -1759,18 +1759,42 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Stone",
+   "link": "https://t.me/CnFansFindsForYouu/86829",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.95,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Casablanca",
+   "link": "https://t.me/CnFansFindsForYouu/86837",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Calvin",
+   "link": "https://t.me/CnFansFindsForYouu/86841",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.95,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7918856333": 1798100462.8452778,
-  "txt:  item chanel and ysl perfumes price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798100462.8452778,
-  "item:weidian:7918901823": 1798100462.8452778,
-  "txt:  item nike nocta set 40styles high quality price 12 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price12.8$": 1798100462.8452778,
-  "item:weidian:7922720432": 1798100462.8452778,
-  "txt:  item hermes louis vuitton burberry belt price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price8.5$": 1798100462.8452778,
   "item:weidian:7283111834": 1798101024.0071628,
   "txt:articolo|price$8.01": 1798101024.0071628,
   "txt:moncler canada goose burberry the north face prada down jacket vest coat|pricecny¥13017$": 1798101024.0071628,
@@ -1865,7 +1889,10 @@
   "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|monclerhoodiescrewnecksweatshirtspantspufferjacketsdownvests": 1798103595.399696,
   "txt:air pods and airpods max and apple watch|price13$": 1798104020.8846052,
   "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 cdg play den|price12$": 1798104020.8846052,
-  "txt:dior shoeslv skate sneakers shoesnike x nocta hot step 2mc queen shoesoff white shoesadidas samba shoesprada shoesnumeris shoeschanel shoes high qual|price12$": 1798104020.8846052
+  "txt:dior shoeslv skate sneakers shoesnike x nocta hot step 2mc queen shoesoff white shoesadidas samba shoesprada shoesnumeris shoeschanel shoes high qual|price12$": 1798104020.8846052,
+  "txt:stone  articulo stone island tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798104622.9403434,
+  "txt:casablanca|precio7.74€": 1798104622.9403434,
+  "txt:calvin  articulo calvin klein tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798104622.9403434
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -21338,6 +21365,8 @@
     "261985040",
     "255173403",
     "261252255",
+    "268047325",
+    "268046417",
     "245819105",
     "248454043",
     "266244546",
@@ -23539,9 +23568,11 @@
     "267831183",
     "267831154",
     "267831145",
-    "267831135",
     "267831109",
     "267831080",
+    "267831001",
+    "267830974",
+    "267831135",
     "267831034",
     "267003934",
     "267003502",
@@ -23601,10 +23632,8 @@
     "266829383",
     "267002957",
     "267002893",
-    "267831001",
     "267830976",
     "267002855",
-    "267830974",
     "266828854",
     "266751207",
     "267002286",
@@ -40687,7 +40716,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 206,
+ "yupoo_cursor": 167,
  "tandas": {
   "nike aj4 af1 / asics gel-nyc / dior b22 b30 b25 / lv trainer / prada / off-white / new balance /530": [
    {
@@ -42382,10 +42411,12 @@
     "yupoo:3125tiger:252100717"
    ],
    "tg:daubuyfinds": [
-    "daubuyfinds/139092"
+    "daubuyfinds/139092",
+    "daubuyfinds/139093"
    ],
    "tg:hipobuyfindsesp": [
-    "hipobuyfindsesp/112306"
+    "hipobuyfindsesp/112306",
+    "hipobuyfindsesp/112307"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:268039839",
@@ -42411,7 +42442,9 @@
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:268040840",
-    "yupoo:guangzhouyunying:268044464"
+    "yupoo:guangzhouyunying:268044464",
+    "yupoo:guangzhouyunying:268046417",
+    "yupoo:guangzhouyunying:268047325"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:268043267"
@@ -42432,6 +42465,13 @@
     "usfans/130102",
     "usfans/130103",
     "usfans/130104"
+   ],
+   "tg:cnfansfindsforyouu": [
+    "CnFansFindsForYouu/86829",
+    "CnFansFindsForYouu/86833",
+    "CnFansFindsForYouu/86837",
+    "CnFansFindsForYouu/86841",
+    "CnFansFindsForYouu/86845"
    ]
   },
   "sent": [
@@ -42473,7 +42513,8 @@
    "tg:daubuyfinds",
    "yupoo:andyrep",
    "tg:pandaxhoobuy",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:cnfansfindsforyouu"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
