@@ -2689,15 +2689,92 @@
    "usd": 7.47,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "AMIRI/",
+   "link": "https://t.me/ItaliaUniversal/533722",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Alexander McQueen shoes（37 styles）",
+   "link": "https://t.me/ItaliaUniversal/533726",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "New Balance 530 9060 740 574 New Balance x Stone Island 530",
+   "link": "https://t.me/ItaliaUniversal/533730",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Under Armour Breathable High-Elasticity Sports Training (40 Styles)",
+   "link": "https://t.me/ItaliaUniversal/533732",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry  various brands perfume  100ml",
+   "link": "https://t.me/ItaliaUniversal/533739",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry LV Gucci Dior scarf",
+   "link": "https://t.me/ItaliaUniversal/533741",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton/Stone Island /Ralph Lauren/Gucci /Saint Laurent /Dior /Acne/Maison Margiela/corteiz/Stussy/AMI /sweater hoodie",
+   "link": "https://t.me/daubuyfinds/139132",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.52,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci Dior LV  Prada Coach Lacoste  Bag",
+   "link": "https://t.me/hipobuyfindsesp/112365",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.33,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:stone  articulo stone island tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798115480.0824416,
-  "txt:casablanca|precio7.74€": 1798115480.0824416,
-  "txt:calvin  articulo calvin klein tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798115480.0824416,
   "txt:ralph lauren socks nike socks 10|price1.76€": 1798116617.3852894,
   "item:weidian:7870505545": 1798116617.3852894,
   "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798116617.3852894,
@@ -2726,7 +2803,21 @@
   "item:weidian:7920993049": 1798118419.87695,
   "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior saint a|burberryc.p.companycpralphlaurenstoneislandsynaworldhellstar": 1798118419.87695,
   "txt:comodos calcetines algodon|comodoscalcetinesalgodoncalc.algodon,calc.calidos,calc.trans": 1798119020.3490546,
-  "txt:gorra nyk|gorranyk7€": 1798119020.3490546
+  "txt:gorra nyk|gorranyk7€": 1798119020.3490546,
+  "item:weidian:7907217138": 1798119304.1492114,
+  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 weidian link usfans |price8$": 1798119304.1492114,
+  "item:weidian:7818961672": 1798119304.1492114,
+  "txt:alexander mcqueen shoes 37 styles|price19$": 1798119304.1492114,
+  "item:weidian:7911095321": 1798119304.1492114,
+  "txt:new balance 530 9060 740 574 new balance x stone island 530|price21$": 1798119304.1492114,
+  "item:weidian:7804294016": 1798119304.1492114,
+  "txt:nike under armour breathable high elasticity sports training 40 styles|price9$": 1798119304.1492114,
+  "item:weidian:7812955091": 1798119304.1492114,
+  "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1798119304.1492114,
+  "item:weidian:7888820777": 1798119304.1492114,
+  "txt:burberry lv gucci dior scarf|price8$": 1798119304.1492114,
+  "txt:louis vuitton stone island ralph lauren gucci saint laurent dior acne maison margiela corteiz stussy ami sweater hoodie|price12.66€": 1798119304.1492114,
+  "txt:gucci dior lv prada coach lacoste bag|price17.17€": 1798119304.1492114
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -27718,7 +27809,16 @@
     "151217478",
     "151217458",
     "151217433",
+    "267929248",
+    "267933242",
+    "267933885",
+    "267933682",
+    "267933488",
+    "267934369",
+    "267934142",
     "267935270",
+    "267932363",
+    "267932732",
     "267937586",
     "267937431",
     "267937313",
@@ -27885,11 +27985,7 @@
     "256951556",
     "261542088",
     "261542077",
-    "261542064",
-    "261542057",
-    "260328338",
-    "260328334",
-    "260328324"
+    "261542064"
    ],
    "cats_done": [
     "Special Sale!!!",
@@ -41638,7 +41734,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 203,
+ "yupoo_cursor": 164,
  "tandas": {
   "nb9060 new balance shoes sneakers ( 25 + styles)": [
    {
@@ -41646,6 +41742,24 @@
     "first": "9060",
     "lo": 9060,
     "hi": 9060,
+    "src": null
+   }
+  ],
+  "new balance 530 9060 740 574 new balance x stone island": [
+   {
+    "start": 1798119304.1492114,
+    "first": "530",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
+   {
+    "start": 1798119304.1492114,
+    "first": "100",
+    "lo": null,
+    "hi": null,
     "src": null
    }
   ]
@@ -43075,7 +43189,8 @@
     "pandabuysng/5139",
     "pandabuysng/5145",
     "pandabuysng/5149",
-    "pandabuysng/5155"
+    "pandabuysng/5155",
+    "pandabuysng/5159"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172004",
@@ -43630,7 +43745,8 @@
     "daubuyfinds/139117",
     "daubuyfinds/139118",
     "daubuyfinds/139124",
-    "daubuyfinds/139128"
+    "daubuyfinds/139128",
+    "daubuyfinds/139132"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112306",
@@ -43643,7 +43759,8 @@
     "hipobuyfindsesp/112336",
     "hipobuyfindsesp/112343",
     "hipobuyfindsesp/112352",
-    "hipobuyfindsesp/112361"
+    "hipobuyfindsesp/112361",
+    "hipobuyfindsesp/112365"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:268039839",
@@ -43968,7 +44085,9 @@
     "Haaco90/1335",
     "Haaco90/1337",
     "Haaco90/1338",
-    "Haaco90/1340"
+    "Haaco90/1340",
+    "Haaco90/1342",
+    "Haaco90/1345"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:268067865",
