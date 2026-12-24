@@ -2669,6 +2669,26 @@
    "usd": 12.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Cómodos Calcetines Algodón",
+   "link": "https://t.me/canfansoopbuy/7479",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gorra NYK",
+   "link": "https://t.me/Haaco90/1338",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.47,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2704,7 +2724,9 @@
   "item:weidian:7758288853": 1798118419.87695,
   "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798118419.87695,
   "item:weidian:7920993049": 1798118419.87695,
-  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior saint a|burberryc.p.companycpralphlaurenstoneislandsynaworldhellstar": 1798118419.87695
+  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior saint a|burberryc.p.companycpralphlaurenstoneislandsynaworldhellstar": 1798118419.87695,
+  "txt:comodos calcetines algodon|comodoscalcetinesalgodoncalc.algodon,calc.calidos,calc.trans": 1798119020.3490546,
+  "txt:gorra nyk|gorranyk7€": 1798119020.3490546
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -25777,7 +25799,6 @@
     "256289718",
     "256289711",
     "264333954",
-    "264333473",
     "264333415",
     "264332999",
     "264332659",
@@ -25799,6 +25820,7 @@
     "264056702",
     "264056347",
     "264055676",
+    "264055537",
     "259574774",
     "259217833",
     "256930895",
@@ -25822,6 +25844,7 @@
     "247602275",
     "247602266",
     "247602259",
+    "264333473",
     "264185572",
     "264185084",
     "264338242",
@@ -27695,6 +27718,24 @@
     "151217478",
     "151217458",
     "151217433",
+    "267935270",
+    "267937586",
+    "267937431",
+    "267937313",
+    "267937252",
+    "267937169",
+    "267936923",
+    "267937107",
+    "267937056",
+    "267937016",
+    "267936968",
+    "267936878",
+    "267937851",
+    "267937786",
+    "267937727",
+    "267937658",
+    "267937368",
+    "267937213",
     "268056167",
     "267941035",
     "267940902",
@@ -41597,7 +41638,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 3,
+ "yupoo_cursor": 203,
  "tandas": {
   "nb9060 new balance shoes sneakers ( 25 + styles)": [
    {
@@ -42510,7 +42551,8 @@
     "Borgfind/1490",
     "Borgfind/1491",
     "Borgfind/1492",
-    "Borgfind/1493"
+    "Borgfind/1493",
+    "Borgfind/1494"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2161",
@@ -42520,7 +42562,8 @@
     "cnfans_repscommunity/2165",
     "cnfans_repscommunity/2166",
     "cnfans_repscommunity/2167",
-    "cnfans_repscommunity/2168"
+    "cnfans_repscommunity/2168",
+    "cnfans_repscommunity/2169"
    ],
    "tg:borgfinds": [
     "borgfinds/927761",
@@ -42540,7 +42583,8 @@
     "borgfinds/927775",
     "borgfinds/927776",
     "borgfinds/927777",
-    "borgfinds/927778"
+    "borgfinds/927778",
+    "borgfinds/927779"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:267882997",
@@ -42685,7 +42729,11 @@
     "haulvault/1483575",
     "haulvault/1483580",
     "haulvault/1483583",
-    "haulvault/1483586"
+    "haulvault/1483586",
+    "haulvault/1483589",
+    "haulvault/1483594",
+    "haulvault/1483599",
+    "haulvault/1483604"
    ],
    "yupoo:017017": [
     "yupoo:017017:268011535",
@@ -43192,7 +43240,8 @@
    "yupoo:kara2018": [
     "yupoo:kara2018:268027769",
     "yupoo:kara2018:264055676",
-    "yupoo:kara2018:264056347"
+    "yupoo:kara2018:264056347",
+    "yupoo:kara2018:264055537"
    ],
    "tg:pelefinds": [
     "pelefinds/4771",
@@ -43717,7 +43766,8 @@
     "enlaces_hacoo/38896",
     "enlaces_hacoo/38903",
     "enlaces_hacoo/38910",
-    "enlaces_hacoo/38917"
+    "enlaces_hacoo/38917",
+    "enlaces_hacoo/38926"
    ],
    "tg:mensinspo": [
     "mensinspo/10174"
@@ -43914,7 +43964,11 @@
     "Haaco90/1330",
     "Haaco90/1331",
     "Haaco90/1332",
-    "Haaco90/1334"
+    "Haaco90/1334",
+    "Haaco90/1335",
+    "Haaco90/1337",
+    "Haaco90/1338",
+    "Haaco90/1340"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:268067865",
@@ -43943,7 +43997,13 @@
     "hacoolinks/80646",
     "hacoolinks/80647",
     "hacoolinks/80648",
-    "hacoolinks/80649"
+    "hacoolinks/80649",
+    "hacoolinks/80650",
+    "hacoolinks/80651",
+    "hacoolinks/80652",
+    "hacoolinks/80653",
+    "hacoolinks/80654",
+    "hacoolinks/80655"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/554316",
@@ -43965,7 +44025,13 @@
     "lovegobuyf/554332",
     "lovegobuyf/554333",
     "lovegobuyf/554334",
-    "lovegobuyf/554335"
+    "lovegobuyf/554335",
+    "lovegobuyf/554373",
+    "lovegobuyf/554374",
+    "lovegobuyf/554375",
+    "lovegobuyf/554376",
+    "lovegobuyf/554377",
+    "lovegobuyf/554378"
    ]
   },
   "sent": [
@@ -44088,7 +44154,9 @@
    "tg:globalfind",
    "yupoo:andyrep",
    "yupoo:lucus",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:haulvault",
+   "tg:lovegobuyf"
   ]
  }
 }
