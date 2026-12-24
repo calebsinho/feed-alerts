@@ -9,6 +9,7 @@ import { BloquesVideo } from "./Bloques";
 import { PodioVideo, PODIO_CUADROS } from "./escenas/Podio";
 import { CalleVideo, CALLE_CUADROS } from "./escenas/Calle";
 import { ContadorVideo, CONTADOR_CUADROS } from "./escenas/Contador";
+import { AscensorVideo, ASCENSOR_CUADROS } from "./escenas/Ascensor";
 import { Completo, duracionCompleto, type CompletoProps } from "./Completo";
 
 export const FPS = 24;
@@ -50,6 +51,15 @@ export const Root: React.FC = () => (
     fps={FPS}
     durationInFrames={CONTADOR_CUADROS}
     defaultProps={{ hook: "How much are you overpaying for a tracksuit?", find_n: 5, precio: "8.19", moneda: "US$" }}
+  />
+  <Composition
+    id="Ascensor"
+    component={AscensorVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={ASCENSOR_CUADROS}
+    defaultProps={{ hook: "¿Hasta qué piso subirías por una remera Chrome Hearts?", find_n: 5, precio: "19.16", moneda: "US$" }}
   />
   <Composition
     id="Comparacion"

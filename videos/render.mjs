@@ -40,7 +40,7 @@ const recortar = (obj, sufijo) => {
 recortar(props, "");
 recortar(props.a, "a");
 recortar(props.b, "b");
-const compId = props.formato === "comparacion" ? "Comparacion" : props.formato === "bloques" ? "Bloques" : props.formato === "podio" ? "Podio" : props.formato === "calle" ? "Calle" : props.formato === "contador" ? "Contador" : "Find";
+const compId = props.formato === "comparacion" ? "Comparacion" : props.formato === "bloques" ? "Bloques" : props.formato === "podio" ? "Podio" : props.formato === "calle" ? "Calle" : props.formato === "contador" ? "Contador" : props.formato === "ascensor" ? "Ascensor" : "Find";
 // Las escenas 3D (three.js) usan la placa de video: "angle" en Windows; en un servidor sin placa, "swangle".
 // Chrome propio (opcional): REMOTION_CHROME=/ruta/a/chrome. Si no está, Remotion baja el suyo.
 const browserExecutable = process.env.REMOTION_CHROME || null;
