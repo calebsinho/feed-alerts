@@ -3055,11 +3055,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta silicona stone island|chaquetasiliconastoneislandfundamovil,fundasilicona,stoneisl": 1798125540.177561,
-  "item:weidian:7918856333": 1798125540.177561,
-  "txt:  item chanel and ysl perfumes price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798125540.177561,
-  "item:weidian:7870505545": 1798125540.177561,
-  "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798125540.177561,
   "txt:camiseta trendy a bathing ape|camisetatrendyabathingapecamisetahombre,camisetaabathingape,": 1798125749.9534228,
   "item:weidian:7758288853": 1798125749.9534228,
   "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228,
@@ -42028,7 +42023,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 100,
+ "yupoo_cursor": 39,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -43118,7 +43113,19 @@
     "daubarfinds/194146",
     "daubarfinds/194147",
     "daubarfinds/194153",
-    "daubarfinds/194163"
+    "daubarfinds/194163",
+    "daubarfinds/194182",
+    "daubarfinds/194187",
+    "daubarfinds/194188",
+    "daubarfinds/194189",
+    "daubarfinds/194190",
+    "daubarfinds/194191",
+    "daubarfinds/194192",
+    "daubarfinds/194193",
+    "daubarfinds/194194",
+    "daubarfinds/194195",
+    "daubarfinds/194196",
+    "daubarfinds/194197"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:267822205",
@@ -44818,7 +44825,8 @@
    "tg:daubuyfinds",
    "tg:cssbuyfinds",
    "tg:repplug1",
-   "tg:enlaces_hacoo"
+   "tg:enlaces_hacoo",
+   "tg:daubarfinds"
   ]
  }
 }
