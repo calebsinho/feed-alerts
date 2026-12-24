@@ -1799,37 +1799,42 @@
    "usd": 17.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Cap",
+   "link": "https://t.me/haulvault/1483503",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Animal cap   (40 CP)",
+   "link": "https://t.me/haulvault/1483513",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ARTÍCULO:Stone Island SI Ralph Lauren Polo Hoodie Half Zip Sweatshirt",
+   "link": "https://t.me/hipobuyfindsesp/112314",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.69,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:178 210 羊皮毛一体迷你短靴羊毛靴子|¥178¥210onsales": 1798102218.2542217,
-  "item:weidian:7620224939": 1798102218.2542217,
-  "txt:78 lili 8755uy|¥78lili8755uyonsales": 1798102218.2542217,
-  "item:weidian:7623250604": 1798102218.2542217,
-  "txt:68 lili 8666hgh|¥68lili8666hghonsales": 1798102218.2542217,
-  "txt:fn8160 040 男款加绒上衣 s xxl 95|fn8160040sxxl95onsales": 1798102218.2542217,
-  "txt:138 66011303 miusi短袖t恤 s xl|¥13866011303miusit,sxlonsales": 1798102218.2542217,
-  "txt:190 zhenhui crocs 卡洛驰 jj联名 10001 100|¥190zhenhuicrocsjj10001100onsales": 1798102218.2542217,
-  "txt:160 ra004163 短袖t恤c832|¥160ra004163tc832onsales": 1798102218.2542217,
-  "item:weidian:7817156787": 1798102218.2542217,
-  "txt:168 kele 660716158 劳力士7号篮球|¥168kele6607161587onsales": 1798102218.2542217,
-  "item:weidian:7837999806": 1798102218.2542217,
-  "txt:320 zhenhui 阿迪白绿厚底缓震竞速运动跑鞋 36 46|¥320zhenhui3646onsales": 1798102218.2542217,
-  "item:weidian:7834482937": 1798102218.2542217,
-  "txt:320 zhenhui 白灰hyperboost厚底缓震运动跑鞋 36 46|¥320zhenhuihyperboost3646onsales": 1798102218.2542217,
-  "item:weidian:7834931085": 1798102218.2542217,
-  "txt:320 zhenhui 蓝白hyperboost厚底缓震运动跑鞋 36 46|¥320zhenhuihyperboost3646onsales": 1798102218.2542217,
-  "item:weidian:7838511837": 1798102218.2542217,
-  "txt:260 zhenhui 黑色厚底复古休闲板鞋 36 45|¥260zhenhui3645onsales": 1798102218.2542217,
-  "item:weidian:7838397427": 1798102218.2542217,
-  "txt:260 zhenhui 米白色厚底复古休闲板鞋 36 45|¥260zhenhui3645onsales": 1798102218.2542217,
-  "item:weidian:7841448842": 1798102218.2542217,
-  "txt:260 zhenhui 银色厚底复古休闲板鞋 36 45|¥260zhenhui3645onsales": 1798102218.2542217,
-  "item:weidian:7838486077": 1798102218.2542217,
-  "txt:260 zhenhui 白色厚底复古休闲板鞋 36 45|¥260zhenhui3645onsales": 1798102218.2542217,
   "item:weidian:7467900509": 1798102828.6635625,
   "txt:nike aj4 af1 asics gel nyc dior b22 b30 b25 lv trainer prada off white new balance 9060 530|price18.05$": 1798102828.6635625,
   "txt:rimowa phone case goyard coach stone island phone case|price5.69€": 1798102828.6635625,
@@ -1860,7 +1865,12 @@
   "txt:casablanca|precio7.74€": 1798104622.9403434,
   "txt:calvin  articulo calvin klein tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798104622.9403434,
   "item:weidian:7316087964": 1798105220.1999257,
-  "txt:burberry louis vuitton ray ban chanel miu miu balenciaga dior sunglasses|price$17": 1798105220.1999257
+  "txt:burberry louis vuitton ray ban chanel miu miu balenciaga dior sunglasses|price$17": 1798105220.1999257,
+  "item:weidian:7393354302": 1798105819.150882,
+  "txt:ralph lauren cap|price8$": 1798105819.150882,
+  "item:weidian:7393498626": 1798105819.150882,
+  "txt:animal cap 40 cp|price5$": 1798105819.150882,
+  "txt:articulo stone island si ralph lauren polo hoodie half zip sweatshirt|price10.01€": 1798105819.150882
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -40684,7 +40694,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 128,
+ "yupoo_cursor": 89,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -41557,21 +41567,24 @@
     "Borgfind/1487",
     "Borgfind/1488",
     "Borgfind/1489",
-    "Borgfind/1490"
+    "Borgfind/1490",
+    "Borgfind/1491"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2161",
     "cnfans_repscommunity/2162",
     "cnfans_repscommunity/2163",
     "cnfans_repscommunity/2164",
-    "cnfans_repscommunity/2165"
+    "cnfans_repscommunity/2165",
+    "cnfans_repscommunity/2166"
    ],
    "tg:borgfinds": [
     "borgfinds/927761",
     "borgfinds/927762",
     "borgfinds/927763",
     "borgfinds/927764",
-    "borgfinds/927765"
+    "borgfinds/927765",
+    "borgfinds/927766"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:267882997",
@@ -41682,7 +41695,12 @@
     "haulvault/1483465",
     "haulvault/1483473",
     "haulvault/1483476",
-    "haulvault/1483480"
+    "haulvault/1483480",
+    "haulvault/1483503",
+    "haulvault/1483508",
+    "haulvault/1483513",
+    "haulvault/1483517",
+    "haulvault/1483521"
    ],
    "yupoo:017017": [
     "yupoo:017017:268011535",
@@ -41805,7 +41823,11 @@
     "globalfind/616000",
     "globalfind/616002",
     "globalfind/616004",
-    "globalfind/616005"
+    "globalfind/616005",
+    "globalfind/616008",
+    "globalfind/616011",
+    "globalfind/616016",
+    "globalfind/616020"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268016927",
@@ -42382,11 +42404,13 @@
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139092",
-    "daubuyfinds/139093"
+    "daubuyfinds/139093",
+    "daubuyfinds/139099"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112306",
-    "hipobuyfindsesp/112307"
+    "hipobuyfindsesp/112307",
+    "hipobuyfindsesp/112314"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:268039839",
@@ -42444,7 +42468,20 @@
     "CnFansFindsForYouu/86845"
    ],
    "tg:enlaces_hacoo": [
-    "enlaces_hacoo/38816"
+    "enlaces_hacoo/38816",
+    "enlaces_hacoo/38821"
+   ],
+   "tg:mensinspo": [
+    "mensinspo/10174"
+   ],
+   "tg:hacooi": [
+    "hacooi/4435",
+    "hacooi/4436",
+    "hacooi/4437",
+    "hacooi/4438",
+    "hacooi/4439",
+    "hacooi/4440",
+    "hacooi/4441"
    ]
   },
   "sent": [
@@ -42488,7 +42525,8 @@
    "tg:pandaxhoobuy",
    "tg:usfans",
    "tg:cnfansfindsforyouu",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:haulvault"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
