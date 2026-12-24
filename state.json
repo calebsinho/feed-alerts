@@ -3199,6 +3199,26 @@
    "usd": 14.95,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174836",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.81,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/750730",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3210,7 +3230,10 @@
   "item:weidian:7933467696": 1798139498.129185,
   "txt:zalerxfinds|price15€": 1798139498.129185,
   "item:weidian:7933402754": 1798139498.129185,
-  "txt:zalerxfinds|price14€": 1798139498.129185
+  "txt:zalerxfinds|price14€": 1798139498.129185,
+  "item:weidian:7933510158": 1798140022.0126393,
+  "txt:zalerxfinds|price12€": 1798140022.0126393,
+  "txt:universal top find|price11.28$": 1798140022.0126393
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42312,7 +42335,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 205,
+ "yupoo_cursor": 166,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
