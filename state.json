@@ -3049,19 +3049,50 @@
    "usd": 7.47,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174830",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.02,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174834",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174836",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.81,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:camiseta trendy a bathing ape|camisetatrendyabathingapecamisetahombre,camisetaabathingape,": 1798125749.9534228,
-  "item:weidian:7758288853": 1798125749.9534228,
-  "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228,
-  "item:weidian:7753027779": 1798126223.5703576,
-  "txt:gucci gg supreme neo vintage pattern print waist camera bag bumbag crossbody sling shoulder pouch|price$15.50": 1798126223.5703576,
   "txt:comodos calcetines algodon|comodoscalcetinesalgodoncalc.algodon,calc.calidos,calc.trans": 1798128033.0187504,
-  "txt:gorra nyk|gorranyk7€": 1798128495.5654273
+  "txt:gorra nyk|gorranyk7€": 1798128495.5654273,
+  "item:weidian:7933467696": 1798129823.8523612,
+  "txt:zalerxfinds|price15€": 1798129823.8523612,
+  "item:weidian:7933402754": 1798129823.8523612,
+  "txt:zalerxfinds|price14€": 1798129823.8523612,
+  "item:weidian:7933510158": 1798129823.8523612,
+  "txt:zalerxfinds|price12€": 1798129823.8523612
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -32903,6 +32934,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268084540",
+    "268084281",
     "268083212",
     "268082837",
     "268082012",
@@ -32924,8 +32957,6 @@
     "267972993",
     "267972836",
     "267972658",
-    "267972393",
-    "267972203",
     "190833797",
     "183049891",
     "183049563",
@@ -32986,6 +33017,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "267972393",
+    "267972203",
     "267971967",
     "267971519",
     "267971031",
@@ -33182,9 +33215,7 @@
     "267433688",
     "267433375",
     "265204641",
-    "265204639",
-    "265204634",
-    "264867921"
+    "265204639"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42023,7 +42054,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 39,
+ "yupoo_cursor": 207,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -44629,7 +44660,8 @@
     "yupoo:repsunofficial:268081619",
     "yupoo:repsunofficial:268082012",
     "yupoo:repsunofficial:268082837",
-    "yupoo:repsunofficial:268083212"
+    "yupoo:repsunofficial:268083212",
+    "yupoo:repsunofficial:268084281"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:268075165"
@@ -44686,6 +44718,25 @@
     "yupoo:elderlydogs:268076021",
     "yupoo:elderlydogs:268076073",
     "yupoo:elderlydogs:268075809"
+   ],
+   "tg:hoobuy_links": [
+    "hoobuy_links/174824",
+    "hoobuy_links/174825",
+    "hoobuy_links/174826",
+    "hoobuy_links/174827",
+    "hoobuy_links/174828",
+    "hoobuy_links/174829",
+    "hoobuy_links/174830",
+    "hoobuy_links/174831",
+    "hoobuy_links/174832",
+    "hoobuy_links/174833",
+    "hoobuy_links/174834",
+    "hoobuy_links/174835",
+    "hoobuy_links/174836",
+    "hoobuy_links/174837",
+    "hoobuy_links/174838",
+    "hoobuy_links/174839",
+    "hoobuy_links/174843"
    ]
   },
   "sent": [
@@ -44742,7 +44793,8 @@
    "tg:hoobuyofficial",
    "tg:haaco90",
    "tg:lovegobuyf",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -44826,7 +44878,8 @@
    "tg:cssbuyfinds",
    "tg:repplug1",
    "tg:enlaces_hacoo",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "yupoo:repsunofficial"
   ]
  }
 }
