@@ -2099,17 +2099,22 @@
    "usd": 8.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Merry Christmas Discount now",
+   "link": "https://andyrep.x.yupoo.com/albums/268055699?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:stone  articulo stone island tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798104622.9403434,
-  "txt:casablanca|precio7.74€": 1798104622.9403434,
-  "txt:calvin  articulo calvin klein tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798104622.9403434,
-  "item:weidian:7316087964": 1798105220.1999257,
-  "txt:burberry louis vuitton ray ban chanel miu miu balenciaga dior sunglasses|price$17": 1798105220.1999257,
   "item:weidian:7393354302": 1798105819.150882,
   "txt:ralph lauren cap|price8$": 1798105819.150882,
   "item:weidian:7393498626": 1798105819.150882,
@@ -2164,7 +2169,8 @@
   "item:weidian:7812955091": 1798108220.110747,
   "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1798108220.110747,
   "item:weidian:7888820777": 1798108220.110747,
-  "txt:burberry lv gucci dior scarf|price8$": 1798108220.110747
+  "txt:burberry lv gucci dior scarf|price8$": 1798108220.110747,
+  "txt:merry christmas discount now|merrychristmasdiscountnow": 1798108820.7980204
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -13141,6 +13147,7 @@
     "255683460",
     "255683441",
     "255683402",
+    "268055699",
     "170017971",
     "258293336",
     "223173674",
@@ -40994,17 +41001,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 35,
+ "yupoo_cursor": 235,
  "tandas": {
-  "nb9060 new balance shoes sneakers ( 25 + styles)": [
-   {
-    "start": 1798106883.1838133,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ],
   "new balance 530 9060 740 574 new balance x stone island": [
    {
     "start": 1798108220.110747,
@@ -41996,7 +41994,8 @@
     "hacoouk/220066",
     "hacoouk/220076",
     "hacoouk/220086",
-    "hacoouk/220096"
+    "hacoouk/220096",
+    "hacoouk/220106"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -42362,7 +42361,8 @@
    "tg:pandabuysng": [
     "pandabuysng/5134",
     "pandabuysng/5139",
-    "pandabuysng/5145"
+    "pandabuysng/5145",
+    "pandabuysng/5149"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172004",
@@ -42825,17 +42825,20 @@
     "daubuyfinds/139092",
     "daubuyfinds/139093",
     "daubuyfinds/139099",
-    "daubuyfinds/139100"
+    "daubuyfinds/139100",
+    "daubuyfinds/139107"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112306",
     "hipobuyfindsesp/112307",
     "hipobuyfindsesp/112314",
-    "hipobuyfindsesp/112315"
+    "hipobuyfindsesp/112315",
+    "hipobuyfindsesp/112316"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:268039839",
-    "yupoo:andyrep:268039885"
+    "yupoo:andyrep:268039885",
+    "yupoo:andyrep:268055699"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/261858",
@@ -42975,6 +42978,17 @@
     "canfansoopbuy/7478",
     "canfansoopbuy/7479",
     "canfansoopbuy/7480"
+   ],
+   "tg:hacoolinkfinds": [
+    "hacoolinkfinds/2529",
+    "hacoolinkfinds/2530",
+    "hacoolinkfinds/2531",
+    "hacoolinkfinds/2532",
+    "hacoolinkfinds/2533",
+    "hacoolinkfinds/2534"
+   ],
+   "tg:allreplica": [
+    "allreplica/12510"
    ]
   },
   "sent": [
