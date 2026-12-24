@@ -3299,6 +3299,36 @@
    "usd": 6.33,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "70Y【PF Batch】J3 36-47.5 Blind box, shipped randomly, no returns or exchanges",
+   "link": "https://yolo66.x.yupoo.com/albums/268101132?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "70Y【PF Batch】312 36-47.5 Blind box, shipped randomly, no returns or exchanges",
+   "link": "https://yolo66.x.yupoo.com/albums/268101174?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "50Y【CS Batch】SL 72 36-45 Blind box, shipped randomly, no returns or exchanges",
+   "link": "https://yolo66.x.yupoo.com/albums/268101272?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3306,7 +3336,10 @@
  "paused": false,
  "recent": {
   "txt:camiseta a bathing ape verano|camisetaabathingapeveranocamisetabape,abathingape,camisetaho": 1798143617.6352446,
-  "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798144222.9166331
+  "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798144222.9166331,
+  "txt:70y pf batch j3 36 47 5 blind box shipped randomly no returns or exchanges|70ypfbatchj33647.5blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602,
+  "txt:70y pf batch 312 36 47 5 blind box shipped randomly no returns or exchanges|70ypfbatch3123647.5blindbox,shippedrandomly,noreturnsorexcha": 1798146620.5498602,
+  "txt:50y cs batch sl 72 36 45 blind box shipped randomly no returns or exchanges|50ycsbatchsl723645blindbox,shippedrandomly,noreturnsorexchan": 1798146620.5498602
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -39982,6 +40015,9 @@
    ],
    "cats_at": 1798134637.7082653,
    "seen": [
+    "268101272",
+    "268101174",
+    "268101132",
     "267634361",
     "267634316",
     "267634261",
@@ -40099,9 +40135,6 @@
     "258914220",
     "258914199",
     "258913602",
-    "258913587",
-    "258913578",
-    "258913565",
     "266972260",
     "266972164",
     "266971995",
@@ -40143,6 +40176,9 @@
     "185101939",
     "185101879",
     "185043085",
+    "258913587",
+    "258913578",
+    "258913565",
     "263765489",
     "265581085",
     "258913546",
@@ -42408,7 +42444,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 113,
+ "yupoo_cursor": 74,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -45260,6 +45296,11 @@
     "Designer_Outlet_UK_Stock/178100",
     "Designer_Outlet_UK_Stock/178103",
     "Designer_Outlet_UK_Stock/178107"
+   ],
+   "yupoo:yolo66": [
+    "yupoo:yolo66:268101132",
+    "yupoo:yolo66:268101174",
+    "yupoo:yolo66:268101272"
    ]
   },
   "sent": [
@@ -45321,7 +45362,8 @@
    "tg:cnfansuniversal",
    "tg:hoobuyfinds5",
    "tg:hacoolinkfinds",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "yupoo:yolo66"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
