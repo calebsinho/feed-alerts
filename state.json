@@ -979,34 +979,32 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV Louis Vuitton Moncler Arc'teryx Jacquard knit beanie wool hat",
+   "link": "https://t.me/cssbuyfinds/513753",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.33,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets",
+   "link": "https://t.me/cssbuyfinds/513755",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.6,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7934385919": 1798091417.6911414,
-  "txt:nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri ma 1 crystal prada america s cup low|price$16.35": 1798091417.6911414,
-  "item:weidian:7937420074": 1798091417.6911414,
-  "txt:dior rimowa suitcase bag watch box phone case card pack 40 style|price$5.22": 1798091417.6911414,
-  "item:weidian:7937481622": 1798091417.6911414,
-  "txt:burberry sp5der dior cd corteiz alcatraz stone island celine ralph lauren ami paris syna world ess essentials nike tech suit set|price$13.28": 1798091417.6911414,
-  "item:weidian:7937433942": 1798091417.6911414,
-  "txt:moncler louis vuitton st stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami|price$8.63": 1798091417.6911414,
-  "item:weidian:7937348406": 1798091417.6911414,
-  "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798091417.6911414,
-  "item:weidian:7934392483": 1798091417.6911414,
-  "txt:rolex ap audemars piguet omega cartier watches watch strap 40 style|price$6.98": 1798091417.6911414,
-  "item:weidian:7937396786": 1798091417.6911414,
-  "txt:c p company moncler arc teryx ua under armour stone island asics nike corteiz the north face mertra windbreaker jacket 40 style|price$18.63": 1798091417.6911414,
-  "item:weidian:7937345330": 1798091417.6911414,
-  "txt:dior prada lv louis vuitton burberry windbreaker jackets puffer down jacket|price$18.92": 1798091417.6911414,
-  "item:weidian:7934314997": 1798091417.6911414,
-  "txt:balenciaga runner track led speed trainer sneakers shoes|price$28.19": 1798091417.6911414,
-  "item:weidian:7938643748": 1798091417.6911414,
-  "txt:darticle off white out of office sports shoes sneakers alexander mcqueen shoes sneakers|price15.98€": 1798091417.6911414,
-  "item:weidian:7938540676": 1798091417.6911414,
-  "txt:darticle articulo stone island si ralph lauren polo hoodie half zip sweatshirt|price10.01€": 1798091417.6911414,
   "txt:下架 im2081 355 男款羽绒服 s xxl 380|im2081355sxxl380": 1798093230.0115001,
   "item:weidian:7467900509": 1798093823.234031,
   "txt:nike aj4 af1 asics gel nyc dior b22 b30 b25 lv trainer prada off white new balance 9060 530|price18.05$": 1798093823.234031,
@@ -1026,7 +1024,11 @@
   "item:weidian:7854196555": 1798094418.805057,
   "txt:groupe de discussion|groupedediscussionmonclerhoodiescrewnecksweatshirtspantspuff": 1798094418.805057,
   "item:weidian:7933944522": 1798094418.805057,
-  "txt:groupe de discussion|groupedediscussionthenorthfacemonclerralphlaurencanadagooseb": 1798094418.805057
+  "txt:groupe de discussion|groupedediscussionthenorthfacemonclerralphlaurencanadagooseb": 1798094418.805057,
+  "item:weidian:7827739582": 1798095020.4872797,
+  "txt:lv louis vuitton moncler arc teryx jacquard knit beanie wool hat|lvlouisvuittonmonclerarcteryxjacquardknitbeaniewoolhatcssbuy": 1798095020.4872797,
+  "item:weidian:7830752650": 1798095020.4872797,
+  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|monclerhoodiescrewnecksweatshirtspantspufferjacketsdownvests": 1798095020.4872797
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -7913,6 +7915,8 @@
     "162165458",
     "88703514",
     "134048486",
+    "268018987",
+    "268018813",
     "268011693",
     "268011535",
     "266858903",
@@ -7934,8 +7938,6 @@
     "264775380",
     "264773226",
     "264566458",
-    "264565973",
-    "264565825",
     "263592179",
     "263592105",
     "266219043",
@@ -7951,6 +7953,7 @@
     "260423716",
     "260423352",
     "260052039",
+    "264565825",
     "260423609",
     "257383706",
     "245568507",
@@ -7973,6 +7976,7 @@
     "245206514",
     "242292932",
     "210471485",
+    "264565973",
     "263485877",
     "262224367",
     "260865182",
@@ -21509,12 +21513,12 @@
    ],
    "cats_at": 1798045891.8597534,
    "seen": [
-    "231461595",
     "5398107",
     "5398814",
     "5400686",
     "5402088",
     "5402581",
+    "231461595",
     "220054528",
     "220053335",
     "18340031",
@@ -39707,7 +39711,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 10,
+ "yupoo_cursor": 188,
  "tandas": {
   "下架 im2081-355 男款羽绒服 s-xxl": [
    {
@@ -39837,7 +39841,9 @@
     "oopbuysheets/352964",
     "oopbuysheets/352974",
     "oopbuysheets/352976",
-    "oopbuysheets/352980"
+    "oopbuysheets/352980",
+    "oopbuysheets/352985",
+    "oopbuysheets/352994"
    ],
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/326606",
@@ -40243,7 +40249,8 @@
     "pandabuyvip/425238",
     "pandabuyvip/425241",
     "pandabuyvip/425243",
-    "pandabuyvip/425247"
+    "pandabuyvip/425247",
+    "pandabuyvip/425251"
    ],
    "tg:cnfansvi": [
     "cnfansvi/458752",
@@ -40467,7 +40474,8 @@
     "kakobuy_officials/326203",
     "kakobuy_officials/326206",
     "kakobuy_officials/326210",
-    "kakobuy_officials/326214"
+    "kakobuy_officials/326214",
+    "kakobuy_officials/326217"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:104614965",
@@ -40673,7 +40681,9 @@
    ],
    "yupoo:017017": [
     "yupoo:017017:268011535",
-    "yupoo:017017:268011693"
+    "yupoo:017017:268011693",
+    "yupoo:017017:268018813",
+    "yupoo:017017:268018987"
    ],
    "tg:kakobuy": [
     "kakobuy/121925",
@@ -40688,7 +40698,12 @@
     "kakobuy/122034",
     "kakobuy/122038",
     "kakobuy/122042",
-    "kakobuy/122046"
+    "kakobuy/122046",
+    "kakobuy/122078",
+    "kakobuy/122082",
+    "kakobuy/122086",
+    "kakobuy/122090",
+    "kakobuy/122094"
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:221708645"
@@ -40774,6 +40789,18 @@
     "findslovegobuyy97/43506",
     "findslovegobuyy97/43507",
     "findslovegobuyy97/43508"
+   ],
+   "tg:cssbuyfinds": [
+    "cssbuyfinds/513750",
+    "cssbuyfinds/513751",
+    "cssbuyfinds/513752",
+    "cssbuyfinds/513753",
+    "cssbuyfinds/513754",
+    "cssbuyfinds/513755",
+    "cssbuyfinds/513756",
+    "cssbuyfinds/513757",
+    "cssbuyfinds/513758",
+    "cssbuyfinds/513759"
    ]
   },
   "sent": [
@@ -40796,7 +40823,8 @@
    "yupoo:adidas666888",
    "tg:modernluxury1",
    "tg:globalfind",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:cssbuyfinds"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
