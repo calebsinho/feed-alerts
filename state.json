@@ -2999,18 +2999,32 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Camiseta Trendy A Bathing Ape",
+   "link": "https://t.me/DavidTheTester/2303",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.27,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "TOP FINDS",
+   "link": "https://t.me/ZTshopOfficeFind/26312",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.16,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7932424474": 1798122017.947225,
-  "txt:  item nike zoom kobe 6 kobe 8 protro shoes sneaker price 23 5 weidian link usfans link lovegobuy link hipobuy link kakob|price23.5$": 1798122017.947225,
-  "item:weidian:7925643670": 1798122017.947225,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798122017.947225,
-  "item:weidian:7932484276": 1798122017.947225,
-  "txt:  item lacoste bag price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.5$": 1798122017.947225,
   "item:weidian:7809114556": 1798123820.6608016,
   "txt:repshub  repshub official store product prada lacoste diesel burberry waist bag shoulder bag offer price 10 usfans link kakobuy |repshubofficialstoreproductpradalacostedieselburberrywaistba": 1798123820.6608016,
   "txt:stone  articulo stone island tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798124425.6835663,
@@ -3034,7 +3048,10 @@
   "item:weidian:7918856333": 1798125540.177561,
   "txt:  item chanel and ysl perfumes price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798125540.177561,
   "item:weidian:7870505545": 1798125540.177561,
-  "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798125540.177561
+  "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798125540.177561,
+  "txt:camiseta trendy a bathing ape|camisetatrendyabathingapecamisetahombre,camisetaabathingape,": 1798125749.9534228,
+  "item:weidian:7758288853": 1798125749.9534228,
+  "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -41988,7 +42005,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 211,
+ "yupoo_cursor": 172,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -43068,7 +43085,8 @@
     "daubarfinds/194142",
     "daubarfinds/194143",
     "daubarfinds/194144",
-    "daubarfinds/194145"
+    "daubarfinds/194145",
+    "daubarfinds/194146"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:267822205",
@@ -44590,7 +44608,10 @@
     "smilingggg_Face/322687",
     "smilingggg_Face/322688",
     "smilingggg_Face/322689",
-    "smilingggg_Face/322690"
+    "smilingggg_Face/322690",
+    "smilingggg_Face/322691",
+    "smilingggg_Face/322692",
+    "smilingggg_Face/322693"
    ]
   },
   "sent": [
