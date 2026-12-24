@@ -1109,31 +1109,52 @@
    "usd": 2.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172004",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "nike socks",
+   "link": "https://t.me/Cnfansofficial/201310",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172013",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172014",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7467900509": 1798093823.234031,
-  "txt:nike aj4 af1 asics gel nyc dior b22 b30 b25 lv trainer prada off white new balance 9060 530|price18.05$": 1798093823.234031,
-  "item:weidian:7846352727": 1798093823.234031,
-  "txt:nike air force 1 air jordan 1 x travis scott low jordan 4 aj4 nike shox tl r4 x supreme air max 95 x corteiz shoes|price13.99$": 1798093823.234031,
-  "item:weidian:7862527750": 1798093823.234031,
-  "txt:moncler lv louis vuitton st stone island rl ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga acne studios mm maiso|price14.15$": 1798093823.234031,
-  "txt:rolex carteir casio g shock patek philippe nautilus richard mille ome ga watch wristwatch mechanical watch quartz watch utomatic watch|pricecny¥54": 1798093823.234031,
-  "txt:gucci fendi tommy armani ck calvin klein dior ua under armour versace kenzo prada lv burberry lacoste underwear underwear gift box|pricecny¥44": 1798093823.234031,
-  "txt:nike ski mask hip hop mask motorcycle mask corteiz mask nike gloves adidas nike ski mask gloves set|pricecny¥54": 1798093823.234031,
-  "item:weidian:7938739604": 1798093823.234031,
-  "txt:patagonia cap|price6.69€": 1798093823.234031,
-  "txt:groupe de discussion|groupedediscussionlouisvuittonlvgoyardspraygroundessentialss": 1798094418.805057,
-  "txt:groupe de discussion|groupedediscussionlvlouisvuittonmonclerrlralphlaurencanadago": 1798094418.805057,
-  "item:weidian:7921551251": 1798094418.805057,
-  "txt:groupe de discussion|groupedediscussionralphlaurensweaterhoodie40style15$lovegobu": 1798094418.805057,
-  "item:weidian:7854196555": 1798094418.805057,
-  "txt:groupe de discussion|groupedediscussionmonclerhoodiescrewnecksweatshirtspantspuff": 1798094418.805057,
-  "item:weidian:7933944522": 1798094418.805057,
-  "txt:groupe de discussion|groupedediscussionthenorthfacemonclerralphlaurencanadagooseb": 1798094418.805057,
   "item:weidian:7827739582": 1798095020.4872797,
   "txt:lv louis vuitton moncler arc teryx jacquard knit beanie wool hat|lvlouisvuittonmonclerarcteryxjacquardknitbeaniewoolhatcssbuy": 1798095020.4872797,
   "item:weidian:7830752650": 1798095020.4872797,
@@ -1159,7 +1180,15 @@
   "item:weidian:7877526914": 1798097419.5089352,
   "txt:canada goose moncler maya down jackets|price$12": 1798097419.5089352,
   "item:weidian:7809558483": 1798097419.5089352,
-  "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798097419.5089352
+  "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798097419.5089352,
+  "item:weidian:7804317963": 1798098019.4669561,
+  "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798098019.4669561,
+  "item:weidian:7237383937": 1798098019.4669561,
+  "txt:nike socks|price3.13$": 1798098019.4669561,
+  "item:weidian:7891385059": 1798098019.4669561,
+  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1798098019.4669561,
+  "item:weidian:7910525288": 1798098019.4669561,
+  "txt:repshub  repshub official store product travis scott x air jordan 1 shoes offer price 15 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducttravisscottxairjordan1shoesofferp": 1798098019.4669561
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -3784,6 +3813,7 @@
     "124669886",
     "144939112",
     "144938938",
+    "268026781",
     "267721878",
     "267719669",
     "267718301",
@@ -4043,8 +4073,7 @@
     "267033509",
     "267033500",
     "267033491",
-    "267033481",
-    "267033469"
+    "267033481"
    ],
    "init": true,
    "cats_done": [
@@ -21610,6 +21639,7 @@
     "142995642",
     "142995593",
     "142995516",
+    "268025694",
     "254867416",
     "253520071",
     "253519954",
@@ -22668,29 +22698,7 @@
    ],
    "cats_at": 1798047654.4313269,
    "seen": [
-    "267827659",
-    "235329239",
-    "235329207",
-    "235329162",
-    "267826682",
-    "267826615",
-    "267826627",
-    "267826242",
-    "267826251",
-    "267826277",
-    "267828309",
-    "267826304",
-    "267826943",
-    "267826883",
-    "267826905",
-    "267828487",
-    "267828456",
-    "267828183",
-    "267828174",
-    "267828162",
-    "267828153",
-    "267828144",
-    "267828133",
+    "268026222",
     "267828362",
     "267828345",
     "267003253",
@@ -22737,10 +22745,7 @@
     "267863255",
     "267857361",
     "267857130",
-    "267856959",
-    "267856734",
     "267856591",
-    "267856326",
     "267856002",
     "267652831",
     "267652657",
@@ -22750,6 +22755,9 @@
     "267004050",
     "267004003",
     "267003934",
+    "267003502",
+    "267003434",
+    "267003357",
     "262869080",
     "262869008",
     "262868721",
@@ -22773,6 +22781,32 @@
     "260623728",
     "260623326",
     "260623101",
+    "267827659",
+    "235329239",
+    "235329207",
+    "235329162",
+    "267826682",
+    "267826615",
+    "267826627",
+    "267826242",
+    "267826251",
+    "267826277",
+    "267828309",
+    "267826304",
+    "267826943",
+    "267826883",
+    "267826905",
+    "267828487",
+    "267828456",
+    "267828183",
+    "267828174",
+    "267828162",
+    "267828153",
+    "267828144",
+    "267828133",
+    "267856959",
+    "267856734",
+    "267856326",
     "267828105",
     "267826981",
     "267825959",
@@ -22817,9 +22851,6 @@
     "267831109",
     "267831080",
     "266829383",
-    "267003502",
-    "267003434",
-    "267003357",
     "267002957",
     "267002893",
     "267831034",
@@ -22862,7 +22893,9 @@
     "266243095",
     "266242951"
    ],
-   "cats_done": [],
+   "cats_done": [
+    "Special Sale!!!"
+   ],
    "init": true,
    "seen_all": true
   },
@@ -32466,6 +32499,7 @@
     "149150083",
     "134743803",
     "102701663",
+    "267661135",
     "265139282",
     "185417907",
     "265136770",
@@ -39861,7 +39895,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 115,
+ "yupoo_cursor": 76,
  "tandas": {
   "nb9060 new balance shoes sneakers ( 25 + styles)": [
    {
@@ -40807,7 +40841,8 @@
     "hacoouk/220016",
     "hacoouk/220026",
     "hacoouk/220036",
-    "hacoouk/220046"
+    "hacoouk/220046",
+    "hacoouk/220056"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -40941,7 +40976,8 @@
     "globalfind/615921",
     "globalfind/615924",
     "globalfind/615928",
-    "globalfind/615931"
+    "globalfind/615931",
+    "globalfind/615935"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268016927",
@@ -41075,6 +41111,41 @@
     "compartiendolinkshacoo/34483",
     "compartiendolinkshacoo/34484",
     "compartiendolinkshacoo/34485"
+   ],
+   "tg:pandabuysng": [
+    "pandabuysng/5134"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/172004",
+    "USFANS_OOPBUY_LITBUY/172008",
+    "USFANS_OOPBUY_LITBUY/172009",
+    "USFANS_OOPBUY_LITBUY/172013",
+    "USFANS_OOPBUY_LITBUY/172014"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/156817",
+    "CNFans_Official_Channel/156821",
+    "CNFans_Official_Channel/156822",
+    "CNFans_Official_Channel/156826",
+    "CNFans_Official_Channel/156827"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/201302",
+    "Cnfansofficial/201306",
+    "Cnfansofficial/201309",
+    "Cnfansofficial/201310",
+    "Cnfansofficial/201314",
+    "Cnfansofficial/201318",
+    "Cnfansofficial/201322"
+   ],
+   "yupoo:hema168": [
+    "yupoo:hema168:268025694"
+   ],
+   "yupoo:steven-1989": [
+    "yupoo:steven-1989:267661135"
+   ],
+   "yupoo:mook-official": [
+    "yupoo:mook-official:268026781"
    ]
   },
   "sent": [
@@ -41099,7 +41170,9 @@
    "tg:globalfind",
    "tg:findslovegobuyy97",
    "tg:cssbuyfinds",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfansofficial"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
