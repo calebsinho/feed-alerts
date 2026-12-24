@@ -1919,17 +1919,92 @@
    "usd": 8.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UGG/Moncler/LV/Louis Vuitton/RALPH LAUREN cap/hat scarf gloves",
+   "link": "https://t.me/hoobuyfindsw/820245",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Goyard Dior Louis Vuitton LV   Hermès  GUCCI Bags",
+   "link": "https://t.me/hoobuyfindsw/820246",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "NB9060 New Balance 9060 shoes sneakers ( 25 + styles)",
+   "link": "https://t.me/hoobuyfindsw/820250",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyfindsw/820251",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Canada Goose Moncler Maya Down Jackets",
+   "link": "https://t.me/hoobuyfindsw/820252",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyfindsw/820254",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Camiseta Trendy A Bathing Ape",
+   "link": "https://t.me/DavidTheTester/2303",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.27,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "TOP FINDS",
+   "link": "https://t.me/ZTshopOfficeFind/26312",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.16,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7467900509": 1798102828.6635625,
-  "txt:nike aj4 af1 asics gel nyc dior b22 b30 b25 lv trainer prada off white new balance 9060 530|price18.05$": 1798102828.6635625,
-  "txt:rimowa phone case goyard coach stone island phone case|price5.69€": 1798102828.6635625,
-  "txt:x x hot sale |xhotsale": 1798102828.6635625,
-  "txt:c c hot sale |chotsale": 1798102828.6635625,
   "item:weidian:7846352727": 1798103419.2915504,
   "txt:nike air force 1 air jordan 1 x travis scott low jordan 4 aj4 nike shox tl r4 x supreme air max 95 x corteiz shoes|price13.99$": 1798103419.2915504,
   "item:weidian:7862527750": 1798103419.2915504,
@@ -1977,7 +2052,22 @@
   "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798106427.903439,
   "txt:chaqueta silicona stone island|chaquetasiliconastoneislandfundamovil,fundasilicona,stoneisl": 1798106427.903439,
   "item:weidian:7918856333": 1798106427.903439,
-  "txt:  item chanel and ysl perfumes price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798106427.903439
+  "txt:  item chanel and ysl perfumes price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipo|price8.5$": 1798106427.903439,
+  "item:weidian:7930835041": 1798106883.1838133,
+  "txt:ugg moncler lv louis vuitton ralph lauren cap hat scarf gloves|price$8": 1798106883.1838133,
+  "item:weidian:7879649617": 1798106883.1838133,
+  "txt:goyard dior louis vuitton lv hermes gucci bags|price$17": 1798106883.1838133,
+  "item:weidian:7812450925": 1798106883.1838133,
+  "txt:nb9060 new balance 9060 shoes sneakers 25 styles|price$23": 1798106883.1838133,
+  "item:weidian:7811920815": 1798106883.1838133,
+  "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798106883.1838133,
+  "item:weidian:7877526914": 1798106883.1838133,
+  "txt:canada goose moncler maya down jackets|price$12": 1798106883.1838133,
+  "item:weidian:7809558483": 1798106883.1838133,
+  "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798106883.1838133,
+  "txt:camiseta trendy a bathing ape|camisetatrendyabathingapecamisetahombre,camisetaabathingape,": 1798106883.1838133,
+  "item:weidian:7758288853": 1798106883.1838133,
+  "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798106883.1838133
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -12834,6 +12924,8 @@
     "262932359",
     "262932342",
     "262791865",
+    "267770219",
+    "267770404",
     "254856967",
     "254856837",
     "254856668",
@@ -12952,8 +13044,6 @@
     "255683460",
     "255683441",
     "255683402",
-    "255683366",
-    "255683314",
     "170017971",
     "258293336",
     "223173674",
@@ -12969,15 +13059,8 @@
     "257144330",
     "267902809",
     "267902581",
-    "267770505",
-    "267770404",
-    "267770219",
     "267770083",
-    "267769933",
-    "267769743",
-    "267769523",
     "267766801",
-    "267766629",
     "267766322",
     "267766165",
     "267765963",
@@ -12990,6 +13073,13 @@
     "267764025",
     "267763842",
     "267763569",
+    "267763375",
+    "267763124",
+    "267762882",
+    "267762486",
+    "267762266",
+    "267761959",
+    "267761692",
     "262691815",
     "262299678",
     "262269458",
@@ -13031,6 +13121,13 @@
     "166250033",
     "166249897",
     "166249834",
+    "255683366",
+    "255683314",
+    "267770505",
+    "267769933",
+    "267769743",
+    "267769523",
+    "267766629",
     "262791848",
     "262791825",
     "262791810",
@@ -13042,13 +13139,6 @@
     "262691790",
     "262677956",
     "262676658",
-    "267763375",
-    "267763124",
-    "267762882",
-    "267762486",
-    "267762266",
-    "267761959",
-    "267761692",
     "267761439",
     "267768101",
     "267767920",
@@ -23558,6 +23648,9 @@
    ],
    "cats_at": 1798047654.4313269,
    "seen": [
+    "268051564",
+    "268051325",
+    "268050700",
     "268026222",
     "215903444",
     "215902650",
@@ -23596,6 +23689,7 @@
     "267004141",
     "267004050",
     "267004003",
+    "266992420",
     "267828362",
     "267828345",
     "267003253",
@@ -23609,7 +23703,6 @@
     "266992766",
     "266992644",
     "266992604",
-    "266992420",
     "266833469",
     "266832973",
     "266832228",
@@ -40804,8 +40897,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 50,
- "tandas": {},
+ "yupoo_cursor": 152,
+ "tandas": {
+  "nb9060 new balance shoes sneakers ( 25 + styles)": [
+   {
+    "start": 1798106883.1838133,
+    "first": "9060",
+    "lo": 9060,
+    "hi": 9060,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-24",
   "src": {
@@ -41763,7 +41866,13 @@
     "ZTshopOfficeFind/26281",
     "ZTshopOfficeFind/26285",
     "ZTshopOfficeFind/26289",
-    "ZTshopOfficeFind/26293"
+    "ZTshopOfficeFind/26293",
+    "ZTshopOfficeFind/26312",
+    "ZTshopOfficeFind/26316",
+    "ZTshopOfficeFind/26319",
+    "ZTshopOfficeFind/26323",
+    "ZTshopOfficeFind/26327",
+    "ZTshopOfficeFind/26331"
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:268002095"
@@ -41986,7 +42095,8 @@
     "cssbuyfinds/513760",
     "cssbuyfinds/513761",
     "cssbuyfinds/513762",
-    "cssbuyfinds/513763"
+    "cssbuyfinds/513763",
+    "cssbuyfinds/513764"
    ],
    "tg:w2cfinds": [
     "w2cFinds/936683",
@@ -42060,7 +42170,12 @@
    "tg:davidthetester": [
     "DavidTheTester/2299",
     "DavidTheTester/2300",
-    "DavidTheTester/2301"
+    "DavidTheTester/2301",
+    "DavidTheTester/2302",
+    "DavidTheTester/2303",
+    "DavidTheTester/2304",
+    "DavidTheTester/2305",
+    "DavidTheTester/2306"
    ],
    "tg:fashionrep": [
     "FashionRep/679250",
@@ -42077,7 +42192,12 @@
     "FashionRep/679400",
     "FashionRep/679404",
     "FashionRep/679408",
-    "FashionRep/679412"
+    "FashionRep/679412",
+    "FashionRep/679502",
+    "FashionRep/679506",
+    "FashionRep/679510",
+    "FashionRep/679514",
+    "FashionRep/679518"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:268022927",
@@ -42104,7 +42224,8 @@
    ],
    "tg:pandabuysng": [
     "pandabuysng/5134",
-    "pandabuysng/5139"
+    "pandabuysng/5139",
+    "pandabuysng/5145"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172004",
@@ -42569,7 +42690,17 @@
     "pandaxhoobuy/261871",
     "pandaxhoobuy/261872",
     "pandaxhoobuy/261873",
-    "pandaxhoobuy/261876"
+    "pandaxhoobuy/261876",
+    "pandaxhoobuy/261880",
+    "pandaxhoobuy/261881",
+    "pandaxhoobuy/261882",
+    "pandaxhoobuy/261883",
+    "pandaxhoobuy/261884",
+    "pandaxhoobuy/261885",
+    "pandaxhoobuy/261886",
+    "pandaxhoobuy/261887",
+    "pandaxhoobuy/261888",
+    "pandaxhoobuy/261889"
    ],
    "tg:hacoofam": [
     "hacoofam/3816",
@@ -42669,7 +42800,12 @@
    "tg:kakobuysfindss": [
     "kakobuysfindss/217",
     "kakobuysfindss/218",
-    "kakobuysfindss/219"
+    "kakobuysfindss/219",
+    "kakobuysfindss/220",
+    "kakobuysfindss/221"
+   ],
+   "tg:brand_copies_replicas_repliki": [
+    "brand_copies_replicas_repliki/8333"
    ]
   },
   "sent": [
@@ -42716,7 +42852,8 @@
    "tg:costpricebuy",
    "tg:haulvault",
    "tg:davidthetester",
-   "tg:kakobuyfindd"
+   "tg:kakobuyfindd",
+   "tg:ztshopofficefind"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
