@@ -1,0 +1,23 @@
+{
+  "formato": "ascensor",
+  "idioma": "en",
+  "find_n": 5,
+  "mostrar_find": true,
+  "hook": "What floor would you ride up to for a Chrome Hearts tee?",
+  "foto": "",
+  "fotoArchivo": "producto-5.png",
+  "precio": "19.16",
+  "moneda": "US$",
+  "modelo": "Chrome Hearts Horseshoe Drip Tee",
+  "mostrar_modelo": true,
+  "cartel": "OFFICIAL STORE · FLOOR 99",
+  "frases": [
+    { "desde": 0.0, "hasta": 3.0, "texto": "What floor would you ride up to for a Chrome Hearts tee?" },
+    { "desde": 3.0, "hasta": 7.2, "texto": "Floor 99, official store. Because lowering the price was too much to ask." },
+    { "desde": 7.2, "hasta": 10.8, "texto": "Most people get off too early." },
+    { "desde": 10.8, "hasta": 13.2, "texto": "But if you keep going up…" },
+    { "desde": 13.2, "hasta": 17.5, "texto": "here it is: 19 dollars and 16 cents." },
+    { "desde": 17.5, "hasta": 21.0, "texto": "The Chrome Hearts tee with the dripping horseshoe." },
+    { "desde": 21.0, "hasta": 25.0, "texto": "Every deal is in the channel: link in bio." }
+  ]
+}

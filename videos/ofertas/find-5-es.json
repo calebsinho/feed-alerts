@@ -1,0 +1,23 @@
+{
+  "formato": "ascensor",
+  "idioma": "es",
+  "find_n": 5,
+  "mostrar_find": true,
+  "hook": "¿Hasta qué piso subirías por una remera Chrome Hearts?",
+  "foto": "",
+  "fotoArchivo": "producto-5.png",
+  "precio": "19.16",
+  "moneda": "US$",
+  "modelo": "Chrome Hearts Horseshoe Drip Tee",
+  "mostrar_modelo": true,
+  "cartel": "TIENDA OFICIAL · PISO 99",
+  "frases": [
+    { "desde": 0.0, "hasta": 3.0, "texto": "¿Hasta qué piso subirías por una remera Chrome Hearts?" },
+    { "desde": 3.0, "hasta": 7.2, "texto": "Piso 99, tienda oficial. Claro, porque bajar el precio era mucho pedir." },
+    { "desde": 7.2, "hasta": 10.8, "texto": "Muchos se bajan antes de tiempo." },
+    { "desde": 10.8, "hasta": 13.2, "texto": "Pero si seguís subiendo…" },
+    { "desde": 13.2, "hasta": 17.5, "texto": "acá está: 19 dólares con 16." },
+    { "desde": 17.5, "hasta": 21.0, "texto": "La remera Chrome Hearts con la herradura que gotea." },
+    { "desde": 21.0, "hasta": 25.0, "texto": "Todas las ofertas en el canal: link en el perfil." }
+  ]
+}
