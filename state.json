@@ -745,8 +745,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7853988224": 1798086038.5275497,
-  "txt:nike air jordan 1 low sneakers|price$7.60": 1798086038.5275497,
   "item:weidian:7769116696": 1798086632.430429,
   "txt:corteiz shorts 30|price10usd": 1798086632.430429,
   "item:weidian:7469770232": 1798086632.430429,
@@ -21796,6 +21794,7 @@
     "262907849",
     "261317211",
     "258277659",
+    "268010303",
     "267933164",
     "267783344",
     "267783233",
@@ -21818,7 +21817,6 @@
     "267399979",
     "267399717",
     "267064571",
-    "267064370",
     "267770524",
     "267770343",
     "267656518",
@@ -21865,6 +21863,7 @@
     "263727659",
     "263221246",
     "263221034",
+    "267064370",
     "266850380",
     "266213632",
     "266848660",
@@ -34494,11 +34493,16 @@
     "211499801",
     "214072735",
     "267995231",
+    "267995227",
     "267993826",
     "267993811",
     "267993792",
     "267993777",
     "267993752",
+    "267993372",
+    "267993327",
+    "267993308",
+    "267993291",
     "267879702",
     "267879699",
     "267879694",
@@ -34667,12 +34671,7 @@
     "267607342",
     "267607338",
     "267607335",
-    "267607333",
-    "267607329",
-    "267607326",
-    "267607321",
-    "267607319",
-    "267607304"
+    "267607333"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -39380,7 +39379,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 189,
+ "yupoo_cursor": 150,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -39435,7 +39434,9 @@
     "oopbuy/312269",
     "oopbuy/312275",
     "oopbuy/312281",
-    "oopbuy/312287"
+    "oopbuy/312287",
+    "oopbuy/312293",
+    "oopbuy/312299"
    ],
    "tg:cnw2c": [
     "cnw2c/2272871",
@@ -39479,7 +39480,8 @@
     "oopbuysheets/352923",
     "oopbuysheets/352928",
     "oopbuysheets/352935",
-    "oopbuysheets/352940"
+    "oopbuysheets/352940",
+    "oopbuysheets/352945"
    ],
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/326606",
@@ -39605,7 +39607,9 @@
     "hoobuy/252050",
     "hoobuy/252056",
     "hoobuy/252062",
-    "hoobuy/252068"
+    "hoobuy/252068",
+    "hoobuy/252074",
+    "hoobuy/252080"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/440746",
@@ -39872,7 +39876,8 @@
     "pandabuyvip/425212",
     "pandabuyvip/425216",
     "pandabuyvip/425220",
-    "pandabuyvip/425224"
+    "pandabuyvip/425224",
+    "pandabuyvip/425228"
    ],
    "tg:cnfansvi": [
     "cnfansvi/458752",
@@ -40063,7 +40068,9 @@
     "RepCN/290212",
     "RepCN/290218",
     "RepCN/290224",
-    "RepCN/290230"
+    "RepCN/290230",
+    "RepCN/290236",
+    "RepCN/290242"
    ],
    "tg:repplug1": [
     "repplug1/888064",
@@ -40084,7 +40091,8 @@
     "kakobuy_officials/326181",
     "kakobuy_officials/326185",
     "kakobuy_officials/326188",
-    "kakobuy_officials/326192"
+    "kakobuy_officials/326192",
+    "kakobuy_officials/326194"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:104614965",
@@ -40216,7 +40224,12 @@
     "yupoo:victoria-reps:267993826",
     "yupoo:victoria-reps:267993752",
     "yupoo:victoria-reps:267993777",
-    "yupoo:victoria-reps:267995231"
+    "yupoo:victoria-reps:267995231",
+    "yupoo:victoria-reps:267993291",
+    "yupoo:victoria-reps:267993308",
+    "yupoo:victoria-reps:267993327",
+    "yupoo:victoria-reps:267993372",
+    "yupoo:victoria-reps:267995227"
    ],
    "tg:hacoouk": [
     "hacoouk/220006"
@@ -40230,6 +40243,9 @@
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:268002095"
+   ],
+   "yupoo:iyuebaby": [
+    "yupoo:iyuebaby:268010303"
    ]
   },
   "sent": [
