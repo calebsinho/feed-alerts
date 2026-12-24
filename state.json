@@ -3219,6 +3219,36 @@
    "usd": 11.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gorra Deportiva 2026",
+   "link": "https://t.me/canfansoopbuy/7481",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.3,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Genial Auriculares iPhone",
+   "link": "https://t.me/canfansoopbuy/7484",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.61,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Clásicas Adidas Samba",
+   "link": "https://t.me/canfansoopbuy/7487",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.74,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3233,7 +3263,10 @@
   "txt:zalerxfinds|price14€": 1798139498.129185,
   "item:weidian:7933510158": 1798140022.0126393,
   "txt:zalerxfinds|price12€": 1798140022.0126393,
-  "txt:universal top find|price11.28$": 1798140022.0126393
+  "txt:universal top find|price11.28$": 1798140022.0126393,
+  "txt:gorra deportiva 2026|gorradeportiva2026gorrayoga,gorraprotectora,gorradepareja,go": 1798140620.834864,
+  "txt:genial auriculares iphone|genialauricularesiphoneauricularesiphone,auriculareslightnin": 1798140620.834864,
+  "txt:clasicas adidas samba|clasicasadidassambaadidassamba,adisamba,samba,zapatillasadid": 1798140620.834864
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42335,8 +42368,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 166,
- "tandas": {},
+ "yupoo_cursor": 127,
+ "tandas": {
+  "gorra deportiva": [
+   {
+    "start": 1798140620.834864,
+    "first": "2026",
+    "lo": 2026,
+    "hi": 2026,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-24",
   "src": {
@@ -43262,7 +43305,8 @@
     "Borgfind/1495",
     "Borgfind/1496",
     "Borgfind/1497",
-    "Borgfind/1498"
+    "Borgfind/1498",
+    "Borgfind/1499"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2161",
@@ -43277,7 +43321,8 @@
     "cnfans_repscommunity/2170",
     "cnfans_repscommunity/2171",
     "cnfans_repscommunity/2172",
-    "cnfans_repscommunity/2173"
+    "cnfans_repscommunity/2173",
+    "cnfans_repscommunity/2174"
    ],
    "tg:borgfinds": [
     "borgfinds/927761",
@@ -43302,7 +43347,8 @@
     "borgfinds/927780",
     "borgfinds/927781",
     "borgfinds/927782",
-    "borgfinds/927783"
+    "borgfinds/927783",
+    "borgfinds/927784"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:267882997",
@@ -43837,7 +43883,14 @@
     "compartiendolinkshacoo/34482",
     "compartiendolinkshacoo/34483",
     "compartiendolinkshacoo/34484",
-    "compartiendolinkshacoo/34485"
+    "compartiendolinkshacoo/34485",
+    "compartiendolinkshacoo/34486",
+    "compartiendolinkshacoo/34487",
+    "compartiendolinkshacoo/34488",
+    "compartiendolinkshacoo/34489",
+    "compartiendolinkshacoo/34490",
+    "compartiendolinkshacoo/34491",
+    "compartiendolinkshacoo/34492"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5134",
@@ -44719,7 +44772,14 @@
     "canfansoopbuy/7477",
     "canfansoopbuy/7478",
     "canfansoopbuy/7479",
-    "canfansoopbuy/7480"
+    "canfansoopbuy/7480",
+    "canfansoopbuy/7481",
+    "canfansoopbuy/7482",
+    "canfansoopbuy/7483",
+    "canfansoopbuy/7484",
+    "canfansoopbuy/7485",
+    "canfansoopbuy/7486",
+    "canfansoopbuy/7487"
    ],
    "tg:hacoolinkfinds": [
     "hacoolinkfinds/2529",
@@ -45147,6 +45207,11 @@
     "yupoo:abcmart:268092750",
     "yupoo:abcmart:268093024",
     "yupoo:abcmart:268093392"
+   ],
+   "tg:designer_outlet_uk_stock": [
+    "Designer_Outlet_UK_Stock/178100",
+    "Designer_Outlet_UK_Stock/178103",
+    "Designer_Outlet_UK_Stock/178107"
    ]
   },
   "sent": [
