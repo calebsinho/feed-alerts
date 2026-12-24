@@ -3379,16 +3379,46 @@
    "usd": 5.37,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gorra Deportiva 2026",
+   "link": "https://t.me/canfansoopbuy/7481",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.3,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Genial Auriculares iPhone",
+   "link": "https://t.me/canfansoopbuy/7484",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.61,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Clásicas Adidas Samba",
+   "link": "https://t.me/canfansoopbuy/7487",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.74,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7889054053": 1798150230.5224726,
-  "txt:universal top find|price17.9$": 1798150230.5224726,
-  "txt:universal top find|price4$": 1798150230.5224726,
-  "txt:billetera chic mujer|billeterachicmujermonedero,tarjetero,bolsollaves,bolsomujer5": 1798151531.5037317
+  "txt:billetera chic mujer|billeterachicmujermonedero,tarjetero,bolsollaves,bolsomujer5": 1798151531.5037317,
+  "txt:gorra deportiva 2026|gorradeportiva2026gorrayoga,gorraprotectora,gorradepareja,go": 1798153831.463327,
+  "txt:genial auriculares iphone|genialauricularesiphoneauricularesiphone,auriculareslightnin": 1798153831.463327,
+  "txt:clasicas adidas samba|clasicasadidassambaadidassamba,adisamba,samba,zapatillasadid": 1798153831.463327
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42494,8 +42524,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 6,
- "tandas": {},
+ "yupoo_cursor": 142,
+ "tandas": {
+  "gorra deportiva": [
+   {
+    "start": 1798153831.463327,
+    "first": "2026",
+    "lo": 2026,
+    "hi": 2026,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-24",
   "src": {
@@ -43424,7 +43464,8 @@
     "Borgfind/1498",
     "Borgfind/1499",
     "Borgfind/1500",
-    "Borgfind/1501"
+    "Borgfind/1501",
+    "Borgfind/1502"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2161",
@@ -43442,7 +43483,8 @@
     "cnfans_repscommunity/2173",
     "cnfans_repscommunity/2174",
     "cnfans_repscommunity/2175",
-    "cnfans_repscommunity/2176"
+    "cnfans_repscommunity/2176",
+    "cnfans_repscommunity/2177"
    ],
    "tg:borgfinds": [
     "borgfinds/927761",
