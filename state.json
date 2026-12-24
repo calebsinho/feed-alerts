@@ -3089,6 +3089,26 @@
    "usd": 11.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172064",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172065",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3103,7 +3123,11 @@
   "txt:zalerxfinds|price14€": 1798129823.8523612,
   "item:weidian:7933510158": 1798129823.8523612,
   "txt:zalerxfinds|price12€": 1798129823.8523612,
-  "txt:universal top find|price11.28$": 1798130434.6061003
+  "txt:universal top find|price11.28$": 1798130434.6061003,
+  "item:weidian:7891436931": 1798131020.620108,
+  "txt:repshub  repshub official store product cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie burberry pra|repshubofficialstoreproductcpcompanycorteizmonclerstoneislan": 1798131020.620108,
+  "item:weidian:7851833843": 1798131020.620108,
+  "txt:repshub  repshub official store product rl nikestone islandcp burberry sp5der cdg hoodie offer price 10 usfans link kakobuy link|repshubofficialstoreproductrlnikestoneislandcpburberrysp5der": 1798131020.620108
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -32945,6 +32969,11 @@
     "166143191",
     "166142727",
     "166237495",
+    "268085462",
+    "268085259",
+    "268085101",
+    "268084959",
+    "268084716",
     "268084540",
     "268084281",
     "268083212",
@@ -32963,11 +32992,6 @@
     "268074074",
     "268073415",
     "267973873",
-    "267973516",
-    "267973245",
-    "267972993",
-    "267972836",
-    "267972658",
     "190833797",
     "183049891",
     "183049563",
@@ -33028,6 +33052,11 @@
     "267484918",
     "267484904",
     "267484902",
+    "267973516",
+    "267973245",
+    "267972993",
+    "267972836",
+    "267972658",
     "267972393",
     "267972203",
     "267971967",
@@ -33221,12 +33250,7 @@
     "267435431",
     "267435139",
     "267434821",
-    "267434411",
-    "267434101",
-    "267433688",
-    "267433375",
-    "265204641",
-    "265204639"
+    "267434411"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42065,7 +42089,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 25,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -43587,7 +43611,12 @@
     "USFANS_OOPBUY_LITBUY/172051",
     "USFANS_OOPBUY_LITBUY/172055",
     "USFANS_OOPBUY_LITBUY/172060",
-    "USFANS_OOPBUY_LITBUY/172061"
+    "USFANS_OOPBUY_LITBUY/172061",
+    "USFANS_OOPBUY_LITBUY/172062",
+    "USFANS_OOPBUY_LITBUY/172063",
+    "USFANS_OOPBUY_LITBUY/172064",
+    "USFANS_OOPBUY_LITBUY/172065",
+    "USFANS_OOPBUY_LITBUY/172066"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/156817",
@@ -43609,7 +43638,12 @@
     "CNFans_Official_Channel/156864",
     "CNFans_Official_Channel/156868",
     "CNFans_Official_Channel/156873",
-    "CNFans_Official_Channel/156874"
+    "CNFans_Official_Channel/156874",
+    "CNFans_Official_Channel/156875",
+    "CNFans_Official_Channel/156876",
+    "CNFans_Official_Channel/156877",
+    "CNFans_Official_Channel/156878",
+    "CNFans_Official_Channel/156879"
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/201302",
@@ -44763,6 +44797,27 @@
     "cnfansuniversal/750729",
     "cnfansuniversal/750730",
     "cnfansuniversal/750731"
+   ],
+   "tg:bestusfansfind": [
+    "BestUSFansFIND/14622",
+    "BestUSFansFIND/14623",
+    "BestUSFansFIND/14624",
+    "BestUSFansFIND/14625",
+    "BestUSFansFIND/14626",
+    "BestUSFansFIND/14627",
+    "BestUSFansFIND/14628",
+    "BestUSFansFIND/14629",
+    "BestUSFansFIND/14630",
+    "BestUSFansFIND/14631",
+    "BestUSFansFIND/14632",
+    "BestUSFansFIND/14633",
+    "BestUSFansFIND/14634",
+    "BestUSFansFIND/14635",
+    "BestUSFansFIND/14636",
+    "BestUSFansFIND/14637",
+    "BestUSFansFIND/14638",
+    "BestUSFansFIND/14639",
+    "BestUSFansFIND/14640"
    ]
   },
   "sent": [
