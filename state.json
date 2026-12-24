@@ -3019,6 +3019,16 @@
    "usd": 7.16,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "GUCCI GG Supreme Neo Vintage Pattern Print Waist Camera Bag Bumbag Crossbody Sling Shoulder Pouch",
+   "link": "https://t.me/smilingggg_Face/322695",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.5,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3051,7 +3061,9 @@
   "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798125540.177561,
   "txt:camiseta trendy a bathing ape|camisetatrendyabathingapecamisetahombre,camisetaabathingape,": 1798125749.9534228,
   "item:weidian:7758288853": 1798125749.9534228,
-  "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228
+  "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228,
+  "item:weidian:7753027779": 1798126223.5703576,
+  "txt:gucci gg supreme neo vintage pattern print waist camera bag bumbag crossbody sling shoulder pouch|price$15.50": 1798126223.5703576
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -32885,6 +32897,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268080140",
     "268078489",
     "268078166",
     "268074820",
@@ -32907,7 +32920,6 @@
     "267970330",
     "267969791",
     "267968847",
-    "267968660",
     "190833797",
     "183049891",
     "183049563",
@@ -32968,6 +32980,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267968660",
     "267968482",
     "267968284",
     "267968056",
@@ -33165,8 +33178,7 @@
     "264863681",
     "264837364",
     "264837361",
-    "264837359",
-    "264837355"
+    "264837359"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42005,7 +42017,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 172,
+ "yupoo_cursor": 116,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -44258,7 +44270,8 @@
     "enlaces_hacoo/38961",
     "enlaces_hacoo/38969",
     "enlaces_hacoo/38978",
-    "enlaces_hacoo/38983"
+    "enlaces_hacoo/38983",
+    "enlaces_hacoo/38992"
    ],
    "tg:mensinspo": [
     "mensinspo/10174"
@@ -44575,7 +44588,8 @@
     "yupoo:repsunofficial:268074535",
     "yupoo:repsunofficial:268074820",
     "yupoo:repsunofficial:268078166",
-    "yupoo:repsunofficial:268078489"
+    "yupoo:repsunofficial:268078489",
+    "yupoo:repsunofficial:268080140"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:268075165"
@@ -44611,7 +44625,10 @@
     "smilingggg_Face/322690",
     "smilingggg_Face/322691",
     "smilingggg_Face/322692",
-    "smilingggg_Face/322693"
+    "smilingggg_Face/322693",
+    "smilingggg_Face/322694",
+    "smilingggg_Face/322695",
+    "smilingggg_Face/322696"
    ]
   },
   "sent": [
@@ -44745,7 +44762,8 @@
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
    "tg:hoobuyofficial",
-   "yupoo:alaskareps"
+   "yupoo:alaskareps",
+   "tg:smilingggg_face"
   ]
  }
 }
