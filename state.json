@@ -2379,6 +2379,36 @@
    "usd": 20.69,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Corazones cromados Dior Ralph Lauren Stone Island Sudadera con capucha Cardigan",
+   "link": "https://t.me/AlphaFinds/444812",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Furry Pool Slides Hermès Chypre Chanel CC Louis Vuitton LV Dior Dway Patronadas zapatillas de peluche Shearling",
+   "link": "https://t.me/AlphaFinds/444813",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Stone Island, C.p., Moncler, Sudadera con capucha de corazones cromados",
+   "link": "https://t.me/AlphaFinds/444814",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2429,7 +2459,13 @@
   "item:weidian:7922720432": 1798111822.0889218,
   "txt:  item hermes louis vuitton burberry belt price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lov|price8.5$": 1798111822.0889218,
   "item:weidian:7852068117": 1798111822.0889218,
-  "txt:burberry dior ralph lauren corteiz gucci amiri prada new era gorra sombrero|price$20.69": 1798111822.0889218
+  "txt:burberry dior ralph lauren corteiz gucci amiri prada new era gorra sombrero|price$20.69": 1798111822.0889218,
+  "item:weidian:7879389608": 1798112419.5793636,
+  "txt:corazones cromados dior ralph lauren stone island sudadera con capucha cardigan|price$10": 1798112419.5793636,
+  "item:weidian:7876341735": 1798112419.5793636,
+  "txt:balenciaga furry pool slides hermes chypre chanel cc louis vuitton lv dior dway patronadas zapatillas de peluche shearling|price$15": 1798112419.5793636,
+  "item:weidian:7876339791": 1798112419.5793636,
+  "txt:stone island c p moncler sudadera con capucha de corazones cromados|price$11": 1798112419.5793636
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -36415,6 +36451,7 @@
     "268012619",
     "268012615",
     "268012486",
+    "267995234",
     "267995231",
     "267995227",
     "267993826",
@@ -36422,11 +36459,14 @@
     "267993792",
     "267993777",
     "267993752",
+    "267993388",
     "267993372",
+    "267993347",
     "267993327",
     "267993308",
     "267993291",
     "267993273",
+    "267993253",
     "267879702",
     "267879699",
     "267879694",
@@ -36560,11 +36600,7 @@
     "267719027",
     "267719026",
     "267719020",
-    "267719012",
-    "267719009",
-    "267719005",
-    "267718999",
-    "267718995"
+    "267719012"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -41279,7 +41315,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 129,
+ "yupoo_cursor": 90,
  "tandas": {
   "nike x nocta hot step 2 sneakers & nike air force 1 bape shoes & off-white x nike air force": [
    {
@@ -42278,7 +42314,8 @@
     "hacoouk/220076",
     "hacoouk/220086",
     "hacoouk/220096",
-    "hacoouk/220106"
+    "hacoouk/220106",
+    "hacoouk/220116"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -42957,7 +42994,11 @@
     "COSTPRICEBUY/170951",
     "COSTPRICEBUY/170955",
     "COSTPRICEBUY/170959",
-    "COSTPRICEBUY/170963"
+    "COSTPRICEBUY/170963",
+    "COSTPRICEBUY/170966",
+    "COSTPRICEBUY/170970",
+    "COSTPRICEBUY/170973",
+    "COSTPRICEBUY/170976"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/77025",
@@ -43100,7 +43141,20 @@
     "AlphaFinds/444782",
     "AlphaFinds/444783",
     "AlphaFinds/444784",
-    "AlphaFinds/444785"
+    "AlphaFinds/444785",
+    "AlphaFinds/444806",
+    "AlphaFinds/444807",
+    "AlphaFinds/444808",
+    "AlphaFinds/444809",
+    "AlphaFinds/444810",
+    "AlphaFinds/444811",
+    "AlphaFinds/444812",
+    "AlphaFinds/444813",
+    "AlphaFinds/444814",
+    "AlphaFinds/444815",
+    "AlphaFinds/444816",
+    "AlphaFinds/444817",
+    "AlphaFinds/444818"
    ],
    "tg:generalfind": [
     "generalfind/232266",
@@ -43422,6 +43476,9 @@
    ],
    "tg:hacooeu": [
     "hacooeu/28993"
+   ],
+   "tg:hacoolinkssesp": [
+    "hacoolinkssesp/8022"
    ]
   },
   "sent": [
@@ -43532,7 +43589,8 @@
    "tg:allchinabuyfinds",
    "tg:usfans",
    "yupoo:repbox",
-   "yupoo:jinlaifu888"
+   "yupoo:jinlaifu888",
+   "tg:alphafinds"
   ]
  }
 }
