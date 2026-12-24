@@ -121,12 +121,12 @@ La etiqueta "FIND #N" ya no aparece: solo se muestra si el JSON tiene `"mostrar_
 Dibujo animado 2D (no necesita placa): un personaje con un problema, el radar encuentra la oferta, cae el descuento y final feliz con llamado al perfil. Seis partes que siguen a la voz: contexto, precio de lista, el radar lo encuentra, el descuento, final y CTA.
 
 1. `git pull` y `npm install`.
-2. Generá la voz (Enzo, Google AI Studio) con los textos de `ofertas/radar1/voces.txt`: un audio por video, guardado como `public/voz-<nombre>.wav` (ej. `public/voz-radar-01-samsung.wav`).
+2. Las voces (Enzo) ya vienen en `public/voz-radar-*.wav`, una por video. Si querés rehacer alguna, el texto está en `ofertas/radar1/voces.txt`.
 3. Renderizá la tanda:
    ```
    node radar.mjs ofertas/radar1/lista.json
    ```
-   Para uno solo: `--solo=radar-01-samsung`. Sin voz renderiza igual, con tiempos estimados. Con voz, `radar.mjs` estira o achica cada parte a la duración real del audio.
+   Para uno solo: `--solo=radar-01-samsung`. `radar.mjs` ajusta cada parte a la duración real del audio (sin audio renderiza igual, con tiempos estimados).
 4. Los videos quedan en `salida\`. Las descripciones están en `ofertas/radar1/descripciones.txt`.
 
 Los precios son del 30/11 (se ven en pantalla como "Precio del 30/11"): verificalos en la web antes de publicar. Para armar otro video copiá un JSON de `ofertas/radar1/`, cambiá los datos y la foto (`public/radar/`) y agregalo a `lista.json`.

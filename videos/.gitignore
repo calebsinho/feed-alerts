@@ -3,3 +3,4 @@ salida/
 public/producto-*.png
 public/voz-*
 public/zapa-real.png
+!public/voz-radar-*.wav
