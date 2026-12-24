@@ -3,14 +3,7 @@
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {
-  "txt:deepfinds|price11.8€": 1798070426.887712,
-  "txt:deepfinds|price20.00€": 1798070426.887712,
-  "txt:deepfinds|price3.00€": 1798070426.887712,
-  "txt:deepfinds|price8.70€": 1798070426.887712,
-  "txt:deepfinds|price6.96€": 1798070426.887712,
-  "txt:deepfinds|price15.65€": 1798070426.887712
- },
+ "recent": {},
  "last_summary": "2026-12-23",
  "yupoo": {
   "775180006": {
@@ -38581,7 +38574,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 159,
+ "yupoo_cursor": 25,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
