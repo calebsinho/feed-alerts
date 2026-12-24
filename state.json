@@ -3039,6 +3039,16 @@
    "usd": 3.25,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gorra NYK",
+   "link": "https://t.me/Haaco90/1338",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.47,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3067,7 +3077,8 @@
   "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228,
   "item:weidian:7753027779": 1798126223.5703576,
   "txt:gucci gg supreme neo vintage pattern print waist camera bag bumbag crossbody sling shoulder pouch|price$15.50": 1798126223.5703576,
-  "txt:comodos calcetines algodon|comodoscalcetinesalgodoncalc.algodon,calc.calidos,calc.trans": 1798128033.0187504
+  "txt:comodos calcetines algodon|comodoscalcetinesalgodoncalc.algodon,calc.calidos,calc.trans": 1798128033.0187504,
+  "txt:gorra nyk|gorranyk7€": 1798128495.5654273
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -20155,6 +20166,11 @@
     "257882687",
     "257882560",
     "257882556",
+    "268076021",
+    "268075956",
+    "268075734",
+    "268076073",
+    "268075575",
     "268075419",
     "268075376",
     "267698873",
@@ -42023,7 +42039,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 199,
+ "yupoo_cursor": 160,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -43077,7 +43093,8 @@
     "hacoouk/220146",
     "hacoouk/220156",
     "hacoouk/220166",
-    "hacoouk/220176"
+    "hacoouk/220176",
+    "hacoouk/220186"
    ],
    "tg:ztshopofficefind": [
     "ZTshopOfficeFind/26277",
@@ -44665,7 +44682,12 @@
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:268075376",
-    "yupoo:elderlydogs:268075419"
+    "yupoo:elderlydogs:268075419",
+    "yupoo:elderlydogs:268075575",
+    "yupoo:elderlydogs:268075734",
+    "yupoo:elderlydogs:268075956",
+    "yupoo:elderlydogs:268076021",
+    "yupoo:elderlydogs:268076073"
    ]
   },
   "sent": [
