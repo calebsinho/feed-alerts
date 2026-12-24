@@ -2769,6 +2769,26 @@
    "usd": 18.33,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ChanelLV Louis VuittonBurberryRalph LaurenChrome HeartsArc'teryxMoncler Knit hatWarm hatWinter hats",
+   "link": "https://t.me/repfound/68245",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Apple AirPods 5",
+   "link": "https://t.me/cssbuyfinds/513771",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2814,7 +2834,11 @@
   "item:weidian:7888820777": 1798119304.1492114,
   "txt:burberry lv gucci dior scarf|price8$": 1798119304.1492114,
   "txt:louis vuitton stone island ralph lauren gucci saint laurent dior acne maison margiela corteiz stussy ami sweater hoodie|price12.66€": 1798119304.1492114,
-  "txt:gucci dior lv prada coach lacoste bag|price17.17€": 1798119304.1492114
+  "txt:gucci dior lv prada coach lacoste bag|price17.17€": 1798119304.1492114,
+  "item:weidian:7316139139": 1798120828.077359,
+  "txt:chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats|prix9.68$": 1798120828.077359,
+  "item:weidian:7290064110": 1798120828.077359,
+  "txt:apple airpods 5|appleairpods5cssbuykakobuy9$highversiontopversion": 1798120828.077359
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -25887,12 +25911,6 @@
     "256289718",
     "256289711",
     "264333954",
-    "264189642",
-    "264189016",
-    "264186685",
-    "264185934",
-    "264183342",
-    "264059488",
     "264059417",
     "264059126",
     "264058821",
@@ -25909,6 +25927,12 @@
     "264049931",
     "264049859",
     "264049716",
+    "264049508",
+    "264047563",
+    "264047094",
+    "264045187",
+    "264044733",
+    "264044414",
     "264187109",
     "264055127",
     "264037040",
@@ -25932,6 +25956,12 @@
     "251187978",
     "251185767",
     "251185703",
+    "264189642",
+    "264189016",
+    "264186685",
+    "264185934",
+    "264183342",
+    "264059488",
     "264333415",
     "264332999",
     "264332659",
@@ -27821,6 +27851,31 @@
     "151217478",
     "151217458",
     "151217433",
+    "267350030",
+    "267349746",
+    "267349900",
+    "267350133",
+    "267347944",
+    "267347062",
+    "267345793",
+    "267345635",
+    "267345480",
+    "267345179",
+    "267345033",
+    "267344903",
+    "267254388",
+    "267254187",
+    "267254086",
+    "267253762",
+    "267253481",
+    "267347559",
+    "267917962",
+    "267918172",
+    "267918055",
+    "267918281",
+    "267348042",
+    "267358398",
+    "267358648",
     "267389110",
     "267388951",
     "267388800",
@@ -27972,32 +28027,7 @@
     "265849408",
     "265849385",
     "265849367",
-    "261542125",
-    "261542103",
-    "265943388",
-    "265943127",
-    "265942951",
-    "265942775",
-    "265942592",
-    "265942380",
-    "265942177",
-    "265942014",
-    "265941864",
-    "265941685",
-    "265941530",
-    "265941351",
-    "265941225",
-    "265941065",
-    "265940907",
-    "265940704",
-    "265940482",
-    "265936099",
-    "265935948",
-    "265935753",
-    "265935566",
-    "265935398",
-    "265934834",
-    "268067865"
+    "261542125"
    ],
    "cats_done": [
     "Special Sale!!!",
@@ -32626,6 +32656,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268073415",
     "267973873",
     "267973516",
     "267973245",
@@ -32648,7 +32679,6 @@
     "267968056",
     "267967809",
     "267967605",
-    "267967422",
     "190833797",
     "183049891",
     "183049563",
@@ -32709,6 +32739,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "267967422",
     "267967229",
     "267966956",
     "267966718",
@@ -32906,8 +32937,7 @@
     "264835497",
     "264835146",
     "264835032",
-    "264834011",
-    "262032911"
+    "264834011"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41746,7 +41776,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 86,
+ "yupoo_cursor": 47,
  "tandas": {
   "new balance 530 9060 740 574 new balance x stone island": [
    {
@@ -41761,6 +41791,15 @@
    {
     "start": 1798119304.1492114,
     "first": "100",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "apple airpods": [
+   {
+    "start": 1798120828.077359,
+    "first": "5",
     "lo": null,
     "hi": null,
     "src": null
@@ -42656,7 +42695,8 @@
     "ItaliaUniversal/533738",
     "ItaliaUniversal/533739",
     "ItaliaUniversal/533740",
-    "ItaliaUniversal/533741"
+    "ItaliaUniversal/533741",
+    "ItaliaUniversal/533742"
    ],
    "yupoo:441847652": [
     "yupoo:441847652:267999547",
@@ -42727,7 +42767,9 @@
     "hypeallie/781648",
     "hypeallie/781651",
     "hypeallie/781661",
-    "hypeallie/781669"
+    "hypeallie/781669",
+    "hypeallie/781676",
+    "hypeallie/781682"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248410",
@@ -43765,7 +43807,8 @@
     "daubuyfinds/139118",
     "daubuyfinds/139124",
     "daubuyfinds/139128",
-    "daubuyfinds/139132"
+    "daubuyfinds/139132",
+    "daubuyfinds/139133"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112306",
@@ -43779,7 +43822,8 @@
     "hipobuyfindsesp/112343",
     "hipobuyfindsesp/112352",
     "hipobuyfindsesp/112361",
-    "hipobuyfindsesp/112365"
+    "hipobuyfindsesp/112365",
+    "hipobuyfindsesp/112366"
    ],
    "yupoo:andyrep": [
     "yupoo:andyrep:268039839",
@@ -43904,7 +43948,8 @@
     "enlaces_hacoo/38910",
     "enlaces_hacoo/38917",
     "enlaces_hacoo/38926",
-    "enlaces_hacoo/38935"
+    "enlaces_hacoo/38935",
+    "enlaces_hacoo/38943"
    ],
    "tg:mensinspo": [
     "mensinspo/10174"
@@ -44192,6 +44237,9 @@
     "yupoo:minkang:268071540",
     "yupoo:minkang:268071546",
     "yupoo:minkang:268071555"
+   ],
+   "yupoo:repsunofficial": [
+    "yupoo:repsunofficial:268073415"
    ]
   },
   "sent": [
@@ -44318,7 +44366,8 @@
    "tg:haulvault",
    "tg:lovegobuyf",
    "yupoo:kara2018",
-   "yupoo:minkang"
+   "yupoo:minkang",
+   "tg:italiauniversal"
   ]
  }
 }
