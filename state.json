@@ -3679,18 +3679,82 @@
    "usd": 8.56,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250488",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250489",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.4,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250491",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250492",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.31,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250494",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.45,
+   "wish": true,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250495",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.75,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:camiseta carhartt|camisetacarharttcarharttcamiseta,miyukidelicatee,camisetacas": 1798066234.6720374,
-  "txt:pulsera elegante mujer|pulseraelegantemujerpulseramujer,pulseraoro,joyeriamujer,miy": 1798066234.6720374,
   "txt:chaqueta de lana stone island|chaquetadelanastoneislandgorrodeinvierno,stoneisland,gorrode": 1798068017.8971403,
   "txt:chic cinturon ralph lauren|chiccinturonralphlaurenrlcinturon,cinturonpiel,cinturonhebil": 1798068017.8971403,
   "item:weidian:7906928514": 1798069218.2841547,
-  "txt:darticle|price€8": 1798069218.2841547
+  "txt:darticle|price€8": 1798069218.2841547,
+  "txt:deepfinds|price11.8€": 1798070426.887712,
+  "txt:deepfinds|price20.00€": 1798070426.887712,
+  "txt:deepfinds|price3.00€": 1798070426.887712,
+  "txt:deepfinds|price8.70€": 1798070426.887712,
+  "txt:deepfinds|price6.96€": 1798070426.887712,
+  "txt:deepfinds|price15.65€": 1798070426.887712
  },
  "last_summary": "2026-12-22",
  "yupoo": {
@@ -42262,7 +42326,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 232,
+ "yupoo_cursor": 193,
  "tandas": {},
  "flood": {
   "day": "2026-12-23",
@@ -44589,7 +44653,8 @@
     "hacooesp/47750",
     "hacooesp/47753",
     "hacooesp/47754",
-    "hacooesp/47755"
+    "hacooesp/47755",
+    "hacooesp/47758"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86775",
@@ -45355,6 +45420,35 @@
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:267980801"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/476386",
+    "bullfinds/476390",
+    "bullfinds/476394",
+    "bullfinds/476398",
+    "bullfinds/476402"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250477",
+    "cnfansfinds9/250478",
+    "cnfansfinds9/250479",
+    "cnfansfinds9/250480",
+    "cnfansfinds9/250481",
+    "cnfansfinds9/250482",
+    "cnfansfinds9/250483",
+    "cnfansfinds9/250484",
+    "cnfansfinds9/250485",
+    "cnfansfinds9/250486",
+    "cnfansfinds9/250487",
+    "cnfansfinds9/250488",
+    "cnfansfinds9/250489",
+    "cnfansfinds9/250490",
+    "cnfansfinds9/250491",
+    "cnfansfinds9/250492",
+    "cnfansfinds9/250493",
+    "cnfansfinds9/250494",
+    "cnfansfinds9/250495",
+    "cnfansfinds9/250496"
    ]
   },
   "sent": [
