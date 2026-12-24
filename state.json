@@ -3029,19 +3029,22 @@
    "usd": 15.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Cómodos Calcetines Algodón",
+   "link": "https://t.me/canfansoopbuy/7479",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.25,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7809114556": 1798123820.6608016,
-  "txt:repshub  repshub official store product prada lacoste diesel burberry waist bag shoulder bag offer price 10 usfans link kakobuy |repshubofficialstoreproductpradalacostedieselburberrywaistba": 1798123820.6608016,
-  "txt:stone  articulo stone island tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798124425.6835663,
-  "txt:casablanca|precio7.74€": 1798124425.6835663,
-  "txt:calvin  articulo calvin klein tee precio 9 32 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.32€": 1798124425.6835663,
-  "item:weidian:7508364110": 1798124425.6835663,
-  "txt:ralph ralph lauren polo nike socks cssbuy kakobuy 5 high version top version |ralphlaurenpolonikesockscssbuykakobuy5$highversiontopversion": 1798124425.6835663,
   "txt:alo yoga quick drying long sleeves pants vest bikini set|price$9.80": 1798125036.641439,
   "txt:calvin klein underwear|price3.9€": 1798125036.641439,
   "txt:arc teryx arcteryx sv6 sv7 beta lt sl ar gamma macai gore tex waterproof jacket coat pant hoodie hat|price$9.80": 1798125036.641439,
@@ -3063,7 +3066,8 @@
   "item:weidian:7758288853": 1798125749.9534228,
   "txt:top finds|topfindsproductnamefredkakobuylinkweidianlinkoopbuyprice$7.4": 1798125749.9534228,
   "item:weidian:7753027779": 1798126223.5703576,
-  "txt:gucci gg supreme neo vintage pattern print waist camera bag bumbag crossbody sling shoulder pouch|price$15.50": 1798126223.5703576
+  "txt:gucci gg supreme neo vintage pattern print waist camera bag bumbag crossbody sling shoulder pouch|price$15.50": 1798126223.5703576,
+  "txt:comodos calcetines algodon|comodoscalcetinesalgodoncalc.algodon,calc.calidos,calc.trans": 1798128033.0187504
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -20151,6 +20155,8 @@
     "257882687",
     "257882560",
     "257882556",
+    "268075419",
+    "268075376",
     "267698873",
     "267697133",
     "267697994",
@@ -32897,6 +32903,10 @@
     "166143191",
     "166142727",
     "166237495",
+    "268082837",
+    "268082012",
+    "268081619",
+    "268081327",
     "268081000",
     "268080690",
     "268080401",
@@ -32916,10 +32926,6 @@
     "267972393",
     "267972203",
     "267971967",
-    "267971519",
-    "267971031",
-    "267970850",
-    "267970616",
     "190833797",
     "183049891",
     "183049563",
@@ -32980,6 +32986,10 @@
     "267484918",
     "267484904",
     "267484902",
+    "267971519",
+    "267971031",
+    "267970850",
+    "267970616",
     "267970330",
     "267969791",
     "267968847",
@@ -33174,11 +33184,7 @@
     "265204639",
     "265204634",
     "264867921",
-    "264865254",
-    "264865248",
-    "264865242",
-    "264863985",
-    "264863681"
+    "264865254"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42017,7 +42023,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 24,
+ "yupoo_cursor": 199,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -43105,7 +43111,8 @@
     "daubarfinds/194145",
     "daubarfinds/194146",
     "daubarfinds/194147",
-    "daubarfinds/194153"
+    "daubarfinds/194153",
+    "daubarfinds/194163"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:267822205",
@@ -44604,7 +44611,11 @@
     "yupoo:repsunofficial:268080140",
     "yupoo:repsunofficial:268080401",
     "yupoo:repsunofficial:268080690",
-    "yupoo:repsunofficial:268081000"
+    "yupoo:repsunofficial:268081000",
+    "yupoo:repsunofficial:268081327",
+    "yupoo:repsunofficial:268081619",
+    "yupoo:repsunofficial:268082012",
+    "yupoo:repsunofficial:268082837"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:268075165"
@@ -44651,6 +44662,10 @@
     "onlyreeps/57280",
     "onlyreeps/57285",
     "onlyreeps/57286"
+   ],
+   "yupoo:elderlydogs": [
+    "yupoo:elderlydogs:268075376",
+    "yupoo:elderlydogs:268075419"
    ]
   },
   "sent": [
