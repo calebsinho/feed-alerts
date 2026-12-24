@@ -745,28 +745,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7813975310": 1798085440.5700908,
-  "txt:air jordan 5|price23$": 1798085440.5700908,
-  "item:weidian:7823326192": 1798085440.5700908,
-  "txt:lacoste bag|price9$": 1798085440.5700908,
-  "item:weidian:7822313827": 1798085440.5700908,
-  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1798085440.5700908,
-  "item:weidian:7812778440": 1798085440.5700908,
-  "txt:nike ski maskhip hop masknike gloves|price2$": 1798085440.5700908,
-  "item:weidian:7910811110": 1798085440.5700908,
-  "txt:apple watch full range|price6$": 1798085440.5700908,
-  "item:weidian:7874518469": 1798085440.5700908,
-  "txt:canada goose moncler maya down jackets|price12$": 1798085440.5700908,
-  "item:weidian:7469770554": 1798085440.5700908,
-  "txt:nba lakers warriors jerseys 40|price$9.78": 1798085440.5700908,
-  "item:weidian:7761854570": 1798085440.5700908,
-  "txt:name dior perfume|price17usd": 1798085440.5700908,
-  "item:weidian:7766154019": 1798085440.5700908,
-  "txt:syna suit|price6usd": 1798085440.5700908,
-  "item:weidian:7841002229": 1798085440.5700908,
-  "txt:rl socks ralph lauren socks nike socks socks ankle socks crew socks knee high socks|price": 1798085440.5700908,
-  "item:weidian:7436046128": 1798085440.5700908,
-  "txt:ck underwear|price$4.22": 1798085440.5700908,
   "item:weidian:7854012020": 1798085680.8417623,
   "txt:nba essentials basketball socks|price$3.73": 1798085680.8417623,
   "item:weidian:7843990618": 1798085680.8417623,
@@ -19764,6 +19742,7 @@
     "218994027",
     "222177945",
     "221242602",
+    "268002095",
     "267634910",
     "267077189",
     "266653669",
@@ -19786,7 +19765,6 @@
     "259000575",
     "259563034",
     "258392432",
-    "258454690",
     "267874825",
     "267661938",
     "267634888",
@@ -19829,6 +19807,7 @@
     "251417554",
     "251417533",
     "249251366",
+    "258454690",
     "258175385"
    ],
    "cats_done": [
@@ -39405,7 +39384,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 229,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -39502,7 +39481,8 @@
     "oopbuysheets/352918",
     "oopbuysheets/352923",
     "oopbuysheets/352928",
-    "oopbuysheets/352935"
+    "oopbuysheets/352935",
+    "oopbuysheets/352940"
    ],
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/326606",
@@ -39893,7 +39873,8 @@
     "pandabuyvip/425209",
     "pandabuyvip/425212",
     "pandabuyvip/425216",
-    "pandabuyvip/425220"
+    "pandabuyvip/425220",
+    "pandabuyvip/425224"
    ],
    "tg:cnfansvi": [
     "cnfansvi/458752",
@@ -40060,7 +40041,8 @@
     "CNfans_Hoobuy_Find/733715",
     "CNfans_Hoobuy_Find/733716",
     "CNfans_Hoobuy_Find/733720",
-    "CNfans_Hoobuy_Find/733721"
+    "CNfans_Hoobuy_Find/733721",
+    "CNfans_Hoobuy_Find/733725"
    ],
    "tg:repcn": [
     "RepCN/290120",
@@ -40245,6 +40227,9 @@
     "ZTshopOfficeFind/26285",
     "ZTshopOfficeFind/26289",
     "ZTshopOfficeFind/26293"
+   ],
+   "yupoo:godfather-studio": [
+    "yupoo:godfather-studio:268002095"
    ]
   },
   "sent": [
@@ -40285,7 +40270,8 @@
    "tg:oopbuy_official",
    "tg:cnfansvi",
    "tg:fashionrepfind",
-   "tg:cnfansbuyvip"
+   "tg:cnfansbuyvip",
+   "tg:cnfans_hoobuy_find"
   ]
  }
 }
