@@ -1598,14 +1598,14 @@
    ],
    "cats_at": 1798013444.9381888,
    "seen": [
-    "267898509",
-    "267898251",
-    "267897888",
     "186317501",
     "186318933",
     "186244027",
     "186317149",
     "186243731",
+    "267898509",
+    "267898251",
+    "267897888",
     "267900389",
     "267900338",
     "267900203",
@@ -21513,12 +21513,12 @@
    ],
    "cats_at": 1798045891.8597534,
    "seen": [
+    "231461595",
     "5398107",
     "5398814",
     "5400686",
     "5402088",
     "5402581",
-    "231461595",
     "220054528",
     "220053335",
     "18340031",
@@ -39711,27 +39711,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 188,
- "tandas": {
-  "下架 im2081-355 男款羽绒服 s-xxl": [
-   {
-    "start": 1798093230.0115001,
-    "first": "380",
-    "lo": null,
-    "hi": null,
-    "src": "adidas666888|下架断码不补货（可以接订单）"
-   }
-  ],
-  "nike aj4 af1 / asics gel-nyc / dior b22 b30 b25 / lv trainer / prada / off-white / new balance /530": [
-   {
-    "start": 1798093823.234031,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 123,
+ "tandas": {},
  "flood": {
   "day": "2026-12-24",
   "src": {
@@ -40250,7 +40231,8 @@
     "pandabuyvip/425241",
     "pandabuyvip/425243",
     "pandabuyvip/425247",
-    "pandabuyvip/425251"
+    "pandabuyvip/425251",
+    "pandabuyvip/425255"
    ],
    "tg:cnfansvi": [
     "cnfansvi/458752",
@@ -40475,7 +40457,9 @@
     "kakobuy_officials/326206",
     "kakobuy_officials/326210",
     "kakobuy_officials/326214",
-    "kakobuy_officials/326217"
+    "kakobuy_officials/326217",
+    "kakobuy_officials/326220",
+    "kakobuy_officials/326224"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:104614965",
