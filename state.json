@@ -855,8 +855,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7769044226": 1798089016.9676864,
-  "txt:bape baby milo abc camo ape head t shirt|price9usd": 1798089016.9676864,
   "item:weidian:7934385919": 1798091417.6911414,
   "txt:nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri ma 1 crystal prada america s cup low|price$16.35": 1798091417.6911414,
   "item:weidian:7937420074": 1798091417.6911414,
@@ -22373,6 +22371,8 @@
    ],
    "cats_at": 1798047654.4313269,
    "seen": [
+    "267826883",
+    "267826905",
     "267828487",
     "267828456",
     "267828183",
@@ -22394,8 +22394,6 @@
     "267823857",
     "267823837",
     "267823459",
-    "267823305",
-    "267823262",
     "267828362",
     "267828345",
     "267003253",
@@ -22478,6 +22476,8 @@
     "260623728",
     "260623326",
     "260623101",
+    "267823305",
+    "267823262",
     "267823248",
     "267822330",
     "267822274",
@@ -39544,7 +39544,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 201,
+ "yupoo_cursor": 162,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
@@ -39652,7 +39652,8 @@
     "oopbuysheets/352950",
     "oopbuysheets/352954",
     "oopbuysheets/352958",
-    "oopbuysheets/352964"
+    "oopbuysheets/352964",
+    "oopbuysheets/352974"
    ],
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/326606",
@@ -40276,7 +40277,8 @@
     "kakobuy_officials/326194",
     "kakobuy_officials/326196",
     "kakobuy_officials/326199",
-    "kakobuy_officials/326203"
+    "kakobuy_officials/326203",
+    "kakobuy_officials/326206"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:104614965",
@@ -40475,6 +40477,10 @@
    "yupoo:017017": [
     "yupoo:017017:268011535",
     "yupoo:017017:268011693"
+   ],
+   "tg:kakobuy": [
+    "kakobuy/121925",
+    "kakobuy/121929"
    ]
   },
   "sent": [
