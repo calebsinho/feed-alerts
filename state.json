@@ -2739,18 +2739,52 @@
    "usd": 28.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "NIKE Hoodie",
+   "link": "https://t.me/AlphaFinds/445176",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Trapstar Sudadera con capucha con cremallera completa",
+   "link": "https://t.me/AlphaFinds/445177",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Jordan 1 AJ 1 High-Top (estilo 40)",
+   "link": "https://t.me/AlphaFinds/445178",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YSL Saint Laurent / AMI / LV Louis Vuitton / Stone Island / Ralph Lauren / Moncler / Saint Alexander / Prada / Celine / Burberry / Gucci / CB Cole Bux",
+   "link": "https://t.me/hipobuyfindsesp/112548",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.04,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7925643670": 1798200026.7244875,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798200026.7244875,
-  "item:weidian:7932484276": 1798200026.7244875,
-  "txt:  item lacoste bag price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.5$": 1798200026.7244875,
-  "item:weidian:7486095031": 1798200616.5136633,
-  "txt:calvin klein underwear|price$4.35": 1798200616.5136633,
   "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798201218.36179,
   "txt:auriculares para iphone|auricularesparaiphoneiphone14,iphone13,iphone12,auriculares4": 1798203624.6205373,
   "item:weidian:7816860782": 1798203624.6205373,
@@ -2768,7 +2802,14 @@
   "item:weidian:7693548678": 1798203624.6205373,
   "txt:ferragamo fendi diesel balenciaga amiri hermes lv belt gucci burberry prada belt wallet gift box|price$2.7": 1798203624.6205373,
   "item:weidian:7896491525": 1798203624.6205373,
-  "txt:balenciaga speed shoes|price$28": 1798203624.6205373
+  "txt:balenciaga speed shoes|price$28": 1798203624.6205373,
+  "item:weidian:7899808920": 1798204217.7295175,
+  "txt:nike hoodie|price$8": 1798204217.7295175,
+  "item:weidian:7896665529": 1798204217.7295175,
+  "txt:trapstar sudadera con capucha con cremallera completa|price$10": 1798204217.7295175,
+  "item:weidian:7899779090": 1798204217.7295175,
+  "txt:nike air jordan 1 aj 1 high top estilo 40|price$20": 1798204217.7295175,
+  "txt:ysl saint laurent ami lv louis vuitton stone island ralph lauren moncler saint alexander prada celine burberry gucci cb cole bux|price11.25€": 1798204217.7295175
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42120,7 +42161,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 199,
+ "yupoo_cursor": 80,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -42487,7 +42528,8 @@
     "repplug1/888574",
     "repplug1/888575",
     "repplug1/888585",
-    "repplug1/888586"
+    "repplug1/888586",
+    "repplug1/888587"
    ],
    "tg:cnfansvi": [
     "cnfansvi/459788",
@@ -43045,7 +43087,8 @@
     "hacoouk/220404",
     "hacoouk/220414",
     "hacoouk/220424",
-    "hacoouk/220434"
+    "hacoouk/220434",
+    "hacoouk/220444"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:197727760",
@@ -43855,7 +43898,8 @@
     "daubuyfinds/139268",
     "daubuyfinds/139273",
     "daubuyfinds/139274",
-    "daubuyfinds/139275"
+    "daubuyfinds/139275",
+    "daubuyfinds/139276"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
@@ -43867,7 +43911,8 @@
     "hipobuyfindsesp/112528",
     "hipobuyfindsesp/112529",
     "hipobuyfindsesp/112530",
-    "hipobuyfindsesp/112539"
+    "hipobuyfindsesp/112539",
+    "hipobuyfindsesp/112548"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86849",
@@ -44318,6 +44363,12 @@
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6857"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12818",
+    "lienrojii/12824",
+    "lienrojii/12830",
+    "lienrojii/12835"
    ]
   },
   "sent": [
