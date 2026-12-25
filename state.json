@@ -2609,18 +2609,32 @@
    "usd": 3.21,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/232",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/233",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.5,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7528393342": 1798196426.2591271,
-  "txt:ralph lauren sweatshirt|price$9": 1798196426.2591271,
-  "item:weidian:7545969070": 1798196426.2591271,
-  "txt:balenciaga belt 50 off|price5.88$": 1798196426.2591271,
-  "item:weidian:7907542769": 1798196426.2591271,
-  "txt:repshub  repshub official store product balenciaga sweatshirt hoodie offer price 15 usfans link kakobuy link oopbuy link any tro|repshubofficialstoreproductbalenciagasweatshirt,hoodieofferp": 1798196426.2591271,
   "item:weidian:7848841309": 1798196618.2770307,
   "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798196618.2770307,
   "item:weidian:7872548684": 1798196618.2770307,
@@ -2666,7 +2680,11 @@
   "txt:repshub  repshub official store product apple earphones airpods airpods max offer price 16 usfans link kakobuy link oopbuy link |repshubofficialstoreproductappleearphonesairpodsairpodsmaxof": 1798197617.8153572,
   "txt:ralph lauren beanie|precio6.16€": 1798198224.0960076,
   "txt:diesel belt|precio9.32€": 1798198224.0960076,
-  "txt:goyard phonecase|precio3€": 1798198224.0960076
+  "txt:goyard phonecase|precio3€": 1798198224.0960076,
+  "item:weidian:7925643670": 1798200026.7244875,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798200026.7244875,
+  "item:weidian:7932484276": 1798200026.7244875,
+  "txt:  item lacoste bag price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.5$": 1798200026.7244875
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42018,7 +42036,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 48,
+ "yupoo_cursor": 193,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -43408,7 +43426,8 @@
     "Cnfansofficial/201539",
     "Cnfansofficial/201543",
     "Cnfansofficial/201547",
-    "Cnfansofficial/201550"
+    "Cnfansofficial/201550",
+    "Cnfansofficial/201558"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5170",
@@ -43700,7 +43719,11 @@
     "tiagoxfinds/77155"
    ],
    "tg:hacooesp": [
-    "hacooesp/47774"
+    "hacooesp/47774",
+    "hacooesp/47775",
+    "hacooesp/47776",
+    "hacooesp/47777",
+    "hacooesp/47786"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513833",
@@ -43730,7 +43753,8 @@
     "daubuyfinds/139252",
     "daubuyfinds/139258",
     "daubuyfinds/139267",
-    "daubuyfinds/139268"
+    "daubuyfinds/139268",
+    "daubuyfinds/139273"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
@@ -43739,7 +43763,8 @@
     "hipobuyfindsesp/112507",
     "hipobuyfindsesp/112517",
     "hipobuyfindsesp/112523",
-    "hipobuyfindsesp/112528"
+    "hipobuyfindsesp/112528",
+    "hipobuyfindsesp/112529"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86849",
@@ -44121,6 +44146,37 @@
     "yupoo:repsunofficial:268176361",
     "yupoo:repsunofficial:268176816",
     "yupoo:repsunofficial:268177026"
+   ],
+   "tg:kakobuyfindd": [
+    "kakobuyfindd/226",
+    "kakobuyfindd/227",
+    "kakobuyfindd/228",
+    "kakobuyfindd/232",
+    "kakobuyfindd/233"
+   ],
+   "tg:usfansitems": [
+    "usfansitems/220",
+    "usfansitems/221",
+    "usfansitems/222",
+    "usfansitems/226",
+    "usfansitems/227"
+   ],
+   "tg:kakobuysfindss": [
+    "kakobuysfindss/222",
+    "kakobuysfindss/223",
+    "kakobuysfindss/224",
+    "kakobuysfindss/228",
+    "kakobuysfindss/229"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/349584",
+    "usfansfindofficial/349587",
+    "usfansfindofficial/349590",
+    "usfansfindofficial/349593",
+    "usfansfindofficial/349596",
+    "usfansfindofficial/349599",
+    "usfansfindofficial/349600",
+    "usfansfindofficial/349603"
    ]
   },
   "sent": [
@@ -44169,7 +44225,8 @@
    "yupoo:441847652",
    "tg:cnfansfranca",
    "tg:hacoolinkfinds",
-   "tg:lovegobuyf"
+   "tg:lovegobuyf",
+   "tg:kakobuyfindd"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -44231,7 +44288,8 @@
    "tg:allchinabuyfinds",
    "tg:usfans",
    "tg:hacooi",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:cnfansofficial"
   ]
  }
 }
