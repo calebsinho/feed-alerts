@@ -65,7 +65,7 @@ const Fondo: React.FC<{ f: number }> = ({ f }) => {
 
 const Foto: React.FC<{ foto: string; w: number; rot?: number }> = ({ foto, w, rot = 0 }) => (
   <div style={{ width: w, height: w, background: "#fff", borderRadius: 48, border: "10px solid #000", boxShadow: "0 30px 50px rgba(0,0,0,.35)", transform: `rotate(${rot}deg)`, overflow: "hidden", display: "flex", alignItems: "center", justifyContent: "center" }}>
-    <Img src={foto.startsWith("http") ? foto : staticFile(foto)} style={{ width: "92%", height: "92%", objectFit: "contain" }} />
+    <Img onError={(e) => { (e.currentTarget as HTMLImageElement).style.visibility = "hidden"; }} src={foto.startsWith("http") ? foto : staticFile(foto)} style={{ width: "92%", height: "92%", objectFit: "contain" }} />
   </div>
 );
 

@@ -183,7 +183,7 @@ const Tarjeta: React.FC<{ foto: string; w: number; rot?: number }> = ({ foto, w,
       justifyContent: "center",
     }}
   >
-    <Img src={foto.startsWith("http") ? foto : staticFile(foto)} style={{ width: "92%", height: "92%", objectFit: "contain" }} />
+    <Img onError={(e) => { (e.currentTarget as HTMLImageElement).style.visibility = "hidden"; }} src={foto.startsWith("http") ? foto : staticFile(foto)} style={{ width: "92%", height: "92%", objectFit: "contain" }} />
   </div>
 );
 
@@ -281,7 +281,7 @@ const Parte2: React.FC<{ p: RadarProps; lt: number; f: number }> = ({ p, lt, f }
       </svg>
       <div style={{ position: "absolute", left: 28, right: 28, top: 700, transform: `translateY(${(1 - tarjeta) * 700}px)`, background: "#fff", border: "8px solid #000", borderRadius: 40, padding: 22, display: "flex", gap: 22, alignItems: "center" }}>
         <div style={{ width: 210, height: 210, flex: "none", border: "6px solid #000", borderRadius: 24, overflow: "hidden", background: "#fff" }}>
-          <Img src={p.producto.foto.startsWith("http") ? p.producto.foto : staticFile(p.producto.foto)} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
+          <Img onError={(e) => { (e.currentTarget as HTMLImageElement).style.visibility = "hidden"; }} src={p.producto.foto.startsWith("http") ? p.producto.foto : staticFile(p.producto.foto)} style={{ width: "100%", height: "100%", objectFit: "contain" }} />
         </div>
         <div style={{ fontFamily: FUENTE, fontWeight: 800, color: "#111", lineHeight: 1.1 }}>
           <div style={{ fontSize: 34 }}>{p.producto.nombre}</div>
