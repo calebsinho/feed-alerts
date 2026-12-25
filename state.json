@@ -2329,17 +2329,42 @@
    "usd": 6.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph lauren sweatshirt",
+   "link": "https://t.me/Cnfansofficial/201528",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "balenciaga belt  (50%off)",
+   "link": "https://t.me/Cnfansofficial/201547",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172116",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:auriculares para iphone|auricularesparaiphoneiphone14,iphone13,iphone12,auriculares4": 1798192825.5956953,
-  "item:weidian:7643716045": 1798192825.5956953,
-  "txt:rolex submariner 40|price$13": 1798192825.5956953,
-  "item:weidian:7480231679": 1798192825.5956953,
-  "txt:football tracksuit|price$9.16": 1798192825.5956953,
   "item:weidian:7872924559": 1798193418.8173575,
   "txt:best spread sheet|price13$": 1798193418.8173575,
   "item:weidian:7816860782": 1798193418.8173575,
@@ -2407,7 +2432,13 @@
   "item:weidian:7920993049": 1798195217.1507792,
   "txt:apple earphones|appleearphones13.72€linklovegobuyinscription95livraisonloveg": 1798195217.1507792,
   "item:weidian:7462541731": 1798195217.1507792,
-  "txt:corteiz mask|price$6": 1798195217.1507792
+  "txt:corteiz mask|price$6": 1798195217.1507792,
+  "item:weidian:7528393342": 1798196426.2591271,
+  "txt:ralph lauren sweatshirt|price$9": 1798196426.2591271,
+  "item:weidian:7545969070": 1798196426.2591271,
+  "txt:balenciaga belt 50 off|price5.88$": 1798196426.2591271,
+  "item:weidian:7907542769": 1798196426.2591271,
+  "txt:repshub  repshub official store product balenciaga sweatshirt hoodie offer price 15 usfans link kakobuy link oopbuy link any tro|repshubofficialstoreproductbalenciagasweatshirt,hoodieofferp": 1798196426.2591271
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -12534,8 +12565,6 @@
     "252071595",
     "252118147",
     "245035912",
-    "268161743",
-    "268159511",
     "218482880",
     "218613361",
     "265186801",
@@ -12654,6 +12683,8 @@
     "257805984",
     "252068476",
     "230525346",
+    "268161743",
+    "268159511",
     "252321361",
     "253686081",
     "267860284",
@@ -20297,6 +20328,7 @@
     "261057379",
     "261055712",
     "142158084",
+    "268173018",
     "268171243",
     "268170862",
     "268170409",
@@ -27726,6 +27758,10 @@
     "151217478",
     "151217458",
     "151217433",
+    "267663921",
+    "267663771",
+    "267663713",
+    "267663442",
     "267665739",
     "267665635",
     "267665544",
@@ -27765,6 +27801,9 @@
     "267918172",
     "267918055",
     "267918281",
+    "267667214",
+    "267667372",
+    "267654572",
     "267348042",
     "267358398",
     "267358648",
@@ -27895,14 +27934,7 @@
     "182527366",
     "182106483",
     "181497760",
-    "181458209",
-    "179662138",
-    "183483320",
-    "267671766",
-    "267671713",
-    "267671515",
-    "267671436",
-    "267671419"
+    "181458209"
    ],
    "cats_done": [
     "Special Sale!!!",
@@ -41756,7 +41788,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 32,
+ "yupoo_cursor": 199,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -42844,7 +42876,9 @@
     "USFANS_OOPBUY_LITBUY/172103",
     "USFANS_OOPBUY_LITBUY/172104",
     "USFANS_OOPBUY_LITBUY/172108",
-    "USFANS_OOPBUY_LITBUY/172111"
+    "USFANS_OOPBUY_LITBUY/172111",
+    "USFANS_OOPBUY_LITBUY/172116",
+    "USFANS_OOPBUY_LITBUY/172117"
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5164",
@@ -42863,7 +42897,8 @@
     "CNFans_Official_Channel/156916",
     "CNFans_Official_Channel/156917",
     "CNFans_Official_Channel/156921",
-    "CNFans_Official_Channel/156924"
+    "CNFans_Official_Channel/156924",
+    "CNFans_Official_Channel/156929"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:268028888",
@@ -43116,7 +43151,14 @@
     "Cnfansofficial/201510",
     "Cnfansofficial/201514",
     "Cnfansofficial/201518",
-    "Cnfansofficial/201522"
+    "Cnfansofficial/201522",
+    "Cnfansofficial/201528",
+    "Cnfansofficial/201532",
+    "Cnfansofficial/201536",
+    "Cnfansofficial/201539",
+    "Cnfansofficial/201543",
+    "Cnfansofficial/201547",
+    "Cnfansofficial/201550"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5170",
@@ -43665,7 +43707,8 @@
     "yupoo:eskp:268166784",
     "yupoo:eskp:268170409",
     "yupoo:eskp:268170862",
-    "yupoo:eskp:268171243"
+    "yupoo:eskp:268171243",
+    "yupoo:eskp:268173018"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:267665010",
