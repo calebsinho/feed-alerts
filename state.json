@@ -2959,6 +2959,26 @@
    "usd": 3.21,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Jordan T-shirt",
+   "link": "https://t.me/haulvault/1484079",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci fashion bag",
+   "link": "https://t.me/hoobuyofficial/248727",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.49,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2977,7 +2997,11 @@
   "txt:239cny dg2 0 j3 special sale|239cnydg2.0j3specialsalespecialsale": 1798209022.5528576,
   "txt:ralph lauren beanie|precio6.16€": 1798210229.6430378,
   "txt:diesel belt|precio9.32€": 1798210229.6430378,
-  "txt:goyard phonecase|precio3€": 1798210229.6430378
+  "txt:goyard phonecase|precio3€": 1798210229.6430378,
+  "item:weidian:7406436196": 1798210769.5709093,
+  "txt:jordan t shirt|price13$": 1798210769.5709093,
+  "item:weidian:7597229167": 1798210769.5709093,
+  "txt:gucci fashion bag|price14.49$": 1798210769.5709093
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -7303,6 +7327,7 @@
     "207464231",
     "207463787",
     "265123489",
+    "268187347",
     "268187319",
     "240489139",
     "228443134",
@@ -7323,7 +7348,6 @@
     "264153596",
     "263106951",
     "261151032",
-    "260446289",
     "224432291",
     "171591679",
     "171635226",
@@ -7342,6 +7366,7 @@
     "171591700",
     "174825711",
     "175118267",
+    "260446289",
     "251628849",
     "220922924",
     "212690015",
@@ -25975,6 +26000,8 @@
     "155670236",
     "155664577",
     "155664213",
+    "268187410",
+    "268187006",
     "267034533",
     "267026304",
     "267007548",
@@ -25996,8 +26023,6 @@
     "264589830",
     "264589504",
     "264587108",
-    "264122314",
-    "263776887",
     "73506339",
     "66626686",
     "68099358",
@@ -26065,7 +26090,9 @@
     "179226295",
     "178845087",
     "176765087",
-    "81264686"
+    "81264686",
+    "264122314",
+    "263776887"
    ],
    "cats_done": [
     "★★Special Sale★★"
@@ -33162,9 +33189,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "268188127",
     "268177026",
     "268176816",
-    "268176361",
     "268175893",
     "268094370",
     "268090266",
@@ -33245,6 +33272,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268176361",
     "268085101",
     "268084959",
     "268084716",
@@ -33442,8 +33470,7 @@
     "267543063",
     "267542550",
     "267540964",
-    "267539673",
-    "267538887"
+    "267539673"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42339,7 +42366,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 124,
+ "yupoo_cursor": 28,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -43656,7 +43683,10 @@
     "globalfind/616727",
     "globalfind/616728",
     "globalfind/616731",
-    "globalfind/616732"
+    "globalfind/616732",
+    "globalfind/616792",
+    "globalfind/616793",
+    "globalfind/616794"
    ],
    "tg:fashionrep": [
     "FashionRep/680070",
@@ -43781,7 +43811,14 @@
     "hoobuyofficial/248670",
     "hoobuyofficial/248671",
     "hoobuyofficial/248672",
-    "hoobuyofficial/248676"
+    "hoobuyofficial/248676",
+    "hoobuyofficial/248717",
+    "hoobuyofficial/248718",
+    "hoobuyofficial/248719",
+    "hoobuyofficial/248723",
+    "hoobuyofficial/248727",
+    "hoobuyofficial/248732",
+    "hoobuyofficial/248736"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267895798",
@@ -44364,7 +44401,13 @@
     "haulvault/1484029",
     "haulvault/1484034",
     "haulvault/1484036",
-    "haulvault/1484038"
+    "haulvault/1484038",
+    "haulvault/1484061",
+    "haulvault/1484066",
+    "haulvault/1484069",
+    "haulvault/1484074",
+    "haulvault/1484079",
+    "haulvault/1484081"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34493",
@@ -44470,7 +44513,14 @@
     "cnfansfranca/737159",
     "cnfansfranca/737160",
     "cnfansfranca/737161",
-    "cnfansfranca/737162"
+    "cnfansfranca/737162",
+    "cnfansfranca/737202",
+    "cnfansfranca/737203",
+    "cnfansfranca/737204",
+    "cnfansfranca/737205",
+    "cnfansfranca/737206",
+    "cnfansfranca/737207",
+    "cnfansfranca/737208"
    ],
    "yupoo:441847652": [
     "yupoo:441847652:159271585",
@@ -44535,7 +44585,8 @@
     "yupoo:repsunofficial:268175893",
     "yupoo:repsunofficial:268176361",
     "yupoo:repsunofficial:268176816",
-    "yupoo:repsunofficial:268177026"
+    "yupoo:repsunofficial:268177026",
+    "yupoo:repsunofficial:268188127"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/226",
@@ -44689,7 +44740,12 @@
     "thecnfindz/1182"
    ],
    "yupoo:3125tiger": [
-    "yupoo:3125tiger:268187319"
+    "yupoo:3125tiger:268187319",
+    "yupoo:3125tiger:268187347"
+   ],
+   "yupoo:kaletakicks": [
+    "yupoo:kaletakicks:268187006",
+    "yupoo:kaletakicks:268187410"
    ]
   },
   "sent": [
@@ -44806,7 +44862,9 @@
    "tg:costpricebuy",
    "tg:cnfansofficial",
    "tg:fashionrep",
-   "yupoo:minkang"
+   "yupoo:minkang",
+   "tg:cnfansfranca",
+   "tg:globalfind"
   ]
  }
 }
