@@ -3209,6 +3209,16 @@
    "usd": 18.41,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/194441",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.21,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3224,7 +3234,9 @@
   "item:weidian:7918901823": 1798219823.1422129,
   "txt:  item nike nocta set 40styles high quality price 12 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price12.8$": 1798219823.1422129,
   "item:weidian:7934441138": 1798220418.072165,
-  "txt:darticle lv louis vuitton skate shoes hoes sneakers trainers|price17.20€": 1798220418.072165
+  "txt:darticle lv louis vuitton skate shoes hoes sneakers trainers|price17.20€": 1798220418.072165,
+  "item:weidian:7889623439": 1798222218.4140263,
+  "txt:darticle|price€17.95": 1798222218.4140263
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -33343,6 +33355,11 @@
     "166143191",
     "166142727",
     "166237495",
+    "268204767",
+    "268204425",
+    "268204274",
+    "268204120",
+    "268203895",
     "268203657",
     "268203404",
     "268203039",
@@ -33361,11 +33378,6 @@
     "268198087",
     "268197800",
     "268197486",
-    "268197092",
-    "268194771",
-    "268194195",
-    "268193702",
-    "268193296",
     "190833797",
     "183049891",
     "183049563",
@@ -33426,6 +33438,11 @@
     "267484918",
     "267484904",
     "267484902",
+    "268197092",
+    "268194771",
+    "268194195",
+    "268193702",
+    "268193296",
     "268192764",
     "268192374",
     "268191908",
@@ -33619,12 +33636,7 @@
     "267672841",
     "267672555",
     "267571675",
-    "267571491",
-    "267571342",
-    "267571236",
-    "267571057",
-    "267570758",
-    "267570547"
+    "267571491"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -36465,7 +36477,7 @@
      "【Y3】 Special Offer AJ1 OG Low Help"
     ]
    ],
-   "cats_at": 1798135270.2159429,
+   "cats_at": 1798222239.271039,
    "seen": [
     "233857141",
     "267608067",
@@ -42520,7 +42532,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 15,
+ "yupoo_cursor": 215,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -43473,7 +43485,8 @@
     "hacoouk/220504",
     "hacoouk/220514",
     "hacoouk/220524",
-    "hacoouk/220534"
+    "hacoouk/220534",
+    "hacoouk/220544"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:197727760",
@@ -44045,7 +44058,8 @@
     "daubarfinds/194420",
     "daubarfinds/194429",
     "daubarfinds/194430",
-    "daubarfinds/194435"
+    "daubarfinds/194435",
+    "daubarfinds/194441"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:267136273",
@@ -44608,7 +44622,8 @@
     "enlaces_hacoo/39104",
     "enlaces_hacoo/39105",
     "enlaces_hacoo/39106",
-    "enlaces_hacoo/39108"
+    "enlaces_hacoo/39108",
+    "enlaces_hacoo/39110"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:248930582",
@@ -45157,6 +45172,13 @@
     "cnfans_findsss/89198",
     "cnfans_findsss/89199",
     "cnfans_findsss/89200"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54822",
+    "hoobuyfinds5/54825",
+    "hoobuyfinds5/54829",
+    "hoobuyfinds5/54832",
+    "hoobuyfinds5/54835"
    ]
   },
   "sent": [
@@ -45290,7 +45312,8 @@
    "tg:compartiendolinkshacoo",
    "tg:repplug1",
    "tg:usfans_oopbuy_litbuy",
-   "tg:cnfans_official_channel"
+   "tg:cnfans_official_channel",
+   "tg:hacoouk"
   ]
  }
 }
