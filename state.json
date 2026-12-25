@@ -3219,6 +3219,36 @@
    "usd": 19.21,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174887",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.57,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174889",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174890",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 22.57,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3236,7 +3266,13 @@
   "item:weidian:7934441138": 1798220418.072165,
   "txt:darticle lv louis vuitton skate shoes hoes sneakers trainers|price17.20€": 1798220418.072165,
   "item:weidian:7889623439": 1798222218.4140263,
-  "txt:darticle|price€17.95": 1798222218.4140263
+  "txt:darticle|price€17.95": 1798222218.4140263,
+  "item:weidian:7889165405": 1798222818.0823088,
+  "txt:zalerxfinds|price12.68€": 1798222818.0823088,
+  "item:weidian:7889203229": 1798222818.0823088,
+  "txt:zalerxfinds|price9.34€": 1798222818.0823088,
+  "item:weidian:7889219045": 1798222818.0823088,
+  "txt:zalerxfinds|price21.09€": 1798222818.0823088
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -8447,10 +8483,29 @@
     "249059484",
     "81533869",
     "86381703",
+    "249349743",
+    "251680526",
+    "250928659",
+    "250550636",
+    "250045347",
+    "249718873",
+    "249718871",
+    "249718865",
+    "249718861",
+    "260976276",
+    "260976268",
+    "260976221",
+    "260976217",
+    "260976196",
     "268177573",
     "268177571",
     "268177565",
     "268177556",
+    "268177521",
+    "268161441",
+    "268161439",
+    "268161436",
+    "268161428",
     "268177554",
     "268177548",
     "268177544",
@@ -8464,11 +8519,16 @@
     "268177527",
     "268177526",
     "268177523",
-    "268177521",
-    "268161441",
-    "268161439",
-    "268161436",
-    "268161428",
+    "264599435",
+    "264495711",
+    "263845611",
+    "260993709",
+    "250740573",
+    "250740556",
+    "250740060",
+    "250740045",
+    "250740040",
+    "250740035",
     "268161425",
     "267972292",
     "267972290",
@@ -8692,31 +8752,7 @@
     "265115309",
     "265115247",
     "265115239",
-    "265115228",
-    "267669580",
-    "267539721",
-    "267539714",
-    "267539710",
-    "267539705",
-    "267539699",
-    "267539679",
-    "267539668",
-    "267539659",
-    "267539648",
-    "267539644",
-    "267397274",
-    "267397270",
-    "267397267",
-    "267915788",
-    "267236778",
-    "267374177",
-    "267374169",
-    "267374161",
-    "267374140",
-    "267374134",
-    "267374125",
-    "267374119",
-    "267374113"
+    "265115228"
    ],
    "init": true,
    "cats_done": [
@@ -19662,7 +19698,7 @@
      "OEM Cheap headphones"
     ]
    ],
-   "cats_at": 1798135840.1786857,
+   "cats_at": 1798222838.0380526,
    "seen": [
     "268149566",
     "268149427",
@@ -19793,7 +19829,7 @@
      "📉 Discounted（won’t restock）"
     ]
    ],
-   "cats_at": 1798135840.1786857,
+   "cats_at": 1798222838.0380526,
    "seen": [
     "221033309",
     "221043824",
@@ -19922,7 +19958,7 @@
      "😘Sale of discontinued sizes😘"
     ]
    ],
-   "cats_at": 1798136085.178633,
+   "cats_at": 1798222838.0380526,
    "seen": [
     "232718639",
     "232718364",
@@ -20066,7 +20102,7 @@
      "Discount"
     ]
    ],
-   "cats_at": 1798136085.178633,
+   "cats_at": 1798222838.0380526,
    "seen": [
     "255453845",
     "254249527",
@@ -20154,7 +20190,7 @@
      "100% new and no defect,just for promotion"
     ]
    ],
-   "cats_at": 1798135840.1786857,
+   "cats_at": 1798222838.0380526,
    "seen": [
     "265834579",
     "256296507",
@@ -38905,7 +38941,7 @@
      "Special Discount"
     ]
    ],
-   "cats_at": 1798135270.2159429,
+   "cats_at": 1798222838.0380526,
    "seen": [
     "245820299",
     "245706646",
@@ -42532,7 +42568,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 215,
+ "yupoo_cursor": 176,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44059,7 +44095,17 @@
     "daubarfinds/194429",
     "daubarfinds/194430",
     "daubarfinds/194435",
-    "daubarfinds/194441"
+    "daubarfinds/194441",
+    "daubarfinds/194452",
+    "daubarfinds/194453",
+    "daubarfinds/194454",
+    "daubarfinds/194455",
+    "daubarfinds/194456",
+    "daubarfinds/194457",
+    "daubarfinds/194458",
+    "daubarfinds/194459",
+    "daubarfinds/194460",
+    "daubarfinds/194461"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:267136273",
@@ -45179,6 +45225,28 @@
     "hoobuyfinds5/54829",
     "hoobuyfinds5/54832",
     "hoobuyfinds5/54835"
+   ],
+   "tg:hoobuy_links": [
+    "hoobuy_links/174884",
+    "hoobuy_links/174885",
+    "hoobuy_links/174886",
+    "hoobuy_links/174887",
+    "hoobuy_links/174888",
+    "hoobuy_links/174889",
+    "hoobuy_links/174890",
+    "hoobuy_links/174891",
+    "hoobuy_links/174892",
+    "hoobuy_links/174893",
+    "hoobuy_links/174894",
+    "hoobuy_links/174895",
+    "hoobuy_links/174896",
+    "hoobuy_links/174897",
+    "hoobuy_links/174898",
+    "hoobuy_links/174899",
+    "hoobuy_links/174900",
+    "hoobuy_links/174901",
+    "hoobuy_links/174902",
+    "hoobuy_links/174903"
    ]
   },
   "sent": [
@@ -45233,7 +45301,8 @@
    "yupoo:gxmade",
    "tg:smilingggg_face",
    "tg:cnfansuniversal",
-   "tg:repfound"
+   "tg:repfound",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -45313,7 +45382,8 @@
    "tg:repplug1",
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfans_official_channel",
-   "tg:hacoouk"
+   "tg:hacoouk",
+   "tg:daubarfinds"
   ]
  }
 }
