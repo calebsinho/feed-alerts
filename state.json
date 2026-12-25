@@ -889,17 +889,39 @@
    "usd": 18.44,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172083",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172091",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7870552729": 1798176620.903694,
-  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1798176620.903694,
   "item:weidian:7549208611": 1798179017.4606595,
   "txt:cartier trinity cord bracelet|price6$": 1798179017.4606595,
-  "txt:  product dior hoodie price 18 44 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price18.44$": 1798179809.3676069
+  "txt:  product dior hoodie price 18 44 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price18.44$": 1798179809.3676069,
+  "item:weidian:7854829638": 1798180238.1351886,
+  "txt:repshub  repshub official store product goyard card bag backpack crossbody bag 40 styles 11 offer price 7 usfans link kakobuy li|repshubofficialstoreproductgoyardcardbagbackpackcrossbodybag": 1798180238.1351886,
+  "item:weidian:7786925223": 1798180238.1351886,
+  "txt:repshub  repshub official store product lv shoes offer price 20 usfans link kakobuy link oopbuy link any trouble follow our howt|repshubofficialstoreproductlvshoesofferprice20$usfanslinkkak": 1798180238.1351886
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -40108,7 +40130,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 236,
+ "yupoo_cursor": 62,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -40811,7 +40833,8 @@
     "kakobuy_officials/326692",
     "kakobuy_officials/326695",
     "kakobuy_officials/326698",
-    "kakobuy_officials/326701"
+    "kakobuy_officials/326701",
+    "kakobuy_officials/326705"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/425728",
@@ -40833,7 +40856,8 @@
     "pandabuyvip/425791",
     "pandabuyvip/425795",
     "pandabuyvip/425799",
-    "pandabuyvip/425804"
+    "pandabuyvip/425804",
+    "pandabuyvip/425806"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820275",
@@ -41024,7 +41048,12 @@
     "kakobuy/122222",
     "kakobuy/122226",
     "kakobuy/122230",
-    "kakobuy/122234"
+    "kakobuy/122234",
+    "kakobuy/122258",
+    "kakobuy/122262",
+    "kakobuy/122266",
+    "kakobuy/122270",
+    "kakobuy/122274"
    ],
    "yupoo:017017": [
     "yupoo:017017:268133933",
@@ -41051,6 +41080,26 @@
    ],
    "yupoo:stos": [
     "yupoo:stos:268136665"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/172083",
+    "USFANS_OOPBUY_LITBUY/172087",
+    "USFANS_OOPBUY_LITBUY/172088",
+    "USFANS_OOPBUY_LITBUY/172091",
+    "USFANS_OOPBUY_LITBUY/172095"
+   ],
+   "tg:jewelry_replica": [
+    "JEWELRY_REPLICA/5164",
+    "JEWELRY_REPLICA/5166",
+    "JEWELRY_REPLICA/5168",
+    "JEWELRY_REPLICA/5169"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/156896",
+    "CNFans_Official_Channel/156900",
+    "CNFans_Official_Channel/156901",
+    "CNFans_Official_Channel/156904",
+    "CNFans_Official_Channel/156908"
    ]
   },
   "sent": [
@@ -41070,7 +41119,8 @@
    "tg:cnfansfinds9",
    "tg:findslovegobuyy97",
    "tg:globalfind",
-   "tg:kakobuy"
+   "tg:kakobuy",
+   "tg:usfans_oopbuy_litbuy"
   ],
   "blocked": [
    "tg:cnbuyfinds",
