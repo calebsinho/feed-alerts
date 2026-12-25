@@ -999,16 +999,32 @@
    "usd": 15.98,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "TJ422",
+   "link": "https://premium888.x.yupoo.com/albums/268147750?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "TJ423",
+   "link": "https://premium888.x.yupoo.com/albums/268148196?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7870115256": 1798182026.5818026,
-  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798182026.5818026,
-  "item:weidian:7551604586": 1798182026.5818026,
-  "txt:versace dior tom ford creed perfume|price$13": 1798182026.5818026,
   "item:weidian:7820701063": 1798183216.4422555,
   "txt:chrome hearts belt electroplating ring anti oxidation|price9€": 1798183216.4422555,
   "item:weidian:7911920946": 1798183216.4422555,
@@ -1020,7 +1036,9 @@
   "txt:gsm25 74 wolf grey fq1180 001|gsm25$74wolfgreyfq1180001specialsale": 1798183216.4422555,
   "txt:tj421 tj421 special offer |tj421specialoffer": 1798183216.4422555,
   "item:weidian:7337445452": 1798183821.536388,
-  "txt:dior hoodies|price$15.98": 1798183821.536388
+  "txt:dior hoodies|price$15.98": 1798183821.536388,
+  "txt:tj422 tj422 special offer |tj422specialoffer": 1798185641.027973,
+  "txt:tj423 tj423 special offer |tj423specialoffer": 1798185641.027973
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -29840,6 +29858,8 @@
    ],
    "cats_at": 1798132849.1897395,
    "seen": [
+    "268148196",
+    "268147750",
     "259850085",
     "259850073",
     "259850061",
@@ -29958,8 +29978,6 @@
     "252452903",
     "249685518",
     "247133433",
-    "247133784",
-    "265223967",
     "264694843",
     "181348623",
     "181140056",
@@ -30041,6 +30059,8 @@
     "263818768",
     "263008678",
     "263008639",
+    "247133784",
+    "265223967",
     "261787384",
     "262634625",
     "262634588",
@@ -30137,9 +30157,7 @@
     "267052872",
     "258237347",
     "254989326",
-    "246625828",
-    "261787613",
-    "265469589"
+    "246625828"
    ],
    "cats_done": [
     "🔥Special Offer"
@@ -35361,6 +35379,15 @@
     "205523826",
     "211499801",
     "214072735",
+    "268139896",
+    "268139838",
+    "268139832",
+    "268139818",
+    "268139808",
+    "268139453",
+    "268139152",
+    "268139007",
+    "268138904",
     "268124721",
     "268124714",
     "268124709",
@@ -35531,16 +35558,7 @@
     "268012669",
     "268012662",
     "268012661",
-    "268012656",
-    "268012650",
-    "268012645",
-    "268012641",
-    "268012640",
-    "268012632",
-    "268012628",
-    "268012619",
-    "268012615",
-    "268012486"
+    "268012656"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -40261,7 +40279,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 159,
+ "yupoo_cursor": 228,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -41408,7 +41426,9 @@
     "yupoo:jerseyyupoo:268139245"
    ],
    "yupoo:premium888": [
-    "yupoo:premium888:268143240"
+    "yupoo:premium888:268143240",
+    "yupoo:premium888:268147750",
+    "yupoo:premium888:268148196"
    ],
    "yupoo:suplook": [
     "yupoo:suplook:268143838"
