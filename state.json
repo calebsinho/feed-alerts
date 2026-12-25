@@ -3559,6 +3559,16 @@
    "usd": 5.75,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chica Camiseta Stussy",
+   "link": "https://t.me/DavidTheTester/2324",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.24,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3580,7 +3590,8 @@
   "item:weidian:7932491786": 1798238417.814164,
   "txt:link  link stone island hoodie maison margiela sweater sweatshirt nike sweater 40 styles price 8 registrate 500 en cupones qc|price8$": 1798238417.814164,
   "txt:gorro de lana stone island|gorrodelanastoneislandgorrolana,stoneisland,gorroinvierno,st": 1798238629.4308138,
-  "txt:chic gorra camuflaje stussy|chicgorracamuflajestussygorracamuflaje,gorrabeisbol,sombrero": 1798238629.4308138
+  "txt:chic gorra camuflaje stussy|chicgorracamuflajestussygorracamuflaje,gorrabeisbol,sombrero": 1798238629.4308138,
+  "txt:chica camiseta stussy|chicacamisetastussycamisetastussy,stussy,stussytee,camiseta7": 1798240951.10327
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42888,7 +42899,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 96,
+ "yupoo_cursor": 57,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
