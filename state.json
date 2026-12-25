@@ -2859,6 +2859,16 @@
    "usd": 4.43,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/194385",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.56,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2900,7 +2910,9 @@
   "txt:derschutze fendi|prix10€": 1798205121.0376952,
   "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 c|prix10€": 1798205121.0376952,
   "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798205121.0376952,
-  "txt:chic gorro ralph lauren|chicgorroralphlaurenrlbeanie,gorroralph,rlgorro,gorro4.14€ra": 1798205121.0376952
+  "txt:chic gorro ralph lauren|chicgorroralphlaurenrlbeanie,gorroralph,rlgorro,gorro4.14€ra": 1798205121.0376952,
+  "item:weidian:7906928514": 1798205420.9070687,
+  "txt:darticle|price€8": 1798205420.9070687
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42252,7 +42264,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 88,
+ "yupoo_cursor": 209,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -42620,7 +42632,9 @@
     "repplug1/888575",
     "repplug1/888585",
     "repplug1/888586",
-    "repplug1/888587"
+    "repplug1/888587",
+    "repplug1/888593",
+    "repplug1/888594"
    ],
    "tg:cnfansvi": [
     "cnfansvi/459788",
