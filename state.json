@@ -2549,58 +2549,42 @@
    "usd": 4.69,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172104",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172108",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172111",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7872924559": 1798193418.8173575,
-  "txt:best spread sheet|price13$": 1798193418.8173575,
-  "item:weidian:7816860782": 1798193418.8173575,
-  "txt:chanel beanie lv knitted hat ouis vuitton scarf set cap rl ralph lauren scarf nike gloves|price$5.73": 1798193418.8173575,
-  "item:weidian:7832549289": 1798193418.8173575,
-  "txt:lacoste nike essentials burberry purple lv corteiz pants jeans trousers slacks bottoms denim sweatpants|price$9.76": 1798193418.8173575,
-  "item:weidian:7840250119": 1798193418.8173575,
-  "txt:ralph lauren burberry canada goose moncler down jacket prada cp company puffer jacket vest|price21.72$": 1798193418.8173575,
-  "item:weidian:7913236061": 1798193418.8173575,
-  "txt:supreme stanley water cup mug drinking cup|price8.5$": 1798193418.8173575,
-  "item:weidian:7695842520": 1798193418.8173575,
-  "txt:burberry messenger bag lacoste bag waist bag shoulder bag prada bag|price$15.16": 1798193418.8173575,
-  "item:weidian:7802752580": 1798193418.8173575,
-  "txt:chrome hearts ray ban tom ford sunglasses glasses|price$7.08": 1798193418.8173575,
-  "item:weidian:7693548678": 1798193418.8173575,
-  "txt:ferragamo fendi diesel balenciaga amiri hermes lv belt gucci burberry prada belt wallet gift box|price$2.7": 1798193418.8173575,
-  "item:weidian:7896491525": 1798193418.8173575,
-  "txt:balenciaga speed shoes|price$28": 1798193418.8173575,
-  "item:weidian:7899808920": 1798193418.8173575,
-  "txt:nike hoodie|price$8": 1798193418.8173575,
-  "item:weidian:7896665529": 1798193418.8173575,
-  "txt:trapstar sudadera con capucha con cremallera completa|price$10": 1798193418.8173575,
-  "item:weidian:7899779090": 1798193418.8173575,
-  "txt:nike air jordan 1 aj 1 high top estilo 40|price$20": 1798193418.8173575,
-  "item:weidian:7812955091": 1798193418.8173575,
-  "txt:dior chanel versace gucci moschino hermes ysl tf buberry various brands perfume 100ml|price9$": 1798193418.8173575,
-  "item:weidian:7888820777": 1798193418.8173575,
-  "txt:burberry lv gucci dior scarf|price8$": 1798193418.8173575,
-  "item:weidian:7896591664": 1798193418.8173575,
-  "txt:adidas celine prada corteiz stone island stussy nike knitted chrome hearts hat cap scarf set moncler nike canada goose gloves|price10$": 1798193418.8173575,
-  "item:weidian:7814556607": 1798193418.8173575,
-  "txt:polo ralph lauren half zip sweatshirt 40 styles|price15$": 1798193418.8173575,
-  "item:weidian:7829964979": 1798193418.8173575,
-  "txt:moncler lv louis vuitton rl ralph lauren acne studios sweater hoodie|price9$": 1798193418.8173575,
-  "item:weidian:7844099628": 1798193418.8173575,
-  "txt:adidas originals handball spezial moral training shoes|price15$": 1798193418.8173575,
-  "item:weidian:7802951185": 1798193418.8173575,
-  "txt:balenciaga track retro led shoes balenciaga speed|price25$": 1798193418.8173575,
-  "item:weidian:7820701063": 1798193750.9215887,
-  "txt:chrome hearts belt electroplating ring anti oxidation|price9€": 1798193750.9215887,
-  "item:weidian:7911920946": 1798193750.9215887,
-  "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1798193750.9215887,
-  "txt:goyard wallet card pack storage bag travel bag 40 styles|price8.68€": 1798193750.9215887,
-  "txt:49经典款紧身衣 高弹力 速干衣|49": 1798193750.9215887,
-  "txt:59库里同款短袖|59": 1798193750.9215887,
-  "txt:59盲盒三件  59 |59": 1798193750.9215887,
   "txt:derschutze fendi|prix10€": 1798194018.3640888,
   "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 c|prix10€": 1798194018.3640888,
   "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798194018.3640888,
@@ -2665,7 +2649,13 @@
   "txt:article  article burberry polo shirts louis vuitton lv t shirt fendi gucci dior pure cotton short sleeved t shirt price 9 69 wei|price9.69$": 1798196618.2770307,
   "item:weidian:7806059523": 1798196618.2770307,
   "txt:repshub  repshub official store product burberry glasses offer price 9 usfans link kakobuy link oopbuy link any trouble follow o|repshubofficialstoreproductburberryglassesofferprice9$usfans": 1798196618.2770307,
-  "txt:gucci lv dior hermes wallets belts 40 styles|price4.69$": 1798197016.319864
+  "txt:gucci lv dior hermes wallets belts 40 styles|price4.69$": 1798197016.319864,
+  "item:weidian:7891267449": 1798197617.8153572,
+  "txt:repshub  repshub official store product ralph lauren hoodie offer price 16 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurenhoodieofferprice16$usf": 1798197617.8153572,
+  "item:weidian:7894489606": 1798197617.8153572,
+  "txt:repshub  repshub official store product ralph lauren sweater offer price 5 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurensweaterofferprice5$usf": 1798197617.8153572,
+  "item:weidian:7806073165": 1798197617.8153572,
+  "txt:repshub  repshub official store product apple earphones airpods airpods max offer price 16 usfans link kakobuy link oopbuy link |repshubofficialstoreproductappleearphonesairpodsairpodsmaxof": 1798197617.8153572
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -27986,6 +27976,12 @@
     "151217478",
     "151217458",
     "151217433",
+    "267399411",
+    "267399236",
+    "267399106",
+    "267398949",
+    "267398742",
+    "267399942",
     "267663921",
     "267663771",
     "267663713",
@@ -28007,10 +28003,16 @@
     "267665916",
     "267665832",
     "267667005",
+    "267628060",
     "267350030",
     "267349746",
     "267349900",
     "267350133",
+    "267628186",
+    "267633754",
+    "267633563",
+    "267633407",
+    "267634732",
     "267628386",
     "267628513",
     "267347944",
@@ -28027,6 +28029,8 @@
     "267253762",
     "267253481",
     "267347559",
+    "267405377",
+    "267405524",
     "267917962",
     "267918172",
     "267918055",
@@ -28148,21 +28152,7 @@
     "265414567",
     "262824089",
     "259558403",
-    "259557472",
-    "259556896",
-    "259202978",
-    "259200228",
-    "252938119",
-    "251529860",
-    "251529776",
-    "251526322",
-    "251519826",
-    "251519391",
-    "250725650",
-    "250001799",
-    "249478786",
-    "182527366",
-    "182106483"
+    "259557472"
    ],
    "cats_done": [
     "Special Sale!!!",
@@ -42016,7 +42006,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 237,
+ "yupoo_cursor": 163,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -42388,7 +42378,9 @@
    "tg:repplug1": [
     "repplug1/888562",
     "repplug1/888563",
-    "repplug1/888572"
+    "repplug1/888572",
+    "repplug1/888573",
+    "repplug1/888574"
    ],
    "tg:cnfansvi": [
     "cnfansvi/459788",
@@ -43884,7 +43876,13 @@
     "hacooi/4546",
     "hacooi/4547",
     "hacooi/4548",
-    "hacooi/4549"
+    "hacooi/4549",
+    "hacooi/4550",
+    "hacooi/4551",
+    "hacooi/4552",
+    "hacooi/4553",
+    "hacooi/4554",
+    "hacooi/4555"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268161339",
@@ -44204,7 +44202,8 @@
    "tg:hoobuy_find",
    "tg:generalfind",
    "tg:allchinabuyfinds",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:hacooi"
   ]
  }
 }
