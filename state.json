@@ -3429,6 +3429,96 @@
    "usd": 6.35,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/476709",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.86,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/476713",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.42,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/476718",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/476719",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.11,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/476723",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250570",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.6,
+   "wish": true,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250573",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250579",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.16,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250580",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.66,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3436,7 +3526,16 @@
  "paused": false,
  "recent": {
   "txt:camiseta a bathing ape verano|camisetaabathingapeveranocamisetabape,abathingape,camisetaho": 1798156823.2091012,
-  "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798158018.6466987
+  "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798158018.6466987,
+  "txt:bullfinds|price6.86$": 1798159217.4658923,
+  "txt:bullfinds|price6€": 1798159217.4658923,
+  "txt:bullfinds|price12$": 1798159217.4658923,
+  "txt:bullfinds|price15.99€": 1798159217.4658923,
+  "txt:bullfinds|price8.03€": 1798159217.4658923,
+  "txt:deepfinds|price9.90€": 1798159217.4658923,
+  "txt:deepfinds|price9.00€": 1798159217.4658923,
+  "txt:deepfinds|price10.43€": 1798159217.4658923,
+  "txt:deepfinds|price4.35€": 1798159217.4658923
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -11757,6 +11856,11 @@
     "116526485",
     "147914892",
     "108985139",
+    "268107213",
+    "268107038",
+    "268107032",
+    "268106718",
+    "268106680",
     "268106639",
     "268106607",
     "268106535",
@@ -11777,9 +11881,6 @@
     "266183045",
     "267590536",
     "267588970",
-    "267474726",
-    "267474602",
-    "266712852",
     "267987258",
     "267987176",
     "267987217",
@@ -11803,6 +11904,9 @@
     "267709709",
     "267709199",
     "267709112",
+    "267474726",
+    "267474602",
+    "266712852",
     "266712800",
     "266712638",
     "267599634",
@@ -11927,12 +12031,7 @@
     "267717244",
     "267714173",
     "267714137",
-    "267714109",
-    "267714075",
-    "267714031",
-    "267713975",
-    "267713954",
-    "267713922"
+    "267714109"
    ],
    "cats_done": [
     "【福袋冲量特价】合集",
@@ -42542,7 +42641,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 144,
+ "yupoo_cursor": 105,
  "tandas": {
   "chic beanie bandana": [
    {
@@ -43468,7 +43567,12 @@
     "yupoo:441847652:268106513",
     "yupoo:441847652:268106535",
     "yupoo:441847652:268106607",
-    "yupoo:441847652:268106639"
+    "yupoo:441847652:268106639",
+    "yupoo:441847652:268106680",
+    "yupoo:441847652:268106718",
+    "yupoo:441847652:268107032",
+    "yupoo:441847652:268107038",
+    "yupoo:441847652:268107213"
    ],
    "tg:borgfind": [
     "Borgfind/1486",
@@ -45433,6 +45537,32 @@
     "yupoo:yolo66:268101174",
     "yupoo:yolo66:268101272",
     "yupoo:yolo66:268101332"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/476709",
+    "bullfinds/476713",
+    "bullfinds/476714",
+    "bullfinds/476718",
+    "bullfinds/476719",
+    "bullfinds/476723",
+    "bullfinds/476727"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250570",
+    "cnfansfinds9/250571",
+    "cnfansfinds9/250572",
+    "cnfansfinds9/250573",
+    "cnfansfinds9/250574",
+    "cnfansfinds9/250575",
+    "cnfansfinds9/250576",
+    "cnfansfinds9/250577",
+    "cnfansfinds9/250578",
+    "cnfansfinds9/250579",
+    "cnfansfinds9/250580",
+    "cnfansfinds9/250581",
+    "cnfansfinds9/250582",
+    "cnfansfinds9/250583",
+    "cnfansfinds9/250586"
    ]
   },
   "sent": [
@@ -45495,7 +45625,8 @@
    "tg:hoobuyfinds5",
    "tg:hacoolinkfinds",
    "tg:hacoofam",
-   "yupoo:yolo66"
+   "yupoo:yolo66",
+   "tg:bullfinds"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
