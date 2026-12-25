@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "radar-39-jansport-superbreak",
+    "json": "ofertas/radar5/radar-39-jansport-superbreak.json",
+    "voz": "public/voz-radar-39-jansport-superbreak.wav"
+  },
+  {
+    "nombre": "radar-40-jansport-main-campus",
+    "json": "ofertas/radar5/radar-40-jansport-main-campus.json",
+    "voz": "public/voz-radar-40-jansport-main-campus.wav"
+  },
+  {
+    "nombre": "radar-41-tablet-acer-iconia",
+    "json": "ofertas/radar5/radar-41-tablet-acer-iconia.json",
+    "voz": "public/voz-radar-41-tablet-acer-iconia.wav"
+  },
+  {
+    "nombre": "radar-42-adidas-sl72",
+    "json": "ofertas/radar5/radar-42-adidas-sl72.json",
+    "voz": "public/voz-radar-42-adidas-sl72.wav"
+  }
+]

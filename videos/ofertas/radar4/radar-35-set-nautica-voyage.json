@@ -1,0 +1,62 @@
+{
+  "id": "radar-35-set-nautica-voyage",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Marti",
+    "mujer": false,
+    "pelo": "#2b2b2b",
+    "remera": "#e84393",
+    "piel": "#f1c27d"
+  },
+  "icono": "🎁",
+  "producto": {
+    "nombre": "Set Nautica Voyage 100 ml + 10 ml",
+    "tienda": "Simplicity",
+    "precio_ahora": 29711,
+    "precio_antes": 59422,
+    "pct": 50,
+    "foto": "https://simplicityar.vteximg.com.br/arquivos/ids/197041/7795646019075-01.jpg?v=639015852150200000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Marti se acordó el cinco de",
+        "enero a la noche que no",
+        "tiene regalo para los Reyes"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Marti llegó a",
+        "los Reyes con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-35-set-nautica-voyage.wav",
+  "total_s": 30.62
+}

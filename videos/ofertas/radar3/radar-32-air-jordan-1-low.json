@@ -1,0 +1,62 @@
+{
+  "id": "radar-32-air-jordan-1-low",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Nacho",
+    "mujer": false,
+    "pelo": "#1f3a93",
+    "remera": "#8e44ad",
+    "piel": "#c68642"
+  },
+  "icono": "👟",
+  "producto": {
+    "nombre": "Zapatillas Air Jordan 1 Retro Low",
+    "tienda": "Grid",
+    "precio_ahora": 179999,
+    "precio_antes": 339999,
+    "pct": 47,
+    "foto": "https://essential.vteximg.com.br/arquivos/ids/3128699/328-0953_1.jpg?v=639129137864700000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Nacho quiere unas Jordan,",
+        "y no sabe cuánto",
+        "sale un par"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Nacho estrenó sus",
+        "Jordan y se"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-32-air-jordan-1-low.wav",
+  "total_s": 30.62
+}

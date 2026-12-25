@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "radar-31-heladera-whirlpool-510",
+    "json": "ofertas/radar3/radar-31-heladera-whirlpool-510.json",
+    "voz": "public/voz-radar-31-heladera-whirlpool-510.wav"
+  },
+  {
+    "nombre": "radar-32-air-jordan-1-low",
+    "json": "ofertas/radar3/radar-32-air-jordan-1-low.json",
+    "voz": "public/voz-radar-32-air-jordan-1-low.wav"
+  },
+  {
+    "nombre": "radar-33-nike-air-max-dn8",
+    "json": "ofertas/radar3/radar-33-nike-air-max-dn8.json",
+    "voz": "public/voz-radar-33-nike-air-max-dn8.wav"
+  }
+]

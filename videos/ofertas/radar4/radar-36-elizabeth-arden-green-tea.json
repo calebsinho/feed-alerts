@@ -1,0 +1,62 @@
+{
+  "id": "radar-36-elizabeth-arden-green-tea",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Lola",
+    "mujer": true,
+    "pelo": "#5a2d82",
+    "remera": "#2e86de",
+    "piel": "#e8b88a"
+  },
+  "icono": "🌿",
+  "producto": {
+    "nombre": "EDT Elizabeth Arden Green Tea 100 ml",
+    "tienda": "Farmacity",
+    "precio_ahora": 46193,
+    "precio_antes": 115483,
+    "pct": 60,
+    "foto": "https://farmacityar.vteximg.com.br/arquivos/ids/224553/225592_edt-elizabeth-arden-green-tea-x-100-ml_imagen-1.jpg?v=637919586592970000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Lola le prometió un regalo a",
+        "su mamá para los Reyes, y",
+        "la plata no le da"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Lola sorprendió a",
+        "su mamá con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-36-elizabeth-arden-green-tea.wav",
+  "total_s": 30.62
+}

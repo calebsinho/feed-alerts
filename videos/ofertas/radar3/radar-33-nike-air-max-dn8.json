@@ -1,0 +1,62 @@
+{
+  "id": "radar-33-nike-air-max-dn8",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Cami",
+    "mujer": true,
+    "pelo": "#111111",
+    "remera": "#e84393",
+    "piel": "#8d5524"
+  },
+  "icono": "👟",
+  "producto": {
+    "nombre": "Zapatillas Nike Air Max DN8",
+    "tienda": "Grid",
+    "precio_ahora": 199999,
+    "precio_antes": 449999,
+    "pct": 56,
+    "foto": "https://essential.vteximg.com.br/arquivos/ids/1692128/328-0498_1.jpg?v=638905188745030000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Cami se enamoró de unas",
+        "Air Max, y no se",
+        "anima a mirar el precio"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Cami salió a",
+        "lucir sus Air"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-33-nike-air-max-dn8.wav",
+  "total_s": 30.62
+}

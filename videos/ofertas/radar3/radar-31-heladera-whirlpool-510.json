@@ -1,0 +1,62 @@
+{
+  "id": "radar-31-heladera-whirlpool-510",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Lore",
+    "mujer": true,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#e8b88a"
+  },
+  "icono": "🧊",
+  "producto": {
+    "nombre": "Heladera Whirlpool 510 L Inverter",
+    "tienda": "Naldo",
+    "precio_ahora": 1799999,
+    "precio_antes": 3299999,
+    "pct": 45,
+    "foto": "https://naldoar.vteximg.com.br/arquivos/ids/223488/WRM62AKTWW-00.jpg?v=639165181743130000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Lore se mudó con su",
+        "novio, y no sabe cuánto",
+        "sale una heladera grande"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Lore llenó su",
+        "heladera nueva de"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-31-heladera-whirlpool-510.wav",
+  "total_s": 30.62
+}

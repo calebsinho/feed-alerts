@@ -1,0 +1,62 @@
+{
+  "id": "radar-38-kenzo-homme-edt",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Dami",
+    "mujer": false,
+    "pelo": "#d4a017",
+    "remera": "#ff7a1a",
+    "piel": "#ffdbac"
+  },
+  "icono": "🎁",
+  "producto": {
+    "nombre": "Kenzo Homme EDT 110 ml",
+    "tienda": "Pigmento",
+    "precio_ahora": 138500,
+    "precio_antes": 277000,
+    "pct": 50,
+    "foto": "https://perfugroupar.vteximg.com.br/arquivos/ids/175369/3274872423336.jpg?v=637902355133400000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Dami quiere regalarle algo bueno a",
+        "su papá en los Reyes, y",
+        "todo le sale una fortuna"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Dami le regaló",
+        "a su papá"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-38-kenzo-homme-edt.wav",
+  "total_s": 30.62
+}

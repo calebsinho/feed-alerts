@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "radar-35-set-nautica-voyage",
+    "json": "ofertas/radar4/radar-35-set-nautica-voyage.json",
+    "voz": "public/voz-radar-35-set-nautica-voyage.wav"
+  },
+  {
+    "nombre": "radar-36-elizabeth-arden-green-tea",
+    "json": "ofertas/radar4/radar-36-elizabeth-arden-green-tea.json",
+    "voz": "public/voz-radar-36-elizabeth-arden-green-tea.wav"
+  },
+  {
+    "nombre": "radar-37-ck-one-edt",
+    "json": "ofertas/radar4/radar-37-ck-one-edt.json",
+    "voz": "public/voz-radar-37-ck-one-edt.wav"
+  },
+  {
+    "nombre": "radar-38-kenzo-homme-edt",
+    "json": "ofertas/radar4/radar-38-kenzo-homme-edt.json",
+    "voz": "public/voz-radar-38-kenzo-homme-edt.wav"
+  }
+]

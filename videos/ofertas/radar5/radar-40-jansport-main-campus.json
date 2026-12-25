@@ -1,0 +1,62 @@
+{
+  "id": "radar-40-jansport-main-campus",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Pipo",
+    "mujer": false,
+    "pelo": "#5a2d82",
+    "remera": "#27ae60",
+    "piel": "#e8b88a"
+  },
+  "icono": "🎒",
+  "producto": {
+    "nombre": "Mochila Jansport Main Campus 32L",
+    "tienda": "OnCity",
+    "precio_ahora": 116992,
+    "precio_antes": 224984,
+    "pct": 48,
+    "foto": "https://aremsaprod.vteximg.com.br/arquivos/ids/1167957/image-cfcd208495d565ef66e7dff9f98764da0.jpg?v=639051407114970000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Pipo carga la notebook, los",
+        "apuntes y el mate, y",
+        "su mochila no aguanta más"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Pipo cargó todo",
+        "en su mochila"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-40-jansport-main-campus.wav",
+  "total_s": 30.62
+}

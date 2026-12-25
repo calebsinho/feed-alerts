@@ -1,0 +1,62 @@
+{
+  "id": "radar-39-jansport-superbreak",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Lola",
+    "mujer": true,
+    "pelo": "#2b2b2b",
+    "remera": "#ff7a1a",
+    "piel": "#f1c27d"
+  },
+  "icono": "🎒",
+  "producto": {
+    "nombre": "Mochila Jansport Superbreak 26L",
+    "tienda": "OnCity",
+    "precio_ahora": 79617,
+    "precio_antes": 153109,
+    "pct": 48,
+    "foto": "https://aremsaprod.vteximg.com.br/arquivos/ids/1151119/image-cfcd208495d565ef66e7dff9f98764da0.jpg?v=639047081557830000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Lola vuelve a la facu, y",
+        "su mochila ya perdió el cierre",
+        "y se le cae todo"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Lola entró a",
+        "la facu con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-39-jansport-superbreak.wav",
+  "total_s": 30.62
+}

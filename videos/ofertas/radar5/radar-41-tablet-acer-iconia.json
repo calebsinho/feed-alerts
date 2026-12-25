@@ -1,0 +1,62 @@
+{
+  "id": "radar-41-tablet-acer-iconia",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Cami",
+    "mujer": true,
+    "pelo": "#8b4513",
+    "remera": "#16a085",
+    "piel": "#c68642"
+  },
+  "icono": "📲",
+  "producto": {
+    "nombre": "Tablet Acer Iconia 11 pulgadas",
+    "tienda": "Naldo",
+    "precio_ahora": 399999,
+    "precio_antes": 799999,
+    "pct": 50,
+    "foto": "https://naldoar.vteximg.com.br/arquivos/ids/218055/1.jpg?v=639124679943670000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Cami toma apuntes en hojas",
+        "sueltas, y ya perdió la",
+        "mitad antes del parcial"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Cami estudió con",
+        "todo en su"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-41-tablet-acer-iconia.wav",
+  "total_s": 30.62
+}

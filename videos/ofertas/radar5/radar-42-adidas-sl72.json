@@ -1,0 +1,63 @@
+{
+  "id": "radar-42-adidas-sl72",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Maxi",
+    "mujer": false,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#8d5524"
+  },
+  "icono": "👟",
+  "producto": {
+    "nombre": "Zapatillas Adidas SL 72 RS",
+    "tienda": "Grid",
+    "precio_ahora": 89999,
+    "precio_antes": 179999,
+    "pct": 50,
+    "foto": "https://essential.vteximg.com.br/arquivos/ids/1736158/268-0465_1.jpg?v=638938868140130000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Maxi quiere estrenar zapas",
+        "para el verano, y",
+        "las suyas están hechas",
+        "bolsa"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Maxi arrancó",
+        "el verano"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-42-adidas-sl72.wav",
+  "total_s": 30.62
+}
