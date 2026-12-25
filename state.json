@@ -1889,15 +1889,42 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph lauren hat",
+   "link": "https://t.me/Cnfansofficial/201522",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.56,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "New Era Hats",
+   "link": "https://t.me/haulvault/1483968",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gymshark  Batman Compression Superman sportswear pants  sports quick-dry",
+   "link": "https://t.me/hipobuyfindsesp/112506",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.27,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7545546115": 1798188042.3635857,
-  "txt:supreme underwear|price6.13$": 1798188042.3635857,
-  "txt:tj427 tj427 special offer |tj427specialoffer": 1798188042.3635857,
   "item:weidian:7824841333": 1798188629.805659,
   "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798188629.805659,
   "item:weidian:7891514711": 1798188629.805659,
@@ -1954,7 +1981,12 @@
   "item:weidian:7829968939": 1798191616.0912132,
   "txt:110y s2 ad yee zy 350 special offer collection2|110ys2adyeezy350specialoffercollection2sale11.11": 1798191616.0912132,
   "item:weidian:7830085661": 1798191616.0912132,
-  "txt:110y s2 batch ad yee zy 500 special offer collection|110ys2batchadyeezy500specialoffercollectionsale11.11": 1798191616.0912132
+  "txt:110y s2 batch ad yee zy 500 special offer collection|110ys2batchadyeezy500specialoffercollectionsale11.11": 1798191616.0912132,
+  "item:weidian:7629457512": 1798192216.572532,
+  "txt:ralph lauren hat|price9.56$": 1798192216.572532,
+  "item:weidian:7392791456": 1798192216.572532,
+  "txt:new era hats|price7$": 1798192216.572532,
+  "txt:gymshark batman compression superman sportswear pants sports quick dry|price8.66€": 1798192216.572532
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -6195,7 +6227,7 @@
      "🔥🔥 ON SALES"
     ]
    ],
-   "cats_at": 1798102238.238307,
+   "cats_at": 1798192238.9620287,
    "seen": [
     "264288792",
     "246181638",
@@ -6252,7 +6284,6 @@
     "221324521",
     "221324289",
     "221324048",
-    "220922924",
     "214665291",
     "214664700",
     "214664559",
@@ -6267,45 +6298,16 @@
     "212690247",
     "212690152",
     "212690083",
-    "212690015",
-    "212689970",
     "212689891",
-    "212689801",
     "212689730",
     "212689647",
-    "212689452",
     "212689368",
     "212689290",
-    "212689228",
-    "212689149",
     "212689072",
     "212688841",
     "212688692",
     "212688612",
     "212688504",
-    "212688454",
-    "212688397",
-    "212688324",
-    "212688273",
-    "212688193",
-    "212688117",
-    "212687852",
-    "212687786",
-    "212687730",
-    "212687686",
-    "212687581",
-    "212687461",
-    "212687379",
-    "212687310",
-    "212687229",
-    "212687135",
-    "212687084",
-    "212686969",
-    "212686923",
-    "212686782",
-    "212686619",
-    "212686537",
-    "212686145",
     "183702914",
     "207464231",
     "207463787",
@@ -6349,6 +6351,36 @@
     "171591700",
     "174825711",
     "175118267",
+    "220922924",
+    "212690015",
+    "212689970",
+    "212689801",
+    "212689452",
+    "212689228",
+    "212689149",
+    "212688454",
+    "212688397",
+    "212688324",
+    "212688273",
+    "212688193",
+    "212688117",
+    "212687852",
+    "212687786",
+    "212687730",
+    "212687686",
+    "212687581",
+    "212687461",
+    "212687379",
+    "212687310",
+    "212687229",
+    "212687135",
+    "212687084",
+    "212686969",
+    "212686923",
+    "212686782",
+    "212686619",
+    "212686537",
+    "212686145",
     "258494890",
     "207464621",
     "251628694",
@@ -41262,7 +41294,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 220,
+ "yupoo_cursor": 166,
  "tandas": {
   "dior": [
    {
@@ -42579,7 +42611,13 @@
     "Cnfansofficial/201476",
     "Cnfansofficial/201480",
     "Cnfansofficial/201483",
-    "Cnfansofficial/201488"
+    "Cnfansofficial/201488",
+    "Cnfansofficial/201502",
+    "Cnfansofficial/201506",
+    "Cnfansofficial/201510",
+    "Cnfansofficial/201514",
+    "Cnfansofficial/201518",
+    "Cnfansofficial/201522"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5170",
@@ -42674,7 +42712,8 @@
     "COSTPRICEBUY/171061",
     "COSTPRICEBUY/171064",
     "COSTPRICEBUY/171065",
-    "COSTPRICEBUY/171066"
+    "COSTPRICEBUY/171066",
+    "COSTPRICEBUY/171069"
    ],
    "tg:universalfind": [
     "Universalfind/829563",
@@ -42852,11 +42891,13 @@
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139237",
-    "daubuyfinds/139238"
+    "daubuyfinds/139238",
+    "daubuyfinds/139244"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
-    "hipobuyfindsesp/112497"
+    "hipobuyfindsesp/112497",
+    "hipobuyfindsesp/112506"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86849",
@@ -43032,6 +43073,14 @@
     "yupoo:7eeshop:250642638",
     "yupoo:7eeshop:250652223",
     "yupoo:7eeshop:250663886"
+   ],
+   "tg:haulvault": [
+    "haulvault/1483956",
+    "haulvault/1483959",
+    "haulvault/1483962",
+    "haulvault/1483965",
+    "haulvault/1483968",
+    "haulvault/1483972"
    ]
   },
   "sent": [
@@ -43071,7 +43120,9 @@
    "tg:cnfansfindsforyouu",
    "tg:pandaxhoobuy",
    "tg:usfans",
-   "yupoo:7eeshop"
+   "yupoo:7eeshop",
+   "tg:haulvault",
+   "tg:hipobuyfindsesp"
   ],
   "blocked": [
    "tg:cnbuyfinds",
