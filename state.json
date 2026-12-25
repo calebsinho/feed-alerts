@@ -909,6 +909,26 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "AMIRI",
+   "link": "https://t.me/hoobuyfindsw/820283",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Versace Dior  TOM FORD Creed perfume",
+   "link": "https://t.me/hoobuyfindsw/820284",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -921,7 +941,11 @@
   "item:weidian:7854829638": 1798180238.1351886,
   "txt:repshub  repshub official store product goyard card bag backpack crossbody bag 40 styles 11 offer price 7 usfans link kakobuy li|repshubofficialstoreproductgoyardcardbagbackpackcrossbodybag": 1798180238.1351886,
   "item:weidian:7786925223": 1798180238.1351886,
-  "txt:repshub  repshub official store product lv shoes offer price 20 usfans link kakobuy link oopbuy link any trouble follow our howt|repshubofficialstoreproductlvshoesofferprice20$usfanslinkkak": 1798180238.1351886
+  "txt:repshub  repshub official store product lv shoes offer price 20 usfans link kakobuy link oopbuy link any trouble follow our howt|repshubofficialstoreproductlvshoesofferprice20$usfanslinkkak": 1798180238.1351886,
+  "item:weidian:7870115256": 1798182026.5818026,
+  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798182026.5818026,
+  "item:weidian:7551604586": 1798182026.5818026,
+  "txt:versace dior tom ford creed perfume|price$13": 1798182026.5818026
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -22247,6 +22271,7 @@
     "267399979",
     "267399717",
     "267064571",
+    "268141391",
     "267770524",
     "267770343",
     "267656518",
@@ -22269,7 +22294,6 @@
     "265780051",
     "265779651",
     "265779329",
-    "265777829",
     "267400564",
     "266849541",
     "266759880",
@@ -22293,6 +22317,7 @@
     "263727659",
     "263221246",
     "263221034",
+    "265777829",
     "267064370",
     "266850380",
     "266213632",
@@ -31689,6 +31714,10 @@
     "209238166",
     "207858728",
     "204733055",
+    "259233278",
+    "262082484",
+    "262082478",
+    "262082477",
     "268056382",
     "268054605",
     "268049469",
@@ -31728,10 +31757,6 @@
     "268028864",
     "268028855",
     "268028793",
-    "259233278",
-    "262082484",
-    "262082478",
-    "262082477",
     "177867229",
     "227188063",
     "168220703",
@@ -40131,7 +40156,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 102,
+ "yupoo_cursor": 218,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -40839,7 +40864,8 @@
     "kakobuy_officials/326701",
     "kakobuy_officials/326705",
     "kakobuy_officials/326707",
-    "kakobuy_officials/326710"
+    "kakobuy_officials/326710",
+    "kakobuy_officials/326713"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/425728",
@@ -40864,7 +40890,8 @@
     "pandabuyvip/425804",
     "pandabuyvip/425806",
     "pandabuyvip/425811",
-    "pandabuyvip/425815"
+    "pandabuyvip/425815",
+    "pandabuyvip/425819"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820275",
@@ -41139,6 +41166,16 @@
     "yupoo:scorpio-reps:268043851",
     "yupoo:scorpio-reps:268043876",
     "yupoo:scorpio-reps:268049469"
+   ],
+   "tg:w2cfinds": [
+    "w2cFinds/937773",
+    "w2cFinds/937777",
+    "w2cFinds/937781",
+    "w2cFinds/937785",
+    "w2cFinds/937789"
+   ],
+   "yupoo:iyuebaby": [
+    "yupoo:iyuebaby:268141391"
    ]
   },
   "sent": [
