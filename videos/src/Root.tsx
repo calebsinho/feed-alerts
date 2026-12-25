@@ -12,6 +12,8 @@ import { CalleVideo, CALLE_CUADROS } from "./escenas/Calle";
 import { ContadorVideo, CONTADOR_CUADROS } from "./escenas/Contador";
 import { AscensorVideo, ASCENSOR_CUADROS } from "./escenas/Ascensor";
 import { RadarVideo, duracionRadar, type RadarProps } from "./Radar";
+import { RankingVideo, duracionRanking, type RankingProps } from "./Ranking";
+import rankEjemplo from "../ofertas/radar6/rank-01-zapas.json";
 import { Completo, duracionCompleto, type CompletoProps } from "./Completo";
 
 export const FPS = 24;
@@ -91,6 +93,16 @@ export const Root: React.FC = () => (
     durationInFrames={FPS * 30}
     defaultProps={{ ...radarEjemplo, voz: "" } as unknown as Record<string, unknown>}
     calculateMetadata={({ props }) => ({ durationInFrames: duracionRadar(props as unknown as RadarProps, FPS) })}
+  />
+  <Composition
+    id="Ranking"
+    component={RankingVideo as unknown as React.FC<Record<string, unknown>>}
+    width={1080}
+    height={1920}
+    fps={FPS}
+    durationInFrames={FPS * 30}
+    defaultProps={{ ...rankEjemplo, voz: "" } as unknown as Record<string, unknown>}
+    calculateMetadata={({ props }) => ({ durationInFrames: duracionRanking(props as unknown as RankingProps, FPS) })}
   />
   <Composition
     id="Find"

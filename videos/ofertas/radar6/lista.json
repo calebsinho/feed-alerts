@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "rank-01-zapas",
+    "json": "ofertas/radar6/rank-01-zapas.json",
+    "voz": "public/voz-rank-01-zapas.wav"
+  },
+  {
+    "nombre": "rank-02-tecno",
+    "json": "ofertas/radar6/rank-02-tecno.json",
+    "voz": "public/voz-rank-02-tecno.wav"
+  }
+]
