@@ -3409,6 +3409,16 @@
    "usd": 5.74,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Camiseta A Bathing Ape Verano",
+   "link": "https://t.me/hacoofam/3826",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.27,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3417,7 +3427,8 @@
  "recent": {
   "txt:gorra deportiva 2026|gorradeportiva2026gorrayoga,gorraprotectora,gorradepareja,go": 1798153831.463327,
   "txt:genial auriculares iphone|genialauricularesiphoneauricularesiphone,auriculareslightnin": 1798153831.463327,
-  "txt:clasicas adidas samba|clasicasadidassambaadidassamba,adisamba,samba,zapatillasadid": 1798153831.463327
+  "txt:clasicas adidas samba|clasicasadidassambaadidassamba,adisamba,samba,zapatillasadid": 1798153831.463327,
+  "txt:camiseta a bathing ape verano|camisetaabathingapeveranocamisetabape,abathingape,camisetaho": 1798156823.2091012
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -42523,7 +42534,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 129,
+ "yupoo_cursor": 90,
  "tandas": {},
  "flood": {
   "day": "2026-12-24",
