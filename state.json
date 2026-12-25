@@ -3539,18 +3539,32 @@
    "usd": 8.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gorro de Lana Stone Island",
+   "link": "https://t.me/hacoofam/3836",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.78,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Gorra Camuflaje Stussy",
+   "link": "https://t.me/hacoofam/3839",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.75,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7889165405": 1798234817.9848077,
-  "txt:zalerxfinds|price12.68€": 1798234817.9848077,
-  "item:weidian:7889203229": 1798234817.9848077,
-  "txt:zalerxfinds|price9.34€": 1798234817.9848077,
-  "item:weidian:7889219045": 1798234817.9848077,
-  "txt:zalerxfinds|price21.09€": 1798234817.9848077,
   "item:weidian:7925495306": 1798238417.814164,
   "txt:link  link amiri corteiz gallery dept shorts jeans price 10 registrate 500 en cupones qc control |price10$": 1798238417.814164,
   "item:weidian:7869347168": 1798238417.814164,
@@ -3564,7 +3578,9 @@
   "item:weidian:7937230403": 1798238417.814164,
   "txt:link  link nike unisex nk varsity elite backpack 11 top quality price 8 registrate 500 en cupones qc control |price8$": 1798238417.814164,
   "item:weidian:7932491786": 1798238417.814164,
-  "txt:link  link stone island hoodie maison margiela sweater sweatshirt nike sweater 40 styles price 8 registrate 500 en cupones qc|price8$": 1798238417.814164
+  "txt:link  link stone island hoodie maison margiela sweater sweatshirt nike sweater 40 styles price 8 registrate 500 en cupones qc|price8$": 1798238417.814164,
+  "txt:gorro de lana stone island|gorrodelanastoneislandgorrolana,stoneisland,gorroinvierno,st": 1798238629.4308138,
+  "txt:chic gorra camuflaje stussy|chicgorracamuflajestussygorracamuflaje,gorrabeisbol,sombrero": 1798238629.4308138
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42872,7 +42888,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 128,
+ "yupoo_cursor": 50,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
