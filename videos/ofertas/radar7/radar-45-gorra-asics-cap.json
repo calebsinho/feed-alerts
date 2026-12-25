@@ -1,0 +1,62 @@
+{
+  "id": "radar-45-gorra-asics-cap",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Vero",
+    "mujer": true,
+    "pelo": "#8b4513",
+    "remera": "#16a085",
+    "piel": "#c68642"
+  },
+  "icono": "🧢",
+  "producto": {
+    "nombre": "Gorra Asics Cap",
+    "tienda": "Sporting",
+    "precio_ahora": 23999,
+    "precio_antes": 59900,
+    "pct": 60,
+    "foto": "https://sporting.vteximg.com.br/arquivos/ids/3371814/3013B090100-000-1.jpg?v=639288901057930000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Vero sale a correr a la mañana, y",
+        "el sol de enero le pega fuerte en",
+        "la cabeza. Ya se quemó dos veces"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Vero corrió sin",
+        "quemarse con su"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-45-gorra-asics-cap.wav",
+  "total_s": 30.62
+}

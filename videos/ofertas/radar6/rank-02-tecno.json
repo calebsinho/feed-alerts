@@ -4,20 +4,20 @@
   "icono": "📱",
   "items": [
     {
+      "nombre": "Mochila Matera Luxury Roll porta notebook",
+      "tienda": "OnCity",
+      "precio_ahora": 109875,
+      "precio_antes": 366250,
+      "pct": 70,
+      "foto": "https://aremsaprod.vteximg.com.br/arquivos/ids/1310124/image-cfcd208495d565ef66e7dff9f98764da0.jpg?v=639174037631770000"
+    },
+    {
       "nombre": "Notebook HP Omnibook 3 14\"",
       "tienda": "Carrefour",
       "precio_ahora": 1449999,
       "precio_antes": 3400000,
       "pct": 57,
       "foto": "https://carrefourar.vteximg.com.br/arquivos/ids/975051/image-3be8cf22ab5c47579c8539f267036ea0.jpg?v=639288755575930000"
-    },
-    {
-      "nombre": "Samsung Galaxy A07",
-      "tienda": "Naldo",
-      "precio_ahora": 299999,
-      "precio_antes": 699999,
-      "pct": 57,
-      "foto": "https://naldoar.vteximg.com.br/arquivos/ids/230282/A07-Black---STANDARD-Carrusel_1.-2400x2400-Product-Image.jpg?v=639209274413830000"
     },
     {
       "nombre": "Motorola Moto G77",

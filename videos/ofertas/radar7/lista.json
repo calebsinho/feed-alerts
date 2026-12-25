@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "radar-43-conservadora-24l",
+    "json": "ofertas/radar7/radar-43-conservadora-24l.json",
+    "voz": "public/voz-radar-43-conservadora-24l.wav"
+  },
+  {
+    "nombre": "radar-44-remera-hurley-tigre",
+    "json": "ofertas/radar7/radar-44-remera-hurley-tigre.json",
+    "voz": "public/voz-radar-44-remera-hurley-tigre.wav"
+  },
+  {
+    "nombre": "radar-45-gorra-asics-cap",
+    "json": "ofertas/radar7/radar-45-gorra-asics-cap.json",
+    "voz": "public/voz-radar-45-gorra-asics-cap.wav"
+  },
+  {
+    "nombre": "radar-46-short-hurley-gloaming",
+    "json": "ofertas/radar7/radar-46-short-hurley-gloaming.json",
+    "voz": "public/voz-radar-46-short-hurley-gloaming.wav"
+  }
+]

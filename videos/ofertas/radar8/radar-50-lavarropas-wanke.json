@@ -1,0 +1,62 @@
+{
+  "id": "radar-50-lavarropas-wanke",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Lara",
+    "mujer": true,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#8d5524"
+  },
+  "icono": "🫧",
+  "producto": {
+    "nombre": "Lavarropas semiautomático Wanke 20 kg",
+    "tienda": "Carrefour",
+    "precio_ahora": 271999,
+    "precio_antes": 599999,
+    "pct": 55,
+    "foto": "https://carrefourar.vteximg.com.br/arquivos/ids/909347/image-b65aa44d1ed24e3a9d3345cb96c7a4f0.jpg?v=639211057348130000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Lara tiene una montaña de ropa",
+        "sucia, y el lavadero de la",
+        "esquina le cobra una fortuna"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Lara se olvidó",
+        "del lavadero con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-50-lavarropas-wanke.wav",
+  "total_s": 30.62
+}

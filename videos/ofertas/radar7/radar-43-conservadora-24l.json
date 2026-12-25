@@ -1,0 +1,62 @@
+{
+  "id": "radar-43-conservadora-24l",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Nico",
+    "mujer": false,
+    "pelo": "#2b2b2b",
+    "remera": "#ff7a1a",
+    "piel": "#f1c27d"
+  },
+  "icono": "🧊",
+  "producto": {
+    "nombre": "Conservadora térmica 24 L frío/calor",
+    "tienda": "OnCity",
+    "precio_ahora": 281064,
+    "precio_antes": 540008,
+    "pct": 48,
+    "foto": "https://aremsaprod.vteximg.com.br/arquivos/ids/1271944/image-460b7757409d6ded7c957dbdb794e9c00.jpg?v=639130864272400000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Nico se va de vacaciones a la costa,",
+        "y las gaseosas se le calientan en el",
+        "auto. Mate caliente, gaseosa tibia, todo mal"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Nico llegó a",
+        "la playa con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-43-conservadora-24l.wav",
+  "total_s": 30.62
+}

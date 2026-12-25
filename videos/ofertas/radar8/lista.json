@@ -1,0 +1,12 @@
+[
+  {
+    "nombre": "radar-48-bicicleta-fitage",
+    "json": "ofertas/radar8/radar-48-bicicleta-fitage.json",
+    "voz": "public/voz-radar-48-bicicleta-fitage.wav"
+  },
+  {
+    "nombre": "radar-50-lavarropas-wanke",
+    "json": "ofertas/radar8/radar-50-lavarropas-wanke.json",
+    "voz": "public/voz-radar-50-lavarropas-wanke.wav"
+  }
+]

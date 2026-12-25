@@ -1,0 +1,62 @@
+{
+  "id": "radar-46-short-hurley-gloaming",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Cande",
+    "mujer": true,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#8d5524"
+  },
+  "icono": "🩳",
+  "producto": {
+    "nombre": "Short Hurley Gloaming 2.5",
+    "tienda": "Grid",
+    "precio_ahora": 18999,
+    "precio_antes": 37999,
+    "pct": 50,
+    "foto": "https://essential.vteximg.com.br/arquivos/ids/1915920/116-0225_1.jpg?v=638967622146470000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Cande se va a la pileta con las",
+        "amigas, y el short del año pasado ya",
+        "no le entra. Plan de pileta en peligro"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Cande se tiró",
+        "a la pileta"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-46-short-hurley-gloaming.wav",
+  "total_s": 30.62
+}
