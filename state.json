@@ -2929,6 +2929,36 @@
    "usd": 35.73,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Beanie",
+   "link": "https://t.me/CnFansFindsForYouu/86863",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Diesel Belt",
+   "link": "https://t.me/CnFansFindsForYouu/86867",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.98,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Goyard Phonecase",
+   "link": "https://t.me/CnFansFindsForYouu/86871",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2944,7 +2974,10 @@
   "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1798209022.5528576,
   "item:weidian:7549681039": 1798209022.5528576,
   "txt:versace dior tom ford creed perfume|versacediortomfordcreedperfumecssbuykakobuy13$highversiontop": 1798209022.5528576,
-  "txt:239cny dg2 0 j3 special sale|239cnydg2.0j3specialsalespecialsale": 1798209022.5528576
+  "txt:239cny dg2 0 j3 special sale|239cnydg2.0j3specialsalespecialsale": 1798209022.5528576,
+  "txt:ralph lauren beanie|precio6.16€": 1798210229.6430378,
+  "txt:diesel belt|precio9.32€": 1798210229.6430378,
+  "txt:goyard phonecase|precio3€": 1798210229.6430378
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42306,7 +42339,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 56,
+ "yupoo_cursor": 124,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44081,7 +44114,8 @@
     "daubuyfinds/139276",
     "daubuyfinds/139284",
     "daubuyfinds/139292",
-    "daubuyfinds/139293"
+    "daubuyfinds/139293",
+    "daubuyfinds/139297"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
@@ -44097,7 +44131,8 @@
     "hipobuyfindsesp/112548",
     "hipobuyfindsesp/112557",
     "hipobuyfindsesp/112565",
-    "hipobuyfindsesp/112571"
+    "hipobuyfindsesp/112571",
+    "hipobuyfindsesp/112572"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86849",
@@ -44294,7 +44329,8 @@
     "enlaces_hacoo/39084",
     "enlaces_hacoo/39089",
     "enlaces_hacoo/39094",
-    "enlaces_hacoo/39095"
+    "enlaces_hacoo/39095",
+    "enlaces_hacoo/39096"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:248930582",
