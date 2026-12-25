@@ -2579,15 +2579,42 @@
    "usd": 16.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Beanie",
+   "link": "https://t.me/CnFansFindsForYouu/86863",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Diesel Belt",
+   "link": "https://t.me/CnFansFindsForYouu/86867",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.98,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Goyard Phonecase",
+   "link": "https://t.me/CnFansFindsForYouu/86871",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:derschutze fendi|prix10€": 1798194018.3640888,
-  "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 c|prix10€": 1798194018.3640888,
-  "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798194018.3640888,
   "txt:chic gorro ralph lauren|chicgorroralphlaurenrlbeanie,gorroralph,rlgorro,gorro4.14€ra": 1798194624.8678803,
   "item:weidian:7906928514": 1798195217.1507792,
   "txt:darticle|price€8": 1798195217.1507792,
@@ -2655,7 +2682,10 @@
   "item:weidian:7894489606": 1798197617.8153572,
   "txt:repshub  repshub official store product ralph lauren sweater offer price 5 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurensweaterofferprice5$usf": 1798197617.8153572,
   "item:weidian:7806073165": 1798197617.8153572,
-  "txt:repshub  repshub official store product apple earphones airpods airpods max offer price 16 usfans link kakobuy link oopbuy link |repshubofficialstoreproductappleearphonesairpodsairpodsmaxof": 1798197617.8153572
+  "txt:repshub  repshub official store product apple earphones airpods airpods max offer price 16 usfans link kakobuy link oopbuy link |repshubofficialstoreproductappleearphonesairpodsairpodsmaxof": 1798197617.8153572,
+  "txt:ralph lauren beanie|precio6.16€": 1798198224.0960076,
+  "txt:diesel belt|precio9.32€": 1798198224.0960076,
+  "txt:goyard phonecase|precio3€": 1798198224.0960076
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42006,7 +42036,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 163,
+ "yupoo_cursor": 69,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -43714,7 +43744,8 @@
     "daubuyfinds/139244",
     "daubuyfinds/139252",
     "daubuyfinds/139258",
-    "daubuyfinds/139267"
+    "daubuyfinds/139267",
+    "daubuyfinds/139268"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
@@ -43722,7 +43753,8 @@
     "hipobuyfindsesp/112506",
     "hipobuyfindsesp/112507",
     "hipobuyfindsesp/112517",
-    "hipobuyfindsesp/112523"
+    "hipobuyfindsesp/112523",
+    "hipobuyfindsesp/112528"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86849",
@@ -43975,7 +44007,8 @@
     "DavidTheTester/2319",
     "DavidTheTester/2320",
     "DavidTheTester/2321",
-    "DavidTheTester/2322"
+    "DavidTheTester/2322",
+    "DavidTheTester/2323"
    ],
    "tg:alphafinds": [
     "AlphaFinds/445169",
