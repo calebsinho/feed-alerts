@@ -1539,6 +1539,26 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "supreme underwear",
+   "link": "https://t.me/Cnfansofficial/201476",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.13,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "TJ427",
+   "link": "https://premium888.x.yupoo.com/albums/268156503?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1637,7 +1657,10 @@
   "txt:balenciaga runner track led shoes|price24.65$": 1798187422.6728323,
   "txt:tj424 tj424 special offer |tj424specialoffer": 1798187838.800934,
   "txt:tj425 tj425 special offer |tj425specialoffer": 1798187838.800934,
-  "txt:tj426 tj426 special offer |tj426specialoffer": 1798187838.800934
+  "txt:tj426 tj426 special offer |tj426specialoffer": 1798187838.800934,
+  "item:weidian:7545546115": 1798188042.3635857,
+  "txt:supreme underwear|price6.13$": 1798188042.3635857,
+  "txt:tj427 tj427 special offer |tj427specialoffer": 1798188042.3635857
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -20573,6 +20596,14 @@
     "147608904",
     "147608727",
     "147608534",
+    "268156429",
+    "268156345",
+    "268156263",
+    "268155926",
+    "268155827",
+    "268155720",
+    "268155656",
+    "268155582",
     "268155510",
     "268155336",
     "268155283",
@@ -30481,6 +30512,7 @@
    ],
    "cats_at": 1798132849.1897395,
    "seen": [
+    "268156503",
     "268155558",
     "268155363",
     "268155174",
@@ -30600,7 +30632,6 @@
     "254990361",
     "254989456",
     "254989551",
-    "262502280",
     "264694843",
     "181348623",
     "181140056",
@@ -30636,29 +30667,6 @@
     "201263357",
     "201262713",
     "200490700",
-    "268046246",
-    "268046210",
-    "268034943",
-    "268034889",
-    "268034857",
-    "268034829",
-    "268034799",
-    "268034757",
-    "268034723",
-    "268034673",
-    "268034634",
-    "268034600",
-    "268034553",
-    "268034480",
-    "268034429",
-    "268034387",
-    "268034355",
-    "268034318",
-    "268032833",
-    "268032797",
-    "268032755",
-    "268032699",
-    "268032634",
     "267913256",
     "267913278",
     "267196513",
@@ -30682,6 +30690,30 @@
     "263818768",
     "263008678",
     "263008639",
+    "262502280",
+    "268046246",
+    "268046210",
+    "268034943",
+    "268034889",
+    "268034857",
+    "268034829",
+    "268034799",
+    "268034757",
+    "268034723",
+    "268034673",
+    "268034634",
+    "268034600",
+    "268034553",
+    "268034480",
+    "268034429",
+    "268034387",
+    "268034355",
+    "268034318",
+    "268032833",
+    "268032797",
+    "268032755",
+    "268032699",
+    "268032634",
     "252452903",
     "249685518",
     "247133433",
@@ -30779,8 +30811,7 @@
     "267195170",
     "267195124",
     "267052981",
-    "267052920",
-    "267052872"
+    "267052920"
    ],
    "cats_done": [
     "🔥Special Offer"
@@ -40902,7 +40933,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 68,
+ "yupoo_cursor": 177,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -42122,7 +42153,8 @@
     "yupoo:premium888:268148196",
     "yupoo:premium888:268155174",
     "yupoo:premium888:268155363",
-    "yupoo:premium888:268155558"
+    "yupoo:premium888:268155558",
+    "yupoo:premium888:268156503"
    ],
    "yupoo:suplook": [
     "yupoo:suplook:268143838"
@@ -42148,7 +42180,13 @@
     "Cnfansofficial/201452",
     "Cnfansofficial/201456",
     "Cnfansofficial/201460",
-    "Cnfansofficial/201464"
+    "Cnfansofficial/201464",
+    "Cnfansofficial/201471",
+    "Cnfansofficial/201475",
+    "Cnfansofficial/201476",
+    "Cnfansofficial/201480",
+    "Cnfansofficial/201483",
+    "Cnfansofficial/201488"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5170"
@@ -42424,7 +42462,8 @@
    "tg:hoobuy_find",
    "tg:generalfind",
    "tg:allchinabuyfinds",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:cnfansofficial"
   ],
   "blocked": [
    "tg:cnbuyfinds",
