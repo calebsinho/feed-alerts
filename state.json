@@ -3409,6 +3409,36 @@
    "usd": 12.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gafas Retro Miu",
+   "link": "https://t.me/hacoolinkfinds/2549",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gorra Patagonia Retro",
+   "link": "https://t.me/hacoolinkfinds/2551",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Camiseta Infantil Under Armour",
+   "link": "https://t.me/hacoolinkfinds/2553",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.39,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3429,7 +3459,10 @@
   "item:weidian:7931987934": 1798230624.2847526,
   "txt:  item new balance shose price 22 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy w|price22.5$": 1798230624.2847526,
   "item:weidian:7918901823": 1798230624.2847526,
-  "txt:  item nike nocta set 40styles high quality price 12 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price12.8$": 1798230624.2847526
+  "txt:  item nike nocta set 40styles high quality price 12 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price12.8$": 1798230624.2847526,
+  "txt:gafas retro miu|gafasretromiumiugafas,gafassol,transparentesmiu,gafasretro7.": 1798231233.8230019,
+  "txt:gorra patagonia retro|gorrapatagoniaretrogorrapatagonia,gorrapata,gorratrendy,gorr": 1798231233.8230019,
+  "txt:camiseta infantil under armour|camisetainfantilunderarmourcamisetanino,uainfantil,camisetav": 1798231233.8230019
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42737,7 +42770,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 84,
+ "yupoo_cursor": 45,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44552,7 +44585,12 @@
     "hacooesp/47819",
     "hacooesp/47820",
     "hacooesp/47821",
-    "hacooesp/47830"
+    "hacooesp/47830",
+    "hacooesp/47831",
+    "hacooesp/47832",
+    "hacooesp/47833",
+    "hacooesp/47834",
+    "hacooesp/47835"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513833",
@@ -44957,7 +44995,8 @@
     "DavidTheTester/2327",
     "DavidTheTester/2328",
     "DavidTheTester/2329",
-    "DavidTheTester/2330"
+    "DavidTheTester/2330",
+    "DavidTheTester/2331"
    ],
    "tg:alphafinds": [
     "AlphaFinds/445169",
@@ -45054,7 +45093,14 @@
     "hacoolinkfinds/2544",
     "hacoolinkfinds/2545",
     "hacoolinkfinds/2546",
-    "hacoolinkfinds/2547"
+    "hacoolinkfinds/2547",
+    "hacoolinkfinds/2548",
+    "hacoolinkfinds/2549",
+    "hacoolinkfinds/2550",
+    "hacoolinkfinds/2551",
+    "hacoolinkfinds/2552",
+    "hacoolinkfinds/2553",
+    "hacoolinkfinds/2554"
    ],
    "tg:hypeallie": [
     "hypeallie/781697",
