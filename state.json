@@ -3349,6 +3349,26 @@
    "usd": 13.16,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chaqueta UGG Invierno",
+   "link": "https://t.me/canfansoopbuy/7495",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cómodas Botas UGG",
+   "link": "https://t.me/canfansoopbuy/7500",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.75,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3366,7 +3386,9 @@
   "item:weidian:7940193600": 1798228823.984691,
   "txt:b g price 98cny|bgprice98cnydiscountedproductsnorefundnoexchange": 1798228823.984691,
   "item:weidian:7940048780": 1798228823.984691,
-  "txt:b g price 88cny|bgprice88cnydiscountedproductsnorefundnoexchange": 1798228823.984691
+  "txt:b g price 88cny|bgprice88cnydiscountedproductsnorefundnoexchange": 1798228823.984691,
+  "txt:chaqueta ugg invierno|chaquetaugginviernogorrougg,gorroinvierno,gorroviento,gorrom": 1798229052.4536762,
+  "txt:comodas botas ugg|comodasbotasugguggbotas,botasinvierno,zapatosugg,calzadougg1": 1798229052.4536762
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42674,7 +42696,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 34,
+ "yupoo_cursor": 109,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44767,7 +44789,13 @@
     "canfansoopbuy/7491",
     "canfansoopbuy/7492",
     "canfansoopbuy/7493",
-    "canfansoopbuy/7494"
+    "canfansoopbuy/7494",
+    "canfansoopbuy/7495",
+    "canfansoopbuy/7496",
+    "canfansoopbuy/7497",
+    "canfansoopbuy/7498",
+    "canfansoopbuy/7499",
+    "canfansoopbuy/7500"
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:267979340",
@@ -45452,7 +45480,8 @@
    "tg:repfound",
    "tg:hoobuy_links",
    "tg:hacoofam",
-   "yupoo:thethunder"
+   "yupoo:thethunder",
+   "tg:canfansoopbuy"
   ],
   "blocked": [
    "tg:cnbuyfinds",
