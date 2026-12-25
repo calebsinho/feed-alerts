@@ -879,6 +879,16 @@
    "usd": 6.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "𝐐𝐂𝐃𝐀𝐓𝐀𝐁𝐀𝐒𝐄",
+   "link": "https://t.me/kakobuy/122230",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 18.44,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -888,7 +898,8 @@
   "item:weidian:7870552729": 1798176620.903694,
   "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1798176620.903694,
   "item:weidian:7549208611": 1798179017.4606595,
-  "txt:cartier trinity cord bracelet|price6$": 1798179017.4606595
+  "txt:cartier trinity cord bracelet|price6$": 1798179017.4606595,
+  "txt:  product dior hoodie price 18 44 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price18.44$": 1798179809.3676069
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -32907,6 +32918,7 @@
     "261470588",
     "261470500",
     "261470491",
+    "268136665",
     "267952017",
     "267952039",
     "267952003",
@@ -40096,7 +40108,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 236,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -40180,7 +40192,8 @@
     "oopbuysheets/353775",
     "oopbuysheets/353779",
     "oopbuysheets/353784",
-    "oopbuysheets/353789"
+    "oopbuysheets/353789",
+    "oopbuysheets/353794"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/719086",
@@ -41009,7 +41022,9 @@
     "kakobuy/122214",
     "kakobuy/122218",
     "kakobuy/122222",
-    "kakobuy/122226"
+    "kakobuy/122226",
+    "kakobuy/122230",
+    "kakobuy/122234"
    ],
    "yupoo:017017": [
     "yupoo:017017:268133933",
@@ -41033,6 +41048,9 @@
    "yupoo:football": [
     "yupoo:football:225418394",
     "yupoo:football:231671465"
+   ],
+   "yupoo:stos": [
+    "yupoo:stos:268136665"
    ]
   },
   "sent": [
@@ -41051,7 +41069,8 @@
    "tg:bullfinds",
    "tg:cnfansfinds9",
    "tg:findslovegobuyy97",
-   "tg:globalfind"
+   "tg:globalfind",
+   "tg:kakobuy"
   ],
   "blocked": [
    "tg:cnbuyfinds",
