@@ -869,33 +869,28 @@
    "usd": 3.97,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Cartier Trinity Cord Bracelet",
+   "link": "https://t.me/hoobuyfindsw/820288",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7771254150": 1798174828.1255536,
-  "txt:apple watch|price13usd": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionlouisvuittonskateshoessneakerslvtrainersho": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionmarceloburloncountyofmilanhoodiesweatshirt": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionnikenoctaserieshoodiejaketspants9$lovegobu": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionpradajackethoodie9$lovegobuylinklitbuylink": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionlouisvuittontrainerskatesneakerslvtriplesh": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionradashelljacket9$lovegobuylinklitbuylinkhi": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussion26goldengoosedadstarrunningshoes58$lovegob": 1798174828.1255536,
-  "item:weidian:7848836843": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionlvgoyardgygucciggyslwalletscardholdershand": 1798174828.1255536,
-  "item:weidian:7849086261": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussionrlralphlaurenmonclerlacostenikeessessentia": 1798174828.1255536,
-  "item:weidian:7849107957": 1798174828.1255536,
-  "txt:groupe de discussion|groupedediscussioncanadagooseburberrydownjacket22$lovegobuyl": 1798174828.1255536,
-  "item:weidian:7531753343": 1798174828.1255536,
-  "txt:gallery dept|price$9.4": 1798174828.1255536,
   "item:weidian:7533691124": 1798175419.097854,
   "txt:dior  article dior price 10 4 weidian link acbuy link hoobuy link mulebuy link cnfans link kakobuy link allchinabuy link oopb|price$10.4": 1798175419.097854,
   "item:weidian:7870552729": 1798176620.903694,
-  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1798176620.903694
+  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1798176620.903694,
+  "item:weidian:7549208611": 1798179017.4606595,
+  "txt:cartier trinity cord bracelet|price6$": 1798179017.4606595
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -7845,6 +7840,8 @@
     "162165458",
     "88703514",
     "134048486",
+    "268133997",
+    "268133933",
     "268018987",
     "268018813",
     "268011693",
@@ -7866,7 +7863,6 @@
     "264953289",
     "264780352",
     "264775380",
-    "264773226",
     "264566458",
     "263592179",
     "263592105",
@@ -7925,6 +7921,7 @@
     "241095977",
     "234725554",
     "234099373",
+    "264773226",
     "172325544",
     "232633432",
     "264002874",
@@ -16714,11 +16711,15 @@
     "268029247",
     "268029242",
     "268029220",
+    "268029211",
     "268029199",
     "268029197",
     "268029190",
     "268029188",
     "268029163",
+    "268029139",
+    "268029129",
+    "268029127",
     "268029122",
     "268029114",
     "268029109",
@@ -16735,14 +16736,23 @@
     "268028728",
     "268028719",
     "268028708",
+    "268028705",
+    "268028698",
+    "268028689",
     "268028665",
     "268028652",
     "268028646",
     "268028630",
+    "268028619",
     "268028606",
+    "268028591",
+    "268028573",
+    "268028568",
+    "268028565",
     "268028547",
     "268028521",
     "268028516",
+    "268028512",
     "268028509",
     "268028503",
     "268028496",
@@ -16973,20 +16983,7 @@
     "267899990",
     "268028735",
     "267925556",
-    "267925325",
-    "267925357",
-    "267925202",
-    "267926497",
-    "267926349",
-    "267926513",
-    "267926535",
-    "267926023",
-    "267925264",
-    "267925164",
-    "267925148",
-    "267925096",
-    "267926486",
-    "267926473"
+    "267925325"
    ],
    "cats_done": [
     "🔥SALE"
@@ -19263,6 +19260,8 @@
     "139838850",
     "140786397",
     "141391927",
+    "231671465",
+    "225418394",
     "215710501",
     "215710605",
     "208162484",
@@ -20517,6 +20516,7 @@
     "233005052",
     "233001963",
     "231526766",
+    "261225586",
     "258026207",
     "268040840",
     "268044464",
@@ -20531,7 +20531,6 @@
     "260724461",
     "260784606",
     "260732586",
-    "261225586",
     "267767845",
     "267769726",
     "266650757",
@@ -40099,7 +40098,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 24,
+ "yupoo_cursor": 165,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -40179,7 +40178,8 @@
     "oopbuysheets/353759",
     "oopbuysheets/353763",
     "oopbuysheets/353767",
-    "oopbuysheets/353771"
+    "oopbuysheets/353771",
+    "oopbuysheets/353775"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/719086",
@@ -40795,7 +40795,8 @@
     "kakobuy_officials/326687",
     "kakobuy_officials/326689",
     "kakobuy_officials/326692",
-    "kakobuy_officials/326695"
+    "kakobuy_officials/326695",
+    "kakobuy_officials/326698"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/425728",
@@ -40815,7 +40816,8 @@
     "pandabuyvip/425783",
     "pandabuyvip/425787",
     "pandabuyvip/425791",
-    "pandabuyvip/425795"
+    "pandabuyvip/425795",
+    "pandabuyvip/425799"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820275",
@@ -40827,7 +40829,12 @@
     "hoobuyfindsw/820281",
     "hoobuyfindsw/820282",
     "hoobuyfindsw/820283",
-    "hoobuyfindsw/820284"
+    "hoobuyfindsw/820284",
+    "hoobuyfindsw/820285",
+    "hoobuyfindsw/820288",
+    "hoobuyfindsw/820292",
+    "hoobuyfindsw/820296",
+    "hoobuyfindsw/820299"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/105116",
@@ -40839,7 +40846,12 @@
     "cnfansssfinds/105122",
     "cnfansssfinds/105123",
     "cnfansssfinds/105124",
-    "cnfansssfinds/105125"
+    "cnfansssfinds/105125",
+    "cnfansssfinds/105126",
+    "cnfansssfinds/105129",
+    "cnfansssfinds/105133",
+    "cnfansssfinds/105137",
+    "cnfansssfinds/105140"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268118855",
@@ -40905,7 +40917,8 @@
    "tg:hacoouk": [
     "hacoouk/220294",
     "hacoouk/220304",
-    "hacoouk/220314"
+    "hacoouk/220314",
+    "hacoouk/220324"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:197727760",
@@ -40984,7 +40997,35 @@
    ],
    "tg:kakobuy": [
     "kakobuy/122102",
-    "kakobuy/122106"
+    "kakobuy/122106",
+    "kakobuy/122193",
+    "kakobuy/122197",
+    "kakobuy/122201",
+    "kakobuy/122206",
+    "kakobuy/122210"
+   ],
+   "yupoo:017017": [
+    "yupoo:017017:268133933",
+    "yupoo:017017:268133997"
+   ],
+   "yupoo:deateath": [
+    "yupoo:deateath:268028512",
+    "yupoo:deateath:268028565",
+    "yupoo:deateath:268028568",
+    "yupoo:deateath:268028573",
+    "yupoo:deateath:268028591",
+    "yupoo:deateath:268028619",
+    "yupoo:deateath:268028689",
+    "yupoo:deateath:268028698",
+    "yupoo:deateath:268028705",
+    "yupoo:deateath:268029127",
+    "yupoo:deateath:268029129",
+    "yupoo:deateath:268029139",
+    "yupoo:deateath:268029211"
+   ],
+   "yupoo:football": [
+    "yupoo:football:225418394",
+    "yupoo:football:231671465"
    ]
   },
   "sent": [
