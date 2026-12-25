@@ -3419,16 +3419,24 @@
    "usd": 9.27,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Beanie Bandana FW26",
+   "link": "https://t.me/DavidTheTester/2312",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.35,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:gorra deportiva 2026|gorradeportiva2026gorrayoga,gorraprotectora,gorradepareja,go": 1798153831.463327,
-  "txt:genial auriculares iphone|genialauricularesiphoneauricularesiphone,auriculareslightnin": 1798153831.463327,
-  "txt:clasicas adidas samba|clasicasadidassambaadidassamba,adisamba,samba,zapatillasadid": 1798153831.463327,
-  "txt:camiseta a bathing ape verano|camisetaabathingapeveranocamisetabape,abathingape,camisetaho": 1798156823.2091012
+  "txt:camiseta a bathing ape verano|camisetaabathingapeveranocamisetabape,abathingape,camisetaho": 1798156823.2091012,
+  "txt:chic beanie bandana fw26|chicbeaniebandanafw26gorrolana,gorrocachemira,bandanafw26,so": 1798158018.6466987
  },
  "last_summary": "2026-12-23",
  "yupoo": {
@@ -11749,6 +11757,10 @@
     "116526485",
     "147914892",
     "108985139",
+    "268106639",
+    "268106607",
+    "268106535",
+    "268106513",
     "267999937",
     "267999547",
     "267988413",
@@ -11768,10 +11780,6 @@
     "267474726",
     "267474602",
     "266712852",
-    "266712800",
-    "266712638",
-    "267599634",
-    "267599607",
     "267987258",
     "267987176",
     "267987217",
@@ -11795,6 +11803,10 @@
     "267709709",
     "267709199",
     "267709112",
+    "266712800",
+    "266712638",
+    "267599634",
+    "267599607",
     "117641763",
     "117641699",
     "117641553",
@@ -11920,11 +11932,7 @@
     "267714031",
     "267713975",
     "267713954",
-    "267713922",
-    "267713897",
-    "267713798",
-    "267713769",
-    "267713727"
+    "267713922"
    ],
    "cats_done": [
     "【福袋冲量特价】合集",
@@ -42534,8 +42542,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 222,
- "tandas": {},
+ "yupoo_cursor": 183,
+ "tandas": {
+  "chic beanie bandana": [
+   {
+    "start": 1798158018.6466987,
+    "first": "26",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-24",
   "src": {
@@ -43446,7 +43464,11 @@
    ],
    "yupoo:441847652": [
     "yupoo:441847652:267999547",
-    "yupoo:441847652:267999937"
+    "yupoo:441847652:267999937",
+    "yupoo:441847652:268106513",
+    "yupoo:441847652:268106535",
+    "yupoo:441847652:268106607",
+    "yupoo:441847652:268106639"
    ],
    "tg:borgfind": [
     "Borgfind/1486",
@@ -43465,7 +43487,8 @@
     "Borgfind/1499",
     "Borgfind/1500",
     "Borgfind/1501",
-    "Borgfind/1502"
+    "Borgfind/1502",
+    "Borgfind/1503"
    ],
    "tg:cnfans_repscommunity": [
     "cnfans_repscommunity/2161",
@@ -43484,7 +43507,8 @@
     "cnfans_repscommunity/2174",
     "cnfans_repscommunity/2175",
     "cnfans_repscommunity/2176",
-    "cnfans_repscommunity/2177"
+    "cnfans_repscommunity/2177",
+    "cnfans_repscommunity/2178"
    ],
    "tg:borgfinds": [
     "borgfinds/927761",
