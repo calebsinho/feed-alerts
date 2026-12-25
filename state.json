@@ -1719,6 +1719,56 @@
    "usd": 14.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior hoodie",
+   "link": "https://t.me/COSTPRICEBUY/171046",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.13,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior b23",
+   "link": "https://t.me/COSTPRICEBUY/171054",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior hoodie/longsleeves",
+   "link": "https://t.me/COSTPRICEBUY/171061",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "burberry/Louis Vuitton/Ray Ban/Chanel/miu miu/Balenciaga/Dior sunglasses",
+   "link": "https://t.me/COSTPRICEBUY/171064",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton/Dior/Gucci/Burberry wallet",
+   "link": "https://t.me/COSTPRICEBUY/171066",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1800,7 +1850,17 @@
   "txt:best spread sheet|price5$": 1798189818.2170658,
   "txt:dior b22 b30 shoes|price$18.85": 1798189818.2170658,
   "txt:moncler nike x nocta tech windrunner hoodie pants trousers set nike fog ess essentials dt denim tears corteiz|price$15": 1798189818.2170658,
-  "txt:moncler lv louis vuitton stone island saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweater hoodies|price14$": 1798189818.2170658
+  "txt:moncler lv louis vuitton stone island saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweater hoodies|price14$": 1798189818.2170658,
+  "item:weidian:7536858435": 1798191020.1849284,
+  "txt:dior hoodie|price16.13$": 1798191020.1849284,
+  "item:weidian:7537613845": 1798191020.1849284,
+  "txt:dior b23|price20.63$": 1798191020.1849284,
+  "item:weidian:7522290534": 1798191020.1849284,
+  "txt:dior hoodie longsleeves|price9.88$": 1798191020.1849284,
+  "item:weidian:7316087964": 1798191020.1849284,
+  "txt:burberry louis vuitton ray ban chanel miu miu balenciaga dior sunglasses|price$17": 1798191020.1849284,
+  "item:weidian:7933590734": 1798191020.1849284,
+  "txt:louis vuitton dior gucci burberry wallet|price$12": 1798191020.1849284
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -8518,6 +8578,7 @@
     "259284139",
     "258900700",
     "258901784",
+    "267979340",
     "266390317",
     "266787181",
     "266791114",
@@ -41094,8 +41155,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 141,
- "tandas": {},
+ "yupoo_cursor": 47,
+ "tandas": {
+  "dior": [
+   {
+    "start": 1798191020.1849284,
+    "first": "23",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-25",
   "src": {
@@ -42473,7 +42544,15 @@
     "COSTPRICEBUY/171031",
     "COSTPRICEBUY/171035",
     "COSTPRICEBUY/171039",
-    "COSTPRICEBUY/171043"
+    "COSTPRICEBUY/171043",
+    "COSTPRICEBUY/171046",
+    "COSTPRICEBUY/171050",
+    "COSTPRICEBUY/171054",
+    "COSTPRICEBUY/171057",
+    "COSTPRICEBUY/171061",
+    "COSTPRICEBUY/171064",
+    "COSTPRICEBUY/171065",
+    "COSTPRICEBUY/171066"
    ],
    "tg:universalfind": [
     "Universalfind/829563",
@@ -42723,7 +42802,14 @@
     "PandaBuy_buy_finds_italia/1310319",
     "PandaBuy_buy_finds_italia/1310320",
     "PandaBuy_buy_finds_italia/1310321",
-    "PandaBuy_buy_finds_italia/1310322"
+    "PandaBuy_buy_finds_italia/1310322",
+    "PandaBuy_buy_finds_italia/1310323",
+    "PandaBuy_buy_finds_italia/1310329",
+    "PandaBuy_buy_finds_italia/1310335",
+    "PandaBuy_buy_finds_italia/1310337",
+    "PandaBuy_buy_finds_italia/1310338",
+    "PandaBuy_buy_finds_italia/1310339",
+    "PandaBuy_buy_finds_italia/1310340"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1297300",
@@ -42740,7 +42826,11 @@
     "HOOBUY_BUY_TOP_FINDS/1297335",
     "HOOBUY_BUY_TOP_FINDS/1297343",
     "HOOBUY_BUY_TOP_FINDS/1297347",
-    "HOOBUY_BUY_TOP_FINDS/1297348"
+    "HOOBUY_BUY_TOP_FINDS/1297348",
+    "HOOBUY_BUY_TOP_FINDS/1297349",
+    "HOOBUY_BUY_TOP_FINDS/1297350",
+    "HOOBUY_BUY_TOP_FINDS/1297351",
+    "HOOBUY_BUY_TOP_FINDS/1297352"
    ],
    "tg:hacooi": [
     "hacooi/4530",
@@ -42761,7 +42851,8 @@
     "hacooi/4545",
     "hacooi/4546",
     "hacooi/4547",
-    "hacooi/4548"
+    "hacooi/4548",
+    "hacooi/4549"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268161339",
@@ -42780,6 +42871,14 @@
     "yupoo:jinlaifu888:268161405",
     "yupoo:jinlaifu888:268161407",
     "yupoo:jinlaifu888:268161412"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7488",
+    "canfansoopbuy/7489",
+    "canfansoopbuy/7490"
+   ],
+   "yupoo:thethunder": [
+    "yupoo:thethunder:267979340"
    ]
   },
   "sent": [
