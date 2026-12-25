@@ -3319,6 +3319,36 @@
    "usd": 14.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chica Camiseta Stussy",
+   "link": "https://t.me/DavidTheTester/2324",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.24,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "B/G price：98CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/183362835?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.65,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "B/G price：88CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/190769375?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.16,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3331,7 +3361,12 @@
   "txt:universal top find|price10$": 1798226738.8342888,
   "txt:universal top find|price12.8$": 1798226738.8342888,
   "txt:universal top find|price13.8$": 1798226738.8342888,
-  "txt:universal top find|price14.8$": 1798226738.8342888
+  "txt:universal top find|price14.8$": 1798226738.8342888,
+  "txt:chica camiseta stussy|chicacamisetastussycamisetastussy,stussy,stussytee,camiseta7": 1798228823.984691,
+  "item:weidian:7940193600": 1798228823.984691,
+  "txt:b g price 98cny|bgprice98cnydiscountedproductsnorefundnoexchange": 1798228823.984691,
+  "item:weidian:7940048780": 1798228823.984691,
+  "txt:b g price 88cny|bgprice88cnydiscountedproductsnorefundnoexchange": 1798228823.984691
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -9948,6 +9983,8 @@
    ],
    "cats_at": 1798189241.0145862,
    "seen": [
+    "183362835",
+    "190769375",
     "229408794",
     "145489468",
     "223262870",
@@ -9961,7 +9998,6 @@
     "134680946",
     "206206512",
     "184657802",
-    "176482718",
     "176408945",
     "167918755",
     "168049050",
@@ -10077,6 +10113,7 @@
     "261569948",
     "261570089",
     "261570222",
+    "176482718",
     "261570662",
     "258707336",
     "258070466",
@@ -42637,7 +42674,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 115,
+ "yupoo_cursor": 34,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44733,7 +44770,9 @@
     "canfansoopbuy/7494"
    ],
    "yupoo:thethunder": [
-    "yupoo:thethunder:267979340"
+    "yupoo:thethunder:267979340",
+    "yupoo:thethunder:183362835",
+    "yupoo:thethunder:190769375"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39075",
@@ -44759,7 +44798,8 @@
     "enlaces_hacoo/39116",
     "enlaces_hacoo/39118",
     "enlaces_hacoo/39119",
-    "enlaces_hacoo/39121"
+    "enlaces_hacoo/39121",
+    "enlaces_hacoo/39123"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:248930582",
@@ -44840,7 +44880,14 @@
     "DavidTheTester/2320",
     "DavidTheTester/2321",
     "DavidTheTester/2322",
-    "DavidTheTester/2323"
+    "DavidTheTester/2323",
+    "DavidTheTester/2324",
+    "DavidTheTester/2325",
+    "DavidTheTester/2326",
+    "DavidTheTester/2327",
+    "DavidTheTester/2328",
+    "DavidTheTester/2329",
+    "DavidTheTester/2330"
    ],
    "tg:alphafinds": [
     "AlphaFinds/445169",
@@ -45404,7 +45451,8 @@
    "tg:cnfansuniversal",
    "tg:repfound",
    "tg:hoobuy_links",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "yupoo:thethunder"
   ],
   "blocked": [
    "tg:cnbuyfinds",
