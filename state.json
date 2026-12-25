@@ -2229,22 +2229,22 @@
    "usd": 21.41,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Gorro Ralph Lauren",
+   "link": "https://t.me/hacoolinkfinds/2544",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.43,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7536858435": 1798191020.1849284,
-  "txt:dior hoodie|price16.13$": 1798191020.1849284,
-  "item:weidian:7537613845": 1798191020.1849284,
-  "txt:dior b23|price20.63$": 1798191020.1849284,
-  "item:weidian:7522290534": 1798191020.1849284,
-  "txt:dior hoodie longsleeves|price9.88$": 1798191020.1849284,
-  "item:weidian:7316087964": 1798191020.1849284,
-  "txt:burberry louis vuitton ray ban chanel miu miu balenciaga dior sunglasses|price$17": 1798191020.1849284,
-  "item:weidian:7933590734": 1798191020.1849284,
-  "txt:louis vuitton dior gucci burberry wallet|price$12": 1798191020.1849284,
   "item:weidian:7820015251": 1798191616.0912132,
   "txt:120y benefits batch yeezy boost 350 v2 special offer|120ybenefitsbatchyeezyboost350v2specialoffersale11.11": 1798191616.0912132,
   "item:weidian:7605655579": 1798191616.0912132,
@@ -2326,7 +2326,8 @@
   "txt:59盲盒三件  59 |59": 1798193750.9215887,
   "txt:derschutze fendi|prix10€": 1798194018.3640888,
   "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 c|prix10€": 1798194018.3640888,
-  "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798194018.3640888
+  "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798194018.3640888,
+  "txt:chic gorro ralph lauren|chicgorroralphlaurenrlbeanie,gorroralph,rlgorro,gorro4.14€ra": 1798194624.8678803
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -20216,6 +20217,8 @@
     "261057379",
     "261055712",
     "142158084",
+    "268170862",
+    "268170409",
     "268166784",
     "266859616",
     "266858967",
@@ -41671,7 +41674,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 13,
+ "yupoo_cursor": 182,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
@@ -42042,7 +42045,8 @@
    ],
    "tg:repplug1": [
     "repplug1/888562",
-    "repplug1/888563"
+    "repplug1/888563",
+    "repplug1/888572"
    ],
    "tg:cnfansvi": [
     "cnfansvi/459788",
@@ -43301,7 +43305,12 @@
     "cssbuyfinds/513839",
     "cssbuyfinds/513840",
     "cssbuyfinds/513841",
-    "cssbuyfinds/513842"
+    "cssbuyfinds/513842",
+    "cssbuyfinds/513843",
+    "cssbuyfinds/513844",
+    "cssbuyfinds/513845",
+    "cssbuyfinds/513846",
+    "cssbuyfinds/513847"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139237",
@@ -43554,7 +43563,9 @@
     "AlphaFinds/445188"
    ],
    "yupoo:eskp": [
-    "yupoo:eskp:268166784"
+    "yupoo:eskp:268166784",
+    "yupoo:eskp:268170409",
+    "yupoo:eskp:268170862"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:267665010",
@@ -43601,6 +43612,14 @@
     "yupoo:441847652:174988807",
     "yupoo:441847652:174988869",
     "yupoo:441847652:181908199"
+   ],
+   "tg:hacoolinkfinds": [
+    "hacoolinkfinds/2542",
+    "hacoolinkfinds/2543",
+    "hacoolinkfinds/2544",
+    "hacoolinkfinds/2545",
+    "hacoolinkfinds/2546",
+    "hacoolinkfinds/2547"
    ]
   },
   "sent": [
@@ -43647,7 +43666,8 @@
    "tg:alphafinds",
    "tg:hoobuyofficial",
    "yupoo:441847652",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:hacoolinkfinds"
   ],
   "blocked": [
    "tg:cnbuyfinds",
