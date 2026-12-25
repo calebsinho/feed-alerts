@@ -2199,6 +2199,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DERSCHUTZE  FENDI",
+   "link": "https://t.me/cnfansfranca/737153",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry / Ralph Lauren / Stone Island / Syna World / Hellstar Tracksuits / Syna World x Nike / Nike / ESSENTIALS / Dior /AMI / Corteiz / sp5de555 / C",
+   "link": "https://t.me/cnfansfranca/737159",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior B30 Shoes & Dior B22 B23 B25 Shoes",
+   "link": "https://t.me/cnfansfranca/737160",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.41,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2293,7 +2323,10 @@
   "txt:goyard wallet card pack storage bag travel bag 40 styles|price8.68€": 1798193750.9215887,
   "txt:49经典款紧身衣 高弹力 速干衣|49": 1798193750.9215887,
   "txt:59库里同款短袖|59": 1798193750.9215887,
-  "txt:59盲盒三件  59 |59": 1798193750.9215887
+  "txt:59盲盒三件  59 |59": 1798193750.9215887,
+  "txt:derschutze fendi|prix10€": 1798194018.3640888,
+  "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 c|prix10€": 1798194018.3640888,
+  "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798194018.3640888
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -35406,14 +35439,13 @@
     "198638174",
     "166848328",
     "134623626",
+    "268169561",
     "268169532",
     "268169531",
     "268169530",
     "268169501",
     "268169492",
     "268169488",
-    "268169481",
-    "268169454",
     "268169240",
     "268169186",
     "268169177",
@@ -35429,6 +35461,7 @@
     "268169098",
     "268169089",
     "268169081",
+    "268169067",
     "268120130",
     "268120022",
     "268118030",
@@ -35452,6 +35485,8 @@
     "266366473",
     "266069676",
     "265889490",
+    "268169481",
+    "268169454",
     "268032429",
     "268032409",
     "268032395",
@@ -41636,7 +41671,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 98,
+ "yupoo_cursor": 13,
  "tandas": {
   "dior & chanel & versace & gucci & moschino & hermes & ysl & tf & buberry various brands perfume": [
    {
@@ -43548,7 +43583,17 @@
     "cnfansfranca/737125",
     "cnfansfranca/737126",
     "cnfansfranca/737127",
-    "cnfansfranca/737128"
+    "cnfansfranca/737128",
+    "cnfansfranca/737143",
+    "cnfansfranca/737144",
+    "cnfansfranca/737145",
+    "cnfansfranca/737146",
+    "cnfansfranca/737147",
+    "cnfansfranca/737153",
+    "cnfansfranca/737159",
+    "cnfansfranca/737160",
+    "cnfansfranca/737161",
+    "cnfansfranca/737162"
    ],
    "yupoo:441847652": [
     "yupoo:441847652:159271585",
@@ -43601,7 +43646,8 @@
    "tg:davidthetester",
    "tg:alphafinds",
    "tg:hoobuyofficial",
-   "yupoo:441847652"
+   "yupoo:441847652",
+   "tg:cnfansfranca"
   ],
   "blocked": [
    "tg:cnbuyfinds",
