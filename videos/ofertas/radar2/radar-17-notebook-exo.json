@@ -1,0 +1,62 @@
+{
+  "id": "radar-17-notebook-exo",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Vale",
+    "mujer": true,
+    "pelo": "#a0522d",
+    "remera": "#2e86de",
+    "piel": "#e8b88a"
+  },
+  "icono": "💻",
+  "producto": {
+    "nombre": "Notebook Exo Intel i7",
+    "tienda": "OnCity",
+    "precio_ahora": 2399999,
+    "precio_antes": 4599999,
+    "pct": 48,
+    "foto": "https://aremsaprod.vteximg.com.br/arquivos/ids/1105810/image-5588064b44ad5993cb4594e69042bbeb0.jpg?v=639005591408100000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Vale edita videos y",
+        "su compu tarda una",
+        "hora en exportar"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Vale exportó en",
+        "un toque con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-17-notebook-exo.wav",
+  "total_s": 30.62
+}

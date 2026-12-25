@@ -1,0 +1,62 @@
+{
+  "id": "radar-19-asics-ex89",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Lucho",
+    "mujer": false,
+    "pelo": "#2b2b2b",
+    "remera": "#ff7a1a",
+    "piel": "#8d5524"
+  },
+  "icono": "👟",
+  "producto": {
+    "nombre": "Zapatillas Asics EX89",
+    "tienda": "Sporting",
+    "precio_ahora": 82999,
+    "precio_antes": 264900,
+    "pct": 69,
+    "foto": "https://sporting.vteximg.com.br/arquivos/ids/3350430/1201A476100-000-1.jpg?v=639275918176430000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "A Lucho se le",
+        "rompieron las zapas, y",
+        "tiene un evento importante"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Lucho fue con zapas",
+        "nuevas y todo el"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-19-asics-ex89.wav",
+  "total_s": 30.62
+}

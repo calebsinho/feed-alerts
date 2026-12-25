@@ -1,0 +1,62 @@
+{
+  "id": "radar-22-camiseta-boca",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Dani",
+    "mujer": false,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#e8b88a"
+  },
+  "icono": "⚽",
+  "producto": {
+    "nombre": "Camiseta Boca alternativa 25/26",
+    "tienda": "Sporting",
+    "precio_ahora": 112199,
+    "precio_antes": 219999,
+    "pct": 49,
+    "foto": "https://sporting.vteximg.com.br/arquivos/ids/2233987/6JJ4284-000-1.jpg?v=638944879854030000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Dani quiere ir a la",
+        "cancha con la camiseta de",
+        "Boca, y no le alcanza"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Dani alentó",
+        "con su"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-22-camiseta-boca.wav",
+  "total_s": 30.62
+}

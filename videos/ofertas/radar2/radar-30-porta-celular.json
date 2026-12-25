@@ -1,0 +1,63 @@
+{
+  "id": "radar-30-porta-celular",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Bauti",
+    "mujer": false,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#ffdbac"
+  },
+  "icono": "🔋",
+  "producto": {
+    "nombre": "Porta celular térmico Celsius",
+    "tienda": "OnCity",
+    "precio_ahora": 29914,
+    "precio_antes": 85469,
+    "pct": 65,
+    "foto": "https://aremsaprod.vteximg.com.br/arquivos/ids/1355718/image-cfcd208495d565ef66e7dff9f98764da0.jpg?v=639229272084500000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Bauti hace trekking, y",
+        "el celular se le",
+        "moja y se le",
+        "descarga"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Bauti caminó",
+        "tranquilo con"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-30-porta-celular.wav",
+  "total_s": 30.62
+}

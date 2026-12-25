@@ -1,0 +1,62 @@
+{
+  "id": "radar-14-lavarropas-whirlpool",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Rama",
+    "mujer": false,
+    "pelo": "#d4a017",
+    "remera": "#ff5a4e",
+    "piel": "#8d5524"
+  },
+  "icono": "🫧",
+  "producto": {
+    "nombre": "Lavarropas Whirlpool 9 kg",
+    "tienda": "Naldo",
+    "precio_ahora": 1249999,
+    "precio_antes": 2266152,
+    "pct": 45,
+    "foto": "https://naldoar.vteximg.com.br/arquivos/ids/173431/1.jpg?v=638288216205000000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Rama se mudó solo,",
+        "y está lavando la",
+        "ropa en la bañadera"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Rama estrenó su",
+        "lavarropas, y adiós"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-14-lavarropas-whirlpool.wav",
+  "total_s": 30.62
+}

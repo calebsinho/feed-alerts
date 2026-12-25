@@ -1,0 +1,63 @@
+{
+  "id": "radar-28-buzo-audi-f1",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Teo",
+    "mujer": false,
+    "pelo": "#5a2d82",
+    "remera": "#27ae60",
+    "piel": "#c68642"
+  },
+  "icono": "🏎️",
+  "producto": {
+    "nombre": "Buzo Adidas Audi Revolut F1",
+    "tienda": "Sporting",
+    "precio_ahora": 89999,
+    "precio_antes": 189999,
+    "pct": 53,
+    "foto": "https://sporting.vteximg.com.br/arquivos/ids/2567655/6KE8929-000-1.jpg?v=639080595976030000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Teo ama la Fórmula",
+        "uno, y quiere el",
+        "buzo del equipo de",
+        "Audi"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Teo miró la",
+        "carrera con su"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-28-buzo-audi-f1.wav",
+  "total_s": 30.62
+}

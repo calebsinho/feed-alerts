@@ -1,0 +1,82 @@
+[
+  {
+    "nombre": "radar-11-notebook-hp",
+    "json": "ofertas/radar2/radar-11-notebook-hp.json",
+    "voz": "public/voz-radar-11-notebook-hp.wav"
+  },
+  {
+    "nombre": "radar-12-xiaomi-note17",
+    "json": "ofertas/radar2/radar-12-xiaomi-note17.json",
+    "voz": "public/voz-radar-12-xiaomi-note17.wav"
+  },
+  {
+    "nombre": "radar-13-heladera-tcl",
+    "json": "ofertas/radar2/radar-13-heladera-tcl.json",
+    "voz": "public/voz-radar-13-heladera-tcl.wav"
+  },
+  {
+    "nombre": "radar-14-lavarropas-whirlpool",
+    "json": "ofertas/radar2/radar-14-lavarropas-whirlpool.json",
+    "voz": "public/voz-radar-14-lavarropas-whirlpool.wav"
+  },
+  {
+    "nombre": "radar-15-tablet-samsung-s10",
+    "json": "ofertas/radar2/radar-15-tablet-samsung-s10.json",
+    "voz": "public/voz-radar-15-tablet-samsung-s10.wav"
+  },
+  {
+    "nombre": "radar-16-nubia-neo5",
+    "json": "ofertas/radar2/radar-16-nubia-neo5.json",
+    "voz": "public/voz-radar-16-nubia-neo5.wav"
+  },
+  {
+    "nombre": "radar-17-notebook-exo",
+    "json": "ofertas/radar2/radar-17-notebook-exo.json",
+    "voz": "public/voz-radar-17-notebook-exo.wav"
+  },
+  {
+    "nombre": "radar-18-combo-hp-auriculares",
+    "json": "ofertas/radar2/radar-18-combo-hp-auriculares.json",
+    "voz": "public/voz-radar-18-combo-hp-auriculares.wav"
+  },
+  {
+    "nombre": "radar-19-asics-ex89",
+    "json": "ofertas/radar2/radar-19-asics-ex89.json",
+    "voz": "public/voz-radar-19-asics-ex89.wav"
+  },
+  {
+    "nombre": "radar-20-fila-superbubble",
+    "json": "ofertas/radar2/radar-20-fila-superbubble.json",
+    "voz": "public/voz-radar-20-fila-superbubble.wav"
+  },
+  {
+    "nombre": "radar-21-campera-asics-road",
+    "json": "ofertas/radar2/radar-21-campera-asics-road.json",
+    "voz": "public/voz-radar-21-campera-asics-road.wav"
+  },
+  {
+    "nombre": "radar-22-camiseta-boca",
+    "json": "ofertas/radar2/radar-22-camiseta-boca.json",
+    "voz": "public/voz-radar-22-camiseta-boca.wav"
+  },
+  {
+    "nombre": "radar-23-remera-jamaica",
+    "json": "ofertas/radar2/radar-23-remera-jamaica.json",
+    "voz": "public/voz-radar-23-remera-jamaica.wav"
+  },
+  {
+    "nombre": "radar-24-campera-puma-raincell",
+    "json": "ofertas/radar2/radar-24-campera-puma-raincell.json",
+    "voz": "public/voz-radar-24-campera-puma-raincell.wav"
+  },
+  {
+    "nombre": "radar-25-puma-cali-court",
+    "json": "ofertas/radar2/radar-25-puma-cali-court.json",
+    "voz": "public/voz-radar-25-puma-cali-court.wav"
+  },
+  {
+    "nombre": "radar-26-asics-gel-peake",
+    "json": "ofertas/radar2/radar-26-asics-gel-peake.json",
+    "voz": "public/voz-radar-26-asics-gel-peake.wav"
+  }
+]

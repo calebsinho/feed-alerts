@@ -1,0 +1,63 @@
+{
+  "id": "radar-18-combo-hp-auriculares",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Joaco",
+    "mujer": false,
+    "pelo": "#c0392b",
+    "remera": "#f1c40f",
+    "piel": "#c68642"
+  },
+  "icono": "🎧",
+  "producto": {
+    "nombre": "Combo Notebook HP + auriculares",
+    "tienda": "Carrefour",
+    "precio_ahora": 1729999,
+    "precio_antes": 3399999,
+    "pct": 49,
+    "foto": "https://carrefourar.vteximg.com.br/arquivos/ids/971742/image-0d84c43fed5244eb9e8e1ab2a17e6e20.jpg?v=639286249699270000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Joaco quiere arrancar con",
+        "la programación, y no",
+        "tiene ni compu ni",
+        "auriculares"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Joaco empezó a",
+        "programar con su"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-18-combo-hp-auriculares.wav",
+  "total_s": 30.62
+}

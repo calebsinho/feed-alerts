@@ -1,0 +1,62 @@
+{
+  "id": "radar-23-remera-jamaica",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Ceci",
+    "mujer": true,
+    "pelo": "#1f3a93",
+    "remera": "#8e44ad",
+    "piel": "#c68642"
+  },
+  "icono": "👕",
+  "producto": {
+    "nombre": "Remera Adidas Jamaica Bob Marley",
+    "tienda": "Grid",
+    "precio_ahora": 87999,
+    "precio_antes": 219999,
+    "pct": 60,
+    "foto": "https://essential.vteximg.com.br/arquivos/ids/2580000/266-5494_1.jpg?v=639088408518530000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Ceci busca la remera",
+        "de Jamaica para el",
+        "verano, y está carísima"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Ceci estrenó",
+        "su remera"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-23-remera-jamaica.wav",
+  "total_s": 30.62
+}

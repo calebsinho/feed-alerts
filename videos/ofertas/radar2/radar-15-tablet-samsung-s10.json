@@ -1,0 +1,63 @@
+{
+  "id": "radar-15-tablet-samsung-s10",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Aldi",
+    "mujer": true,
+    "pelo": "#1f3a93",
+    "remera": "#8e44ad",
+    "piel": "#ffdbac"
+  },
+  "icono": "📲",
+  "producto": {
+    "nombre": "Tablet Samsung S10 FE+",
+    "tienda": "Carrefour",
+    "precio_ahora": 1693588,
+    "precio_antes": 3016828,
+    "pct": 44,
+    "foto": "https://carrefourar.vteximg.com.br/arquivos/ids/976092/image-196ab8003bd84e5793e4761e76904d47.jpg?v=639288853333370000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Aldi dibuja y estudia",
+        "diseño, y su tablet",
+        "vieja se trabó otra",
+        "vez"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Aldi diseñó feliz",
+        "con su tablet"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-15-tablet-samsung-s10.wav",
+  "total_s": 30.62
+}

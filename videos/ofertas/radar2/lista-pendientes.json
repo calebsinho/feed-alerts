@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "radar-27-campera-yankees",
+    "json": "ofertas/radar2/radar-27-campera-yankees.json",
+    "voz": "public/voz-radar-27-campera-yankees.wav"
+  },
+  {
+    "nombre": "radar-28-buzo-audi-f1",
+    "json": "ofertas/radar2/radar-28-buzo-audi-f1.json",
+    "voz": "public/voz-radar-28-buzo-audi-f1.wav"
+  },
+  {
+    "nombre": "radar-29-adizero-boston",
+    "json": "ofertas/radar2/radar-29-adizero-boston.json",
+    "voz": "public/voz-radar-29-adizero-boston.wav"
+  },
+  {
+    "nombre": "radar-30-porta-celular",
+    "json": "ofertas/radar2/radar-30-porta-celular.json",
+    "voz": "public/voz-radar-30-porta-celular.wav"
+  }
+]
