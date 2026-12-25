@@ -2869,6 +2869,16 @@
    "usd": 8.56,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gymshark  Batman Compression Superman sportswear pants  sports quick-dry",
+   "link": "https://t.me/daubuyfinds/139292",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.27,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2912,7 +2922,8 @@
   "txt:dior b30 shoes dior b22 b23 b25 shoes|prix20€": 1798205121.0376952,
   "txt:chic gorro ralph lauren|chicgorroralphlaurenrlbeanie,gorroralph,rlgorro,gorro4.14€ra": 1798205121.0376952,
   "item:weidian:7906928514": 1798205420.9070687,
-  "txt:darticle|price€8": 1798205420.9070687
+  "txt:darticle|price€8": 1798205420.9070687,
+  "txt:gymshark batman compression superman sportswear pants sports quick dry|price8.66€": 1798207219.9943538
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42264,7 +42275,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 206,
+ "yupoo_cursor": 125,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44019,7 +44030,8 @@
     "daubuyfinds/139274",
     "daubuyfinds/139275",
     "daubuyfinds/139276",
-    "daubuyfinds/139284"
+    "daubuyfinds/139284",
+    "daubuyfinds/139292"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
@@ -44033,7 +44045,8 @@
     "hipobuyfindsesp/112530",
     "hipobuyfindsesp/112539",
     "hipobuyfindsesp/112548",
-    "hipobuyfindsesp/112557"
+    "hipobuyfindsesp/112557",
+    "hipobuyfindsesp/112565"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86849",
@@ -44391,7 +44404,8 @@
     "hypeallie/781703",
     "hypeallie/781711",
     "hypeallie/781717",
-    "hypeallie/781724"
+    "hypeallie/781724",
+    "hypeallie/781733"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/555040",
@@ -44517,6 +44531,24 @@
     "Designer_Outlet_UK_Stock/178607",
     "Designer_Outlet_UK_Stock/178610",
     "Designer_Outlet_UK_Stock/178616"
+   ],
+   "tg:repreviews0": [
+    "repreviews0/108811",
+    "repreviews0/108812",
+    "repreviews0/108813",
+    "repreviews0/108814",
+    "repreviews0/108815",
+    "repreviews0/108816",
+    "repreviews0/108817",
+    "repreviews0/108818",
+    "repreviews0/108819",
+    "repreviews0/108820",
+    "repreviews0/108821",
+    "repreviews0/108822",
+    "repreviews0/108823",
+    "repreviews0/108824",
+    "repreviews0/108825",
+    "repreviews0/108826"
    ]
   },
   "sent": [
