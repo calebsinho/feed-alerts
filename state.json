@@ -859,25 +859,22 @@
    "usd": 10.4,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Canada Goose/RL Ralph Lauren/Lacoste/Moncler/ST Stone Island knitted hat/cap",
+   "link": "https://t.me/globalfind/616498",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.97,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price6.86$": 1798172853.7290187,
-  "txt:bullfinds|price6€": 1798172853.7290187,
-  "txt:bullfinds|price12$": 1798172853.7290187,
-  "txt:bullfinds|price15.99€": 1798172853.7290187,
-  "txt:bullfinds|price8.03€": 1798172853.7290187,
-  "txt:deepfinds|price9.90€": 1798172853.7290187,
-  "txt:deepfinds|price9.00€": 1798172853.7290187,
-  "txt:deepfinds|price10.43€": 1798172853.7290187,
-  "txt:deepfinds|price4.35€": 1798172853.7290187,
-  "item:weidian:7771238182": 1798172853.7290187,
-  "txt:lv bracelet|price7usd": 1798172853.7290187,
-  "item:weidian:7431002586": 1798172853.7290187,
-  "txt:under armour t shirt shorts 5 styles|price$8.59": 1798172853.7290187,
   "item:weidian:7771173284": 1798173083.3449976,
   "txt:lv glasses|price9usd": 1798173083.3449976,
   "item:weidian:7857673088": 1798173083.3449976,
@@ -904,7 +901,9 @@
   "item:weidian:7531753343": 1798174828.1255536,
   "txt:gallery dept|price$9.4": 1798174828.1255536,
   "item:weidian:7533691124": 1798175419.097854,
-  "txt:dior  article dior price 10 4 weidian link acbuy link hoobuy link mulebuy link cnfans link kakobuy link allchinabuy link oopb|price$10.4": 1798175419.097854
+  "txt:dior  article dior price 10 4 weidian link acbuy link hoobuy link mulebuy link cnfans link kakobuy link allchinabuy link oopb|price$10.4": 1798175419.097854,
+  "item:weidian:7870552729": 1798176620.903694,
+  "txt:canada goose rl ralph lauren lacoste moncler st stone island knitted hat cap|price3.71€": 1798176620.903694
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -1975,6 +1974,9 @@
     "106566803",
     "178719628",
     "179172211",
+    "268131642",
+    "268131632",
+    "268131611",
     "268021718",
     "268021681",
     "266862249",
@@ -1995,9 +1997,6 @@
     "246594021",
     "248041342",
     "126816038",
-    "133044345",
-    "262242103",
-    "216856712",
     "263004356",
     "260870767",
     "213157994",
@@ -2038,6 +2037,9 @@
     "245569843",
     "242301110",
     "242095866",
+    "133044345",
+    "262242103",
+    "216856712",
     "148300720",
     "248035143",
     "148342410",
@@ -40103,7 +40105,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 191,
+ "yupoo_cursor": 120,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -40713,7 +40715,8 @@
     "RepCN/291520",
     "RepCN/291526",
     "RepCN/291532",
-    "RepCN/291538"
+    "RepCN/291538",
+    "RepCN/291543"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/418506",
@@ -40781,7 +40784,8 @@
     "kakobuy_officials/326672",
     "kakobuy_officials/326675",
     "kakobuy_officials/326679",
-    "kakobuy_officials/326683"
+    "kakobuy_officials/326683",
+    "kakobuy_officials/326687"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/425728",
@@ -40797,7 +40801,8 @@
     "pandabuyvip/425767",
     "pandabuyvip/425771",
     "pandabuyvip/425775",
-    "pandabuyvip/425779"
+    "pandabuyvip/425779",
+    "pandabuyvip/425783"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820275",
@@ -40942,6 +40947,11 @@
     "yupoo:minnebackup:268131015",
     "yupoo:minnebackup:268131034",
     "yupoo:minnebackup:268131042"
+   ],
+   "yupoo:xiaochen3344": [
+    "yupoo:xiaochen3344:268131611",
+    "yupoo:xiaochen3344:268131632",
+    "yupoo:xiaochen3344:268131642"
    ]
   },
   "sent": [
@@ -40959,7 +40969,8 @@
    "tg:italiauniversal",
    "tg:bullfinds",
    "tg:cnfansfinds9",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:globalfind"
   ],
   "blocked": [
    "tg:cnbuyfinds",
