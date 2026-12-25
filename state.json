@@ -69,13 +69,22 @@
    "usd": 6.11,
    "wish": false,
    "real": false
+  },
+  {
+   "title": ":Ferragamo/Fendi/ Diesel/Balenciaga/ AMIRI/ Hermes",
+   "link": "https://t.me/CNfans_Hoobuy_Find/734420",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:universal top find|price4$": 1798164617.8245144,
   "item:weidian:7841721767": 1798167640.2400596,
   "txt:prada ray ban burberry miu miu|price6usd": 1798167640.2400596,
   "item:weidian:7857238992": 1798167640.2400596,
@@ -85,7 +94,9 @@
   "item:weidian:7464631788": 1798167640.2400596,
   "txt:dior cap|price$16.25": 1798167640.2400596,
   "item:weidian:7429114525": 1798167640.2400596,
-  "txt:underwear series|price$6.11": 1798167640.2400596
+  "txt:underwear series|price$6.11": 1798167640.2400596,
+  "item:weidian:7844698328": 1798168235.5529873,
+  "txt:ferragamo fendi diesel balenciaga amiri hermes|price5usd": 1798168235.5529873
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -39208,25 +39219,125 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 22,
+ "yupoo_cursor": 92,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
   "src": {
    "tg:cnfans_hoobuy_find": [
-    "CNfans_Hoobuy_Find/734412"
+    "CNfans_Hoobuy_Find/734412",
+    "CNfans_Hoobuy_Find/734416",
+    "CNfans_Hoobuy_Find/734420"
    ],
    "tg:cnw2c": [
-    "cnw2c/2284389"
+    "cnw2c/2284389",
+    "cnw2c/2284459",
+    "cnw2c/2284468",
+    "cnw2c/2284477"
    ],
    "tg:oopbuysheets": [
-    "oopbuysheets/353675"
+    "oopbuysheets/353675",
+    "oopbuysheets/353680"
    ],
    "tg:obraz_gentleman": [
-    "obraz_gentleman/719086"
+    "obraz_gentleman/719086",
+    "obraz_gentleman/719091"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268118030"
+   ],
+   "tg:zhenskiy_vybor_stil": [
+    "zhenskiy_vybor_stil/327588",
+    "zhenskiy_vybor_stil/327589"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1328606",
+    "cnbuyfinds/1328612",
+    "cnbuyfinds/1328617",
+    "cnbuyfinds/1328619"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/253246",
+    "hoobuy/253252"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/653529",
+    "Dr_Stone_480pp1/653532"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/712435",
+    "cnbuyvip/712439",
+    "cnbuyvip/712443"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/835366",
+    "cnbuysheets/835370",
+    "cnbuysheets/835373"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/441507",
+    "CNfanskakobuyFind/441508"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/380325",
+    "oopbuy_official/380329"
+   ],
+   "tg:repplug1": [
+    "repplug1/888562"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/459788",
+    "cnfansvi/459792"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/832547",
+    "SGtopluxury/832551"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/476931",
+    "cnfansbuyfinds/476933"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/639515",
+    "Fashionrepsfind/639518"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/479874",
+    "dress_and_more/479878",
+    "dress_and_more/479882",
+    "dress_and_more/479886"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/888871",
+    "yupoochinabuy/888875"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/603537",
+    "fashionrepfind/603541"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/614371",
+    "cnfansbuyvip/614375"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/506369",
+    "joyagoobuy/506373"
+   ],
+   "tg:repcn": [
+    "RepCN/291414"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/418506",
+    "Cncnfansnet/418509"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/313471"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/326642"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/425728"
    ]
   },
   "sent": [
@@ -39234,7 +39345,8 @@
    "tg:yupoochinabuy",
    "tg:zhenskiy_vybor_stil",
    "tg:cnbuyvip",
-   "tg:cnbuysheets"
+   "tg:cnbuysheets",
+   "tg:cnfans_hoobuy_find"
   ]
  }
 }
