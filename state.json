@@ -42421,7 +42421,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 200,
+ "yupoo_cursor": 119,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44226,7 +44226,8 @@
     "daubuyfinds/139330",
     "daubuyfinds/139334",
     "daubuyfinds/139338",
-    "daubuyfinds/139342"
+    "daubuyfinds/139342",
+    "daubuyfinds/139343"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112490",
@@ -44449,7 +44450,8 @@
     "enlaces_hacoo/39094",
     "enlaces_hacoo/39095",
     "enlaces_hacoo/39096",
-    "enlaces_hacoo/39097"
+    "enlaces_hacoo/39097",
+    "enlaces_hacoo/39098"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:248930582",
@@ -44489,7 +44491,10 @@
     "haulvault/1484069",
     "haulvault/1484074",
     "haulvault/1484079",
-    "haulvault/1484081"
+    "haulvault/1484081",
+    "haulvault/1484092",
+    "haulvault/1484098",
+    "haulvault/1484103"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34493",
@@ -44848,7 +44853,17 @@
     "smilingggg_Face/322952",
     "smilingggg_Face/322953",
     "smilingggg_Face/322954",
-    "smilingggg_Face/322955"
+    "smilingggg_Face/322955",
+    "smilingggg_Face/322956",
+    "smilingggg_Face/322957",
+    "smilingggg_Face/322958",
+    "smilingggg_Face/322959",
+    "smilingggg_Face/322960",
+    "smilingggg_Face/322961",
+    "smilingggg_Face/322962",
+    "smilingggg_Face/322963",
+    "smilingggg_Face/322964",
+    "smilingggg_Face/322965"
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/8051",
@@ -44862,7 +44877,16 @@
     "hacoolinkssesp/8059",
     "hacoolinkssesp/8060",
     "hacoolinkssesp/8061",
-    "hacoolinkssesp/8062"
+    "hacoolinkssesp/8062",
+    "hacoolinkssesp/8063",
+    "hacoolinkssesp/8064",
+    "hacoolinkssesp/8065",
+    "hacoolinkssesp/8066",
+    "hacoolinkssesp/8067",
+    "hacoolinkssesp/8068",
+    "hacoolinkssesp/8069",
+    "hacoolinkssesp/8070",
+    "hacoolinkssesp/8071"
    ]
   },
   "sent": [
@@ -44983,7 +45007,9 @@
    "yupoo:minkang",
    "tg:cnfansfranca",
    "tg:globalfind",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:daubuyfinds",
+   "tg:haulvault"
   ]
  }
 }
