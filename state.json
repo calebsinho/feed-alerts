@@ -3469,6 +3469,76 @@
    "usd": 22.57,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414570",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414574",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414575",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414576",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414581",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414587",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/414592",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3480,7 +3550,21 @@
   "item:weidian:7889203229": 1798234817.9848077,
   "txt:zalerxfinds|price9.34€": 1798234817.9848077,
   "item:weidian:7889219045": 1798234817.9848077,
-  "txt:zalerxfinds|price21.09€": 1798234817.9848077
+  "txt:zalerxfinds|price21.09€": 1798234817.9848077,
+  "item:weidian:7925495306": 1798238417.814164,
+  "txt:link  link amiri corteiz gallery dept shorts jeans price 10 registrate 500 en cupones qc control |price10$": 1798238417.814164,
+  "item:weidian:7869347168": 1798238417.814164,
+  "txt:link  link a bathing ape bape chrome hearts t shirts supreme acne studios amiri maison margiela hellstar t shirt tee short sl|price5$": 1798238417.814164,
+  "item:weidian:7866315225": 1798238417.814164,
+  "txt:link  link ralph lauren tracksuits down jacket price 5 registrate 500 en cupones qc control |price5$": 1798238417.814164,
+  "item:weidian:7869410362": 1798238417.814164,
+  "txt:link  link hermes lv louis vuitton lacoste arman sup supreme belt leather waist strap supreme wallet purse price 5 registrate|price5$": 1798238417.814164,
+  "item:weidian:7822485173": 1798238417.814164,
+  "txt:link  link dior lacoste kenzo tommy hilfiger supreme ck calvin klein burberry versace underwear price 20 registrate 500 en cu|price20$": 1798238417.814164,
+  "item:weidian:7937230403": 1798238417.814164,
+  "txt:link  link nike unisex nk varsity elite backpack 11 top quality price 8 registrate 500 en cupones qc control |price8$": 1798238417.814164,
+  "item:weidian:7932491786": 1798238417.814164,
+  "txt:link  link stone island hoodie maison margiela sweater sweatshirt nike sweater 40 styles price 8 registrate 500 en cupones qc|price8$": 1798238417.814164
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42788,7 +42872,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 128,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -45547,6 +45631,16 @@
     "hacooeu/28998",
     "hacooeu/28999",
     "hacooeu/29000"
+   ],
+   "tg:goatfindss": [
+    "goatfindss/414570",
+    "goatfindss/414574",
+    "goatfindss/414575",
+    "goatfindss/414576",
+    "goatfindss/414577",
+    "goatfindss/414581",
+    "goatfindss/414587",
+    "goatfindss/414592"
    ]
   },
   "sent": [
@@ -45605,7 +45699,8 @@
    "tg:hoobuy_links",
    "tg:hacoofam",
    "yupoo:thethunder",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:goatfindss"
   ],
   "blocked": [
    "tg:cnbuyfinds",
