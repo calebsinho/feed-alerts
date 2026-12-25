@@ -1,0 +1,62 @@
+{
+  "id": "radar-51-lavarropas-drean-5kg",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Juancito",
+    "mujer": false,
+    "pelo": "#2b2b2b",
+    "remera": "#2e86de",
+    "piel": "#e8b88a"
+  },
+  "icono": "🫧",
+  "producto": {
+    "nombre": "Lavarropas Drean 5 kg",
+    "tienda": "Naldo",
+    "precio_ahora": 207999,
+    "precio_antes": 399999,
+    "pct": 48,
+    "foto": "https://naldoar.vteximg.com.br/arquivos/ids/209882/A-LRDR56SB0-1.jpg?v=639044463575170000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Juancito se mudó solo, y",
+        "está lavando la ropa a",
+        "mano en un balde"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "Juancito dejó",
+        "el balde"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-51-lavarropas-drean-5kg.wav",
+  "total_s": 30.62
+}

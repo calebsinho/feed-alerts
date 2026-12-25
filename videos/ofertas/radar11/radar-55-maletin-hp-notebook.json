@@ -1,0 +1,63 @@
+{
+  "id": "radar-55-maletin-hp-notebook",
+  "escena": "oficina",
+  "personaje": {
+    "nombre": "Mati",
+    "mujer": false,
+    "pelo": "#111111",
+    "remera": "#8e44ad",
+    "piel": "#c68642"
+  },
+  "icono": "💼",
+  "producto": {
+    "nombre": "Maletín HP convertible para notebook 14\"",
+    "tienda": "Carrefour",
+    "precio_ahora": 98999,
+    "precio_antes": 219999,
+    "pct": 55,
+    "foto": "https://carrefourar.vteximg.com.br/arquivos/ids/950214/image-71ac7fe35be342969b585745d6f76f4f.jpg?v=639277505428300000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Mati duda si cambiar",
+        "su mochila rota por",
+        "un maletín para la",
+        "notebook"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "la cuenta cierra,",
+        "y la mochila"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-55-maletin-hp-notebook.wav",
+  "total_s": 30.62
+}

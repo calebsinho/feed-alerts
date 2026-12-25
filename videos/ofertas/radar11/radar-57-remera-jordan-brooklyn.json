@@ -1,0 +1,63 @@
+{
+  "id": "radar-57-remera-jordan-brooklyn",
+  "escena": "calle",
+  "personaje": {
+    "nombre": "Santi",
+    "mujer": false,
+    "pelo": "#c0392b",
+    "remera": "#2e86de",
+    "piel": "#ffdbac"
+  },
+  "icono": "🏀",
+  "producto": {
+    "nombre": "Remera Jordan Brooklyn Hombre",
+    "tienda": "Grid",
+    "precio_ahora": 99999,
+    "precio_antes": 239999,
+    "pct": 58,
+    "foto": "https://essential.vteximg.com.br/arquivos/ids/2532170/302-2705_1.jpg?v=639074405302800000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Santi es fanático del básquet,",
+        "y duda si sumar una",
+        "remera de Jordan a su",
+        "colección"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "para la",
+        "colección, la"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-57-remera-jordan-brooklyn.wav",
+  "total_s": 30.62
+}

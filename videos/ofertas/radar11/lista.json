@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "radar-55-maletin-hp-notebook",
+    "json": "ofertas/radar11/radar-55-maletin-hp-notebook.json",
+    "voz": "public/voz-radar-55-maletin-hp-notebook.wav"
+  },
+  {
+    "nombre": "radar-56-nike-dunk-low",
+    "json": "ofertas/radar11/radar-56-nike-dunk-low.json",
+    "voz": "public/voz-radar-56-nike-dunk-low.wav"
+  },
+  {
+    "nombre": "radar-57-remera-jordan-brooklyn",
+    "json": "ofertas/radar11/radar-57-remera-jordan-brooklyn.json",
+    "voz": "public/voz-radar-57-remera-jordan-brooklyn.wav"
+  },
+  {
+    "nombre": "radar-58-edp-adidas-full-recharge",
+    "json": "ofertas/radar11/radar-58-edp-adidas-full-recharge.json",
+    "voz": "public/voz-radar-58-edp-adidas-full-recharge.wav"
+  }
+]

@@ -1,0 +1,63 @@
+{
+  "id": "radar-58-edp-adidas-full-recharge",
+  "escena": "regalo",
+  "personaje": {
+    "nombre": "Cele",
+    "mujer": true,
+    "pelo": "#2b2b2b",
+    "remera": "#f1c40f",
+    "piel": "#f1c27d"
+  },
+  "icono": "🧴",
+  "producto": {
+    "nombre": "EDP Adidas Full Recharge 100 ml",
+    "tienda": "Farmacity",
+    "precio_ahora": 24450,
+    "precio_antes": 48900,
+    "pct": 50,
+    "foto": "https://farmacityar.vteximg.com.br/arquivos/ids/262287/242398_edp-adidas-full-recharge-x-100-ml_imagen-1.jpg?v=638661087245500000"
+  },
+  "fecha_precios": "30/11",
+  "partes": [
+    {
+      "t0": 0.15,
+      "t1": 5.12,
+      "textos": [
+        "Cele duda si regalarse",
+        "un perfume nuevo, porque",
+        "dice que ya tiene",
+        "mil"
+      ]
+    },
+    {
+      "t0": 5.12,
+      "t1": 11.66,
+      "textos": []
+    },
+    {
+      "t0": 11.66,
+      "t1": 20.2,
+      "textos": []
+    },
+    {
+      "t0": 20.2,
+      "t1": 22.18,
+      "textos": []
+    },
+    {
+      "t0": 22.18,
+      "t1": 26.34,
+      "textos": [
+        "mil y",
+        "uno, la"
+      ]
+    },
+    {
+      "t0": 26.34,
+      "t1": 30.62,
+      "textos": []
+    }
+  ],
+  "voz": "voz-radar-58-edp-adidas-full-recharge.wav",
+  "total_s": 30.62
+}

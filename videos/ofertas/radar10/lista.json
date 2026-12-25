@@ -1,0 +1,22 @@
+[
+  {
+    "nombre": "radar-51-lavarropas-drean-5kg",
+    "json": "ofertas/radar10/radar-51-lavarropas-drean-5kg.json",
+    "voz": "public/voz-radar-51-lavarropas-drean-5kg.wav"
+  },
+  {
+    "nombre": "radar-52-zapatillas-asics-skyhand",
+    "json": "ofertas/radar10/radar-52-zapatillas-asics-skyhand.json",
+    "voz": "public/voz-radar-52-zapatillas-asics-skyhand.wav"
+  },
+  {
+    "nombre": "radar-53-pantalon-nike-tech",
+    "json": "ofertas/radar10/radar-53-pantalon-nike-tech.json",
+    "voz": "public/voz-radar-53-pantalon-nike-tech.wav"
+  },
+  {
+    "nombre": "radar-54-buzo-kappa-san-martin",
+    "json": "ofertas/radar10/radar-54-buzo-kappa-san-martin.json",
+    "voz": "public/voz-radar-54-buzo-kappa-san-martin.wav"
+  }
+]

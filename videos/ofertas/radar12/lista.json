@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "rank-06-camperas",
+    "json": "ofertas/radar12/rank-06-camperas.json",
+    "voz": "public/voz-rank-06-camperas.wav"
+  },
+  {
+    "nombre": "rank-07-celulares",
+    "json": "ofertas/radar12/rank-07-celulares.json",
+    "voz": "public/voz-rank-07-celulares.wav"
+  },
+  {
+    "nombre": "rank-08-perfumes",
+    "json": "ofertas/radar12/rank-08-perfumes.json",
+    "voz": "public/voz-rank-08-perfumes.wav"
+  }
+]

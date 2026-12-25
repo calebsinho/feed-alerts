@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "rank-03-regalos-50k",
+    "json": "ofertas/radar9/rank-03-regalos-50k.json",
+    "voz": "public/voz-rank-03-regalos-50k.wav"
+  },
+  {
+    "nombre": "rank-04-regalos-100k",
+    "json": "ofertas/radar9/rank-04-regalos-100k.json",
+    "voz": "public/voz-rank-04-regalos-100k.wav"
+  },
+  {
+    "nombre": "rank-05-regalos-200k",
+    "json": "ofertas/radar9/rank-05-regalos-200k.json",
+    "voz": "public/voz-rank-05-regalos-200k.wav"
+  }
+]
