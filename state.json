@@ -3689,6 +3689,26 @@
    "usd": 10.45,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89218",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89224",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3722,7 +3742,11 @@
   "txt:bolsa miu miu plisada|bolsamiumiuplisadamiumiu,bolsaplisada,bolsomiu,plisadomujer1": 1798314018.7732503,
   "txt:bolsa portatil tendenza|bolsaportatiltendenzabolsaauriculares,monederosilicona,rhode": 1798314018.7732503,
   "txt:gafas ray ban clasicas|gafasraybanclasicasrayban,gafassol,537,gafas7.46€raybansungl": 1798314634.875371,
-  "txt:chaqueta corta ralph lauren|chaquetacortaralphlaurenrlropanino,camisetacorta,rlnino,ropa": 1798314634.875371
+  "txt:chaqueta corta ralph lauren|chaquetacortaralphlaurenrlropanino,camisetacorta,rlnino,ropa": 1798314634.875371,
+  "item:weidian:7929983033": 1798315225.5927806,
+  "txt:  item ugg bootscasual shoes cotton mopsnow boots price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy |price8.8$": 1798315225.5927806,
+  "item:weidian:7925643670": 1798315225.5927806,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798315225.5927806
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -34100,6 +34124,11 @@
     "166143191",
     "166142727",
     "166237495",
+    "268326731",
+    "268326503",
+    "268326338",
+    "268326178",
+    "268326044",
     "268325809",
     "268325586",
     "268325360",
@@ -34118,11 +34147,6 @@
     "268320933",
     "268320841",
     "268320742",
-    "268320642",
-    "268320528",
-    "268320442",
-    "268320325",
-    "268320221",
     "190833797",
     "183049891",
     "183049563",
@@ -34183,6 +34207,11 @@
     "267484918",
     "267484904",
     "267484902",
+    "268320642",
+    "268320528",
+    "268320442",
+    "268320325",
+    "268320221",
     "268319860",
     "268319689",
     "268319502",
@@ -34376,12 +34405,7 @@
     "267938405",
     "267938117",
     "267937710",
-    "267937321",
-    "267936792",
-    "267936304",
-    "267700493",
-    "267700312",
-    "267700112"
+    "267937321"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43381,7 +43405,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 175,
+ "yupoo_cursor": 8,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
