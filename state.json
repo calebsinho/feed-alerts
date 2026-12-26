@@ -42106,7 +42106,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 188,
+ "yupoo_cursor": 76,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43759,7 +43759,13 @@
     "generalfind/233129",
     "generalfind/233130",
     "generalfind/233131",
-    "generalfind/233132"
+    "generalfind/233132",
+    "generalfind/233148",
+    "generalfind/233149",
+    "generalfind/233150",
+    "generalfind/233151",
+    "generalfind/233152",
+    "generalfind/233153"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/259331",
@@ -43781,7 +43787,13 @@
     "allchinabuyfinds/259347",
     "allchinabuyfinds/259348",
     "allchinabuyfinds/259349",
-    "allchinabuyfinds/259350"
+    "allchinabuyfinds/259350",
+    "allchinabuyfinds/259365",
+    "allchinabuyfinds/259366",
+    "allchinabuyfinds/259367",
+    "allchinabuyfinds/259368",
+    "allchinabuyfinds/259369",
+    "allchinabuyfinds/259370"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86903",
@@ -44177,7 +44189,9 @@
    "tg:w2cfinds",
    "tg:pandabuyfind",
    "tg:universalfind",
-   "tg:hoobuy_find"
+   "tg:hoobuy_find",
+   "tg:generalfind",
+   "tg:allchinabuyfinds"
   ]
  }
 }
