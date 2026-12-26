@@ -2729,14 +2729,22 @@
    "usd": 8.83,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Goyard Saint Sulpice Card Holder Grey",
+   "link": "https://t.me/kakobuyfinds/6869",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 7.46,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798286297.202393,
-  "txt:apple airpods max jbl sony xm4 xm5|price11.08€": 1798286297.202393,
   "item:weidian:7739507462": 1798286498.6720653,
   "txt:ralph lauren burberry dior fendi prada corteiz ess essentials ua under armour lacoste moncler stone island shorts|ralphlaurenburberrydiorfendipradacorteizessessentialsuaunder": 1798286498.6720653,
   "item:weidian:7930435178": 1798286498.6720653,
@@ -2760,7 +2768,8 @@
   "txt:chic calcetines ralph lauren|chiccalcetinesralphlaurenrlcalcetines,rlsox,calcetinesrl,ral": 1798289032.798134,
   "item:weidian:7936079152": 1798289032.798134,
   "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798289032.798134,
-  "txt:trendy camiseta amiri|trendycamisetaamiricamisaamiri,amiritee,camisetaestampada,te": 1798289420.5164306
+  "txt:trendy camiseta amiri|trendycamisetaamiricamisaamiri,amiritee,camisetaestampada,te": 1798289420.5164306,
+  "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798290026.7082226
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42293,7 +42302,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 128,
+ "yupoo_cursor": 24,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43026,7 +43035,9 @@
     "repplug1/888831",
     "repplug1/888832",
     "repplug1/888833",
-    "repplug1/888834"
+    "repplug1/888834",
+    "repplug1/888835",
+    "repplug1/888836"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/426266",
@@ -43583,7 +43594,8 @@
     "pandabuysng/5196",
     "pandabuysng/5199",
     "pandabuysng/5206",
-    "pandabuysng/5213"
+    "pandabuysng/5213",
+    "pandabuysng/5219"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172189",
@@ -43783,7 +43795,8 @@
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39137",
-    "enlaces_hacoo/39143"
+    "enlaces_hacoo/39143",
+    "enlaces_hacoo/39144"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
@@ -44374,7 +44387,8 @@
     "usfansfindofficial/350210",
     "usfansfindofficial/350213",
     "usfansfindofficial/350216",
-    "usfansfindofficial/350219"
+    "usfansfindofficial/350219",
+    "usfansfindofficial/350222"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268292898",
@@ -44397,6 +44411,13 @@
    "yupoo:dragonrep333": [
     "yupoo:dragonrep333:268293200",
     "yupoo:dragonrep333:268295036"
+   ],
+   "tg:hacooeu": [
+    "hacooeu/29001",
+    "hacooeu/29002"
+   ],
+   "tg:kakobuyfinds": [
+    "kakobuyfinds/6869"
    ]
   },
   "sent": [
@@ -44452,7 +44473,8 @@
    "tg:daubuyfinds",
    "yupoo:hotclubjersey",
    "tg:w2cfinds",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:kakobuyfinds"
   ],
   "blocked": [
    "tg:cnbuyfinds",
