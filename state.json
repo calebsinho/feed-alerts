@@ -3469,6 +3469,16 @@
    "usd": 3.74,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Jordan 1 Low x Travis Scott",
+   "link": "https://t.me/mensinspo/10183",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3491,7 +3501,8 @@
   "txt:darticle air force asics amiri aj4 mc queen dior lv louis vuitton new balance shoes|price15.98€": 1798304424.6808624,
   "item:weidian:7893106678": 1798304717.0820837,
   "txt:darticle chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry arc teryx fendi ralph lauren beanie knit hat woolen h|price9.79€": 1798304717.0820837,
-  "txt:25 balaclava|¥25balaclavaspecialdiscountlimitedstock": 1798304717.0820837
+  "txt:25 balaclava|¥25balaclavaspecialdiscountlimitedstock": 1798304717.0820837,
+  "txt:jordan 1 low x travis scott|jordan1lowxtravisscottbackinstock15colorshacooyepexpress": 1798306845.2604656
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -21084,7 +21095,7 @@
      "Sales"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "78352692",
     "78352577",
@@ -21228,7 +21239,7 @@
      "New Sale"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "267086265",
     "267086243",
@@ -21396,7 +21407,7 @@
      "活动特价"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "261635956",
     "261635927",
@@ -21555,7 +21566,7 @@
      "------ 🔥 BEST SALE 🔥 ------"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "193033911",
     "193034056",
@@ -21629,7 +21640,7 @@
      "On Sale (Stock List)"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "182663503",
     "159583071",
@@ -21702,7 +21713,7 @@
      "特价系列"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "258309440",
     "258308812",
@@ -21813,7 +21824,7 @@
      "❤ Cheap Style ❤"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "263209845",
     "257709400",
@@ -22097,7 +22108,7 @@
      "Latest/Hot sale ADIDAS Shoes"
     ]
    ],
-   "cats_at": 1798220438.7902591,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "220172138",
     "220172052",
@@ -22500,7 +22511,7 @@
      "SALE 特价区"
     ]
    ],
-   "cats_at": 1798219842.0742774,
+   "cats_at": 1798306866.1280308,
    "seen": [
     "230540559",
     "147610138",
@@ -33869,6 +33880,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "268320325",
+    "268320221",
+    "268319860",
     "268319689",
     "268319502",
     "268319230",
@@ -33889,9 +33903,6 @@
     "268312303",
     "268311897",
     "268311731",
-    "268311520",
-    "268311369",
-    "268307921",
     "190833797",
     "183049891",
     "183049563",
@@ -33952,6 +33963,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "268311520",
+    "268311369",
+    "268307921",
     "268307647",
     "268306694",
     "268305854",
@@ -34147,10 +34161,7 @@
     "267695525",
     "267695353",
     "267695187",
-    "267695029",
-    "267693588",
-    "267693225",
-    "267692793"
+    "267695029"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43150,7 +43161,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
+ "yupoo_cursor": 211,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -45063,7 +45074,8 @@
     "daubuyfinds/139555",
     "daubuyfinds/139564",
     "daubuyfinds/139570",
-    "daubuyfinds/139574"
+    "daubuyfinds/139574",
+    "daubuyfinds/139575"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -45917,7 +45929,8 @@
    "tg:hipobuyfindsesp",
    "tg:compartiendolinkshacoo",
    "yupoo:datangtrade",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:daubuyfinds"
   ]
  }
 }
