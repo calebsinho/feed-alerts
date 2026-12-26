@@ -2049,32 +2049,32 @@
    "usd": 15.62,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68339",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Calcetines Ralph Lauren",
+   "link": "https://t.me/canfansoopbuy/7510",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.24,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7700623627": 1798274429.7674706,
-  "txt:article  article chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shirt price 10 weidian link|price10$": 1798274429.7674706,
-  "item:weidian:7745648768": 1798274429.7674706,
-  "txt:nike casablanca syna world essentials stone island lacoste corteiz t shirr tee polo short sleeves shorts 40 styles|price$8": 1798274429.7674706,
-  "item:weidian:7858633797": 1798274429.7674706,
-  "txt:fog fear of god essentials rl ralph lauren nike sportswear tech fleece windrunner nike nocta ua under armor crtz corteiz celine lacost|price13$": 1798274429.7674706,
-  "item:weidian:7915050622": 1798274429.7674706,
-  "txt:goyard saint sulpice victoire malesherbes wallet belvedere bag lanyard jouvence toiletry bag lv louis vuitton brazza wallet multiple wallet dior card|price7$": 1798274429.7674706,
-  "item:weidian:7655551401": 1798274429.7674706,
-  "txt:ysl saint laurent|price9.47$": 1798274429.7674706,
-  "item:weidian:7934882397": 1798274429.7674706,
-  "txt:chanel  article chanel lv louis vuitton burberry ralph lauren chrome hearts arc teryx moncler knit hat warm hat winter hats pri|price$7": 1798274429.7674706,
-  "item:weidian:7834419825": 1798274429.7674706,
-  "txt:lv dior gucci genuine leather bag|price20$": 1798274429.7674706,
-  "item:weidian:7838679656": 1798274429.7674706,
-  "txt:mlbrl ralph laurenstone islandfendi gucci diorpradaloro piana hat cap 11 top quality|price6$": 1798274429.7674706,
-  "item:weidian:7881322171": 1798274429.7674706,
-  "txt:ralph lauren high quality down jacket burberry jacket with detachable sleeves canada goose moncler down jacket puffer jacket vest nfc|price$18": 1798274429.7674706,
-  "item:weidian:7533048342": 1798274429.7674706,
-  "txt:article  article ralph lauren hoodie pants price 9 89 weidian link usfans link uidbuy link oopbuy link usfans 40 off uidbuy 40 o|price$9.89": 1798274429.7674706,
   "item:weidian:7839330514": 1798275016.633819,
   "txt:lv gucci burberry loewe amiri moncler gd gallery dept acne studios margiela cp sup supreme prada balenciaga celineteetshirtt shirts collect|price10$": 1798275016.633819,
   "item:weidian:7845600324": 1798275016.633819,
@@ -2132,7 +2132,10 @@
   "item:weidian:7931014065": 1798277726.0012045,
   "txt:louis vuitton lv gucci prada goyard designer card holder lanyard id badge holder neck strap wallet up to 20 off|price$5.10": 1798277726.0012045,
   "item:weidian:7769072995": 1798277726.0012045,
-  "txt:balenciaga backpack|price14.6€": 1798277726.0012045
+  "txt:balenciaga backpack|price14.6€": 1798277726.0012045,
+  "item:weidian:7919824661": 1798278030.359793,
+  "txt:  item dior b30 countdown sneaker b22 sneaker b25 runner sneaker b23 league high toplow top sneaker b27 uptown low top sn|price21$": 1798278030.359793,
+  "txt:chic calcetines ralph lauren|chiccalcetinesralphlaurenrlcalcetines,rlsox,calcetinesrl,ral": 1798278030.359793
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -5946,7 +5949,7 @@
      "特价"
     ]
    ],
-   "cats_at": 1798190815.61758,
+   "cats_at": 1798278053.537435,
    "seen": [
     "267890612",
     "267889766",
@@ -41586,7 +41589,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 80,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43273,6 +43276,20 @@
     "yupoo:tianjin-no1:268276866",
     "yupoo:tianjin-no1:268276871",
     "yupoo:tianjin-no1:268276879"
+   ],
+   "tg:repfound": [
+    "repfound/68339",
+    "repfound/68344",
+    "repfound/68351"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7507",
+    "canfansoopbuy/7508",
+    "canfansoopbuy/7509",
+    "canfansoopbuy/7510",
+    "canfansoopbuy/7511",
+    "canfansoopbuy/7512",
+    "canfansoopbuy/7513"
    ]
   },
   "sent": [
@@ -43321,7 +43338,8 @@
    "tg:usfans",
    "tg:pandaxhoobuy",
    "tg:cssbuyfinds",
-   "tg:hoobuyofficial"
+   "tg:hoobuyofficial",
+   "tg:repfound"
   ],
   "blocked": [
    "tg:cnbuyfinds",
