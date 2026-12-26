@@ -2549,14 +2549,32 @@
    "usd": 15.7,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Van Cleef & Arpels Bracelet",
+   "link": "https://t.me/CnFansFindsForYouu/86903",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.28,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Corteiz",
+   "link": "https://t.me/CnFansFindsForYouu/86911",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.65,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7290064110": 1798281025.988807,
-  "txt:calvin klein briefs|calvinkleinbriefscssbuykakobuy5$highversiontopversion": 1798281025.988807,
   "item:weidian:7896123759": 1798281620.9721894,
   "txt:dior louis vuitton ralph lauren canada goose gucci burberry hoodie sweatshirt down jacket|price$16": 1798281620.9721894,
   "item:weidian:7237383905": 1798282228.6541147,
@@ -2571,7 +2589,9 @@
   "item:weidian:7872924559": 1798283429.5178022,
   "txt:best spread sheet|price14.93$": 1798283429.5178022,
   "item:weidian:7862271407": 1798283429.5178022,
-  "txt:ralph lauren sweater hoodie 40 style|price15.7$": 1798283429.5178022
+  "txt:ralph lauren sweater hoodie 40 style|price15.7$": 1798283429.5178022,
+  "txt:van cleef arpels bracelet|precio7.74€": 1798285216.874198,
+  "txt:corteiz  articulo corteiz tracksuit hoodie pants precio 10 89 usfans link resuelve tus dudas consigue tu cupon del 40 |precio10.89€": 1798285216.874198
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -19457,20 +19477,20 @@
     "267090979",
     "267090849",
     "266451420",
-    "266134710",
-    "266134606",
-    "266134436",
+    "256912478",
     "256532136",
     "264779985",
     "259251897",
-    "264784256",
-    "264782788",
-    "264297861",
-    "264561278",
-    "264500689",
+    "259251326",
+    "253504795",
+    "258975611",
+    "256670092",
+    "256670640",
+    "251112952",
     "263211608",
-    "253839363",
     "258018751",
+    "253839363",
+    "249226966",
     "249106922",
     "249106503",
     "249106634",
@@ -19491,11 +19511,14 @@
     "251815120",
     "251813749",
     "251362920",
-    "249226966",
-    "258975611",
-    "259251326",
-    "253504795",
-    "256670092"
+    "266134710",
+    "266134606",
+    "266134436",
+    "264784256",
+    "264782788",
+    "264297861",
+    "264561278",
+    "264500689"
    ],
    "cats_done": [
     "Discount"
@@ -42095,7 +42118,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 22,
+ "yupoo_cursor": 158,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43013,7 +43036,8 @@
     "hacoouk/220655",
     "hacoouk/220665",
     "hacoouk/220675",
-    "hacoouk/220685"
+    "hacoouk/220685",
+    "hacoouk/220695"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268234905",
@@ -43557,7 +43581,11 @@
     "AlphaFinds/445596",
     "AlphaFinds/445597",
     "AlphaFinds/445598",
-    "AlphaFinds/445599"
+    "AlphaFinds/445599",
+    "AlphaFinds/445626",
+    "AlphaFinds/445627",
+    "AlphaFinds/445628",
+    "AlphaFinds/445629"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39137"
@@ -43600,7 +43628,13 @@
     "cnfansfranca/737643",
     "cnfansfranca/737644",
     "cnfansfranca/737645",
-    "cnfansfranca/737646"
+    "cnfansfranca/737646",
+    "cnfansfranca/737659",
+    "cnfansfranca/737660",
+    "cnfansfranca/737661",
+    "cnfansfranca/737662",
+    "cnfansfranca/737663",
+    "cnfansfranca/737664"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/171169",
@@ -44046,7 +44080,10 @@
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:264804806",
-    "yupoo:eaglerep:264805549"
+    "yupoo:eaglerep:264805549",
+    "yupoo:eaglerep:251112952",
+    "yupoo:eaglerep:256670640",
+    "yupoo:eaglerep:256912478"
    ],
    "yupoo:pandavault": [
     "yupoo:pandavault:268283881",
@@ -44192,7 +44229,9 @@
    "tg:hoobuy_find",
    "tg:generalfind",
    "tg:allchinabuyfinds",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:alphafinds",
+   "tg:cnfansfranca"
   ]
  }
 }
