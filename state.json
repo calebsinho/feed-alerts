@@ -3529,16 +3529,75 @@
    "usd": 4.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174963",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.86,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174965",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174967",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174968",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.41,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174969",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.7,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798308504.9364638,
   "item:weidian:7936255946": 1798308714.0706406,
   "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798308714.0706406,
-  "txt:apple 4  apple 4 i tambien vale para android |apple4€itambienvaleparaandroid": 1798308714.0706406
+  "txt:apple 4  apple 4 i tambien vale para android |apple4€itambienvaleparaandroid": 1798308714.0706406,
+  "item:weidian:7923182721": 1798312224.6825814,
+  "txt:zalerxfinds|price12.95€": 1798312224.6825814,
+  "item:weidian:7923140765": 1798312224.6825814,
+  "txt:zalerxfinds|price6.20€": 1798312224.6825814,
+  "item:weidian:7923146729": 1798312224.6825814,
+  "txt:zalerxfinds|price9.16€": 1798312224.6825814,
+  "item:weidian:7923212535": 1798312224.6825814,
+  "txt:zalerxfinds|price7.86€": 1798312224.6825814,
+  "item:weidian:7923106765": 1798312224.6825814,
+  "txt:zalerxfinds|price11.87€": 1798312224.6825814
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -43197,7 +43256,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 226,
+ "yupoo_cursor": 59,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -44166,7 +44225,8 @@
     "hacoouk/220776",
     "hacoouk/220786",
     "hacoouk/220796",
-    "hacoouk/220805"
+    "hacoouk/220805",
+    "hacoouk/220815"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268234905",
@@ -44622,7 +44682,8 @@
     "hypeallie/781759",
     "hypeallie/781762",
     "hypeallie/781763",
-    "hypeallie/781765"
+    "hypeallie/781765",
+    "hypeallie/781767"
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/201584",
@@ -45189,7 +45250,11 @@
     "hacoolinkfinds/2567",
     "hacoolinkfinds/2568",
     "hacoolinkfinds/2569",
-    "hacoolinkfinds/2570"
+    "hacoolinkfinds/2570",
+    "hacoolinkfinds/2571",
+    "hacoolinkfinds/2572",
+    "hacoolinkfinds/2573",
+    "hacoolinkfinds/2574"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/513919",
@@ -45543,7 +45608,8 @@
     "hacooeu/29003",
     "hacooeu/29004",
     "hacooeu/29005",
-    "hacooeu/29006"
+    "hacooeu/29006",
+    "hacooeu/29007"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6869",
@@ -46000,7 +46066,8 @@
    "tg:daubuyfinds",
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfans_official_channel",
-   "tg:enlaces_hacoo"
+   "tg:enlaces_hacoo",
+   "tg:hacoouk"
   ]
  }
 }
