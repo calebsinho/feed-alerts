@@ -2719,14 +2719,22 @@
    "usd": 5.8,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Trendy Camiseta Amiri",
+   "link": "https://t.me/DavidTheTester/2346",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.83,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1798285819.3023612,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798285819.3023612,
   "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798286297.202393,
   "txt:apple airpods max jbl sony xm4 xm5|price11.08€": 1798286297.202393,
   "item:weidian:7739507462": 1798286498.6720653,
@@ -2751,7 +2759,8 @@
   "txt:corteiz longsleeve|price6.9$": 1798289032.798134,
   "txt:chic calcetines ralph lauren|chiccalcetinesralphlaurenrlcalcetines,rlsox,calcetinesrl,ral": 1798289032.798134,
   "item:weidian:7936079152": 1798289032.798134,
-  "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798289032.798134
+  "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798289032.798134,
+  "txt:trendy camiseta amiri|trendycamisetaamiricamisaamiri,amiritee,camisetaestampada,te": 1798289420.5164306
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42284,7 +42293,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 234,
+ "yupoo_cursor": 128,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
