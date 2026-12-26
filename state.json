@@ -3709,12 +3709,24 @@
    "usd": 32.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "AirPods 5",
+   "link": "https://t.me/hoobuyfinds5/54850",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:airpods 5|price9$": 1798320621.2713435
+ },
  "last_summary": "2026-12-25",
  "yupoo": {
   "775180006": {
@@ -43372,8 +43384,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 27,
- "tandas": {},
+ "yupoo_cursor": 205,
+ "tandas": {
+  "airpods": [
+   {
+    "start": 1798320621.2713435,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-26",
   "src": {
@@ -45755,7 +45777,8 @@
     "hacooeu/29008",
     "hacooeu/29009",
     "hacooeu/29010",
-    "hacooeu/29011"
+    "hacooeu/29011",
+    "hacooeu/29012"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6869",
