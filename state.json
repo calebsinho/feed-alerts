@@ -3579,15 +3579,42 @@
    "usd": 12.7,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174975",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.78,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174977",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.46,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/174978",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.06,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7936255946": 1798308714.0706406,
-  "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798308714.0706406,
-  "txt:apple 4  apple 4 i tambien vale para android |apple4€itambienvaleparaandroid": 1798308714.0706406,
   "item:weidian:7923182721": 1798312224.6825814,
   "txt:zalerxfinds|price12.95€": 1798312224.6825814,
   "item:weidian:7923140765": 1798312224.6825814,
@@ -3597,7 +3624,13 @@
   "item:weidian:7923212535": 1798312224.6825814,
   "txt:zalerxfinds|price7.86€": 1798312224.6825814,
   "item:weidian:7923106765": 1798312224.6825814,
-  "txt:zalerxfinds|price11.87€": 1798312224.6825814
+  "txt:zalerxfinds|price11.87€": 1798312224.6825814,
+  "item:weidian:7926162706": 1798312816.9601736,
+  "txt:zalerxfinds|price6.34€": 1798312816.9601736,
+  "item:weidian:7926204522": 1798312816.9601736,
+  "txt:zalerxfinds|price6.97€": 1798312816.9601736,
+  "item:weidian:7923206437": 1798312816.9601736,
+  "txt:zalerxfinds|price8.47€": 1798312816.9601736
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -43256,7 +43289,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 59,
+ "yupoo_cursor": 20,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
