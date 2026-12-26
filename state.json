@@ -2689,6 +2689,36 @@
    "usd": 15.62,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Corteiz Longsleeve",
+   "link": "https://t.me/usfanseu/203209",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Calcetines Ralph Lauren",
+   "link": "https://t.me/canfansoopbuy/7510",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.24,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68354",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.8,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2716,7 +2746,12 @@
   "item:weidian:7931014065": 1798288220.3577895,
   "txt:louis vuitton lv gucci prada goyard designer card holder lanyard id badge holder neck strap wallet up to 20 off|price$5.10": 1798288220.3577895,
   "item:weidian:7769072995": 1798288820.0494697,
-  "txt:balenciaga backpack|price14.6€": 1798288820.0494697
+  "txt:balenciaga backpack|price14.6€": 1798288820.0494697,
+  "item:weidian:7908585334": 1798289032.798134,
+  "txt:corteiz longsleeve|price6.9$": 1798289032.798134,
+  "txt:chic calcetines ralph lauren|chiccalcetinesralphlaurenrlcalcetines,rlsox,calcetinesrl,ral": 1798289032.798134,
+  "item:weidian:7936079152": 1798289032.798134,
+  "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798289032.798134
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42249,7 +42284,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 166,
+ "yupoo_cursor": 234,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -44027,7 +44062,8 @@
     "daubuyfinds/139457",
     "daubuyfinds/139466",
     "daubuyfinds/139467",
-    "daubuyfinds/139468"
+    "daubuyfinds/139468",
+    "daubuyfinds/139473"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -44038,7 +44074,8 @@
     "hipobuyfindsesp/112726",
     "hipobuyfindsesp/112730",
     "hipobuyfindsesp/112734",
-    "hipobuyfindsesp/112741"
+    "hipobuyfindsesp/112741",
+    "hipobuyfindsesp/112742"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/262762",
