@@ -2835,14 +2835,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7769072995": 1798288820.0494697,
-  "txt:balenciaga backpack|price14.6€": 1798288820.0494697,
-  "item:weidian:7908585334": 1798289032.798134,
-  "txt:corteiz longsleeve|price6.9$": 1798289032.798134,
-  "txt:chic calcetines ralph lauren|chiccalcetinesralphlaurenrlcalcetines,rlsox,calcetinesrl,ral": 1798289032.798134,
-  "item:weidian:7936079152": 1798289032.798134,
-  "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798289032.798134,
-  "txt:trendy camiseta amiri|trendycamisetaamiricamisaamiri,amiritee,camisetaestampada,te": 1798289420.5164306,
   "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798290026.7082226,
   "item:weidian:7851740857": 1798290617.3776572,
   "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods offer price 2 usfans link kakobuy li|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1798290617.3776572,
@@ -8077,6 +8069,9 @@
     "249059484",
     "81533869",
     "86381703",
+    "268303736",
+    "268303729",
+    "268303726",
     "268301677",
     "268301667",
     "268301662",
@@ -8097,9 +8092,6 @@
     "268301502",
     "268292977",
     "268292972",
-    "268292966",
-    "268292961",
-    "268292958",
     "267972327",
     "267972267",
     "268161441",
@@ -8146,6 +8138,9 @@
     "264703642",
     "264703638",
     "264703633",
+    "268292966",
+    "268292961",
+    "268292958",
     "268292953",
     "268292950",
     "268292945",
@@ -8343,10 +8338,7 @@
     "250943037",
     "250943031",
     "267236790",
-    "267236785",
-    "267397286",
-    "258293197",
-    "258293192"
+    "267236785"
    ],
    "init": true,
    "cats_done": [
@@ -42394,7 +42386,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 137,
+ "yupoo_cursor": 76,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
