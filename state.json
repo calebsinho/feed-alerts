@@ -2579,18 +2579,32 @@
    "usd": 14.44,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Cadena Cristal Mujer",
+   "link": "https://t.me/hacoolinkfinds/2564",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.64,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "APPLE AirPods/ Max/JBL/Sony xm4 xm5",
+   "link": "https://t.me/daubuyfinds/139467",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.86,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7237383905": 1798282228.6541147,
-  "txt:stone island bag|price6.88$": 1798282228.6541147,
-  "txt:louis vuitton lv x nigo pochette voyage mm dopp kit toiletry bathroom clutch envelope daily pouch aerogram takeoff messenger handbags bags wallet ca|louisvuittonlvxnigopochettevoyagemmdoppkittoiletrybathroomcl": 1798282441.4418676,
-  "txt:moncler fendi gucci dior prada coach lv louis vuitton nike dolce gabbana d g boss dior casablanca tracksuit set full zip stand collar track jacket a|monclerfendiguccidiorpradacoachlvlouisvuittonnikedolcegabban": 1798282441.4418676,
-  "txt:lv scarves knitted hats|lvscarvesknittedhats7€lienlovegobuycreeruncompteicipouravoir": 1798282441.4418676,
-  "txt:lv goyard gy gucci gg ysl wallets card holders handbags travel bags organizers cosmetic bags shoulder bags crossbody bags waist bags chest bags bag pr|lvgoyardgygucciggyslwalletscardholdershandbagstravelbagsorga": 1798282441.4418676,
   "txt:community hauls|communityhaulshauls1bapetee€12.322corteizshorts€8.553nikeair": 1798282825.659007,
   "txt:community hauls|communityhaulshauls1playtee€11.462ralphlaurenshorts€11.463as": 1798282825.659007,
   "txt:community hauls|communityhaulshauls1nikexbrasiljerseytee€10.002chromeheartje": 1798282825.659007,
@@ -2601,7 +2615,9 @@
   "txt:van cleef arpels bracelet|precio7.74€": 1798285216.874198,
   "txt:corteiz  articulo corteiz tracksuit hoodie pants precio 10 89 usfans link resuelve tus dudas consigue tu cupon del 40 |precio10.89€": 1798285216.874198,
   "item:weidian:7920993049": 1798285819.3023612,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798285819.3023612
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798285819.3023612,
+  "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798286297.202393,
+  "txt:apple airpods max jbl sony xm4 xm5|price11.08€": 1798286297.202393
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -30656,6 +30672,7 @@
     "209279874",
     "199681249",
     "200714657",
+    "268290910",
     "268284682",
     "268283881",
     "267180801",
@@ -30678,7 +30695,6 @@
     "267058129",
     "267057781",
     "267057495",
-    "267057238",
     "263749323",
     "263749304",
     "263749300",
@@ -30702,6 +30718,7 @@
     "263749096",
     "263749090",
     "263749080",
+    "267057238",
     "267056933",
     "267056575",
     "267056233",
@@ -42128,8 +42145,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 59,
- "tandas": {},
+ "yupoo_cursor": 207,
+ "tandas": {
+  "apple airpods/ max/jbl/sony": [
+   {
+    "start": 1798286297.202393,
+    "first": "4",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-26",
   "src": {
@@ -42859,7 +42886,9 @@
     "repplug1/888824",
     "repplug1/888830",
     "repplug1/888831",
-    "repplug1/888832"
+    "repplug1/888832",
+    "repplug1/888833",
+    "repplug1/888834"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/426266",
@@ -43470,7 +43499,9 @@
     "Cnfansofficial/201652",
     "Cnfansofficial/201655",
     "Cnfansofficial/201658",
-    "Cnfansofficial/201662"
+    "Cnfansofficial/201662",
+    "Cnfansofficial/201666",
+    "Cnfansofficial/201670"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:249642460",
@@ -43886,7 +43917,8 @@
     "daubuyfinds/139450",
     "daubuyfinds/139451",
     "daubuyfinds/139457",
-    "daubuyfinds/139466"
+    "daubuyfinds/139466",
+    "daubuyfinds/139467"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -43895,7 +43927,8 @@
     "hipobuyfindsesp/112719",
     "hipobuyfindsesp/112720",
     "hipobuyfindsesp/112726",
-    "hipobuyfindsesp/112730"
+    "hipobuyfindsesp/112730",
+    "hipobuyfindsesp/112734"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/262762",
@@ -44104,7 +44137,8 @@
    ],
    "yupoo:pandavault": [
     "yupoo:pandavault:268283881",
-    "yupoo:pandavault:268284682"
+    "yupoo:pandavault:268284682",
+    "yupoo:pandavault:268290910"
    ],
    "tg:saramarthacoolinks": [
     "SaramartHacooLinks/13801",
@@ -44135,7 +44169,26 @@
     "hacooi/4733",
     "hacooi/4734",
     "hacooi/4735",
-    "hacooi/4736"
+    "hacooi/4736",
+    "hacooi/4737",
+    "hacooi/4738",
+    "hacooi/4739",
+    "hacooi/4740",
+    "hacooi/4741",
+    "hacooi/4742",
+    "hacooi/4743",
+    "hacooi/4744",
+    "hacooi/4745",
+    "hacooi/4746",
+    "hacooi/4747",
+    "hacooi/4748",
+    "hacooi/4749",
+    "hacooi/4750",
+    "hacooi/4751",
+    "hacooi/4752",
+    "hacooi/4753",
+    "hacooi/4754",
+    "hacooi/4755"
    ],
    "yupoo:repsunofficial": [
     "yupoo:repsunofficial:268290449"
@@ -44252,7 +44305,9 @@
    "tg:happycnfansabc",
    "tg:alphafinds",
    "tg:cnfansfranca",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:cnfansofficial",
+   "tg:hacooi"
   ]
  }
 }
