@@ -3719,13 +3719,24 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "APPLE —-> 4€",
+   "link": "https://t.me/hacooesp/47893",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:airpods 5|price9$": 1798320621.2713435
+  "txt:airpods 5|price9$": 1798320621.2713435,
+  "txt:apple 4  apple 4 i tambien vale para android |apple4€itambienvaleparaandroid": 1798321970.7720547
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -43384,7 +43395,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 111,
+ "yupoo_cursor": 206,
  "tandas": {
   "airpods": [
    {
@@ -46113,6 +46124,28 @@
     "hacoolinkssesp/8091",
     "hacoolinkssesp/8092",
     "hacoolinkssesp/8093"
+   ],
+   "tg:saramartlinkhacoo": [
+    "saramartlinkhacoo/51541",
+    "saramartlinkhacoo/51542",
+    "saramartlinkhacoo/51543",
+    "saramartlinkhacoo/51544",
+    "saramartlinkhacoo/51545",
+    "saramartlinkhacoo/51546",
+    "saramartlinkhacoo/51547",
+    "saramartlinkhacoo/51548",
+    "saramartlinkhacoo/51549",
+    "saramartlinkhacoo/51550",
+    "saramartlinkhacoo/51551",
+    "saramartlinkhacoo/51552",
+    "saramartlinkhacoo/51553",
+    "saramartlinkhacoo/51554",
+    "saramartlinkhacoo/51555",
+    "saramartlinkhacoo/51556",
+    "saramartlinkhacoo/51557",
+    "saramartlinkhacoo/51558",
+    "saramartlinkhacoo/51559",
+    "saramartlinkhacoo/51560"
    ]
   },
   "sent": [
