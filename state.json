@@ -1009,6 +1009,16 @@
    "usd": 9.09,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "27-28 Player PSG Third Away Kit S-3XL Cheap Football Jersey Wholesale Yupoo",
+   "link": "https://nicejerseyshop.x.yupoo.com/albums/268250747?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": true,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1040,7 +1050,8 @@
   "item:weidian:7392860452": 1798263624.7972884,
   "txt:dior hoodie sweatshirt 27 styles|price20€": 1798263624.7972884,
   "item:weidian:7390141495": 1798263624.7972884,
-  "txt:nike bag|price8.5€": 1798263624.7972884
+  "txt:nike bag|price8.5€": 1798263624.7972884,
+  "txt:27 28 player psg third away kit s 3xl cheap football jersey wholesale yupoo|2728playerpsgthirdawaykits3xlcheapfootballjerseywholesaleyup": 1798264218.032081
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -27960,6 +27971,7 @@
     "172853173",
     "172853170",
     "172853169",
+    "268250747",
     "266777404",
     "266777078",
     "266776918",
@@ -32956,6 +32968,8 @@
     "264357083",
     "264357038",
     "264357017",
+    "264356880",
+    "264356837",
     "264356754",
     "264356727",
     "264355332",
@@ -40383,7 +40397,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 101,
+ "yupoo_cursor": 207,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -40516,7 +40530,8 @@
     "oopbuysheets/354494",
     "oopbuysheets/354504",
     "oopbuysheets/354508",
-    "oopbuysheets/354513"
+    "oopbuysheets/354513",
+    "oopbuysheets/354520"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268014042",
@@ -40559,7 +40574,9 @@
     "RepCN/292846",
     "RepCN/292852",
     "RepCN/292858",
-    "RepCN/292864"
+    "RepCN/292864",
+    "RepCN/292870",
+    "RepCN/292876"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/720189",
@@ -40810,7 +40827,8 @@
     "oopbuy/314931",
     "oopbuy/314937",
     "oopbuy/314943",
-    "oopbuy/314949"
+    "oopbuy/314949",
+    "oopbuy/314955"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/327148",
@@ -40828,7 +40846,8 @@
     "kakobuy_officials/327191",
     "kakobuy_officials/327195",
     "kakobuy_officials/327198",
-    "kakobuy_officials/327202"
+    "kakobuy_officials/327202",
+    "kakobuy_officials/327205"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/478001",
@@ -40882,7 +40901,9 @@
     "hoobuy/254684",
     "hoobuy/254690",
     "hoobuy/254696",
-    "hoobuy/254702"
+    "hoobuy/254702",
+    "hoobuy/254708",
+    "hoobuy/254714"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/890264",
@@ -41096,7 +41117,8 @@
     "pandabuyvip/426302",
     "pandabuyvip/426305",
     "pandabuyvip/426308",
-    "pandabuyvip/426311"
+    "pandabuyvip/426311",
+    "pandabuyvip/426314"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248813",
@@ -41217,7 +41239,9 @@
     "yupoo:steven-1989:264354781",
     "yupoo:steven-1989:264355028",
     "yupoo:steven-1989:264356727",
-    "yupoo:steven-1989:264356754"
+    "yupoo:steven-1989:264356754",
+    "yupoo:steven-1989:264356837",
+    "yupoo:steven-1989:264356880"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43914",
@@ -41265,6 +41289,9 @@
     "HappycnfansABC/1815762",
     "HappycnfansABC/1815763",
     "HappycnfansABC/1815764"
+   ],
+   "yupoo:nicejerseyshop": [
+    "yupoo:nicejerseyshop:268250747"
    ]
   },
   "sent": [
@@ -41289,7 +41316,8 @@
    "tg:canfansoopbuy",
    "tg:davidthetester",
    "tg:findslovegobuyy97",
-   "tg:cnfans_csgg"
+   "tg:cnfans_csgg",
+   "yupoo:nicejerseyshop"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -41312,7 +41340,10 @@
    "tg:cnfans_hoobuy_find",
    "tg:fashionrepsfind",
    "tg:cncnfansnet",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:repcn",
+   "tg:oopbuy",
+   "tg:hoobuy"
   ]
  }
 }
