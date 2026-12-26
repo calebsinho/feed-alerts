@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Xiaomi Note 17 Pro Max",
     "tienda": "Naldo",
-    "precio_ahora": 1399999,
+    "precio_ahora": 1199999,
     "precio_antes": 2299999,
-    "pct": 39,
+    "pct": 48,
     "foto": "https://naldoar.vteximg.com.br/arquivos/ids/243607/1.jpg?v=639286155795570000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

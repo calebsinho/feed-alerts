@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Lavarropas Drean 5 kg",
     "tienda": "Naldo",
-    "precio_ahora": 207999,
+    "precio_ahora": 214999,
     "precio_antes": 399999,
-    "pct": 48,
+    "pct": 46,
     "foto": "https://naldoar.vteximg.com.br/arquivos/ids/209882/A-LRDR56SB0-1.jpg?v=639044463575170000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

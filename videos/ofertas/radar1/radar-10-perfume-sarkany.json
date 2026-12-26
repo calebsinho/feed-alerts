@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Perfume Sarkany Why Not",
     "tienda": "Farmacity",
-    "precio_ahora": 33793,
+    "precio_ahora": 38992,
     "precio_antes": 51990,
-    "pct": 35,
+    "pct": 25,
     "foto": "radar/foto-perfume-sarkany.jpg"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

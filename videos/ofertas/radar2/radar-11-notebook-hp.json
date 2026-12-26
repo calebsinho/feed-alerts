@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Notebook HP 15 Ryzen 5",
     "tienda": "Carrefour",
-    "precio_ahora": 1339999,
-    "precio_antes": 2999999,
-    "pct": 55,
+    "precio_ahora": 1549999,
+    "precio_antes": 1899999,
+    "pct": 18,
     "foto": "https://carrefourar.vteximg.com.br/arquivos/ids/975146/image-5e4dd0c826074091859f96a87dc3ff48.jpg?v=639288756084430000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

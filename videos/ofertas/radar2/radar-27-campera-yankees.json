@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Campera MLB New York Yankees",
     "tienda": "Grid",
-    "precio_ahora": 74999,
+    "precio_ahora": 82499,
     "precio_antes": 164999,
-    "pct": 55,
+    "pct": 50,
     "foto": "https://essential.vteximg.com.br/arquivos/ids/3202584/046-0273_1.jpg.jpg?v=639160225490530000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

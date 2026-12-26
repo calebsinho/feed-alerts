@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Campera Asics Road Lite",
     "tienda": "Sporting",
-    "precio_ahora": 70999,
-    "precio_antes": 179900,
+    "precio_ahora": 66999,
+    "precio_antes": 169900,
     "pct": 61,
     "foto": "https://sporting.vteximg.com.br/arquivos/ids/3370438/2011D358001-000-1.jpg?v=639288754397770000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

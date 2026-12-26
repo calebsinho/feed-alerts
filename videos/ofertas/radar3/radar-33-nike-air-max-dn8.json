@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Zapatillas Nike Air Max DN8",
     "tienda": "Grid",
-    "precio_ahora": 199999,
+    "precio_ahora": 224999,
     "precio_antes": 449999,
-    "pct": 56,
+    "pct": 50,
     "foto": "https://essential.vteximg.com.br/arquivos/ids/1692128/328-0498_1.jpg?v=638905188745030000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,

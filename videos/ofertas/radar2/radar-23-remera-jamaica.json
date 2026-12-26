@@ -12,12 +12,12 @@
   "producto": {
     "nombre": "Remera Adidas Jamaica Bob Marley",
     "tienda": "Grid",
-    "precio_ahora": 87999,
+    "precio_ahora": 139999,
     "precio_antes": 219999,
-    "pct": 60,
+    "pct": 36,
     "foto": "https://essential.vteximg.com.br/arquivos/ids/2580000/266-5494_1.jpg?v=639088408518530000"
   },
-  "fecha_precios": "30/11",
+  "fecha_precios": "26/12",
   "partes": [
     {
       "t0": 0.15,
