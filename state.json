@@ -3049,29 +3049,22 @@
    "usd": 23.77,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Jordan 1 Low x Travis Scott",
+   "link": "https://t.me/mensinspo/10183",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7921960283": 1798293623.597446,
-  "txt:essentials fear of god ess set hoodie trousers sweatshirt suit pants|price$9.56": 1798293623.597446,
-  "item:weidian:7921866787": 1798293623.597446,
-  "txt:ralph lauren suit|price$11.83": 1798293623.597446,
-  "item:weidian:7924954880": 1798293623.597446,
-  "txt:dior down jackets dior down vest dior sweater|price$16.38": 1798293623.597446,
-  "item:weidian:7924911324": 1798293623.597446,
-  "txt:lacoste tracksuit hoodie|price$9.82": 1798293623.597446,
-  "txt:ysl saint laurent ami lv louis vuitton stone island ralph lauren moncler saint alexander prada celine burberry gucci cb cole bux|price11.25€": 1798293623.597446,
-  "item:weidian:7904548087": 1798293623.597446,
-  "txt:ralph lauren sweater|price$12.93": 1798293623.597446,
-  "item:weidian:7907586184": 1798293623.597446,
-  "txt:numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes|price$20.63": 1798293623.597446,
-  "item:weidian:7904476815": 1798293623.597446,
-  "txt:balenciaga sweatshirt hoodie|price$13.95": 1798293623.597446,
-  "item:weidian:7904603787": 1798293623.597446,
-  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$9.28": 1798293623.597446,
   "item:weidian:7657856527": 1798294817.105258,
   "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|yslsaintlaurentcbcolebuxtondioramistudiossweaterhoodiecssbuy": 1798294817.105258,
   "item:weidian:7703490614": 1798294817.105258,
@@ -3092,7 +3085,8 @@
   "txt:goyard wallet card pack storage bag travel bag 40 styles|price8.68€": 1798296619.670402,
   "item:weidian:7810981771": 1798296619.670402,
   "txt:159 systemi sailor knit polo white black|¥159systemisailorknitpolowhiteblackspecialdiscountlimitedsto": 1798296619.670402,
-  "txt:159 systemi sailor knit polo navy|¥159systemisailorknitpolonavyspecialdiscountlimitedstock": 1798296619.670402
+  "txt:159 systemi sailor knit polo navy|¥159systemisailorknitpolonavyspecialdiscountlimitedstock": 1798296619.670402,
+  "txt:jordan 1 low x travis scott|jordan1lowxtravisscottbackinstock15colorshacooyepexpress": 1798297223.997227
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42633,7 +42627,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 81,
+ "yupoo_cursor": 176,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43372,7 +43366,9 @@
     "repplug1/888837",
     "repplug1/888838",
     "repplug1/888839",
-    "repplug1/888840"
+    "repplug1/888840",
+    "repplug1/888849",
+    "repplug1/888850"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/426266",
@@ -43770,7 +43766,8 @@
     "JEWELRY_REPLICA/5172",
     "JEWELRY_REPLICA/5173",
     "JEWELRY_REPLICA/5174",
-    "JEWELRY_REPLICA/5177"
+    "JEWELRY_REPLICA/5177",
+    "JEWELRY_REPLICA/5178"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/345881",
@@ -44185,7 +44182,8 @@
     "enlaces_hacoo/39150",
     "enlaces_hacoo/39151",
     "enlaces_hacoo/39156",
-    "enlaces_hacoo/39161"
+    "enlaces_hacoo/39161",
+    "enlaces_hacoo/39162"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
@@ -44695,7 +44693,13 @@
     "haulvault/1484435",
     "haulvault/1484438",
     "haulvault/1484443",
-    "haulvault/1484446"
+    "haulvault/1484446",
+    "haulvault/1484476",
+    "haulvault/1484480",
+    "haulvault/1484484",
+    "haulvault/1484486",
+    "haulvault/1484489",
+    "haulvault/1484494"
    ],
    "yupoo:hotclubjersey": [
     "yupoo:hotclubjersey:268264565",
@@ -44942,7 +44946,9 @@
     "mensinspo/10177",
     "mensinspo/10179",
     "mensinspo/10180",
-    "mensinspo/10181"
+    "mensinspo/10181",
+    "mensinspo/10182",
+    "mensinspo/10183"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/178621",
@@ -44952,6 +44958,9 @@
     "yupoo:hotdog-official:246832880",
     "yupoo:hotdog-official:268309013",
     "yupoo:hotdog-official:268310151"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/323177"
    ]
   },
   "sent": [
@@ -45012,7 +45021,8 @@
    "tg:bestusfansfind",
    "tg:haulvault",
    "tg:cnfansssfinds",
-   "yupoo:hotdog-official"
+   "yupoo:hotdog-official",
+   "tg:mensinspo"
   ],
   "blocked": [
    "tg:cnbuyfinds",
