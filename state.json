@@ -2679,14 +2679,22 @@
    "usd": 5.1,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Balenciaga backpack",
+   "link": "https://t.me/hoobuyofficial/248888",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.62,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:van cleef arpels bracelet|precio7.74€": 1798285216.874198,
-  "txt:corteiz  articulo corteiz tracksuit hoodie pants precio 10 89 usfans link resuelve tus dudas consigue tu cupon del 40 |precio10.89€": 1798285216.874198,
   "item:weidian:7920993049": 1798285819.3023612,
   "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798285819.3023612,
   "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798286297.202393,
@@ -2706,7 +2714,9 @@
   "item:weidian:7489290287": 1798287019.657607,
   "txt:hellstar hoodie|price$11.53": 1798287019.657607,
   "item:weidian:7931014065": 1798288220.3577895,
-  "txt:louis vuitton lv gucci prada goyard designer card holder lanyard id badge holder neck strap wallet up to 20 off|price$5.10": 1798288220.3577895
+  "txt:louis vuitton lv gucci prada goyard designer card holder lanyard id badge holder neck strap wallet up to 20 off|price$5.10": 1798288220.3577895,
+  "item:weidian:7769072995": 1798288820.0494697,
+  "txt:balenciaga backpack|price14.6€": 1798288820.0494697
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -19373,6 +19383,7 @@
     "239084525",
     "263383494",
     "239084524",
+    "268295036",
     "268293200",
     "267687538",
     "267084002",
@@ -19584,6 +19595,7 @@
     "249246657",
     "249243364",
     "249244464",
+    "268294857",
     "268292981",
     "264804806",
     "264805549",
@@ -19606,7 +19618,6 @@
     "251112952",
     "263211608",
     "258018751",
-    "253839363",
     "249106922",
     "249106503",
     "249106634",
@@ -19627,6 +19638,7 @@
     "251815120",
     "251813749",
     "251362920",
+    "253839363",
     "249226966",
     "266134710",
     "266134606",
@@ -42237,7 +42249,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 22,
+ "yupoo_cursor": 166,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -44236,7 +44248,8 @@
     "yupoo:eaglerep:251112952",
     "yupoo:eaglerep:256670640",
     "yupoo:eaglerep:256912478",
-    "yupoo:eaglerep:268292981"
+    "yupoo:eaglerep:268292981",
+    "yupoo:eaglerep:268294857"
    ],
    "yupoo:pandavault": [
     "yupoo:pandavault:268283881",
@@ -44336,7 +44349,8 @@
     "yupoo:jinlaifu888:268292945"
    ],
    "yupoo:dragonrep333": [
-    "yupoo:dragonrep333:268293200"
+    "yupoo:dragonrep333:268293200",
+    "yupoo:dragonrep333:268295036"
    ]
   },
   "sent": [
