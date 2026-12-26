@@ -3019,6 +3019,36 @@
    "usd": 2.64,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Goyard Wallet\\Card Pack\\Storage Bag\\Travel Bag （40+ Styles）",
+   "link": "https://t.me/daubuyfinds/139503",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💥¥159（Systemi* Sailor Knit Polo｜white/black）",
+   "link": "https://hotdog-official.x.yupoo.com/albums/246832880?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.77,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💥¥159（Systemi* Sailor Knit Polo｜Navy）",
+   "link": "https://hotdog-official.x.yupoo.com/albums/268309013?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.77,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3058,7 +3088,11 @@
   "txt:corteiz  articulo corteiz tracksuit hoodie pants precio 10 89 usfans link resuelve tus dudas consigue tu cupon del 40 |precio10.89€": 1798296016.8890605,
   "item:weidian:7870115256": 1798296016.8890605,
   "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798296016.8890605,
-  "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798296217.4355628
+  "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798296217.4355628,
+  "txt:goyard wallet card pack storage bag travel bag 40 styles|price8.68€": 1798296619.670402,
+  "item:weidian:7810981771": 1798296619.670402,
+  "txt:159 systemi sailor knit polo white black|¥159systemisailorknitpolowhiteblackspecialdiscountlimitedsto": 1798296619.670402,
+  "txt:159 systemi sailor knit polo navy|¥159systemisailorknitpolonavyspecialdiscountlimitedstock": 1798296619.670402
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -7982,6 +8016,8 @@
     "239944012",
     "244579022",
     "244578971",
+    "268309013",
+    "246832880",
     "257145352",
     "244579075",
     "247809496",
@@ -8089,8 +8125,6 @@
     "150112893",
     "150113308",
     "188986160",
-    "178408771",
-    "188596871",
     "258204558",
     "263070142",
     "133137577",
@@ -8102,6 +8136,7 @@
     "199156950",
     "244872484",
     "161451571",
+    "268310151",
     "267690366",
     "267690195",
     "267443084",
@@ -8158,6 +8193,8 @@
     "246834141",
     "246834000",
     "246833838",
+    "178408771",
+    "188596871",
     "266802235",
     "266469772",
     "264500590",
@@ -42596,7 +42633,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 81,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43732,7 +43769,8 @@
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5172",
     "JEWELRY_REPLICA/5173",
-    "JEWELRY_REPLICA/5174"
+    "JEWELRY_REPLICA/5174",
+    "JEWELRY_REPLICA/5177"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/345881",
@@ -44146,7 +44184,8 @@
     "enlaces_hacoo/39149",
     "enlaces_hacoo/39150",
     "enlaces_hacoo/39151",
-    "enlaces_hacoo/39156"
+    "enlaces_hacoo/39156",
+    "enlaces_hacoo/39161"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
@@ -44439,7 +44478,8 @@
     "daubuyfinds/139479",
     "daubuyfinds/139483",
     "daubuyfinds/139489",
-    "daubuyfinds/139498"
+    "daubuyfinds/139498",
+    "daubuyfinds/139503"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -44455,7 +44495,8 @@
     "hipobuyfindsesp/112748",
     "hipobuyfindsesp/112754",
     "hipobuyfindsesp/112762",
-    "hipobuyfindsesp/112768"
+    "hipobuyfindsesp/112768",
+    "hipobuyfindsesp/112769"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/262762",
@@ -44902,6 +44943,15 @@
     "mensinspo/10179",
     "mensinspo/10180",
     "mensinspo/10181"
+   ],
+   "tg:designer_outlet_uk_stock": [
+    "Designer_Outlet_UK_Stock/178621",
+    "Designer_Outlet_UK_Stock/178627"
+   ],
+   "yupoo:hotdog-official": [
+    "yupoo:hotdog-official:246832880",
+    "yupoo:hotdog-official:268309013",
+    "yupoo:hotdog-official:268310151"
    ]
   },
   "sent": [
@@ -44961,7 +45011,8 @@
    "tg:kakobuyfinds",
    "tg:bestusfansfind",
    "tg:haulvault",
-   "tg:cnfansssfinds"
+   "tg:cnfansssfinds",
+   "yupoo:hotdog-official"
   ],
   "blocked": [
    "tg:cnbuyfinds",
