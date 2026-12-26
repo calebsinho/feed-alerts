@@ -1269,14 +1269,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "YSL Saint Laurent/CB Cole Buxton/Dior/AMI/Studios sweater hoodie",
+   "link": "https://t.me/hoobuyfindsw/820358",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1798266622.05591,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798266622.05591,
   "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1798267219.7899728,
   "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798267219.7899728,
   "txt:moncler  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |pricecny13415.34$": 1798267219.7899728,
@@ -1304,7 +1312,9 @@
   "txt:nike socks|price$1.05": 1798269617.2591193,
   "item:weidian:7482094106": 1798269617.2591193,
   "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798269617.2591193,
-  "txt:下架im2081 355 男款羽绒服 s xxl 380|im2081355sxxl380": 1798269617.2591193
+  "txt:下架im2081 355 男款羽绒服 s xxl 380|im2081355sxxl380": 1798269617.2591193,
+  "item:weidian:7467900509": 1798270222.686464,
+  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1798270222.686464
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -19149,6 +19159,8 @@
     "261057379",
     "261055712",
     "142158084",
+    "268262603",
+    "268262260",
     "268174088",
     "268173018",
     "268171243",
@@ -33203,6 +33215,7 @@
     "267099495",
     "267099475",
     "267099454",
+    "267099379",
     "267099354",
     "267099338",
     "267099320",
@@ -35763,8 +35776,7 @@
     "205523826",
     "211499801",
     "214072735",
-    "268253907",
-    "268253912",
+    "268253897",
     "268253841",
     "268253834",
     "268238827",
@@ -35875,6 +35887,8 @@
     "241333888",
     "216136782",
     "241333812",
+    "268253907",
+    "268253912",
     "218683368",
     "241612572",
     "252111801",
@@ -35941,8 +35955,7 @@
     "243441400",
     "243639798",
     "243639905",
-    "243441413",
-    "245676842"
+    "243441413"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -40684,7 +40697,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 32,
+ "yupoo_cursor": 210,
  "tandas": {
   "下架im2081-355 男款羽绒服 s-xxl": [
    {
@@ -41578,7 +41591,8 @@
     "yupoo:steven-1989:267098793",
     "yupoo:steven-1989:267098836",
     "yupoo:steven-1989:267098913",
-    "yupoo:steven-1989:267099037"
+    "yupoo:steven-1989:267099037",
+    "yupoo:steven-1989:267099379"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/43914",
@@ -41805,6 +41819,10 @@
    ],
    "yupoo:spjy": [
     "yupoo:spjy:265607563"
+   ],
+   "yupoo:eskp": [
+    "yupoo:eskp:268262260",
+    "yupoo:eskp:268262603"
    ]
   },
   "sent": [
@@ -41867,7 +41885,8 @@
    "yupoo:victoria-reps",
    "tg:oopbuysheets",
    "tg:kakobuy_officials",
-   "tg:pandabuyvip"
+   "tg:pandabuyvip",
+   "yupoo:steven-1989"
   ]
  }
 }
