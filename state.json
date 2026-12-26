@@ -3009,14 +3009,22 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Cadena Cristal Mujer",
+   "link": "https://t.me/hacoolinkfinds/2564",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.64,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7290064110": 1798292419.8959804,
-  "txt:calvin klein briefs|calvinkleinbriefscssbuykakobuy5$highversiontopversion": 1798292419.8959804,
   "item:weidian:7921960283": 1798293623.597446,
   "txt:essentials fear of god ess set hoodie trousers sweatshirt suit pants|price$9.56": 1798293623.597446,
   "item:weidian:7921866787": 1798293623.597446,
@@ -3049,7 +3057,8 @@
   "txt:van cleef arpels bracelet|precio7.74€": 1798296016.8890605,
   "txt:corteiz  articulo corteiz tracksuit hoodie pants precio 10 89 usfans link resuelve tus dudas consigue tu cupon del 40 |precio10.89€": 1798296016.8890605,
   "item:weidian:7870115256": 1798296016.8890605,
-  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798296016.8890605
+  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798296016.8890605,
+  "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798296217.4355628
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42587,7 +42596,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 58,
+ "yupoo_cursor": 190,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -44136,7 +44145,8 @@
     "enlaces_hacoo/39148",
     "enlaces_hacoo/39149",
     "enlaces_hacoo/39150",
-    "enlaces_hacoo/39151"
+    "enlaces_hacoo/39151",
+    "enlaces_hacoo/39156"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
