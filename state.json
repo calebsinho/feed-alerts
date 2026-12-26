@@ -3609,6 +3609,46 @@
    "usd": 9.06,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ESSENTIALS  & Fear of God ESS Set / Hoodie/ trousers/ sweatshirt/ suit/ pants",
+   "link": "https://t.me/BestUSFansFIND/14641",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.56,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RALPH LAUREN Suit",
+   "link": "https://t.me/BestUSFansFIND/14651",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.83,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior down jackets Dior down vest DIOR sweater",
+   "link": "https://t.me/BestUSFansFIND/14659",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Lacoste Tracksuit Hoodie",
+   "link": "https://t.me/BestUSFansFIND/14660",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.82,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3630,7 +3670,15 @@
   "item:weidian:7926204522": 1798312816.9601736,
   "txt:zalerxfinds|price6.97€": 1798312816.9601736,
   "item:weidian:7923206437": 1798312816.9601736,
-  "txt:zalerxfinds|price8.47€": 1798312816.9601736
+  "txt:zalerxfinds|price8.47€": 1798312816.9601736,
+  "item:weidian:7921960283": 1798313383.1095343,
+  "txt:essentials fear of god ess set hoodie trousers sweatshirt suit pants|price$9.56": 1798313383.1095343,
+  "item:weidian:7921866787": 1798313383.1095343,
+  "txt:ralph lauren suit|price$11.83": 1798313383.1095343,
+  "item:weidian:7924954880": 1798313383.1095343,
+  "txt:dior down jackets dior down vest dior sweater|price$16.38": 1798313383.1095343,
+  "item:weidian:7924911324": 1798313383.1095343,
+  "txt:lacoste tracksuit hoodie|price$9.82": 1798313383.1095343
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -43289,7 +43337,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 20,
+ "yupoo_cursor": 174,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
