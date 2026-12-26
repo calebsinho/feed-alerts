@@ -3669,6 +3669,26 @@
    "usd": 5.64,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gafas Ray-Ban Clásicas",
+   "link": "https://t.me/canfansoopbuy/7517",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.98,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chaqueta Corta Ralph Lauren",
+   "link": "https://t.me/canfansoopbuy/7519",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.45,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3700,7 +3720,9 @@
   "item:weidian:7924911324": 1798313383.1095343,
   "txt:lacoste tracksuit hoodie|price$9.82": 1798313383.1095343,
   "txt:bolsa miu miu plisada|bolsamiumiuplisadamiumiu,bolsaplisada,bolsomiu,plisadomujer1": 1798314018.7732503,
-  "txt:bolsa portatil tendenza|bolsaportatiltendenzabolsaauriculares,monederosilicona,rhode": 1798314018.7732503
+  "txt:bolsa portatil tendenza|bolsaportatiltendenzabolsaauriculares,monederosilicona,rhode": 1798314018.7732503,
+  "txt:gafas ray ban clasicas|gafasraybanclasicasrayban,gafassol,537,gafas7.46€raybansungl": 1798314634.875371,
+  "txt:chaqueta corta ralph lauren|chaquetacortaralphlaurenrlropanino,camisetacorta,rlnino,ropa": 1798314634.875371
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -43359,7 +43381,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 20,
+ "yupoo_cursor": 175,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -45474,7 +45496,14 @@
     "canfansoopbuy/7510",
     "canfansoopbuy/7511",
     "canfansoopbuy/7512",
-    "canfansoopbuy/7513"
+    "canfansoopbuy/7513",
+    "canfansoopbuy/7514",
+    "canfansoopbuy/7515",
+    "canfansoopbuy/7516",
+    "canfansoopbuy/7517",
+    "canfansoopbuy/7518",
+    "canfansoopbuy/7519",
+    "canfansoopbuy/7520"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2344",
@@ -45720,7 +45749,8 @@
     "hacooeu/29004",
     "hacooeu/29005",
     "hacooeu/29006",
-    "hacooeu/29007"
+    "hacooeu/29007",
+    "hacooeu/29008"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6869",
