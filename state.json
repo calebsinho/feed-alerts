@@ -3509,6 +3509,26 @@
    "usd": 7.46,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/usfansitems/244",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.8,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "APPLE —-> 4€",
+   "link": "https://t.me/hacooesp/47893",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3518,7 +3538,10 @@
   "txt:jordan 1 low x travis scott|jordan1lowxtravisscottbackinstock15colorshacooyepexpress": 1798306845.2604656,
   "txt:airpods 5|price9$": 1798307418.0252388,
   "txt:supreme x the north face fleece jacket|supremexthenorthfacefleecejacketbackinstock2colors": 1798308033.9805596,
-  "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798308504.9364638
+  "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798308504.9364638,
+  "item:weidian:7936255946": 1798308714.0706406,
+  "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798308714.0706406,
+  "txt:apple 4  apple 4 i tambien vale para android |apple4€itambienvaleparaandroid": 1798308714.0706406
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -27615,7 +27638,7 @@
      "🔥Special offers🔥"
     ]
    ],
-   "cats_at": 1798221054.8879266,
+   "cats_at": 1798308734.467366,
    "seen": [
     "261186112",
     "252076777",
@@ -28001,7 +28024,7 @@
      "{Promotion products}"
     ]
    ],
-   "cats_at": 1798221054.8879266,
+   "cats_at": 1798308734.467366,
    "seen": [
     "174861079",
     "174860734",
@@ -29211,7 +29234,7 @@
      "Clearance"
     ]
    ],
-   "cats_at": 1798221054.8879266,
+   "cats_at": 1798308734.467366,
    "seen": [
     "239440914",
     "173520481",
@@ -33896,6 +33919,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268321646",
     "268321008",
     "268320933",
     "268320841",
@@ -33918,7 +33942,6 @@
     "268314875",
     "268314571",
     "268314237",
-    "268314027",
     "190833797",
     "183049891",
     "183049563",
@@ -33979,6 +34002,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268314027",
     "268313838",
     "268313588",
     "268313392",
@@ -34176,8 +34200,7 @@
     "267696805",
     "267696685",
     "267696508",
-    "267696321",
-    "267696176"
+    "267696321"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -37076,7 +37099,7 @@
      "【Y3】 Special Offer AJ1 OG Low Help"
     ]
    ],
-   "cats_at": 1798222239.271039,
+   "cats_at": 1798308734.467366,
    "seen": [
     "233857141",
     "267608067",
@@ -40674,7 +40697,7 @@
      "clothing-outlet-trade.x.yupoo.com | qiqiyg whatsap"
     ]
    ],
-   "cats_at": 1798221258.5032544,
+   "cats_at": 1798308734.467366,
    "seen": [
     "195945196",
     "195945095",
@@ -40730,7 +40753,7 @@
      "Factory special offer promotion"
     ]
    ],
-   "cats_at": 1798221258.5032544,
+   "cats_at": 1798308734.467366,
    "seen": [
     "268101332",
     "268101272",
@@ -41427,7 +41450,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1798221258.5032544,
+   "cats_at": 1798308734.467366,
    "seen": [
     "102196047",
     "102194949",
@@ -41796,7 +41819,7 @@
      "空军热卖配色选款低价头层36-45带半码"
     ]
    ],
-   "cats_at": 1798221258.5032544,
+   "cats_at": 1798308734.467366,
    "seen": [
     "137379408",
     "151391033",
@@ -42331,7 +42354,7 @@
      "Products on Special Offer"
     ]
    ],
-   "cats_at": 1798221645.9451363,
+   "cats_at": 1798308734.467366,
    "seen": [
     "238626059",
     "238626026",
@@ -43177,7 +43200,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 141,
+ "yupoo_cursor": 30,
  "tandas": {
   "airpods": [
    {
@@ -44566,7 +44589,8 @@
     "USFANS_OOPBUY_LITBUY/172252",
     "USFANS_OOPBUY_LITBUY/172256",
     "USFANS_OOPBUY_LITBUY/172257",
-    "USFANS_OOPBUY_LITBUY/172258"
+    "USFANS_OOPBUY_LITBUY/172258",
+    "USFANS_OOPBUY_LITBUY/172261"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157003",
@@ -44593,7 +44617,8 @@
     "CNFans_Official_Channel/157066",
     "CNFans_Official_Channel/157070",
     "CNFans_Official_Channel/157071",
-    "CNFans_Official_Channel/157072"
+    "CNFans_Official_Channel/157072",
+    "CNFans_Official_Channel/157075"
    ],
    "yupoo:andymade": [
     "yupoo:andymade:268257398"
@@ -45226,7 +45251,11 @@
     "hacooesp/47884",
     "hacooesp/47885",
     "hacooesp/47886",
-    "hacooesp/47887"
+    "hacooesp/47887",
+    "hacooesp/47888",
+    "hacooesp/47889",
+    "hacooesp/47890",
+    "hacooesp/47893"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268276768",
@@ -45892,7 +45921,8 @@
    "tg:usfansitems",
    "tg:hoobuy_links",
    "tg:cnfans_findsss",
-   "tg:hoobuyfinds5"
+   "tg:hoobuyfinds5",
+   "tg:hacooesp"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -45971,7 +46001,9 @@
    "tg:compartiendolinkshacoo",
    "yupoo:datangtrade",
    "tg:daubarfinds",
-   "tg:daubuyfinds"
+   "tg:daubuyfinds",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfans_official_channel"
   ]
  }
 }
