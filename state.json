@@ -3729,13 +3729,62 @@
    "usd": 6.38,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gafas Retro Miu",
+   "link": "https://t.me/hacoolinkfinds/2549",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gorra Patagonia Retro",
+   "link": "https://t.me/hacoolinkfinds/2551",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Camiseta Infantil Under Armour",
+   "link": "https://t.me/hacoolinkfinds/2553",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.38,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gafas Ray-Ban Clásicas",
+   "link": "https://t.me/DavidTheTester/2336",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.98,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Cómodo Gorro Lana Pareja",
+   "link": "https://t.me/DavidTheTester/2337",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.04,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chica camiseta stussy|chicacamisetastussycamisetastussy,stussy,stussytee,camiseta7": 1798240951.10327,
   "txt:chaqueta ugg invierno|chaquetaugginviernogorrougg,gorroinvierno,gorroviento,gorrom": 1798241422.2347863,
   "txt:comodas botas ugg|comodasbotasugguggbotas,botasinvierno,zapatosugg,calzadougg1": 1798241422.2347863,
   "txt:chic funda new face|chicfundanewfacefundamovil,newface,stoneisland,15pr3.18€braz": 1798244415.659014,
@@ -3751,7 +3800,12 @@
   "txt:deepfinds|price3.00€": 1798244415.659014,
   "txt:deepfinds|price8.70€": 1798244415.659014,
   "txt:deepfinds|price7.83€": 1798244415.659014,
-  "txt:blanca camiseta nino|blancacamisetaninocamisetanino,veranonino,algodonnino,miniga": 1798244415.659014
+  "txt:blanca camiseta nino|blancacamisetaninocamisetanino,veranonino,algodonnino,miniga": 1798244415.659014,
+  "txt:gafas retro miu|gafasretromiumiugafas,gafassol,transparentesmiu,gafasretro7.": 1798245018.4896805,
+  "txt:gorra patagonia retro|gorrapatagoniaretrogorrapatagonia,gorrapata,gorratrendy,gorr": 1798245018.4896805,
+  "txt:camiseta infantil under armour|camisetainfantilunderarmourcamisetanino,uainfantil,camisetav": 1798245018.4896805,
+  "txt:gafas ray ban clasicas|gafasraybanclasicasrayban537,gafassol537,raybansol,gafas5377": 1798245018.4896805,
+  "txt:comodo gorro lana pareja|comodogorrolanaparejacanadagoose,stoneisland,gorroinvierno,g": 1798245018.4896805
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -43059,7 +43113,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 96,
+ "yupoo_cursor": 8,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -44557,7 +44611,10 @@
     "hoobuyofficial/248746",
     "hoobuyofficial/248747",
     "hoobuyofficial/248752",
-    "hoobuyofficial/248753"
+    "hoobuyofficial/248753",
+    "hoobuyofficial/248774",
+    "hoobuyofficial/248777",
+    "hoobuyofficial/248779"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:267895798",
@@ -45050,7 +45107,14 @@
     "hacoofam/3839",
     "hacoofam/3840",
     "hacoofam/3841",
-    "hacoofam/3842"
+    "hacoofam/3842",
+    "hacoofam/3843",
+    "hacoofam/3844",
+    "hacoofam/3845",
+    "hacoofam/3846",
+    "hacoofam/3847",
+    "hacoofam/3848",
+    "hacoofam/3849"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1310295",
@@ -45295,7 +45359,17 @@
     "DavidTheTester/2328",
     "DavidTheTester/2329",
     "DavidTheTester/2330",
-    "DavidTheTester/2331"
+    "DavidTheTester/2331",
+    "DavidTheTester/2332",
+    "DavidTheTester/2333",
+    "DavidTheTester/2334",
+    "DavidTheTester/2335",
+    "DavidTheTester/2336",
+    "DavidTheTester/2337",
+    "DavidTheTester/2338",
+    "DavidTheTester/2339",
+    "DavidTheTester/2340",
+    "DavidTheTester/2341"
    ],
    "tg:alphafinds": [
     "AlphaFinds/445169",
@@ -46029,7 +46103,9 @@
    "tg:hacoouk",
    "tg:daubarfinds",
    "tg:enlaces_hacoo",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "tg:davidthetester",
+   "tg:hoobuyofficial"
   ]
  }
 }
