@@ -3649,6 +3649,26 @@
    "usd": 9.82,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Bolsa Miu Miu Plisada",
+   "link": "https://t.me/DavidTheTester/2352",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Bolsa Portátil Tendenza",
+   "link": "https://t.me/DavidTheTester/2354",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.64,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3678,7 +3698,9 @@
   "item:weidian:7924954880": 1798313383.1095343,
   "txt:dior down jackets dior down vest dior sweater|price$16.38": 1798313383.1095343,
   "item:weidian:7924911324": 1798313383.1095343,
-  "txt:lacoste tracksuit hoodie|price$9.82": 1798313383.1095343
+  "txt:lacoste tracksuit hoodie|price$9.82": 1798313383.1095343,
+  "txt:bolsa miu miu plisada|bolsamiumiuplisadamiumiu,bolsaplisada,bolsomiu,plisadomujer1": 1798314018.7732503,
+  "txt:bolsa portatil tendenza|bolsaportatiltendenzabolsaauriculares,monederosilicona,rhode": 1798314018.7732503
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -34056,6 +34078,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268325809",
     "268325586",
     "268325360",
     "268325256",
@@ -34078,7 +34101,6 @@
     "268320442",
     "268320325",
     "268320221",
-    "268319860",
     "190833797",
     "183049891",
     "183049563",
@@ -34139,6 +34161,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268319860",
     "268319689",
     "268319502",
     "268319230",
@@ -34336,8 +34359,7 @@
     "267936304",
     "267700493",
     "267700312",
-    "267700112",
-    "267699862"
+    "267700112"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43337,7 +43359,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 20,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -45461,7 +45483,14 @@
     "DavidTheTester/2347",
     "DavidTheTester/2348",
     "DavidTheTester/2349",
-    "DavidTheTester/2350"
+    "DavidTheTester/2350",
+    "DavidTheTester/2351",
+    "DavidTheTester/2352",
+    "DavidTheTester/2353",
+    "DavidTheTester/2354",
+    "DavidTheTester/2355",
+    "DavidTheTester/2356",
+    "DavidTheTester/2357"
    ],
    "yupoo:repbox": [
     "yupoo:repbox:268278628",
