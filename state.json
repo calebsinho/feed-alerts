@@ -1185,11 +1185,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7392860452": 1798263624.7972884,
-  "txt:dior hoodie sweatshirt 27 styles|price20€": 1798263624.7972884,
-  "item:weidian:7390141495": 1798263624.7972884,
-  "txt:nike bag|price8.5€": 1798263624.7972884,
-  "txt:27 28 player psg third away kit s 3xl cheap football jersey wholesale yupoo|2728playerpsgthirdawaykits3xlcheapfootballjerseywholesaleyup": 1798264218.032081,
   "txt:26 27 player como 1907 away kit cheap football jersey wholesale yupoo|2627playercomo1907awaykitcheapfootballjerseywholesaleyupoo": 1798265416.4052515,
   "txt:26 27 player como 1907 third away kit s 3xl cheap football jersey wholesale yupoo|2627playercomo1907thirdawaykits3xlcheapfootballjerseywholesa": 1798265416.4052515,
   "txt:26 27 como 1907 kids home kit cheap football jersey wholesale yupoo|2627como1907kidshomekitcheapfootballjerseywholesaleyupoo": 1798265416.4052515,
@@ -2384,6 +2379,10 @@
     "245105006",
     "245804695",
     "211462610",
+    "268257938",
+    "268257824",
+    "268257489",
+    "268257431",
     "268022965",
     "268022927",
     "267888273",
@@ -6732,6 +6731,7 @@
     "261303321",
     "261302948",
     "261302619",
+    "268257397",
     "268017893",
     "268016927",
     "267913243",
@@ -6754,7 +6754,6 @@
     "267342004",
     "267341210",
     "267202152",
-    "267180317",
     "225751209",
     "250885710",
     "220548263",
@@ -6814,6 +6813,7 @@
     "261048167",
     "261047869",
     "261047540",
+    "267180317",
     "267179345",
     "267176996",
     "267176783",
@@ -20433,7 +20433,7 @@
      "特价区"
     ]
    ],
-   "cats_at": 1798180848.181294,
+   "cats_at": 1798267843.9792125,
    "seen": [
     "169619502"
    ],
@@ -40578,18 +40578,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 226,
- "tandas": {
-  "26-27 como kids third away kit cheap football jersey wholesale yupoo": [
-   {
-    "start": 1798266015.6078038,
-    "first": "1907",
-    "lo": 1907,
-    "hi": 1907,
-    "src": "nicejerseyshop|"
-   }
-  ]
- },
+ "yupoo_cursor": 135,
+ "tandas": {},
  "flood": {
   "day": "2026-12-26",
   "src": {
@@ -40728,7 +40718,8 @@
     "oopbuysheets/354536",
     "oopbuysheets/354540",
     "oopbuysheets/354545",
-    "oopbuysheets/354551"
+    "oopbuysheets/354551",
+    "oopbuysheets/354556"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268014042",
@@ -41049,7 +41040,8 @@
     "kakobuy_officials/327215",
     "kakobuy_officials/327218",
     "kakobuy_officials/327222",
-    "kakobuy_officials/327226"
+    "kakobuy_officials/327226",
+    "kakobuy_officials/327230"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/478001",
@@ -41325,7 +41317,8 @@
     "pandabuyvip/426320",
     "pandabuyvip/426323",
     "pandabuyvip/426326",
-    "pandabuyvip/426329"
+    "pandabuyvip/426329",
+    "pandabuyvip/426332"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248813",
@@ -41607,6 +41600,15 @@
     "goodrepsfinds/403352",
     "goodrepsfinds/403353",
     "goodrepsfinds/403356"
+   ],
+   "yupoo:yunnan0594": [
+    "yupoo:yunnan0594:268257431",
+    "yupoo:yunnan0594:268257489",
+    "yupoo:yunnan0594:268257824",
+    "yupoo:yunnan0594:268257938"
+   ],
+   "yupoo:lol2021": [
+    "yupoo:lol2021:268257397"
    ]
   },
   "sent": [
