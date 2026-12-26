@@ -1919,6 +1919,26 @@
    "usd": 11.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV card holder",
+   "link": "https://t.me/usfans/131501",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.38,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LACOSTE Bracelet",
+   "link": "https://t.me/usfans/131502",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.38,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2003,7 +2023,9 @@
   "txt:van cleef arpels bracelet|precio7.74€": 1798275504.33493,
   "txt:corteiz  articulo corteiz tracksuit hoodie pants precio 10 89 usfans link resuelve tus dudas consigue tu cupon del 40 |precio10.89€": 1798275504.33493,
   "txt:corteiz jacket jeans hoodie sweater vest t shirt set 40 styles|price9.8$": 1798275504.33493,
-  "txt:nike air force 1 bape shoes off white x nike air force 1 nike x nocta hot step 2 sneakers dunk|price11.9$": 1798275504.33493
+  "txt:nike air force 1 bape shoes off white x nike air force 1 nike x nocta hot step 2 sneakers dunk|price11.9$": 1798275504.33493,
+  "txt:lv card holder|price7.38$": 1798275710.8072038,
+  "txt:lacoste bracelet|price9.38$": 1798275710.8072038
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -4277,7 +4299,7 @@
      "Anti Promo"
     ]
    ],
-   "cats_at": 1798187854.8289223,
+   "cats_at": 1798275732.400853,
    "seen": [
     "265645291",
     "265645275",
@@ -5995,7 +6017,7 @@
      "💝Global sales-Tracking number"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "192201352",
     "192201522",
@@ -6218,7 +6240,7 @@
      "Rol*X 全系列 钢壳 低价批发代发 欢迎日本东南亚贸易公司合作"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "89237289",
     "89249004",
@@ -6451,7 +6473,7 @@
      "Anti promo"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "265664787",
     "265664764",
@@ -6767,7 +6789,7 @@
      "🔥Hot Sale"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "264958539",
     "204487963",
@@ -6913,7 +6935,7 @@
      "🎁Special Discount🎁（Limited stock）"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "254487266",
     "210301576",
@@ -7167,7 +7189,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "251256470",
     "251256461",
@@ -7188,7 +7210,7 @@
      "Special factory discount."
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "267972322",
     "267972319",
@@ -7517,7 +7539,7 @@
      "【特价服饰专区】"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "261311259",
     "261310648",
@@ -7687,7 +7709,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "211869054",
     "211869027",
@@ -8514,7 +8536,7 @@
      "Clearance Sale"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "233566421",
     "190026339",
@@ -8625,7 +8647,7 @@
      "Discounted products no refund / no exchange"
     ]
    ],
-   "cats_at": 1798189241.0145862,
+   "cats_at": 1798275732.400853,
    "seen": [
     "183362835",
     "190769375",
@@ -41414,7 +41436,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 137,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -42294,7 +42316,8 @@
     "hacoouk/220625",
     "hacoouk/220635",
     "hacoouk/220645",
-    "hacoouk/220655"
+    "hacoouk/220655",
+    "hacoouk/220665"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268234905",
@@ -42539,7 +42562,12 @@
     "w2cFinds/939106",
     "w2cFinds/939109",
     "w2cFinds/939112",
-    "w2cFinds/939115"
+    "w2cFinds/939115",
+    "w2cFinds/939172",
+    "w2cFinds/939176",
+    "w2cFinds/939180",
+    "w2cFinds/939184",
+    "w2cFinds/939188"
    ],
    "tg:agtfind": [
     "agtfind/1004007",
@@ -42961,7 +42989,24 @@
     "usfans/131440",
     "usfans/131441",
     "usfans/131442",
-    "usfans/131443"
+    "usfans/131443",
+    "usfans/131483",
+    "usfans/131484",
+    "usfans/131488",
+    "usfans/131489",
+    "usfans/131490",
+    "usfans/131491",
+    "usfans/131492",
+    "usfans/131496",
+    "usfans/131500",
+    "usfans/131501",
+    "usfans/131502"
+   ],
+   "tg:daubuyfinds": [
+    "daubuyfinds/139442"
+   ],
+   "tg:hipobuyfindsesp": [
+    "hipobuyfindsesp/112700"
    ]
   },
   "sent": [
