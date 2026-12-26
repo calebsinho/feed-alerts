@@ -2499,6 +2499,36 @@
    "usd": 5.35,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/939193",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.41,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/939194",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.34,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/939195",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.14,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2550,7 +2580,10 @@
   "txt:louis vuitton lv x nigo pochette voyage mm dopp kit toiletry bathroom clutch envelope daily pouch aerogram takeoff messenger handbags bags wallet ca|louisvuittonlvxnigopochettevoyagemmdoppkittoiletrybathroomcl": 1798282441.4418676,
   "txt:moncler fendi gucci dior prada coach lv louis vuitton nike dolce gabbana d g boss dior casablanca tracksuit set full zip stand collar track jacket a|monclerfendiguccidiorpradacoachlvlouisvuittonnikedolcegabban": 1798282441.4418676,
   "txt:lv scarves knitted hats|lvscarvesknittedhats7€lienlovegobuycreeruncompteicipouravoir": 1798282441.4418676,
-  "txt:lv goyard gy gucci gg ysl wallets card holders handbags travel bags organizers cosmetic bags shoulder bags crossbody bags waist bags chest bags bag pr|lvgoyardgygucciggyslwalletscardholdershandbagstravelbagsorga": 1798282441.4418676
+  "txt:lv goyard gy gucci gg ysl wallets card holders handbags travel bags organizers cosmetic bags shoulder bags crossbody bags waist bags chest bags bag pr|lvgoyardgygucciggyslwalletscardholdershandbagstravelbagsorga": 1798282441.4418676,
+  "txt:community hauls|communityhaulshauls1bapetee€12.322corteizshorts€8.553nikeair": 1798282825.659007,
+  "txt:community hauls|communityhaulshauls1playtee€11.462ralphlaurenshorts€11.463as": 1798282825.659007,
+  "txt:community hauls|communityhaulshauls1nikexbrasiljerseytee€10.002chromeheartje": 1798282825.659007
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42074,7 +42107,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 236,
+ "yupoo_cursor": 123,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43249,7 +43282,11 @@
     "w2cFinds/939176",
     "w2cFinds/939180",
     "w2cFinds/939184",
-    "w2cFinds/939188"
+    "w2cFinds/939188",
+    "w2cFinds/939192",
+    "w2cFinds/939193",
+    "w2cFinds/939194",
+    "w2cFinds/939195"
    ],
    "tg:agtfind": [
     "agtfind/1004007",
@@ -44025,7 +44062,8 @@
    "tg:hipobuyfindsesp",
    "tg:hacoofam",
    "tg:daubuyfinds",
-   "yupoo:hotclubjersey"
+   "yupoo:hotclubjersey",
+   "tg:w2cfinds"
   ],
   "blocked": [
    "tg:cnbuyfinds",
