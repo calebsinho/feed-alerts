@@ -169,19 +169,62 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "1:1 original Ralph Lauren Bear polo T-shirt",
+   "link": "https://t.me/cnfansvi/460909",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.36,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Air Jordan 7 AJ7 A7 J7 Retro PSG PANAME High-Top Basketball Shoes Air Jordan 8",
+   "link": "https://t.me/globalfind/617259",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": true,
+   "real": true
+  },
+  {
+   "title": "Stussy Jersey",
+   "link": "https://t.me/Cncnfansnet/419636",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.31,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LV Glasses",
+   "link": "https://t.me/zhenskiy_vybor_stil/328566",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "PSD underwear  (20 CP)",
+   "link": "https://t.me/Cncnfansnet/419640",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.97,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:yupoo wholesale down jacket code ccc1167|yupoowholesaledownjacketcodeccc1167downjacketsale": 1798251018.8440444,
-  "txt:yupoo exclusive cheap down jacket code ccc1168|yupooexclusivecheapdownjacketcodeccc1168downjacketsale": 1798251018.8440444,
-  "txt:yupoo most desired down jacket code ccc1169|yupoomostdesireddownjacketcodeccc1169downjacketsale": 1798251018.8440444,
-  "txt:yupoo highest quality down jacket code ccc1170|yupoohighestqualitydownjacketcodeccc1170downjacketsale": 1798251018.8440444,
-  "txt:yupoo at cheap price down jacket code ccc1171|yupooatcheappricedownjacketcodeccc1171downjacketsale": 1798251018.8440444,
-  "txt:yupoo unsurpassed quality louis vuitton down jacket lv code ccc1172|yupoounsurpassedqualitylouisvuittondownjacketlvcodeccc1172do": 1798251018.8440444,
-  "txt:code ccc1173|codeccc1173downjacketsale": 1798251018.8440444,
   "txt:yupoo most desired down jacket code ccc1167|yupoomostdesireddownjacketcodeccc1167downjacketsale": 1798252175.678086,
   "txt:code ccc1168|codeccc1168downjacketsale": 1798252175.678086,
   "item:weidian:7533533061": 1798254026.187199,
@@ -195,7 +238,17 @@
   "item:weidian:7460550378": 1798254026.187199,
   "txt:trapstar t shirt top 40 style|price¥85$11.81": 1798254026.187199,
   "item:weidian:7771238182": 1798254026.187199,
-  "txt:lv bracelet|price7usd": 1798254026.187199
+  "txt:lv bracelet|price7usd": 1798254026.187199,
+  "item:weidian:7533574731": 1798254622.571417,
+  "txt:1 1 original ralph lauren bear polo t shirt|price¥76$10.56": 1798254622.571417,
+  "item:weidian:7811240006": 1798254622.571417,
+  "txt:air jordan 7 aj7 a7 j7 retro psg paname high top basketball shoes air jordan 8|price15$": 1798254622.571417,
+  "item:weidian:7535498004": 1798254622.571417,
+  "txt:stussy jersey|price¥89$12.36": 1798254622.571417,
+  "item:weidian:7771173284": 1798254622.571417,
+  "txt:lv glasses|price9usd": 1798254622.571417,
+  "item:weidian:7533537431": 1798254622.571417,
+  "txt:psd underwear 20 cp|price¥43$5.97": 1798254622.571417
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -32996,9 +33049,6 @@
     "208138805",
     "204945376",
     "204959333",
-    "264114339",
-    "264114331",
-    "264114318",
     "260447361",
     "260447001",
     "260447832",
@@ -33006,7 +33056,13 @@
     "260454422",
     "260457685",
     "260457478",
-    "260447006"
+    "260447006",
+    "260445114",
+    "260446601",
+    "260446600",
+    "264114339",
+    "264114331",
+    "264114318"
    ],
    "cats_done": [
     "Code break discount products"
@@ -39516,26 +39572,44 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 86,
- "tandas": {},
+ "yupoo_cursor": 226,
+ "tandas": {
+  "air jordan 7 aj7 a7 j7 retro psg paname high-top basketball shoes air jordan": [
+   {
+    "start": 1798254622.571417,
+    "first": "8",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-26",
   "src": {
    "tg:cnw2c": [
-    "cnw2c/2296322"
+    "cnw2c/2296322",
+    "cnw2c/2296374",
+    "cnw2c/2296383",
+    "cnw2c/2296392"
    ],
    "tg:dress_and_more": [
     "dress_and_more/482050",
-    "dress_and_more/482054"
+    "dress_and_more/482054",
+    "dress_and_more/482058",
+    "dress_and_more/482062"
    ],
    "tg:cnfanskakobuyfind": [
-    "CNfanskakobuyFind/442526"
+    "CNfanskakobuyFind/442526",
+    "CNfanskakobuyFind/442531"
    ],
    "tg:oopbuy_official": [
-    "oopbuy_official/381326"
+    "oopbuy_official/381326",
+    "oopbuy_official/381330"
    ],
    "tg:oopbuysheets": [
-    "oopbuysheets/354439"
+    "oopbuysheets/354439",
+    "oopbuysheets/354446"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268014042",
@@ -39544,6 +39618,118 @@
    "yupoo:deateath": [
     "yupoo:deateath:268148780",
     "yupoo:deateath:268149099"
+   ],
+   "tg:repcn": [
+    "RepCN/292726",
+    "RepCN/292732"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/720189",
+    "obraz_gentleman/720193"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/615413",
+    "cnfansbuyvip/615417"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/836693",
+    "cnbuysheets/836697"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1331165",
+    "cnbuyfinds/1331170",
+    "cnbuyfinds/1331175",
+    "cnbuyfinds/1331179"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/460909",
+    "cnfansvi/460913"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/507497",
+    "joyagoobuy/507501"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/833658",
+    "SGtopluxury/833662"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/604576",
+    "fashionrepfind/604580"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/314805",
+    "oopbuy/314811"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/327148"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/478001",
+    "cnfansbuyfinds/478008"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/254564",
+    "hoobuy/254570"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/890264",
+    "yupoochinabuy/890268"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/654458",
+    "Dr_Stone_480pp1/654462"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/735359",
+    "CNfans_Hoobuy_Find/735363"
+   ],
+   "tg:globalfind": [
+    "globalfind/617240",
+    "globalfind/617241",
+    "globalfind/617242",
+    "globalfind/617246",
+    "globalfind/617247",
+    "globalfind/617251",
+    "globalfind/617252",
+    "globalfind/617253",
+    "globalfind/617254",
+    "globalfind/617255",
+    "globalfind/617256",
+    "globalfind/617257",
+    "globalfind/617258",
+    "globalfind/617259"
+   ],
+   "tg:zhenskiy_vybor_stil": [
+    "zhenskiy_vybor_stil/328565",
+    "zhenskiy_vybor_stil/328566"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/640477",
+    "Fashionrepsfind/640481"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/419636",
+    "Cncnfansnet/419640"
+   ],
+   "tg:repplug1": [
+    "repplug1/888819",
+    "repplug1/888820"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/426266"
+   ],
+   "tg:hoobuyofficial": [
+    "hoobuyofficial/248813",
+    "hoobuyofficial/248818",
+    "hoobuyofficial/248822",
+    "hoobuyofficial/248826",
+    "hoobuyofficial/248829"
+   ],
+   "yupoo:swagsupply": [
+    "yupoo:swagsupply:260445114",
+    "yupoo:swagsupply:260446600",
+    "yupoo:swagsupply:260446601"
    ]
   },
   "sent": [
@@ -39551,7 +39737,8 @@
    "tg:oopbuysheets",
    "tg:zhenskiy_vybor_stil",
    "tg:cncnfansnet",
-   "tg:cnbuyvip"
+   "tg:cnbuyvip",
+   "tg:globalfind"
   ]
  }
 }
