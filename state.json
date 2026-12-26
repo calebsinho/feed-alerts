@@ -3715,16 +3715,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7923182721": 1798312224.6825814,
-  "txt:zalerxfinds|price12.95€": 1798312224.6825814,
-  "item:weidian:7923140765": 1798312224.6825814,
-  "txt:zalerxfinds|price6.20€": 1798312224.6825814,
-  "item:weidian:7923146729": 1798312224.6825814,
-  "txt:zalerxfinds|price9.16€": 1798312224.6825814,
-  "item:weidian:7923212535": 1798312224.6825814,
-  "txt:zalerxfinds|price7.86€": 1798312224.6825814,
-  "item:weidian:7923106765": 1798312224.6825814,
-  "txt:zalerxfinds|price11.87€": 1798312224.6825814,
   "item:weidian:7926162706": 1798312816.9601736,
   "txt:zalerxfinds|price6.34€": 1798312816.9601736,
   "item:weidian:7926204522": 1798312816.9601736,
@@ -43405,7 +43395,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 53,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -46076,7 +46066,13 @@
     "cnfansuniversal/751318",
     "cnfansuniversal/751322",
     "cnfansuniversal/751326",
-    "cnfansuniversal/751330"
+    "cnfansuniversal/751330",
+    "cnfansuniversal/751425",
+    "cnfansuniversal/751429",
+    "cnfansuniversal/751430",
+    "cnfansuniversal/751434",
+    "cnfansuniversal/751438",
+    "cnfansuniversal/751443"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54838",
@@ -46084,6 +46080,9 @@
     "hoobuyfinds5/54844",
     "hoobuyfinds5/54847",
     "hoobuyfinds5/54850"
+   ],
+   "tg:hacoolinkssesp": [
+    "hacoolinkssesp/8078"
    ]
   },
   "sent": [
