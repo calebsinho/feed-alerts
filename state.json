@@ -2599,15 +2599,32 @@
    "usd": 11.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren/Burberry/Dior/Fendi/Prada/Corteiz/ESS ESSENTIALS/UA Under Armour/Lacoste/Moncler/Stone Island shorts",
+   "link": "https://t.me/cssbuyfinds/513926",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.16,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior Sandals",
+   "link": "https://t.me/usfansfindofficial/349934",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.86,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:community hauls|communityhaulshauls1bapetee€12.322corteizshorts€8.553nikeair": 1798282825.659007,
-  "txt:community hauls|communityhaulshauls1playtee€11.462ralphlaurenshorts€11.463as": 1798282825.659007,
-  "txt:community hauls|communityhaulshauls1nikexbrasiljerseytee€10.002chromeheartje": 1798282825.659007,
   "item:weidian:7872924559": 1798283429.5178022,
   "txt:best spread sheet|price14.93$": 1798283429.5178022,
   "item:weidian:7862271407": 1798283429.5178022,
@@ -2617,7 +2634,11 @@
   "item:weidian:7920993049": 1798285819.3023612,
   "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798285819.3023612,
   "txt:chic cadena cristal mujer|chiccadenacristalmujercristalcadena,joyeriamujer,cadenacolla": 1798286297.202393,
-  "txt:apple airpods max jbl sony xm4 xm5|price11.08€": 1798286297.202393
+  "txt:apple airpods max jbl sony xm4 xm5|price11.08€": 1798286297.202393,
+  "item:weidian:7739507462": 1798286498.6720653,
+  "txt:ralph lauren burberry dior fendi prada corteiz ess essentials ua under armour lacoste moncler stone island shorts|ralphlaurenburberrydiorfendipradacorteizessessentialsuaunder": 1798286498.6720653,
+  "item:weidian:7930435178": 1798286498.6720653,
+  "txt:dior sandals|price$14.86": 1798286498.6720653
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42145,7 +42166,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 92,
  "tandas": {
   "apple airpods/ max/jbl/sony": [
    {
@@ -43077,7 +43098,8 @@
     "hacoouk/220665",
     "hacoouk/220675",
     "hacoouk/220685",
-    "hacoouk/220695"
+    "hacoouk/220695",
+    "hacoouk/220705"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268234905",
@@ -44192,6 +44214,17 @@
    ],
    "yupoo:repsunofficial": [
     "yupoo:repsunofficial:268290449"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/349915",
+    "usfansfindofficial/349918",
+    "usfansfindofficial/349921",
+    "usfansfindofficial/349924",
+    "usfansfindofficial/349927",
+    "usfansfindofficial/349930",
+    "usfansfindofficial/349933",
+    "usfansfindofficial/349934",
+    "usfansfindofficial/349935"
    ]
   },
   "sent": [
@@ -44246,7 +44279,8 @@
    "tg:hacoofam",
    "tg:daubuyfinds",
    "yupoo:hotclubjersey",
-   "tg:w2cfinds"
+   "tg:w2cfinds",
+   "tg:usfansfindofficial"
   ],
   "blocked": [
    "tg:cnbuyfinds",
