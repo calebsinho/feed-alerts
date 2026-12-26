@@ -989,18 +989,32 @@
    "usd": 6.84,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior Hoodie/Sweatshirt（27+ Styles）",
+   "link": "https://t.me/cnfans_CSGG/97249",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.4,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike bag",
+   "link": "https://t.me/cnfans_CSGG/97250",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.09,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:gafas ray ban clasicas|gafasraybanclasicasrayban537,gafassol537,raybansol,gafas5377": 1798260018.1013377,
-  "txt:comodo gorro lana pareja|comodogorrolanaparejacanadagoose,stoneisland,gorroinvierno,g": 1798260018.1013377,
-  "item:weidian:7458573799": 1798260018.1013377,
-  "txt:psd underwear|price¥70$9.72": 1798260018.1013377,
-  "item:weidian:7623453928": 1798260018.1013377,
-  "txt:mlb team logo mesh shorts for men and women|price7$": 1798260018.1013377,
   "item:weidian:7881869384": 1798263027.1251452,
   "txt:groupe de discussion|groupedediscussionrolexcarteircasiogshockpppatekphilippenaut": 1798263027.1251452,
   "item:weidian:7940264334": 1798263027.1251452,
@@ -1022,7 +1036,11 @@
   "item:weidian:7854853785": 1798263232.0876188,
   "txt:groupe de discussion|groupedediscussionnikeuarunningcollectionhoodies,jackets,pan": 1798263232.0876188,
   "item:weidian:7854756903": 1798263232.0876188,
-  "txt:groupe de discussion|groupedediscussionniketrackfieldcollection$6.84lovegobuylink": 1798263232.0876188
+  "txt:groupe de discussion|groupedediscussionniketrackfieldcollection$6.84lovegobuylink": 1798263232.0876188,
+  "item:weidian:7392860452": 1798263624.7972884,
+  "txt:dior hoodie sweatshirt 27 styles|price20€": 1798263624.7972884,
+  "item:weidian:7390141495": 1798263624.7972884,
+  "txt:nike bag|price8.5€": 1798263624.7972884
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -40365,7 +40383,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 1,
+ "yupoo_cursor": 101,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -40791,7 +40809,8 @@
     "oopbuy/314925",
     "oopbuy/314931",
     "oopbuy/314937",
-    "oopbuy/314943"
+    "oopbuy/314943",
+    "oopbuy/314949"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/327148",
@@ -40862,7 +40881,8 @@
     "hoobuy/254678",
     "hoobuy/254684",
     "hoobuy/254690",
-    "hoobuy/254696"
+    "hoobuy/254696",
+    "hoobuy/254702"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/890264",
@@ -41075,7 +41095,8 @@
     "pandabuyvip/426299",
     "pandabuyvip/426302",
     "pandabuyvip/426305",
-    "pandabuyvip/426308"
+    "pandabuyvip/426308",
+    "pandabuyvip/426311"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248813",
@@ -41267,7 +41288,8 @@
    "tg:italiauniversal",
    "tg:canfansoopbuy",
    "tg:davidthetester",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:cnfans_csgg"
   ],
   "blocked": [
    "tg:cnbuyfinds",
