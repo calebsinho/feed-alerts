@@ -2959,6 +2959,26 @@
    "usd": 21.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172240",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren/Moncler vest",
+   "link": "https://t.me/cssbuyfinds/513957",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.37,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2991,7 +3011,11 @@
   "item:weidian:7715732318": 1798294817.105258,
   "txt:bape  article bape t shirt short sleeve bape x miami jersey t shirt price 9 5 usfans link vigorbuy link lovegobuy link kakobu|price$9.5": 1798294817.105258,
   "item:weidian:7854579066": 1798294817.105258,
-  "txt:goyard goyard dior louis vuitton lv hermes gucci bags cssbuy kakobuy 21 high version top version |goyarddiorlouisvuittonlvhermesguccibagscssbuykakobuy21$highv": 1798294817.105258
+  "txt:goyard goyard dior louis vuitton lv hermes gucci bags cssbuy kakobuy 21 high version top version |goyarddiorlouisvuittonlvhermesguccibagscssbuykakobuy21$highv": 1798294817.105258,
+  "item:weidian:7894327406": 1798295421.8939323,
+  "txt:repshub  repshub official store product dior lacoste kenzo tommy hilfiger supreme calvin klein underwear underpants boxers trunk|repshubofficialstoreproductdiorlacostekenzotommyhilfigersupr": 1798295421.8939323,
+  "item:weidian:7543406719": 1798295421.8939323,
+  "txt:ralph lauren moncler vest|ralphlaurenmonclervestcssbuykakobuy12.5€highversiontopversio": 1798295421.8939323
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -20849,6 +20873,10 @@
     "261057379",
     "261055712",
     "142158084",
+    "268308277",
+    "268307946",
+    "268307664",
+    "268307317",
     "268280961",
     "268280463",
     "268279549",
@@ -42525,7 +42553,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 47,
+ "yupoo_cursor": 163,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43263,7 +43291,8 @@
     "repplug1/888836",
     "repplug1/888837",
     "repplug1/888838",
-    "repplug1/888839"
+    "repplug1/888839",
+    "repplug1/888840"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/426266",
@@ -43827,7 +43856,10 @@
     "yupoo:eskp:268279276",
     "yupoo:eskp:268279549",
     "yupoo:eskp:268280463",
-    "yupoo:eskp:268280961"
+    "yupoo:eskp:268280961",
+    "yupoo:eskp:268307317",
+    "yupoo:eskp:268307664",
+    "yupoo:eskp:268307946"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5196",
@@ -43852,7 +43884,12 @@
     "USFANS_OOPBUY_LITBUY/172222",
     "USFANS_OOPBUY_LITBUY/172223",
     "USFANS_OOPBUY_LITBUY/172224",
-    "USFANS_OOPBUY_LITBUY/172225"
+    "USFANS_OOPBUY_LITBUY/172225",
+    "USFANS_OOPBUY_LITBUY/172228",
+    "USFANS_OOPBUY_LITBUY/172232",
+    "USFANS_OOPBUY_LITBUY/172236",
+    "USFANS_OOPBUY_LITBUY/172240",
+    "USFANS_OOPBUY_LITBUY/172241"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157003",
@@ -43869,7 +43906,12 @@
     "CNFans_Official_Channel/157036",
     "CNFans_Official_Channel/157037",
     "CNFans_Official_Channel/157038",
-    "CNFans_Official_Channel/157039"
+    "CNFans_Official_Channel/157039",
+    "CNFans_Official_Channel/157042",
+    "CNFans_Official_Channel/157046",
+    "CNFans_Official_Channel/157050",
+    "CNFans_Official_Channel/157054",
+    "CNFans_Official_Channel/157055"
    ],
    "yupoo:andymade": [
     "yupoo:andymade:268257398"
@@ -44043,7 +44085,8 @@
     "enlaces_hacoo/39146",
     "enlaces_hacoo/39147",
     "enlaces_hacoo/39148",
-    "enlaces_hacoo/39149"
+    "enlaces_hacoo/39149",
+    "enlaces_hacoo/39150"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
@@ -44335,7 +44378,8 @@
     "daubuyfinds/139473",
     "daubuyfinds/139479",
     "daubuyfinds/139483",
-    "daubuyfinds/139489"
+    "daubuyfinds/139489",
+    "daubuyfinds/139498"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -44350,7 +44394,8 @@
     "hipobuyfindsesp/112742",
     "hipobuyfindsesp/112748",
     "hipobuyfindsesp/112754",
-    "hipobuyfindsesp/112762"
+    "hipobuyfindsesp/112762",
+    "hipobuyfindsesp/112768"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/262762",
@@ -44412,7 +44457,9 @@
     "cssbuyfinds/513947",
     "cssbuyfinds/513948",
     "cssbuyfinds/513949",
-    "cssbuyfinds/513950"
+    "cssbuyfinds/513950",
+    "cssbuyfinds/513957",
+    "cssbuyfinds/513963"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268275253",
@@ -44546,7 +44593,8 @@
     "haulvault/1484429",
     "haulvault/1484435",
     "haulvault/1484438",
-    "haulvault/1484443"
+    "haulvault/1484443",
+    "haulvault/1484446"
    ],
    "yupoo:hotclubjersey": [
     "yupoo:hotclubjersey:268264565",
@@ -44786,6 +44834,12 @@
     "repreviews0/108848",
     "repreviews0/108849",
     "repreviews0/108850"
+   ],
+   "tg:mensinspo": [
+    "mensinspo/10175",
+    "mensinspo/10177",
+    "mensinspo/10179",
+    "mensinspo/10180"
    ]
   },
   "sent": [
@@ -44908,7 +44962,9 @@
    "tg:hacooi",
    "yupoo:jinlaifu888",
    "tg:lovegobuyf",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:cssbuyfinds",
+   "yupoo:eskp"
   ]
  }
 }
