@@ -1209,13 +1209,72 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Corteiz Longsleeve",
+   "link": "https://t.me/usfanseu/203209",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Polo Sweatshirt",
+   "link": "https://t.me/FashionRep/681032",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.3,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/FashionRep/681035",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.06,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike socks",
+   "link": "https://t.me/FashionRep/681038",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.05,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "AirPods",
+   "link": "https://t.me/FashionRep/681042",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "下架IM2081-355 男款羽绒服 S-XXL 380",
+   "link": "https://as688.x.yupoo.com/albums/221719531?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:26 27 como 1907 kids third away kit cheap football jersey wholesale yupoo|2627como1907kidsthirdawaykitcheapfootballjerseywholesaleyupo": 1798266015.6078038,
   "item:weidian:7920993049": 1798266622.05591,
   "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798266622.05591,
   "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1798267219.7899728,
@@ -1234,7 +1293,18 @@
   "txt:26 27 psg kids fourth away kits cheap football jersey wholesale yupoo|2627psgkidsfourthawaykitscheapfootballjerseywholesaleyupoo": 1798267219.7899728,
   "txt:26 27 psg fourth away kit s 4xl cheap football jersey wholesale yupoo|2627psgfourthawaykits4xlcheapfootballjerseywholesaleyupoo": 1798268425.8578465,
   "txt:26 27 psg training kits tracksuits jacket cheap jersey wholesale yupoo|2627psgtrainingkitstracksuitsjacketcheapjerseywholesaleyupoo": 1798268425.8578465,
-  "txt:tj428 200|tj428200specialoffer": 1798269017.3590307
+  "txt:tj428 200|tj428200specialoffer": 1798269017.3590307,
+  "item:weidian:7908585334": 1798269617.2591193,
+  "txt:corteiz longsleeve|price6.9$": 1798269617.2591193,
+  "item:weidian:7581335995": 1798269617.2591193,
+  "txt:ralph lauren polo sweatshirt|price$11.30": 1798269617.2591193,
+  "item:weidian:7529397327": 1798269617.2591193,
+  "txt:ralph lauren sweatshirt|price$12.06": 1798269617.2591193,
+  "item:weidian:7480524771": 1798269617.2591193,
+  "txt:nike socks|price$1.05": 1798269617.2591193,
+  "item:weidian:7482094106": 1798269617.2591193,
+  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798269617.2591193,
+  "txt:下架im2081 355 男款羽绒服 s xxl 380|im2081355sxxl380": 1798269617.2591193
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -12658,6 +12728,7 @@
    ],
    "cats_at": 1798219842.0742774,
    "seen": [
+    "221719531",
     "179251211",
     "213827140",
     "258549762",
@@ -12777,7 +12848,6 @@
     "177649664",
     "171860085",
     "171860058",
-    "242715664",
     "69136086",
     "69135975",
     "67401661",
@@ -12863,6 +12933,7 @@
     "139816107",
     "196160117",
     "194123311",
+    "242715664",
     "261634121",
     "261161840",
     "260444917",
@@ -40612,8 +40683,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 199,
- "tandas": {},
+ "yupoo_cursor": 116,
+ "tandas": {
+  "下架im2081-355 男款羽绒服 s-xxl": [
+   {
+    "start": 1798269617.2591193,
+    "first": "380",
+    "lo": null,
+    "hi": null,
+    "src": "as688|👉下架断码不补货（可接订单）🔥💎😍👍💓🎉☘️💮💝🎀💯💋💥✨👏"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-26",
   "src": {
@@ -41079,7 +41160,8 @@
     "kakobuy_officials/327226",
     "kakobuy_officials/327230",
     "kakobuy_officials/327234",
-    "kakobuy_officials/327235"
+    "kakobuy_officials/327235",
+    "kakobuy_officials/327239"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/478001",
@@ -41358,7 +41440,8 @@
     "pandabuyvip/426329",
     "pandabuyvip/426332",
     "pandabuyvip/426336",
-    "pandabuyvip/426339"
+    "pandabuyvip/426339",
+    "pandabuyvip/426342"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248813",
@@ -41695,6 +41778,24 @@
    ],
    "yupoo:premium888": [
     "yupoo:premium888:268260040"
+   ],
+   "tg:usfanseu": [
+    "usfanseu/203193",
+    "usfanseu/203197",
+    "usfanseu/203201",
+    "usfanseu/203205",
+    "usfanseu/203209"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/681025",
+    "FashionRep/681029",
+    "FashionRep/681032",
+    "FashionRep/681035",
+    "FashionRep/681038",
+    "FashionRep/681042"
+   ],
+   "yupoo:as688": [
+    "yupoo:as688:221719531"
    ]
   },
   "sent": [
@@ -41724,7 +41825,10 @@
    "tg:lovegobuyf",
    "tg:modernluxury1",
    "tg:goodrepsfinds",
-   "yupoo:premium888"
+   "yupoo:premium888",
+   "tg:usfanseu",
+   "tg:fashionrep",
+   "yupoo:as688"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -41752,7 +41856,9 @@
    "tg:oopbuy",
    "tg:hoobuy",
    "yupoo:victoria-reps",
-   "tg:oopbuysheets"
+   "tg:oopbuysheets",
+   "tg:kakobuy_officials",
+   "tg:pandabuyvip"
   ]
  }
 }
