@@ -3589,6 +3589,146 @@
    "usd": 16.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Funda New Face",
+   "link": "https://t.me/hacoolinkfinds/2556",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.4,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477000",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.62,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477005",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.1,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477006",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.6,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477007",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.24,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477011",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250665",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.42,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250672",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.34,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250673",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.07,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250674",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.4,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250676",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250678",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.31,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250680",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Blanca Camiseta Niño",
+   "link": "https://t.me/canfansoopbuy/7504",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.38,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3597,7 +3737,21 @@
  "recent": {
   "txt:chica camiseta stussy|chicacamisetastussycamisetastussy,stussy,stussytee,camiseta7": 1798240951.10327,
   "txt:chaqueta ugg invierno|chaquetaugginviernogorrougg,gorroinvierno,gorroviento,gorrom": 1798241422.2347863,
-  "txt:comodas botas ugg|comodasbotasugguggbotas,botasinvierno,zapatosugg,calzadougg1": 1798241422.2347863
+  "txt:comodas botas ugg|comodasbotasugguggbotas,botasinvierno,zapatosugg,calzadougg1": 1798241422.2347863,
+  "txt:chic funda new face|chicfundanewfacefundamovil,newface,stoneisland,15pr3.18€braz": 1798244415.659014,
+  "txt:bullfinds|price8.99€": 1798244415.659014,
+  "txt:bullfinds|price6.64€": 1798244415.659014,
+  "txt:bullfinds|price1.5€": 1798244415.659014,
+  "txt:bullfinds|price5.83€": 1798244415.659014,
+  "txt:bullfinds|price8.65€": 1798244415.659014,
+  "txt:deepfinds|price6.00€": 1798244415.659014,
+  "txt:deepfinds|price5.93€": 1798244415.659014,
+  "txt:deepfinds|price4.74€": 1798244415.659014,
+  "txt:deepfinds|price20.00€": 1798244415.659014,
+  "txt:deepfinds|price3.00€": 1798244415.659014,
+  "txt:deepfinds|price8.70€": 1798244415.659014,
+  "txt:deepfinds|price7.83€": 1798244415.659014,
+  "txt:blanca camiseta nino|blancacamisetaninocamisetanino,veranonino,algodonnino,miniga": 1798244415.659014
  },
  "last_summary": "2026-12-24",
  "yupoo": {
@@ -42905,7 +43059,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 188,
+ "yupoo_cursor": 96,
  "tandas": {},
  "flood": {
   "day": "2026-12-25",
@@ -45013,7 +45167,13 @@
     "canfansoopbuy/7497",
     "canfansoopbuy/7498",
     "canfansoopbuy/7499",
-    "canfansoopbuy/7500"
+    "canfansoopbuy/7500",
+    "canfansoopbuy/7501",
+    "canfansoopbuy/7502",
+    "canfansoopbuy/7503",
+    "canfansoopbuy/7504",
+    "canfansoopbuy/7505",
+    "canfansoopbuy/7506"
    ],
    "yupoo:thethunder": [
     "yupoo:thethunder:267979340",
@@ -45239,7 +45399,14 @@
     "hacoolinkfinds/2551",
     "hacoolinkfinds/2552",
     "hacoolinkfinds/2553",
-    "hacoolinkfinds/2554"
+    "hacoolinkfinds/2554",
+    "hacoolinkfinds/2555",
+    "hacoolinkfinds/2556",
+    "hacoolinkfinds/2557",
+    "hacoolinkfinds/2558",
+    "hacoolinkfinds/2559",
+    "hacoolinkfinds/2560",
+    "hacoolinkfinds/2561"
    ],
    "tg:hypeallie": [
     "hypeallie/781697",
@@ -45687,6 +45854,39 @@
    ],
    "tg:ericwatch": [
     "ericwatch/2027"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/476996",
+    "bullfinds/476997",
+    "bullfinds/477000",
+    "bullfinds/477001",
+    "bullfinds/477005",
+    "bullfinds/477006",
+    "bullfinds/477007",
+    "bullfinds/477011",
+    "bullfinds/477012"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250663",
+    "cnfansfinds9/250664",
+    "cnfansfinds9/250665",
+    "cnfansfinds9/250666",
+    "cnfansfinds9/250667",
+    "cnfansfinds9/250668",
+    "cnfansfinds9/250669",
+    "cnfansfinds9/250670",
+    "cnfansfinds9/250671",
+    "cnfansfinds9/250672",
+    "cnfansfinds9/250673",
+    "cnfansfinds9/250674",
+    "cnfansfinds9/250675",
+    "cnfansfinds9/250676",
+    "cnfansfinds9/250677",
+    "cnfansfinds9/250678",
+    "cnfansfinds9/250679",
+    "cnfansfinds9/250680",
+    "cnfansfinds9/250681",
+    "cnfansfinds9/250682"
    ]
   },
   "sent": [
