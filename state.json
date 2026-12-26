@@ -2739,16 +2739,22 @@
    "usd": 7.46,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172214",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7739507462": 1798286498.6720653,
-  "txt:ralph lauren burberry dior fendi prada corteiz ess essentials ua under armour lacoste moncler stone island shorts|ralphlaurenburberrydiorfendipradacorteizessessentialsuaunder": 1798286498.6720653,
-  "item:weidian:7930435178": 1798286498.6720653,
-  "txt:dior sandals|price$14.86": 1798286498.6720653,
   "item:weidian:7737153002": 1798287019.657607,
   "txt:nike nike air force 1 bape shoes off white x nike air force 1 nike x nocta hot step 2 sneakers cssbuy kakobuy 11 15 high vers|nikeairforce1bapeshoesoffwhitexnikeairforce1nikexnoctahotste": 1798287019.657607,
   "item:weidian:7854718898": 1798287019.657607,
@@ -2769,7 +2775,9 @@
   "item:weidian:7936079152": 1798289032.798134,
   "txt:  item calvin klein tommy hilfiger versace medusa supreme x hanes ua under armour lacoste kenzo men s cotton classics box|price5.8$": 1798289032.798134,
   "txt:trendy camiseta amiri|trendycamisetaamiricamisaamiri,amiritee,camisetaestampada,te": 1798289420.5164306,
-  "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798290026.7082226
+  "txt:goyard saint sulpice card holder grey|goyardsaintsulpicecardholdergrey$7.46": 1798290026.7082226,
+  "item:weidian:7851740857": 1798290617.3776572,
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods offer price 2 usfans link kakobuy li|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1798290617.3776572
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42302,7 +42310,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 24,
+ "yupoo_cursor": 167,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -43037,7 +43045,8 @@
     "repplug1/888833",
     "repplug1/888834",
     "repplug1/888835",
-    "repplug1/888836"
+    "repplug1/888836",
+    "repplug1/888837"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/426266",
@@ -43228,7 +43237,8 @@
     "hacoouk/220685",
     "hacoouk/220695",
     "hacoouk/220705",
-    "hacoouk/220715"
+    "hacoouk/220715",
+    "hacoouk/220725"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268234905",
@@ -43411,7 +43421,8 @@
    ],
    "tg:jewelry_replica": [
     "JEWELRY_REPLICA/5172",
-    "JEWELRY_REPLICA/5173"
+    "JEWELRY_REPLICA/5173",
+    "JEWELRY_REPLICA/5174"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/345881",
@@ -43796,7 +43807,8 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39137",
     "enlaces_hacoo/39143",
-    "enlaces_hacoo/39144"
+    "enlaces_hacoo/39144",
+    "enlaces_hacoo/39145"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
@@ -44085,7 +44097,8 @@
     "daubuyfinds/139466",
     "daubuyfinds/139467",
     "daubuyfinds/139468",
-    "daubuyfinds/139473"
+    "daubuyfinds/139473",
+    "daubuyfinds/139479"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -44097,7 +44110,8 @@
     "hipobuyfindsesp/112730",
     "hipobuyfindsesp/112734",
     "hipobuyfindsesp/112741",
-    "hipobuyfindsesp/112742"
+    "hipobuyfindsesp/112742",
+    "hipobuyfindsesp/112748"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/262762",
@@ -44388,7 +44402,13 @@
     "usfansfindofficial/350213",
     "usfansfindofficial/350216",
     "usfansfindofficial/350219",
-    "usfansfindofficial/350222"
+    "usfansfindofficial/350222",
+    "usfansfindofficial/350225",
+    "usfansfindofficial/350228",
+    "usfansfindofficial/350231",
+    "usfansfindofficial/350234",
+    "usfansfindofficial/350237",
+    "usfansfindofficial/350240"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268292898",
@@ -44414,10 +44434,32 @@
    ],
    "tg:hacooeu": [
     "hacooeu/29001",
-    "hacooeu/29002"
+    "hacooeu/29002",
+    "hacooeu/29003"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6869"
+   ],
+   "tg:usfansitems": [
+    "usfansitems/244",
+    "usfansitems/253",
+    "usfansitems/257",
+    "usfansitems/258",
+    "usfansitems/259"
+   ],
+   "tg:kakobuyfindd": [
+    "kakobuyfindd/250",
+    "kakobuyfindd/259",
+    "kakobuyfindd/263",
+    "kakobuyfindd/264",
+    "kakobuyfindd/265"
+   ],
+   "tg:kakobuysfindss": [
+    "kakobuysfindss/246",
+    "kakobuysfindss/255",
+    "kakobuysfindss/259",
+    "kakobuysfindss/260",
+    "kakobuysfindss/261"
    ]
   },
   "sent": [
