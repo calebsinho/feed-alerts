@@ -1405,7 +1405,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:tj428 200|tj428200specialoffer": 1798269017.3590307,
   "item:weidian:7908585334": 1798269617.2591193,
   "txt:corteiz longsleeve|price6.9$": 1798269617.2591193,
   "item:weidian:7581335995": 1798269617.2591193,
@@ -2012,6 +2011,13 @@
    ],
    "cats_at": 1798187446.4099727,
    "seen": [
+    "268265625",
+    "268265617",
+    "268265615",
+    "268265604",
+    "268265567",
+    "268265511",
+    "268265446",
     "268245133",
     "268245113",
     "268245107",
@@ -2304,14 +2310,7 @@
     "266537933",
     "266537880",
     "266537815",
-    "266537672",
-    "266537592",
-    "266537505",
-    "266537329",
-    "266537190",
-    "266416139",
-    "266415917",
-    "266415912"
+    "266537672"
    ],
    "init": true,
    "cats_done": [],
@@ -33322,6 +33321,7 @@
     "267100994",
     "267100914",
     "267100793",
+    "267100665",
     "267100643",
     "267100619",
     "267100592",
@@ -33333,6 +33333,7 @@
     "267100381",
     "267100364",
     "267100345",
+    "267100245",
     "267100172",
     "267100152",
     "267100129",
@@ -34491,7 +34492,6 @@
     "258009054",
     "242189399",
     "257399925",
-    "256809760",
     "255912520",
     "255296709",
     "254985528",
@@ -34555,6 +34555,7 @@
     "220394929",
     "220290155",
     "219583976",
+    "219505975",
     "245016625",
     "247152266",
     "216211527",
@@ -34620,6 +34621,7 @@
     "266366473",
     "266069676",
     "265889490",
+    "256809760",
     "268169098",
     "268169089",
     "268169081",
@@ -34687,7 +34689,6 @@
     "267048728",
     "267048718",
     "267048699",
-    "219505975",
     "267048690",
     "265641252",
     "267851394",
@@ -35910,20 +35911,6 @@
     "205523826",
     "211499801",
     "214072735",
-    "268253931",
-    "268253867",
-    "268253926",
-    "268253915",
-    "268253900",
-    "268253858",
-    "268253888",
-    "268253855",
-    "268253873",
-    "268253897",
-    "268253846",
-    "268253921",
-    "268253907",
-    "268253912",
     "268253841",
     "268253834",
     "268238827",
@@ -36035,6 +36022,20 @@
     "216136782",
     "241333812",
     "218683368",
+    "268253931",
+    "268253867",
+    "268253926",
+    "268253915",
+    "268253900",
+    "268253858",
+    "268253888",
+    "268253855",
+    "268253873",
+    "268253897",
+    "268253846",
+    "268253921",
+    "268253907",
+    "268253912",
     "241612572",
     "252111801",
     "218030413",
@@ -40831,7 +40832,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 152,
+ "yupoo_cursor": 43,
  "tandas": {
   "¥128 / no. -379wm": [
    {
@@ -41700,7 +41701,8 @@
     "hacoouk/220605",
     "hacoouk/220615",
     "hacoouk/220625",
-    "hacoouk/220635"
+    "hacoouk/220635",
+    "hacoouk/220645"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268234905",
@@ -41729,7 +41731,14 @@
     "yupoo:loganhere:268245104",
     "yupoo:loganhere:268245107",
     "yupoo:loganhere:268245113",
-    "yupoo:loganhere:268245133"
+    "yupoo:loganhere:268245133",
+    "yupoo:loganhere:268265446",
+    "yupoo:loganhere:268265511",
+    "yupoo:loganhere:268265567",
+    "yupoo:loganhere:268265604",
+    "yupoo:loganhere:268265615",
+    "yupoo:loganhere:268265617",
+    "yupoo:loganhere:268265625"
    ],
    "yupoo:steven-1989": [
     "yupoo:steven-1989:264354781",
@@ -42018,7 +42027,8 @@
     "yupoo:andymade:268257398"
    ],
    "tg:hypeallie": [
-    "hypeallie/781743"
+    "hypeallie/781743",
+    "hypeallie/781744"
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/201584",
@@ -42039,6 +42049,41 @@
    ],
    "yupoo:jerseyyupoo": [
     "yupoo:jerseyyupoo:268264069"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34534",
+    "compartiendolinkshacoo/34535",
+    "compartiendolinkshacoo/34536",
+    "compartiendolinkshacoo/34537",
+    "compartiendolinkshacoo/34538",
+    "compartiendolinkshacoo/34539",
+    "compartiendolinkshacoo/34540",
+    "compartiendolinkshacoo/34541",
+    "compartiendolinkshacoo/34542",
+    "compartiendolinkshacoo/34543",
+    "compartiendolinkshacoo/34544",
+    "compartiendolinkshacoo/34545",
+    "compartiendolinkshacoo/34546"
+   ],
+   "tg:hoobuy_buy_top_finds": [
+    "HOOBUY_BUY_TOP_FINDS/1298205",
+    "HOOBUY_BUY_TOP_FINDS/1298211",
+    "HOOBUY_BUY_TOP_FINDS/1298212",
+    "HOOBUY_BUY_TOP_FINDS/1298213",
+    "HOOBUY_BUY_TOP_FINDS/1298214",
+    "HOOBUY_BUY_TOP_FINDS/1298215"
+   ],
+   "tg:pandabuy_buy_finds_italia": [
+    "PandaBuy_buy_finds_italia/1311190",
+    "PandaBuy_buy_finds_italia/1311191",
+    "PandaBuy_buy_finds_italia/1311192",
+    "PandaBuy_buy_finds_italia/1311193",
+    "PandaBuy_buy_finds_italia/1311194",
+    "PandaBuy_buy_finds_italia/1311201"
+   ],
+   "tg:alphafinds": [
+    "AlphaFinds/445555",
+    "AlphaFinds/445556"
    ]
   },
   "sent": [
@@ -42107,7 +42152,8 @@
    "tg:pandabuyvip",
    "yupoo:steven-1989",
    "tg:goodrepsfinds",
-   "tg:modernluxury1"
+   "tg:modernluxury1",
+   "yupoo:loganhere"
   ]
  }
 }
