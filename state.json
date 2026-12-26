@@ -3729,12 +3729,35 @@
    "usd": 4.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Bolsa Miu Miu Plisada",
+   "link": "https://t.me/DavidTheTester/2352",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Bolsa Portátil Tendenza",
+   "link": "https://t.me/DavidTheTester/2354",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.64,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:bolsa miu miu plisada|bolsamiumiuplisadamiumiu,bolsaplisada,bolsomiu,plisadomujer1": 1798326092.284039,
+  "txt:bolsa portatil tendenza|bolsaportatiltendenzabolsaauriculares,monederosilicona,rhode": 1798326092.284039
+ },
  "last_summary": "2026-12-25",
  "yupoo": {
   "775180006": {
@@ -43392,7 +43415,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 86,
+ "yupoo_cursor": 27,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
