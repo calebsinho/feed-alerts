@@ -3715,20 +3715,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7926162706": 1798312816.9601736,
-  "txt:zalerxfinds|price6.34€": 1798312816.9601736,
-  "item:weidian:7926204522": 1798312816.9601736,
-  "txt:zalerxfinds|price6.97€": 1798312816.9601736,
-  "item:weidian:7923206437": 1798312816.9601736,
-  "txt:zalerxfinds|price8.47€": 1798312816.9601736,
-  "item:weidian:7921960283": 1798313383.1095343,
-  "txt:essentials fear of god ess set hoodie trousers sweatshirt suit pants|price$9.56": 1798313383.1095343,
-  "item:weidian:7921866787": 1798313383.1095343,
-  "txt:ralph lauren suit|price$11.83": 1798313383.1095343,
-  "item:weidian:7924954880": 1798313383.1095343,
-  "txt:dior down jackets dior down vest dior sweater|price$16.38": 1798313383.1095343,
-  "item:weidian:7924911324": 1798313383.1095343,
-  "txt:lacoste tracksuit hoodie|price$9.82": 1798313383.1095343,
   "txt:bolsa miu miu plisada|bolsamiumiuplisadamiumiu,bolsaplisada,bolsomiu,plisadomujer1": 1798314018.7732503,
   "txt:bolsa portatil tendenza|bolsaportatiltendenzabolsaauriculares,monederosilicona,rhode": 1798314018.7732503,
   "txt:gafas ray ban clasicas|gafasraybanclasicasrayban,gafassol,537,gafas7.46€raybansungl": 1798314634.875371,
@@ -34114,6 +34100,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "268327866",
+    "268327662",
+    "268327332",
     "268327070",
     "268326969",
     "268326731",
@@ -34134,9 +34123,6 @@
     "268323220",
     "268322719",
     "268322363",
-    "268321646",
-    "268321008",
-    "268320933",
     "190833797",
     "183049891",
     "183049563",
@@ -34197,6 +34183,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "268321646",
+    "268321008",
+    "268320933",
     "268320841",
     "268320742",
     "268320642",
@@ -34392,10 +34381,7 @@
     "267942798",
     "267942119",
     "267941300",
-    "267939805",
-    "267938982",
-    "267938405",
-    "267938117"
+    "267939805"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43395,7 +43381,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 53,
+ "yupoo_cursor": 220,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -45559,7 +45545,14 @@
     "hacoofam/3853",
     "hacoofam/3854",
     "hacoofam/3855",
-    "hacoofam/3856"
+    "hacoofam/3856",
+    "hacoofam/3857",
+    "hacoofam/3858",
+    "hacoofam/3859",
+    "hacoofam/3860",
+    "hacoofam/3861",
+    "hacoofam/3862",
+    "hacoofam/3863"
    ],
    "yupoo:akdingji": [
     "yupoo:akdingji:267999277",
@@ -46082,7 +46075,13 @@
     "hoobuyfinds5/54850"
    ],
    "tg:hacoolinkssesp": [
-    "hacoolinkssesp/8078"
+    "hacoolinkssesp/8078",
+    "hacoolinkssesp/8079",
+    "hacoolinkssesp/8080",
+    "hacoolinkssesp/8081",
+    "hacoolinkssesp/8082",
+    "hacoolinkssesp/8083",
+    "hacoolinkssesp/8084"
    ]
   },
   "sent": [
