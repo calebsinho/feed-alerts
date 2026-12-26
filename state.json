@@ -879,38 +879,92 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43914",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.29,
+   "wish": true,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43918",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43920",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.85,
+   "wish": true,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43922",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.6,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43925",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.23,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43928",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43930",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/43932",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.74,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:deepfinds|price6.00€": 1798258820.5991251,
-  "txt:deepfinds|price5.93€": 1798258820.5991251,
-  "txt:deepfinds|price4.74€": 1798258820.5991251,
-  "txt:deepfinds|price20.00€": 1798258820.5991251,
-  "txt:deepfinds|price3.00€": 1798258820.5991251,
-  "txt:deepfinds|price8.70€": 1798258820.5991251,
-  "txt:deepfinds|price7.83€": 1798258820.5991251,
-  "item:weidian:7812778440": 1798258820.5991251,
-  "txt:nike ski maskhip hop masknike gloves|price2$": 1798258820.5991251,
-  "item:weidian:7872697837": 1798258820.5991251,
-  "txt:ralph  article ralph lauren polo nike socks price 1 weidian link usfans link litbuy link kakobuy link hipobuy link cssbuy link|price1$": 1798258820.5991251,
-  "item:weidian:7831705232": 1798258820.5991251,
-  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798258820.5991251,
-  "item:weidian:7813975310": 1798258820.5991251,
-  "txt:air jordan 5|price23$": 1798258820.5991251,
-  "item:weidian:7822313827": 1798258820.5991251,
-  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1798258820.5991251,
-  "txt:blanca camiseta nino|blancacamisetaninocamisetanino,veranonino,algodonnino,miniga": 1798258820.5991251,
-  "item:weidian:7533585069": 1798258820.5991251,
-  "txt:chrome hearts t shirt|price¥69$9.58": 1798258820.5991251,
-  "item:weidian:7858818305": 1798258820.5991251,
-  "txt:nike nba jersey t shirts|price$5.81": 1798258820.5991251,
-  "item:weidian:7458481385": 1798258820.5991251,
-  "txt:ami t shirt 25|price¥65$9.03": 1798258820.5991251,
-  "item:weidian:7771267954": 1798258820.5991251,
-  "txt:diesel belt|price7usd": 1798258820.5991251,
   "item:weidian:7460444354": 1798259431.4826517,
   "txt:palm angel shorts 10|price¥78$10.83": 1798259431.4826517,
   "item:weidian:7425229072": 1798259431.4826517,
@@ -926,7 +980,23 @@
   "item:weidian:7458573799": 1798260018.1013377,
   "txt:psd underwear|price¥70$9.72": 1798260018.1013377,
   "item:weidian:7623453928": 1798260018.1013377,
-  "txt:mlb team logo mesh shorts for men and women|price7$": 1798260018.1013377
+  "txt:mlb team logo mesh shorts for men and women|price7$": 1798260018.1013377,
+  "item:weidian:7881869384": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionrolexcarteircasiogshockpppatekphilippenaut": 1798263027.1251452,
+  "item:weidian:7940264334": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionstoneislandhoodiessweatersdownjacketcortei": 1798263027.1251452,
+  "item:weidian:7937260003": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussiondiorb22b25b30shoeslvskatesneakersshoesnike": 1798263027.1251452,
+  "item:weidian:7937226147": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionnikexnoctahotstep2sneakersnikeairforce1bap": 1798263027.1251452,
+  "item:weidian:7937281679": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionlvbeanieknittedhatlouisvuittonscarfset28st": 1798263027.1251452,
+  "item:weidian:7937206175": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionnikeunderweartommyhilfigerunderwearboxerbr": 1798263027.1251452,
+  "item:weidian:7937158663": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionlouisvuitton,saintlaurent,dior,guccibags12": 1798263027.1251452,
+  "item:weidian:7854934788": 1798263027.1251452,
+  "txt:groupe de discussion|groupedediscussionmonclersweatshirthoodiezippercardigansweat": 1798263027.1251452
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -40267,7 +40337,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 234,
+ "yupoo_cursor": 133,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -40398,7 +40468,9 @@
     "oopbuysheets/354485",
     "oopbuysheets/354489",
     "oopbuysheets/354494",
-    "oopbuysheets/354504"
+    "oopbuysheets/354504",
+    "oopbuysheets/354508",
+    "oopbuysheets/354513"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268014042",
@@ -40438,7 +40510,9 @@
     "RepCN/292828",
     "RepCN/292834",
     "RepCN/292840",
-    "RepCN/292846"
+    "RepCN/292846",
+    "RepCN/292852",
+    "RepCN/292858"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/720189",
@@ -40685,7 +40759,9 @@
     "oopbuy/314907",
     "oopbuy/314913",
     "oopbuy/314919",
-    "oopbuy/314925"
+    "oopbuy/314925",
+    "oopbuy/314931",
+    "oopbuy/314937"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/327148",
@@ -40701,7 +40777,8 @@
     "kakobuy_officials/327184",
     "kakobuy_officials/327188",
     "kakobuy_officials/327191",
-    "kakobuy_officials/327195"
+    "kakobuy_officials/327195",
+    "kakobuy_officials/327198"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/478001",
@@ -40752,7 +40829,9 @@
     "hoobuy/254666",
     "hoobuy/254672",
     "hoobuy/254678",
-    "hoobuy/254684"
+    "hoobuy/254684",
+    "hoobuy/254690",
+    "hoobuy/254696"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/890264",
@@ -40964,7 +41043,8 @@
     "pandabuyvip/426296",
     "pandabuyvip/426299",
     "pandabuyvip/426302",
-    "pandabuyvip/426305"
+    "pandabuyvip/426305",
+    "pandabuyvip/426308"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/248813",
@@ -41083,6 +41163,47 @@
    "yupoo:steven-1989": [
     "yupoo:steven-1989:264354781",
     "yupoo:steven-1989:264355028"
+   ],
+   "tg:findslovegobuyy97": [
+    "findslovegobuyy97/43914",
+    "findslovegobuyy97/43915",
+    "findslovegobuyy97/43916",
+    "findslovegobuyy97/43917",
+    "findslovegobuyy97/43918",
+    "findslovegobuyy97/43919",
+    "findslovegobuyy97/43920",
+    "findslovegobuyy97/43921",
+    "findslovegobuyy97/43922",
+    "findslovegobuyy97/43923",
+    "findslovegobuyy97/43924",
+    "findslovegobuyy97/43925",
+    "findslovegobuyy97/43926",
+    "findslovegobuyy97/43927",
+    "findslovegobuyy97/43928",
+    "findslovegobuyy97/43929",
+    "findslovegobuyy97/43930",
+    "findslovegobuyy97/43931",
+    "findslovegobuyy97/43932",
+    "findslovegobuyy97/43933"
+   ],
+   "tg:happycnfansabc": [
+    "HappycnfansABC/1815744",
+    "HappycnfansABC/1815749",
+    "HappycnfansABC/1815750",
+    "HappycnfansABC/1815751",
+    "HappycnfansABC/1815752",
+    "HappycnfansABC/1815753",
+    "HappycnfansABC/1815754",
+    "HappycnfansABC/1815755",
+    "HappycnfansABC/1815756",
+    "HappycnfansABC/1815757",
+    "HappycnfansABC/1815758",
+    "HappycnfansABC/1815759",
+    "HappycnfansABC/1815760",
+    "HappycnfansABC/1815761",
+    "HappycnfansABC/1815762",
+    "HappycnfansABC/1815763",
+    "HappycnfansABC/1815764"
    ]
   },
   "sent": [
@@ -41105,7 +41226,8 @@
    "tg:cnfansfinds9",
    "tg:italiauniversal",
    "tg:canfansoopbuy",
-   "tg:davidthetester"
+   "tg:davidthetester",
+   "tg:findslovegobuyy97"
   ],
   "blocked": [
    "tg:cnbuyfinds",
