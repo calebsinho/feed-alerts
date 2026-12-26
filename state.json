@@ -2619,6 +2619,56 @@
    "usd": 14.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "NIKE",
+   "link": "https://t.me/cssbuyfinds/513928",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.93,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172222",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172223",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172224",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hellstar Hoodie",
+   "link": "https://t.me/usfansfindofficial/350213",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.53,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2638,7 +2688,17 @@
   "item:weidian:7739507462": 1798286498.6720653,
   "txt:ralph lauren burberry dior fendi prada corteiz ess essentials ua under armour lacoste moncler stone island shorts|ralphlaurenburberrydiorfendipradacorteizessessentialsuaunder": 1798286498.6720653,
   "item:weidian:7930435178": 1798286498.6720653,
-  "txt:dior sandals|price$14.86": 1798286498.6720653
+  "txt:dior sandals|price$14.86": 1798286498.6720653,
+  "item:weidian:7737153002": 1798287019.657607,
+  "txt:nike nike air force 1 bape shoes off white x nike air force 1 nike x nocta hot step 2 sneakers cssbuy kakobuy 11 15 high vers|nikeairforce1bapeshoesoffwhitexnikeairforce1nikexnoctahotste": 1798287019.657607,
+  "item:weidian:7854718898": 1798287019.657607,
+  "txt:repshub  repshub official store product lv goyard gucci ysl wallets card holders handbags travel bags 11 top quality offer price|repshubofficialstoreproductlvgoyardgucciyslwalletscardholder": 1798287019.657607,
+  "item:weidian:7816317502": 1798287019.657607,
+  "txt:repshub  repshub official store product ralph lauren sweatshirt sethoodie 11 supreme quality offer price 15 usfans link kakobuy |repshubofficialstoreproductralphlaurensweatshirtsethoodie11s": 1798287019.657607,
+  "item:weidian:7844527277": 1798287019.657607,
+  "txt:repshub  repshub official store product new balance nb 1906r shoes top quality offer price 14 usfans link kakobuy link oopbuy li|repshubofficialstoreproductnewbalancenb1906rshoestopqualityo": 1798287019.657607,
+  "item:weidian:7489290287": 1798287019.657607,
+  "txt:hellstar hoodie|price$11.53": 1798287019.657607
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42166,7 +42226,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 234,
  "tandas": {
   "apple airpods/ max/jbl/sony": [
    {
@@ -43476,7 +43536,12 @@
     "USFANS_OOPBUY_LITBUY/172205",
     "USFANS_OOPBUY_LITBUY/172208",
     "USFANS_OOPBUY_LITBUY/172214",
-    "USFANS_OOPBUY_LITBUY/172215"
+    "USFANS_OOPBUY_LITBUY/172215",
+    "USFANS_OOPBUY_LITBUY/172219",
+    "USFANS_OOPBUY_LITBUY/172222",
+    "USFANS_OOPBUY_LITBUY/172223",
+    "USFANS_OOPBUY_LITBUY/172224",
+    "USFANS_OOPBUY_LITBUY/172225"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157003",
@@ -43488,7 +43553,12 @@
     "CNFans_Official_Channel/157019",
     "CNFans_Official_Channel/157022",
     "CNFans_Official_Channel/157028",
-    "CNFans_Official_Channel/157029"
+    "CNFans_Official_Channel/157029",
+    "CNFans_Official_Channel/157033",
+    "CNFans_Official_Channel/157036",
+    "CNFans_Official_Channel/157037",
+    "CNFans_Official_Channel/157038",
+    "CNFans_Official_Channel/157039"
    ],
    "yupoo:andymade": [
     "yupoo:andymade:268257398"
@@ -43653,7 +43723,8 @@
     "AlphaFinds/445629"
    ],
    "tg:enlaces_hacoo": [
-    "enlaces_hacoo/39137"
+    "enlaces_hacoo/39137",
+    "enlaces_hacoo/39143"
    ],
    "yupoo:lucus": [
     "yupoo:lucus:261542103",
@@ -44130,7 +44201,11 @@
     "haulvault/1484377",
     "haulvault/1484381",
     "haulvault/1484386",
-    "haulvault/1484389"
+    "haulvault/1484389",
+    "haulvault/1484393",
+    "haulvault/1484396",
+    "haulvault/1484399",
+    "haulvault/1484404"
    ],
    "yupoo:hotclubjersey": [
     "yupoo:hotclubjersey:268264565",
@@ -44224,7 +44299,14 @@
     "usfansfindofficial/349930",
     "usfansfindofficial/349933",
     "usfansfindofficial/349934",
-    "usfansfindofficial/349935"
+    "usfansfindofficial/349935",
+    "usfansfindofficial/350195",
+    "usfansfindofficial/350198",
+    "usfansfindofficial/350201",
+    "usfansfindofficial/350204",
+    "usfansfindofficial/350207",
+    "usfansfindofficial/350210",
+    "usfansfindofficial/350213"
    ]
   },
   "sent": [
