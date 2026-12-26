@@ -3119,6 +3119,26 @@
    "usd": 8.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Calcetines Ralph Lauren",
+   "link": "https://t.me/canfansoopbuy/7510",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.24,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Supreme x the North Face Fleece Jacket",
+   "link": "https://t.me/mensinspo/10186",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3155,7 +3175,9 @@
   "item:weidian:7918901823": 1798297819.1815653,
   "txt:  item nike nocta set 40styles high quality price 12 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link |price12.8$": 1798297819.1815653,
   "item:weidian:7929983033": 1798297819.1815653,
-  "txt:  item ugg bootscasual shoes cotton mopsnow boots price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy |price8.8$": 1798297819.1815653
+  "txt:  item ugg bootscasual shoes cotton mopsnow boots price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy |price8.8$": 1798297819.1815653,
+  "txt:chic calcetines ralph lauren|chiccalcetinesralphlaurenrlcalcetines,rlsox,calcetinesrl,ral": 1798298221.479787,
+  "txt:supreme x the north face fleece jacket|supremexthenorthfacefleecejacketbackinstock2colors": 1798298221.479787
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -42696,7 +42718,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 167,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -44557,7 +44579,8 @@
     "daubuyfinds/139483",
     "daubuyfinds/139489",
     "daubuyfinds/139498",
-    "daubuyfinds/139503"
+    "daubuyfinds/139503",
+    "daubuyfinds/139513"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112700",
@@ -44574,7 +44597,8 @@
     "hipobuyfindsesp/112754",
     "hipobuyfindsesp/112762",
     "hipobuyfindsesp/112768",
-    "hipobuyfindsesp/112769"
+    "hipobuyfindsesp/112769",
+    "hipobuyfindsesp/112779"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/262762",
@@ -45046,7 +45070,8 @@
     "mensinspo/10182",
     "mensinspo/10183",
     "mensinspo/10184",
-    "mensinspo/10185"
+    "mensinspo/10185",
+    "mensinspo/10186"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/178621",
@@ -45068,7 +45093,14 @@
     "smilingggg_Face/323184",
     "smilingggg_Face/323185",
     "smilingggg_Face/323186",
-    "smilingggg_Face/323187"
+    "smilingggg_Face/323187",
+    "smilingggg_Face/323188",
+    "smilingggg_Face/323189",
+    "smilingggg_Face/323190",
+    "smilingggg_Face/323191",
+    "smilingggg_Face/323192",
+    "smilingggg_Face/323193",
+    "smilingggg_Face/323194"
    ]
   },
   "sent": [
