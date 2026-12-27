@@ -669,6 +669,16 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Goyard",
+   "link": "https://t.me/ItaliaUniversal/534226",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -691,7 +701,9 @@
   "item:weidian:7937468054": 1798356639.0453038,
   "txt:article  article chrome hearts dior ralph lauren stone island hoodie top 1 1 top quality price 16 2 litbuy link acbuy link kakod|price$16.2": 1798356639.0453038,
   "item:weidian:7467900509": 1798357217.9828374,
-  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|price$20": 1798357217.9828374
+  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|price$20": 1798357217.9828374,
+  "item:weidian:7831921944": 1798357610.1433523,
+  "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1798357610.1433523
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -34161,6 +34173,7 @@
     "198638174",
     "166848328",
     "134623626",
+    "268358131",
     "268281292",
     "268281277",
     "268281270",
@@ -34183,7 +34196,6 @@
     "268276879",
     "268276871",
     "268276866",
-    "268276862",
     "268120130",
     "268120022",
     "268118030",
@@ -34207,6 +34219,7 @@
     "266366473",
     "266069676",
     "265889490",
+    "268276862",
     "268276857",
     "268276850",
     "268276841",
@@ -34320,8 +34333,7 @@
     "267048659",
     "267048651",
     "267048637",
-    "267048624",
-    "267048611"
+    "267048624"
    ],
    "cats_done": [
     "SALE",
@@ -40454,7 +40466,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 186,
+ "yupoo_cursor": 66,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -41499,6 +41511,9 @@
    ],
    "tg:pandabuysng": [
     "pandabuysng/5230"
+   ],
+   "yupoo:tianjin-no1": [
+    "yupoo:tianjin-no1:268358131"
    ]
   },
   "sent": [
