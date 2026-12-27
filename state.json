@@ -1889,6 +1889,66 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gucci/Dior Bag",
+   "link": "https://t.me/CnFansFindsForYouu/86933",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.32,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler Beanie",
+   "link": "https://t.me/CnFansFindsForYouu/86937",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.58,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gucci/Louis Vuitton/Lacoste Bag",
+   "link": "https://t.me/CnFansFindsForYouu/86938",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.58,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cartier Sunglasses",
+   "link": "https://t.me/CnFansFindsForYouu/86940",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Prada/Goyard/Coach ID Badge Holders",
+   "link": "https://t.me/CnFansFindsForYouu/86941",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.89,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton Bag",
+   "link": "https://t.me/CnFansFindsForYouu/86942",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.95,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1933,7 +1993,13 @@
   "item:weidian:7520460249": 1798371022.730234,
   "txt:moncler hat|price8.74$": 1798371022.730234,
   "txt:ysl saint laurent ami lv louis vuitton stone island ralph lauren moncler saint alexander prada celine burberry gucci cb cole bux|price11.25€": 1798371619.8126311,
-  "txt:40y 盲盒 blind box blind box sweatshirt 卫衣|40yblindboxblindboxsweatshirtfactoryspecialofferpromotion": 1798371619.8126311
+  "txt:40y 盲盒 blind box blind box sweatshirt 卫衣|40yblindboxblindboxsweatshirtfactoryspecialofferpromotion": 1798371619.8126311,
+  "txt:gucci dior bag|precio12.45€": 1798371852.2552478,
+  "txt:moncler beanie|precio6.15€": 1798371852.2552478,
+  "txt:gucci louis vuitton lacoste bag|precio6.15€": 1798371852.2552478,
+  "txt:cartier sunglasses|precio7.72€": 1798371852.2552478,
+  "txt:prada goyard coach id badge holders|precio4.57€": 1798371852.2552478,
+  "txt:louis vuitton bag|precio9.3€": 1798371852.2552478
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -29993,6 +30059,29 @@
     "180999525",
     "180999524",
     "180999522",
+    "268376888",
+    "268376881",
+    "268376879",
+    "268376876",
+    "268376874",
+    "268376871",
+    "268376867",
+    "268376864",
+    "268376860",
+    "268376857",
+    "268376853",
+    "268376851",
+    "268376847",
+    "268376844",
+    "268376842",
+    "268376839",
+    "268376831",
+    "268376829",
+    "268376827",
+    "268376825",
+    "268376822",
+    "268376819",
+    "268376818",
     "268376389",
     "268376388",
     "268376385",
@@ -41837,7 +41926,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 39,
+ "yupoo_cursor": 176,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
