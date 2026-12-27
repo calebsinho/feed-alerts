@@ -2239,19 +2239,22 @@
    "usd": 16.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "17Y-30Y盲盒 Blind Box billfold, card holder 钱包 卡包",
+   "link": "https://yolo66.x.yupoo.com/albums/268387532?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7519241301": 1798377359.923774,
-  "txt:gallery dept sweater|price$10": 1798377359.923774,
-  "item:weidian:7509849339": 1798377359.923774,
-  "txt:article dior hoodie sweatshirt 27 styles|price$20": 1798377359.923774,
-  "item:weidian:7521858538": 1798377359.923774,
-  "txt:calvin kleinck series|price5€": 1798377359.923774,
-  "txt:88y 盲盒 blind box windbreaker 风衣|88yblindboxwindbreakerfactoryspecialofferpromotion": 1798377359.923774,
   "item:weidian:7827833574": 1798377617.7961345,
   "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798377617.7961345,
   "item:weidian:7893538529": 1798378219.394843,
@@ -2275,7 +2278,8 @@
   "item:weidian:7925643670": 1798380177.0952625,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798380177.0952625,
   "item:weidian:7937543988": 1798380177.0952625,
-  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798380177.0952625
+  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798380177.0952625,
+  "txt:17y 30y盲盒 blind box billfold card holder 钱包 卡包|17y30yblindboxbillfold,cardholderfactoryspecialofferpromotio": 1798381215.2580063
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -7561,29 +7565,29 @@
     "249059484",
     "81533869",
     "86381703",
-    "268303736",
-    "268303729",
-    "268303726",
-    "268301677",
-    "268301667",
-    "268301662",
-    "268301654",
-    "268301646",
-    "268301639",
-    "268301632",
-    "268301628",
-    "268301502",
-    "268292943",
-    "268292942",
-    "268292939",
-    "268177573",
-    "268177521",
-    "268161350",
-    "268161289",
-    "267915765",
-    "267915757",
-    "266661887",
-    "266661884",
+    "268388404",
+    "268388400",
+    "268388394",
+    "268388390",
+    "268388384",
+    "268388377",
+    "268388373",
+    "268388365",
+    "268388356",
+    "268388349",
+    "268388300",
+    "268388283",
+    "268388280",
+    "268388273",
+    "268388257",
+    "268388250",
+    "268388245",
+    "268388237",
+    "268388232",
+    "268388228",
+    "268388223",
+    "268388218",
+    "268388209",
     "268292936",
     "268292933",
     "268292927",
@@ -7630,6 +7634,29 @@
     "268315374",
     "268315372",
     "268315368",
+    "268303736",
+    "268303729",
+    "268303726",
+    "268301677",
+    "268301667",
+    "268301662",
+    "268301654",
+    "268301646",
+    "268301639",
+    "268301632",
+    "268301628",
+    "268301502",
+    "268292943",
+    "268292942",
+    "268292939",
+    "268177573",
+    "268177521",
+    "268161350",
+    "268161289",
+    "267915765",
+    "267915757",
+    "266661887",
+    "266661884",
     "268292977",
     "268292972",
     "268292966",
@@ -7811,30 +7838,7 @@
     "250740573",
     "250740556",
     "250740060",
-    "250740045",
-    "250740040",
-    "250740035",
-    "267972314",
-    "267972308",
-    "267972305",
-    "267972303",
-    "267972294",
-    "261925868",
-    "261925855",
-    "261925851",
-    "261925845",
-    "261925837",
-    "261925831",
-    "261925825",
-    "261925793",
-    "261925766",
-    "261925763",
-    "261925758",
-    "261925748",
-    "261925744",
-    "261811412",
-    "261811408",
-    "261811398"
+    "250740045"
    ],
    "init": true,
    "cats_done": [
@@ -32963,6 +32967,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268388908",
+    "268387769",
     "268383506",
     "268327866",
     "268327662",
@@ -32984,8 +32990,6 @@
     "268323809",
     "268323643",
     "268323458",
-    "268323220",
-    "268322719",
     "190833797",
     "183049891",
     "183049563",
@@ -33046,6 +33050,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268323220",
+    "268322719",
     "268322363",
     "164235665",
     "202074183",
@@ -33242,9 +33248,7 @@
     "267945385",
     "267945160",
     "267944876",
-    "267944027",
-    "267942798",
-    "267942119"
+    "267944027"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -39851,6 +39855,7 @@
    ],
    "cats_at": 1798308734.467366,
    "seen": [
+    "268387532",
     "268383110",
     "268380128",
     "268375631",
@@ -39970,7 +39975,6 @@
     "258914322",
     "258914312",
     "258914295",
-    "258914284",
     "266972260",
     "266972164",
     "266971995",
@@ -40012,6 +40016,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914284",
     "258914268",
     "258914256",
     "258914229",
@@ -42302,7 +42307,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 176,
+ "yupoo_cursor": 45,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43082,7 +43087,9 @@
     "repplug1/889140",
     "repplug1/889141",
     "repplug1/889142",
-    "repplug1/889143"
+    "repplug1/889143",
+    "repplug1/889149",
+    "repplug1/889150"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -43693,7 +43700,8 @@
     "enlaces_hacoo/39266",
     "enlaces_hacoo/39267",
     "enlaces_hacoo/39268",
-    "enlaces_hacoo/39269"
+    "enlaces_hacoo/39269",
+    "enlaces_hacoo/39270"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -43908,7 +43916,8 @@
     "yupoo:yolo66:268365380",
     "yupoo:yolo66:268375631",
     "yupoo:yolo66:268380128",
-    "yupoo:yolo66:268383110"
+    "yupoo:yolo66:268383110",
+    "yupoo:yolo66:268387532"
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:207094457"
@@ -44515,7 +44524,9 @@
     "yupoo:kickgost:214674196"
    ],
    "yupoo:repsunofficial": [
-    "yupoo:repsunofficial:268383506"
+    "yupoo:repsunofficial:268383506",
+    "yupoo:repsunofficial:268387769",
+    "yupoo:repsunofficial:268388908"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14661",
@@ -44570,6 +44581,40 @@
     "daubarfinds/194881",
     "daubarfinds/194884",
     "daubarfinds/194887"
+   ],
+   "tg:thecnfindz": [
+    "thecnfindz/1183",
+    "thecnfindz/1184"
+   ],
+   "tg:linksabra": [
+    "linksabra/36608",
+    "linksabra/36609",
+    "linksabra/36610",
+    "linksabra/36611",
+    "linksabra/36612",
+    "linksabra/36613",
+    "linksabra/36614",
+    "linksabra/36615",
+    "linksabra/36616",
+    "linksabra/36617"
+   ],
+   "yupoo:jinlaifu888": [
+    "yupoo:jinlaifu888:268388209",
+    "yupoo:jinlaifu888:268388218",
+    "yupoo:jinlaifu888:268388223",
+    "yupoo:jinlaifu888:268388228",
+    "yupoo:jinlaifu888:268388232",
+    "yupoo:jinlaifu888:268388237",
+    "yupoo:jinlaifu888:268388245",
+    "yupoo:jinlaifu888:268388250",
+    "yupoo:jinlaifu888:268388257",
+    "yupoo:jinlaifu888:268388273",
+    "yupoo:jinlaifu888:268388280",
+    "yupoo:jinlaifu888:268388283",
+    "yupoo:jinlaifu888:268388300",
+    "yupoo:jinlaifu888:268388349",
+    "yupoo:jinlaifu888:268388356",
+    "yupoo:jinlaifu888:268388365"
    ]
   },
   "sent": [
@@ -44685,7 +44730,8 @@
    "tg:fashionrep",
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
-   "tg:designer_outlet_uk_stock"
+   "tg:designer_outlet_uk_stock",
+   "yupoo:jinlaifu888"
   ]
  }
 }
