@@ -1989,18 +1989,32 @@
    "usd": 8.35,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior B22 B23 B25 B30 Mesh skateboard shoes Platform Sneakers(40+styles)",
+   "link": "https://t.me/cnfansfranca/738013",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "TF 2025 HV0949-539￥255 zip-up coat HV0959-539￥245 pants (im 180CM 68KG iwear size S in the photo)",
+   "link": "https://huskyreps.x.yupoo.com/albums/219130782?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 36.62,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:nike  article nike jordan 5 aj5 18 styles scarpa shoe zapato price 23 55 usfans linkqclink 40 sur usfans |price23.55$": 1798370418.6309154,
-  "item:weidian:7925643670": 1798370418.6309154,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798370418.6309154,
-  "item:weidian:7937543988": 1798370418.6309154,
-  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798370418.6309154,
-  "txt:h111 h132 50 off guc i hair accessories|h111h13250offgucihairaccessoriessaleitems5070off": 1798370418.6309154,
   "item:weidian:7815612154": 1798371022.730234,
   "txt:nike x nocta tech fleece hoodie suits set|price$9": 1798371022.730234,
   "item:weidian:7855061577": 1798371022.730234,
@@ -2029,7 +2043,10 @@
   "item:weidian:7771003667": 1798373419.8010042,
   "txt:burberry sunglasses|price$9.71": 1798373419.8010042,
   "item:weidian:7891150398": 1798373946.3108726,
-  "txt:articolo|price$8.35": 1798373946.3108726
+  "txt:articolo|price$8.35": 1798373946.3108726,
+  "txt:dior b22 b23 b25 b30 mesh skateboard shoes platform sneakers 40 styles|diorb22b23b25b30meshskateboardshoesplatformsneakers40styles$": 1798374153.1888082,
+  "item:weidian:7882882536": 1798374153.1888082,
+  "txt:tf 2025 hv0949 539 255 zip up coat hv0959 539 245 pants im 180cm 68kg iwear size s in the photo|tf2025hv0949539¥255zipupcoathv0959539¥245pantsim180cm68kgiwe": 1798374153.1888082
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -4167,6 +4184,7 @@
     "257573210",
     "254580605",
     "224923824",
+    "219130782",
     "261362551",
     "257805816",
     "223266293",
@@ -41957,8 +41975,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 138,
- "tandas": {},
+ "yupoo_cursor": 31,
+ "tandas": {
+  "tf 2025 hv0949-539¥255 zip-up coat hv -539¥245 pants (im 180cm 68kg iwear size s in the photo)": [
+   {
+    "start": 1798374153.1888082,
+    "first": "0959",
+    "lo": 959,
+    "hi": 959,
+    "src": "huskyreps|🔥SALE🔥"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-27",
   "src": {
@@ -43868,7 +43896,13 @@
     "cnfansfranca/737988",
     "cnfansfranca/737989",
     "cnfansfranca/737990",
-    "cnfansfranca/737991"
+    "cnfansfranca/737991",
+    "cnfansfranca/738011",
+    "cnfansfranca/738012",
+    "cnfansfranca/738013",
+    "cnfansfranca/738014",
+    "cnfansfranca/738015",
+    "cnfansfranca/738016"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2360",
@@ -43985,6 +44019,9 @@
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:251964233"
+   ],
+   "yupoo:huskyreps": [
+    "yupoo:huskyreps:219130782"
    ]
   },
   "sent": [
@@ -44031,7 +44068,8 @@
    "tg:w2cfinds",
    "tg:kakobuyfindd",
    "yupoo:minnebackup",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "yupoo:huskyreps"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -44087,7 +44125,8 @@
    "tg:hacooesp",
    "yupoo:oujia-factory-supplier",
    "tg:lovegobuyf",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:cnfansfranca"
   ]
  }
 }
