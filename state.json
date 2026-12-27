@@ -2599,13 +2599,22 @@
    "usd": 16.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Polo Ralph Lauren Logo Sweatpants",
+   "link": "https://t.me/kakobuyfinds/6878",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 9.84,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798387242.3212898,
   "txt:universal top find|price11.28$": 1798388326.1099246,
   "item:weidian:7927083917": 1798389020.2329535,
   "txt:moncler beanie 39 styles|price$8.63": 1798389020.2329535,
@@ -2614,7 +2623,8 @@
   "item:weidian:7925643670": 1798390217.1113276,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798390217.1113276,
   "item:weidian:7937543988": 1798390217.1113276,
-  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798390217.1113276
+  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798390217.1113276,
+  "txt:polo ralph lauren logo sweatpants|poloralphlaurenlogosweatpants$9.84": 1798391416.2652755
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -33342,6 +33352,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "268414027",
+    "268413703",
+    "268413241",
     "268412730",
     "268412357",
     "268411871",
@@ -33362,9 +33375,6 @@
     "268398788",
     "268394210",
     "268393499",
-    "268392931",
-    "268391974",
-    "268391370",
     "190833797",
     "183049891",
     "183049563",
@@ -33425,6 +33435,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "268392931",
+    "268391974",
+    "268391370",
     "268390656",
     "268390167",
     "268388908",
@@ -33620,10 +33633,7 @@
     "267960599",
     "267960272",
     "267959760",
-    "267959487",
-    "267959135",
-    "267958767",
-    "267958445"
+    "267959487"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42682,7 +42692,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 222,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43616,7 +43626,8 @@
     "hacoouk/221022",
     "hacoouk/221032",
     "hacoouk/221042",
-    "hacoouk/221047"
+    "hacoouk/221047",
+    "hacoouk/221054"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -43700,7 +43711,8 @@
     "hypeallie/781807",
     "hypeallie/781809",
     "hypeallie/781812",
-    "hypeallie/781815"
+    "hypeallie/781815",
+    "hypeallie/781817"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -44968,7 +44980,9 @@
     "yupoo:chaosmade:268380924"
    ],
    "tg:kakobuyfinds": [
-    "kakobuyfinds/6877"
+    "kakobuyfinds/6877",
+    "kakobuyfinds/6878",
+    "kakobuyfinds/6882"
    ],
    "tg:lienrojii": [
     "lienrojii/12848",
@@ -45093,7 +45107,8 @@
     "daubarfinds/194956",
     "daubarfinds/194965",
     "daubarfinds/194966",
-    "daubarfinds/194975"
+    "daubarfinds/194975",
+    "daubarfinds/194981"
    ],
    "tg:thecnfindz": [
     "thecnfindz/1183",
@@ -45330,7 +45345,8 @@
    "tg:bestusfansfind",
    "tg:smilingggg_face",
    "yupoo:hcxb",
-   "tg:hoobuy_links"
+   "tg:hoobuy_links",
+   "tg:kakobuyfinds"
   ],
   "blocked": [
    "tg:dress_and_more",
