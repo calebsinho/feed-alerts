@@ -2659,13 +2659,22 @@
    "usd": 8.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Burberry Cap（15+ Styles）",
+   "link": "https://t.me/haulvault/1484885",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:polo ralph lauren logo sweatpants|poloralphlaurenlogosweatpants$9.84": 1798391416.2652755,
   "item:weidian:7890464489": 1798392020.2450244,
   "txt:darticle|price€12.51": 1798392020.2450244,
   "item:weidian:7937169654": 1798392469.6926627,
@@ -2675,7 +2684,9 @@
   "item:weidian:7771003667": 1798392667.4536629,
   "txt:burberry sunglasses|price$9.71": 1798392667.4536629,
   "item:weidian:7938105097": 1798394523.3884535,
-  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798394523.3884535
+  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798394523.3884535,
+  "item:weidian:7390789929": 1798395035.443643,
+  "txt:burberry cap 15 styles|price9$": 1798395035.443643
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -27310,7 +27321,7 @@
      "Big sales"
     ]
    ],
-   "cats_at": 1798308051.8079839,
+   "cats_at": 1798395063.7981708,
    "seen": [
     "248483202",
     "248483194",
@@ -27745,7 +27756,7 @@
      "Special Sale"
     ]
    ],
-   "cats_at": 1798308051.8079839,
+   "cats_at": 1798395063.7981708,
    "seen": [
     "218838959",
     "153169114",
@@ -33403,6 +33414,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268420138",
+    "268419855",
     "268418815",
     "268418275",
     "268417748",
@@ -33424,8 +33437,6 @@
     "268410560",
     "268410216",
     "268409741",
-    "268409269",
-    "268408859",
     "190833797",
     "183049891",
     "183049563",
@@ -33486,6 +33497,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268409269",
+    "268408859",
     "268408222",
     "268407838",
     "268403475",
@@ -33682,9 +33695,7 @@
     "267966718",
     "267966512",
     "267966298",
-    "267966036",
-    "267965908",
-    "267965652"
+    "267966036"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42743,7 +42754,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 142,
+ "yupoo_cursor": 211,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43919,7 +43930,9 @@
     "haulvault/1484874",
     "haulvault/1484879",
     "haulvault/1484882",
-    "haulvault/1484883"
+    "haulvault/1484883",
+    "haulvault/1484885",
+    "haulvault/1484891"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:268352876"
@@ -44856,7 +44869,9 @@
     "DavidTheTester/2371",
     "DavidTheTester/2372",
     "DavidTheTester/2373",
-    "DavidTheTester/2374"
+    "DavidTheTester/2374",
+    "DavidTheTester/2375",
+    "DavidTheTester/2377"
    ],
    "yupoo:jimioptical": [
     "yupoo:jimioptical:268371251"
@@ -45036,7 +45051,8 @@
     "hacooeu/29034",
     "hacooeu/29035",
     "hacooeu/29036",
-    "hacooeu/29037"
+    "hacooeu/29037",
+    "hacooeu/29038"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
@@ -45395,6 +45411,9 @@
    ],
    "tg:allreplica": [
     "allreplica/12525"
+   ],
+   "tg:premium_replica": [
+    "premium_replica/27654"
    ]
   },
   "sent": [
@@ -45529,7 +45548,8 @@
    "tg:cnfans_official_channel",
    "tg:hacoouk",
    "tg:usfans_oopbuy_litbuy",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:haulvault"
   ]
  }
 }
