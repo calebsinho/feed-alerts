@@ -2549,18 +2549,22 @@
    "usd": 13.39,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/751643",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:ralph lauren hoodies|price12€": 1798384404.7579355,
-  "item:weidian:7878575656": 1798384404.7579355,
-  "txt:burberry puffer down jacket sweater zip up hoodie long sleeve sweatshirt outdoor jacket shell jacket 64 styles|price$16.00": 1798384404.7579355,
-  "item:weidian:7769668064": 1798384404.7579355,
-  "txt:corteiz allstarz talismo club rtw football jersey elitework shell jacket t shirt tee shorts jeans denim pants hoodie|price$7.27": 1798384404.7579355,
-  "txt:7 色p145 p140折叠盒 chanel香奈儿 菱格链条包新款系列 气质百搭 种草款 可甜可咸 又a又飒 尺寸 27 15 20 12|7p145p140chanela27152012": 1798384404.7579355,
   "item:weidian:7938105097": 1798384819.3462393,
   "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798384819.3462393,
   "item:weidian:7768338567": 1798384819.3462393,
@@ -2583,7 +2587,8 @@
   "txt:zalerxfinds|price7€": 1798386017.8406372,
   "item:weidian:7827833574": 1798386629.439932,
   "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798386629.439932,
-  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798387242.3212898
+  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798387242.3212898,
+  "txt:universal top find|price11.28$": 1798388326.1099246
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -22951,6 +22956,8 @@
     "235967950",
     "235967880",
     "235967817",
+    "268404943",
+    "268403417",
     "268401577",
     "268398352",
     "268395691",
@@ -42634,7 +42641,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 107,
+ "yupoo_cursor": 0,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -44986,7 +44993,9 @@
     "yupoo:hanfei001-011:268394275",
     "yupoo:hanfei001-011:268395691",
     "yupoo:hanfei001-011:268398352",
-    "yupoo:hanfei001-011:268401577"
+    "yupoo:hanfei001-011:268401577",
+    "yupoo:hanfei001-011:268403417",
+    "yupoo:hanfei001-011:268404943"
    ],
    "tg:repreviews0": [
     "repreviews0/108851",
@@ -45028,7 +45037,8 @@
     "daubarfinds/194927",
     "daubarfinds/194928",
     "daubarfinds/194938",
-    "daubarfinds/194947"
+    "daubarfinds/194947",
+    "daubarfinds/194956"
    ],
    "tg:thecnfindz": [
     "thecnfindz/1183",
@@ -45189,6 +45199,29 @@
    ],
    "yupoo:666factory": [
     "yupoo:666factory:127528591"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/751624",
+    "cnfansuniversal/751628",
+    "cnfansuniversal/751629",
+    "cnfansuniversal/751630",
+    "cnfansuniversal/751631",
+    "cnfansuniversal/751632",
+    "cnfansuniversal/751633",
+    "cnfansuniversal/751634",
+    "cnfansuniversal/751638",
+    "cnfansuniversal/751640",
+    "cnfansuniversal/751641",
+    "cnfansuniversal/751642",
+    "cnfansuniversal/751643",
+    "cnfansuniversal/751644"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54853",
+    "hoobuyfinds5/54856",
+    "hoobuyfinds5/54859",
+    "hoobuyfinds5/54862",
+    "hoobuyfinds5/54866"
    ]
   },
   "sent": [
