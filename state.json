@@ -2319,14 +2319,22 @@
    "usd": 8.66,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Burberry Sunglasses",
+   "link": "https://t.me/usfansfindofficial/350534",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.71,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7851774201": 1798378815.8336535,
-  "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798378815.8336535,
   "item:weidian:7742768254": 1798379418.155941,
   "txt:nike jordan nba basketball sport dri fit casual beach shorts|nikejordannbabasketballsportdrifitcasualbeachshortscssbuykak": 1798379418.155941,
   "item:weidian:7739507462": 1798379418.155941,
@@ -2349,7 +2357,9 @@
   "txt:cartier sunglasses|precio7.72€": 1798381819.5686336,
   "txt:prada goyard coach id badge holders|precio4.57€": 1798381819.5686336,
   "txt:louis vuitton bag|precio9.3€": 1798381819.5686336,
-  "txt:amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt|price8.09€": 1798381819.5686336
+  "txt:amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt|price8.09€": 1798381819.5686336,
+  "item:weidian:7771003667": 1798382417.3490837,
+  "txt:burberry sunglasses|price$9.71": 1798382417.3490837
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42379,7 +42389,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 223,
+ "yupoo_cursor": 96,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43161,7 +43171,8 @@
     "repplug1/889142",
     "repplug1/889143",
     "repplug1/889149",
-    "repplug1/889150"
+    "repplug1/889150",
+    "repplug1/889151"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
