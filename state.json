@@ -2109,14 +2109,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172335",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7891150398": 1798373946.3108726,
-  "txt:articolo|price$8.35": 1798373946.3108726,
   "txt:dior b22 b23 b25 b30 mesh skateboard shoes platform sneakers 40 styles|diorb22b23b25b30meshskateboardshoesplatformsneakers40styles$": 1798374153.1888082,
   "item:weidian:7882882536": 1798374153.1888082,
   "txt:tf 2025 hv0949 539 255 zip up coat hv0959 539 245 pants im 180cm 68kg iwear size s in the photo|tf2025hv0949539¥255zipupcoathv0959539¥245pantsim180cm68kgiwe": 1798374153.1888082,
@@ -2135,7 +2143,9 @@
   "txt:article dior hoodie sweatshirt 27 styles|price$20": 1798377359.923774,
   "item:weidian:7521858538": 1798377359.923774,
   "txt:calvin kleinck series|price5€": 1798377359.923774,
-  "txt:88y 盲盒 blind box windbreaker 风衣|88yblindboxwindbreakerfactoryspecialofferpromotion": 1798377359.923774
+  "txt:88y 盲盒 blind box windbreaker 风衣|88yblindboxwindbreakerfactoryspecialofferpromotion": 1798377359.923774,
+  "item:weidian:7827833574": 1798377617.7961345,
+  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798377617.7961345
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42158,7 +42168,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 190,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42937,7 +42947,8 @@
     "repplug1/889139",
     "repplug1/889140",
     "repplug1/889141",
-    "repplug1/889142"
+    "repplug1/889142",
+    "repplug1/889143"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -43119,7 +43130,11 @@
     "globalfind/618011",
     "globalfind/618014",
     "globalfind/618015",
-    "globalfind/618016"
+    "globalfind/618016",
+    "globalfind/618045",
+    "globalfind/618050",
+    "globalfind/618055",
+    "globalfind/618056"
    ],
    "tg:kakobuy": [
     "kakobuy/122627",
@@ -43188,7 +43203,8 @@
     "USFANS_OOPBUY_LITBUY/172323",
     "USFANS_OOPBUY_LITBUY/172327",
     "USFANS_OOPBUY_LITBUY/172328",
-    "USFANS_OOPBUY_LITBUY/172331"
+    "USFANS_OOPBUY_LITBUY/172331",
+    "USFANS_OOPBUY_LITBUY/172335"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157091",
@@ -43208,7 +43224,9 @@
     "CNFans_Official_Channel/157135",
     "CNFans_Official_Channel/157136",
     "CNFans_Official_Channel/157140",
-    "CNFans_Official_Channel/157141"
+    "CNFans_Official_Channel/157141",
+    "CNFans_Official_Channel/157144",
+    "CNFans_Official_Channel/157148"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44275",
@@ -43260,7 +43278,13 @@
     "haulvault/1484746",
     "haulvault/1484750",
     "haulvault/1484754",
-    "haulvault/1484757"
+    "haulvault/1484757",
+    "haulvault/1484783",
+    "haulvault/1484788",
+    "haulvault/1484792",
+    "haulvault/1484795",
+    "haulvault/1484796",
+    "haulvault/1484800"
    ],
    "yupoo:yunnan0594": [
     "yupoo:yunnan0594:268352876"
@@ -44402,7 +44426,8 @@
    "tg:cnfansfranca",
    "tg:costpricebuy",
    "yupoo:chaosmade",
-   "yupoo:kickgost"
+   "yupoo:kickgost",
+   "tg:globalfind"
   ]
  }
 }
