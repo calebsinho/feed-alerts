@@ -2729,6 +2729,16 @@
    "usd": 11.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Moncler Beanie ( 39 + styles)",
+   "link": "https://t.me/BestUSFansFIND/14666",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2737,7 +2747,9 @@
  "recent": {
   "txt:apm monaco conjunto pendientes collar o pulsera|apmmonacoconjuntopendientes,collaropulseradesde6€9opciones": 1798396818.027857,
   "txt:cartier conjunto pulsera pendientes collar o anillo|cartierconjuntopulsera,pendientes,collaroanillodesde5€13opci": 1798398020.964099,
-  "txt:universal top find|price11.28$": 1798399238.684594
+  "txt:universal top find|price11.28$": 1798399238.684594,
+  "item:weidian:7927083917": 1798399468.167825,
+  "txt:moncler beanie 39 styles|price$8.63": 1798399468.167825
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42805,7 +42817,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 116,
+ "yupoo_cursor": 7,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
