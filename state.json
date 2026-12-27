@@ -2149,6 +2149,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172322",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2177,7 +2187,9 @@
   "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|louisvuittondiorslsaintlaurentmcmonclersweaterjumperpullover": 1798378219.394843,
   "item:weidian:7703490614": 1798378219.394843,
   "txt:nike x nocta tech fleece hoodie suits set|nikexnoctatechfleecehoodiesuitssetcssbuykakobuy13$highversio": 1798378219.394843,
-  "txt:28y 盲盒 blind box scarf 围巾|28yblindboxscarffactoryspecialofferpromotion": 1798378219.394843
+  "txt:28y 盲盒 blind box scarf 围巾|28yblindboxscarffactoryspecialofferpromotion": 1798378219.394843,
+  "item:weidian:7851774201": 1798378815.8336535,
+  "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798378815.8336535
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -32862,6 +32874,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268383506",
     "268327866",
     "268327662",
     "268327332",
@@ -32884,7 +32897,6 @@
     "268323458",
     "268323220",
     "268322719",
-    "268322363",
     "190833797",
     "183049891",
     "183049563",
@@ -32945,6 +32957,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268322363",
     "164235665",
     "202074183",
     "206822564",
@@ -33142,8 +33155,7 @@
     "267944876",
     "267944027",
     "267942798",
-    "267942119",
-    "267941300"
+    "267942119"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42201,7 +42213,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 80,
+ "yupoo_cursor": 220,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43021,7 +43033,13 @@
     "hoobuyfindsw/820466",
     "hoobuyfindsw/820467",
     "hoobuyfindsw/820468",
-    "hoobuyfindsw/820469"
+    "hoobuyfindsw/820469",
+    "hoobuyfindsw/820470",
+    "hoobuyfindsw/820471",
+    "hoobuyfindsw/820472",
+    "hoobuyfindsw/820473",
+    "hoobuyfindsw/820474",
+    "hoobuyfindsw/820475"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/105272",
@@ -43043,7 +43061,13 @@
     "cnfansssfinds/105288",
     "cnfansssfinds/105289",
     "cnfansssfinds/105290",
-    "cnfansssfinds/105291"
+    "cnfansssfinds/105291",
+    "cnfansssfinds/105292",
+    "cnfansssfinds/105293",
+    "cnfansssfinds/105294",
+    "cnfansssfinds/105295",
+    "cnfansssfinds/105296",
+    "cnfansssfinds/105297"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/534222",
@@ -43109,7 +43133,8 @@
     "hacoouk/220954",
     "hacoouk/220964",
     "hacoouk/220974",
-    "hacoouk/220984"
+    "hacoouk/220984",
+    "hacoouk/220994"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -43187,7 +43212,8 @@
     "hypeallie/781794",
     "hypeallie/781797",
     "hypeallie/781799",
-    "hypeallie/781801"
+    "hypeallie/781801",
+    "hypeallie/781803"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -43569,7 +43595,8 @@
     "enlaces_hacoo/39262",
     "enlaces_hacoo/39265",
     "enlaces_hacoo/39266",
-    "enlaces_hacoo/39267"
+    "enlaces_hacoo/39267",
+    "enlaces_hacoo/39268"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -43828,7 +43855,8 @@
     "hipobuyfindsesp/112934",
     "hipobuyfindsesp/112943",
     "hipobuyfindsesp/112952",
-    "hipobuyfindsesp/112953"
+    "hipobuyfindsesp/112953",
+    "hipobuyfindsesp/112954"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -43841,7 +43869,8 @@
     "daubuyfinds/139681",
     "daubuyfinds/139686",
     "daubuyfinds/139687",
-    "daubuyfinds/139688"
+    "daubuyfinds/139688",
+    "daubuyfinds/139694"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -44223,7 +44252,20 @@
     "Designer_Outlet_UK_Stock/178788",
     "Designer_Outlet_UK_Stock/178792",
     "Designer_Outlet_UK_Stock/178796",
-    "Designer_Outlet_UK_Stock/178797"
+    "Designer_Outlet_UK_Stock/178797",
+    "Designer_Outlet_UK_Stock/179019",
+    "Designer_Outlet_UK_Stock/179021",
+    "Designer_Outlet_UK_Stock/179022",
+    "Designer_Outlet_UK_Stock/179024",
+    "Designer_Outlet_UK_Stock/179025",
+    "Designer_Outlet_UK_Stock/179027",
+    "Designer_Outlet_UK_Stock/179028",
+    "Designer_Outlet_UK_Stock/179030",
+    "Designer_Outlet_UK_Stock/179031",
+    "Designer_Outlet_UK_Stock/179032",
+    "Designer_Outlet_UK_Stock/179034",
+    "Designer_Outlet_UK_Stock/179035",
+    "Designer_Outlet_UK_Stock/179039"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/266",
@@ -44360,6 +44402,9 @@
     "yupoo:kickgost:214673939",
     "yupoo:kickgost:214674191",
     "yupoo:kickgost:214674196"
+   ],
+   "yupoo:repsunofficial": [
+    "yupoo:repsunofficial:268383506"
    ]
   },
   "sent": [
@@ -44471,7 +44516,9 @@
    "yupoo:chaosmade",
    "yupoo:kickgost",
    "tg:globalfind",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:hoobuyfindsw",
+   "tg:cnfansssfinds"
   ]
  }
 }
