@@ -425,12 +425,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:universal top find|price14.8$": 1798345822.132385,
-  "txt:universal top find|price20.8$": 1798345822.132385,
-  "item:weidian:7889054053": 1798345822.132385,
-  "txt:universal top find|price13.05$": 1798345822.132385,
-  "item:weidian:7492497954": 1798345822.132385,
-  "txt:burberry t shirt|price$9.50": 1798345822.132385,
   "item:weidian:7411550999": 1798346418.3928485,
   "txt:ami t shirt 24 cp|price$9.46": 1798346418.3928485,
   "item:weidian:7806748373": 1798347034.7532618,
@@ -40164,7 +40158,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 216,
+ "yupoo_cursor": 86,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -40212,7 +40206,8 @@
     "oopbuysheets/355219",
     "oopbuysheets/355224",
     "oopbuysheets/355228",
-    "oopbuysheets/355232"
+    "oopbuysheets/355232",
+    "oopbuysheets/355239"
    ],
    "tg:oopbuy": [
     "oopbuy/316119",
@@ -40237,7 +40232,9 @@
     "oopbuy/316233",
     "oopbuy/316239",
     "oopbuy/316245",
-    "oopbuy/316251"
+    "oopbuy/316251",
+    "oopbuy/316257",
+    "oopbuy/316263"
    ],
    "tg:cnfansbuyvip": [
     "cnfansbuyvip/616524",
@@ -40290,7 +40287,9 @@
     "hoobuy/255984",
     "hoobuy/255990",
     "hoobuy/255996",
-    "hoobuy/256002"
+    "hoobuy/256002",
+    "hoobuy/256008",
+    "hoobuy/256014"
    ],
    "tg:dress_and_more": [
     "dress_and_more/484292",
@@ -40503,7 +40502,8 @@
     "pandabuyvip/426814",
     "pandabuyvip/426818",
     "pandabuyvip/426821",
-    "pandabuyvip/426825"
+    "pandabuyvip/426825",
+    "pandabuyvip/426828"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/655626",
@@ -40807,7 +40807,9 @@
     "RepCN/294146",
     "RepCN/294152",
     "RepCN/294158",
-    "RepCN/294164"
+    "RepCN/294164",
+    "RepCN/294170",
+    "RepCN/294176"
    ],
    "tg:cnw2c": [
     "cnw2c/2308010",
@@ -40856,7 +40858,8 @@
     "kakobuy_officials/327685",
     "kakobuy_officials/327688",
     "kakobuy_officials/327691",
-    "kakobuy_officials/327694"
+    "kakobuy_officials/327694",
+    "kakobuy_officials/327698"
    ],
    "tg:repplug1": [
     "repplug1/889101",
@@ -40921,7 +40924,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/220825",
-    "hacoouk/220835"
+    "hacoouk/220835",
+    "hacoouk/220845"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -40943,6 +40947,15 @@
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:268347370"
+   ],
+   "tg:globalfind": [
+    "globalfind/617902",
+    "globalfind/617903",
+    "globalfind/617907",
+    "globalfind/617908",
+    "globalfind/617911",
+    "globalfind/617915",
+    "globalfind/617919"
    ]
   },
   "sent": [
