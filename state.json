@@ -3769,6 +3769,36 @@
    "usd": 10.45,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/751491",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/751493",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/751501",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.05,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3776,7 +3806,11 @@
  "paused": false,
  "recent": {
   "txt:gafas ray ban clasicas|gafasraybanclasicasrayban,gafassol,537,gafas7.46€raybansungl": 1798327218.2338767,
-  "txt:chaqueta corta ralph lauren|chaquetacortaralphlaurenrlropanino,camisetacorta,rlnino,ropa": 1798327218.2338767
+  "txt:chaqueta corta ralph lauren|chaquetacortaralphlaurenrlropanino,camisetacorta,rlnino,ropa": 1798327218.2338767,
+  "txt:universal top find|price14.8$": 1798330219.0505757,
+  "txt:universal top find|price20.8$": 1798330219.0505757,
+  "item:weidian:7889054053": 1798330219.0505757,
+  "txt:universal top find|price13.05$": 1798330219.0505757
  },
  "last_summary": "2026-12-25",
  "yupoo": {
@@ -43435,7 +43469,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 175,
+ "yupoo_cursor": 102,
  "tandas": {},
  "flood": {
   "day": "2026-12-26",
@@ -46140,7 +46174,22 @@
     "cnfansuniversal/751430",
     "cnfansuniversal/751434",
     "cnfansuniversal/751438",
-    "cnfansuniversal/751443"
+    "cnfansuniversal/751443",
+    "cnfansuniversal/751491",
+    "cnfansuniversal/751492",
+    "cnfansuniversal/751493",
+    "cnfansuniversal/751494",
+    "cnfansuniversal/751495",
+    "cnfansuniversal/751496",
+    "cnfansuniversal/751497",
+    "cnfansuniversal/751498",
+    "cnfansuniversal/751499",
+    "cnfansuniversal/751500",
+    "cnfansuniversal/751501",
+    "cnfansuniversal/751502",
+    "cnfansuniversal/751503",
+    "cnfansuniversal/751504",
+    "cnfansuniversal/751505"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54838",
@@ -46255,7 +46304,8 @@
    "tg:hoobuy_links",
    "tg:cnfans_findsss",
    "tg:hoobuyfinds5",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "tg:cnfansuniversal"
   ],
   "blocked": [
    "tg:cnbuyfinds",
@@ -46338,7 +46388,8 @@
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfans_official_channel",
    "tg:enlaces_hacoo",
-   "tg:hacoouk"
+   "tg:hacoouk",
+   "tg:cnfansuniversal"
   ]
  }
 }
