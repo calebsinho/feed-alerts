@@ -1579,6 +1579,16 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gorro/gorra Chanel, bufanda RL Ralph Lauren, guantes Nike",
+   "link": "https://t.me/AlphaFinds/446016",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.32,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1619,7 +1629,9 @@
   "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798366216.057574,
   "txt:essentials 3|essentials3€": 1798366833.4984858,
   "item:weidian:7257682431": 1798366833.4984858,
-  "txt:stone island sweatshirt|price$10": 1798366833.4984858
+  "txt:stone island sweatshirt|price$10": 1798366833.4984858,
+  "item:weidian:7856521228": 1798367408.657637,
+  "txt:gorro gorra chanel bufanda rl ralph lauren guantes nike|price$6.32": 1798367408.657637
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -2509,6 +2521,14 @@
     "239067494",
     "239551072",
     "70664935",
+    "268371933",
+    "268371842",
+    "268371769",
+    "268371697",
+    "268371479",
+    "268371264",
+    "268371052",
+    "268370780",
     "268370572",
     "268370287",
     "268369651",
@@ -41470,7 +41490,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 216,
+ "yupoo_cursor": 46,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42177,7 +42197,27 @@
    ],
    "tg:alphafinds": [
     "AlphaFinds/445985",
-    "AlphaFinds/445986"
+    "AlphaFinds/445986",
+    "AlphaFinds/446010",
+    "AlphaFinds/446011",
+    "AlphaFinds/446012",
+    "AlphaFinds/446013",
+    "AlphaFinds/446014",
+    "AlphaFinds/446015",
+    "AlphaFinds/446016",
+    "AlphaFinds/446017",
+    "AlphaFinds/446018",
+    "AlphaFinds/446019",
+    "AlphaFinds/446020",
+    "AlphaFinds/446021",
+    "AlphaFinds/446022",
+    "AlphaFinds/446023",
+    "AlphaFinds/446024",
+    "AlphaFinds/446025",
+    "AlphaFinds/446026",
+    "AlphaFinds/446027",
+    "AlphaFinds/446028",
+    "AlphaFinds/446029"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/327652",
@@ -43246,7 +43286,8 @@
    "tg:tiagoxfinds",
    "yupoo:13434602055",
    "tg:haulvault",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "tg:alphafinds"
   ],
   "blocked": [
    "tg:dress_and_more",
