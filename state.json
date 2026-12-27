@@ -2669,14 +2669,42 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175033",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175035",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175044",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.49,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7890464489": 1798392020.2450244,
-  "txt:darticle|price€12.51": 1798392020.2450244,
   "item:weidian:7937169654": 1798392469.6926627,
   "txt:  item nike socks price 6 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp |price6.5$": 1798392469.6926627,
   "item:weidian:7935572377": 1798392469.6926627,
@@ -2686,7 +2714,13 @@
   "item:weidian:7938105097": 1798394523.3884535,
   "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798394523.3884535,
   "item:weidian:7390789929": 1798395035.443643,
-  "txt:burberry cap 15 styles|price9$": 1798395035.443643
+  "txt:burberry cap 15 styles|price9$": 1798395035.443643,
+  "item:weidian:7892455790": 1798395628.7020996,
+  "txt:zalerxfinds|price9.58€": 1798395628.7020996,
+  "item:weidian:7892503750": 1798395628.7020996,
+  "txt:zalerxfinds|price8.11€": 1798395628.7020996,
+  "item:weidian:7933510480": 1798395628.7020996,
+  "txt:zalerxfinds|price7€": 1798395628.7020996
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -9573,7 +9607,7 @@
      "💥 Clearance (Only one, Size shown in QC photos)"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "241450373",
     "258257009",
@@ -9663,7 +9697,7 @@
      "折扣品"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "227926077"
    ],
@@ -9680,7 +9714,7 @@
      "特价区（处理结束随时更新下架）"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "179821308",
     "206377374",
@@ -9976,7 +10010,7 @@
      "🔥 Clearance Sale: $9/PCS, Minimum Order 5PCS 🔥"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "250577228",
     "250577216",
@@ -10292,7 +10326,7 @@
      "Inventory clearance"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "256296542",
     "264455014",
@@ -10409,7 +10443,7 @@
      "Sale Items for low stock"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "145888357",
     "118342100",
@@ -11805,7 +11839,7 @@
      "莞产纯原 特价系列"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "160710252",
     "160710249",
@@ -16553,7 +16587,7 @@
      "cheap socks"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "207289610",
     "207288527",
@@ -18938,7 +18972,7 @@
      "🔥New Products on Special Offer"
     ]
    ],
-   "cats_at": 1798307438.550011,
+   "cats_at": 1798395646.238868,
    "seen": [
     "264841401",
     "261279924",
@@ -19298,7 +19332,7 @@
      "OEM Cheap headphones"
     ]
    ],
-   "cats_at": 1798309243.032194,
+   "cats_at": 1798395646.238868,
    "seen": [
     "268149566",
     "268149427",
@@ -19429,7 +19463,7 @@
      "📉 Discounted（won’t restock）"
     ]
    ],
-   "cats_at": 1798309243.032194,
+   "cats_at": 1798395646.238868,
    "seen": [
     "221033309",
     "221043824",
@@ -19560,7 +19594,7 @@
      "😘Sale of discontinued sizes😘"
     ]
    ],
-   "cats_at": 1798309243.032194,
+   "cats_at": 1798395646.238868,
    "seen": [
     "232718639",
     "232718364",
@@ -19704,7 +19738,7 @@
      "Discount"
     ]
    ],
-   "cats_at": 1798309243.032194,
+   "cats_at": 1798395646.238868,
    "seen": [
     "255453845",
     "254249527",
@@ -19799,7 +19833,7 @@
      "100% new and no defect,just for promotion"
     ]
    ],
-   "cats_at": 1798309243.032194,
+   "cats_at": 1798395646.238868,
    "seen": [
     "265834579",
     "256296507",
@@ -40244,7 +40278,7 @@
      "clothing-outlet-trade.x.yupoo.com | qiqiyg whatsap"
     ]
    ],
-   "cats_at": 1798308734.467366,
+   "cats_at": 1798395646.238868,
    "seen": [
     "195945196",
     "195945095",
@@ -40300,7 +40334,7 @@
      "Factory special offer promotion"
     ]
    ],
-   "cats_at": 1798308734.467366,
+   "cats_at": 1798395646.238868,
    "seen": [
     "268387532",
     "268383110",
@@ -41003,7 +41037,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1798308734.467366,
+   "cats_at": 1798395646.238868,
    "seen": [
     "102196047",
     "102194949",
@@ -41235,7 +41269,7 @@
      "clothing-outlet-trade.x.yupoo.com"
     ]
    ],
-   "cats_at": 1798308051.8079839,
+   "cats_at": 1798395646.238868,
    "seen": [
     "83544543",
     "71745276",
@@ -41373,7 +41407,7 @@
      "空军热卖配色选款低价头层36-45带半码"
     ]
    ],
-   "cats_at": 1798308734.467366,
+   "cats_at": 1798395646.238868,
    "seen": [
     "137379408",
     "151391033",
@@ -41443,7 +41477,7 @@
      "2024 Christmas Promotion"
     ]
    ],
-   "cats_at": 1798308051.8079839,
+   "cats_at": 1798395646.238868,
    "seen": [
     "213072447",
     "202309534",
@@ -41549,7 +41583,7 @@
      "New Brand & Top Original Hot Sale Authentic"
     ]
    ],
-   "cats_at": 1798308051.8079839,
+   "cats_at": 1798395646.238868,
    "seen": [
     "255942213",
     "255941842",
@@ -41755,7 +41789,7 @@
      "万斯特价"
     ]
    ],
-   "cats_at": 1798308051.8079839,
+   "cats_at": 1798395646.238868,
    "seen": [
     "257370387",
     "257370270",
@@ -41908,7 +41942,7 @@
      "Products on Special Offer"
     ]
    ],
-   "cats_at": 1798308734.467366,
+   "cats_at": 1798395646.238868,
    "seen": [
     "238626059",
     "238626026",
@@ -42754,7 +42788,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 211,
+ "yupoo_cursor": 142,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -45052,7 +45086,8 @@
     "hacooeu/29035",
     "hacooeu/29036",
     "hacooeu/29037",
-    "hacooeu/29038"
+    "hacooeu/29038",
+    "hacooeu/29039"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
