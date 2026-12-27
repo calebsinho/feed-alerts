@@ -2879,6 +2879,86 @@
    "usd": 5.66,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gafas de Sol Miu",
+   "link": "https://t.me/hacoolinkfinds/2585",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.02,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Anillos Chic Acero Inoxidable",
+   "link": "https://t.me/hacoolinkfinds/2586",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.14,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477309",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.61,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477310",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.24,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477314",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477316",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.34,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250730",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.59,
+   "wish": true,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250742",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.28,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2886,7 +2966,15 @@
  "paused": false,
  "recent": {
   "txt:nike elite crew socks|nikeelitecrewsocks$4.47": 1798409426.499253,
-  "txt:estilo gorra stussy|estilogorrastussygorracamuflaje,stussygorra,gorrabeisbol,som": 1798412617.9349709
+  "txt:estilo gorra stussy|estilogorrastussygorracamuflaje,stussygorra,gorrabeisbol,som": 1798412617.9349709,
+  "txt:gafas de sol miu|gafasdesolmiugafassol,miugafas,gafassincaja,miusol6.56€miusu": 1798413020.2050092,
+  "txt:anillos chic acero inoxidable|anilloschicaceroinoxidableconjunto3p,anillosacero,setnewlove": 1798413020.2050092,
+  "txt:bullfinds|price1.5€": 1798413020.2050092,
+  "txt:bullfinds|price5.83€": 1798413020.2050092,
+  "txt:bullfinds|price8.65€": 1798413020.2050092,
+  "txt:bullfinds|price4.06€": 1798413020.2050092,
+  "txt:deepfinds|price9.90€": 1798413020.2050092,
+  "txt:deepfinds|price6.8€": 1798413020.2050092
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42958,7 +43046,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 206,
+ "yupoo_cursor": 151,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -45710,6 +45798,40 @@
     "yupoo:3madman:198652800",
     "yupoo:3madman:218283838",
     "yupoo:3madman:220352608"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/477300",
+    "bullfinds/477304",
+    "bullfinds/477305",
+    "bullfinds/477309",
+    "bullfinds/477310",
+    "bullfinds/477314",
+    "bullfinds/477315",
+    "bullfinds/477316",
+    "bullfinds/477320",
+    "bullfinds/477321"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250726",
+    "cnfansfinds9/250727",
+    "cnfansfinds9/250728",
+    "cnfansfinds9/250729",
+    "cnfansfinds9/250730",
+    "cnfansfinds9/250731",
+    "cnfansfinds9/250732",
+    "cnfansfinds9/250733",
+    "cnfansfinds9/250734",
+    "cnfansfinds9/250735",
+    "cnfansfinds9/250736",
+    "cnfansfinds9/250737",
+    "cnfansfinds9/250738",
+    "cnfansfinds9/250739",
+    "cnfansfinds9/250740",
+    "cnfansfinds9/250741",
+    "cnfansfinds9/250742",
+    "cnfansfinds9/250743",
+    "cnfansfinds9/250744",
+    "cnfansfinds9/250745"
    ]
   },
   "sent": [
@@ -45770,7 +45892,9 @@
    "tg:hacoolinkfinds",
    "tg:hacoofam",
    "tg:canfansoopbuy",
-   "yupoo:3madman"
+   "yupoo:3madman",
+   "tg:bullfinds",
+   "tg:cnfansfinds9"
   ],
   "blocked": [
    "tg:dress_and_more",
