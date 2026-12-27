@@ -49,6 +49,26 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Lv Belt",
+   "link": "https://t.me/zhenskiy_vybor_stil/329552",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Corteiz Jeans Set",
+   "link": "https://t.me/cnbuysheets/838001",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.59,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -63,7 +83,11 @@
   "item:weidian:7629142203": 1798340424.6554847,
   "txt:cp c p company ralph lauren canada goose moncler fw23 fw25 huppe fusain maya cardigan parajumpers puffer hoodies down jackets|price25usd": 1798340424.6554847,
   "item:weidian:7771267954": 1798340424.6554847,
-  "txt:diesel belt|price7usd": 1798340424.6554847
+  "txt:diesel belt|price7usd": 1798340424.6554847,
+  "item:weidian:7771194962": 1798341019.200869,
+  "txt:lv belt  article lv belt belts agt lv agt price 8 usd kakobuy link oopbuy link acbuy link litbuy link mulebuy link sugargoo link|price8usd": 1798341019.200869,
+  "item:weidian:7412343633": 1798341019.200869,
+  "txt:corteiz jeans set|price$8.59": 1798341019.200869
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -39746,23 +39770,129 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 193,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
   "src": {
    "tg:cnbuysheets": [
-    "cnbuysheets/837994"
+    "cnbuysheets/837994",
+    "cnbuysheets/837998",
+    "cnbuysheets/838001"
    ],
    "tg:oopbuysheets": [
-    "oopbuysheets/355165"
+    "oopbuysheets/355165",
+    "oopbuysheets/355170"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/316119",
+    "oopbuy/316125"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/616524",
+    "cnfansbuyvip/616528"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/255870",
+    "hoobuy/255876"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/484292",
+    "dress_and_more/484296",
+    "dress_and_more/484299",
+    "dress_and_more/484303"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1333771",
+    "cnbuyfinds/1333776",
+    "cnbuyfinds/1333781",
+    "cnbuyfinds/1333787"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/462051",
+    "cnfansvi/462055"
+   ],
+   "tg:zhenskiy_vybor_stil": [
+    "zhenskiy_vybor_stil/329552",
+    "zhenskiy_vybor_stil/329556"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/736520",
+    "CNfans_Hoobuy_Find/736524"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/605682",
+    "fashionrepfind/605686"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/479030",
+    "cnfansbuyfinds/479033"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/426770"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/655626",
+    "Dr_Stone_480pp1/655627"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/721435",
+    "obraz_gentleman/721439"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/715015",
+    "cnbuyvip/715019"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/891550",
+    "yupoochinabuy/891554"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/382368",
+    "oopbuy_official/382371"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/641521",
+    "Fashionrepsfind/641524"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/443635",
+    "CNfanskakobuyFind/443638"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/420786",
+    "Cncnfansnet/420790"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/508743",
+    "joyagoobuy/508747"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/834904",
+    "SGtopluxury/834908"
+   ],
+   "tg:repcn": [
+    "RepCN/294038"
+   ],
+   "tg:cnw2c": [
+    "cnw2c/2308010",
+    "cnw2c/2308019",
+    "cnw2c/2308028"
+   ],
+   "tg:alphafinds": [
+    "AlphaFinds/445985",
+    "AlphaFinds/445986"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/327652"
    ]
   },
   "sent": [
    "tg:hipobuyfindsesp",
    "tg:cnbuyvip",
    "tg:dress_and_more",
-   "tg:zhenskiy_vybor_stil"
+   "tg:zhenskiy_vybor_stil",
+   "tg:cnbuysheets"
   ]
  }
 }
