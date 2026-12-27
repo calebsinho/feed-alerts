@@ -1,6 +1,5 @@
 # Series 3D de Radar de Ofertas (separadas de "En este mundo/pueblo" del otro chat)
-Nombre publico de la franquicia: **"Todos… menos yo"** (titulo de cada video: "Todos… menos yo · Parte N"). NO usar #enestemundo / #enestepueblo / #historiasia en estas.
-Hashtags (≤5, sin #reps): #RadarDeOfertas + el rubro + #Roblox #Argentina #Ofertas (ya estan en cada descripcion.txt).
+Nombre publico de la franquicia: **"En este pueblo todos... menos yo"** (titulo: "En este pueblo todos... menos yo · Parte N"). Cada descripcion >=200 caracteres y SIEMPRE con #EnEsteMundo #EnEstePueblo #Roblox (+ #RadarDeOfertas #Argentina). Nunca #reps.
 | Serie | Rubro | Carpeta | Render |
 |---|---|---|---|
 | 1 | Camperas/mochila/zapatillas (piloto + caps 2-5) | prev/piloto, prev/serie1/cap2-5 | render_pc.mjs / render_cap.mjs 2 3 4 5 |
