@@ -1659,6 +1659,56 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/940457",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 82,
+   "usd": 6.2,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/940458",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.77,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/263266",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.93,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/940459",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 36,
+   "usd": 4.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Community Hauls",
+   "link": "https://t.me/w2cFinds/940460",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 54,
+   "usd": 5.43,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1687,7 +1737,13 @@
   "txt:moncler maglione tricot hooded down cardigan gilet barant vest ghany cp company parajumpers pjs dior oblique coat paneled jacket outerwear sweatshirts|monclermaglionetricothoodeddowncardigangiletbarantvestghanyc": 1798367618.7587204,
   "txt:diesel lv gucci burberry dior lacoste goyard bag|price14.66€": 1798368017.7802637,
   "item:weidian:7851774201": 1798369227.398396,
-  "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798369227.398396
+  "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798369227.398396,
+  "txt:community hauls|communityhaulshauls1nikeleatherjacket€53.362eyeoftruthtshirt": 1798369491.2343001,
+  "txt:community hauls|communityhaulshauls1loewetee€30.162stussydenimjacket€26.683g": 1798369491.2343001,
+  "item:weidian:7872924559": 1798369491.2343001,
+  "txt:best spread sheet|price14.93$": 1798369491.2343001,
+  "txt:community hauls|communityhaulshauls1chromeheartshoodie€37.122chromeheartsden": 1798369491.2343001,
+  "txt:community hauls|communityhaulshauls1carharttshorts€27.982amisweater€38.423ac": 1798369491.2343001
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -41551,7 +41607,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 130,
+ "yupoo_cursor": 35,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42442,7 +42498,8 @@
     "hacoouk/220915",
     "hacoouk/220925",
     "hacoouk/220934",
-    "hacoouk/220944"
+    "hacoouk/220944",
+    "hacoouk/220954"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -42511,7 +42568,8 @@
     "hypeallie/781785",
     "hypeallie/781786",
     "hypeallie/781788",
-    "hypeallie/781790"
+    "hypeallie/781790",
+    "hypeallie/781792"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -42636,7 +42694,15 @@
     "w2cFinds/940293",
     "w2cFinds/940297",
     "w2cFinds/940301",
-    "w2cFinds/940305"
+    "w2cFinds/940305",
+    "w2cFinds/940445",
+    "w2cFinds/940449",
+    "w2cFinds/940453",
+    "w2cFinds/940457",
+    "w2cFinds/940458",
+    "w2cFinds/940459",
+    "w2cFinds/940460",
+    "w2cFinds/940461"
    ],
    "tg:agtfind": [
     "agtfind/1004847",
@@ -42917,7 +42983,13 @@
     "Universalfind/830683",
     "Universalfind/830684",
     "Universalfind/830685",
-    "Universalfind/830686"
+    "Universalfind/830686",
+    "Universalfind/830722",
+    "Universalfind/830723",
+    "Universalfind/830724",
+    "Universalfind/830725",
+    "Universalfind/830726",
+    "Universalfind/830727"
    ],
    "tg:hacooi": [
     "hacooi/4797",
@@ -42967,7 +43039,13 @@
     "hoobuy_find/383506",
     "hoobuy_find/383507",
     "hoobuy_find/383508",
-    "hoobuy_find/383509"
+    "hoobuy_find/383509",
+    "hoobuy_find/383510",
+    "hoobuy_find/383511",
+    "hoobuy_find/383512",
+    "hoobuy_find/383513",
+    "hoobuy_find/383514",
+    "hoobuy_find/383515"
    ],
    "tg:generalfind": [
     "generalfind/233540",
@@ -43053,14 +43131,16 @@
     "hipobuyfindsesp/112901",
     "hipobuyfindsesp/112910",
     "hipobuyfindsesp/112919",
-    "hipobuyfindsesp/112925"
+    "hipobuyfindsesp/112925",
+    "hipobuyfindsesp/112926"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
     "daubuyfinds/139663",
     "daubuyfinds/139672",
     "daubuyfinds/139673",
-    "daubuyfinds/139674"
+    "daubuyfinds/139674",
+    "daubuyfinds/139675"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -43110,7 +43190,15 @@
     "pandaxhoobuy/263262",
     "pandaxhoobuy/263263",
     "pandaxhoobuy/263264",
-    "pandaxhoobuy/263265"
+    "pandaxhoobuy/263265",
+    "pandaxhoobuy/263266",
+    "pandaxhoobuy/263267",
+    "pandaxhoobuy/263268",
+    "pandaxhoobuy/263269",
+    "pandaxhoobuy/263270",
+    "pandaxhoobuy/263271",
+    "pandaxhoobuy/263272",
+    "pandaxhoobuy/263273"
    ],
    "tg:pandabuy_buy_finds_italia": [
     "PandaBuy_buy_finds_italia/1312130",
@@ -43428,7 +43516,8 @@
    "tg:haulvault",
    "tg:hacooesp",
    "tg:alphafinds",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:w2cfinds"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -43471,7 +43560,11 @@
    "tg:hoobuy_buy_top_finds",
    "yupoo:13434602055",
    "yupoo:summer-original",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:w2cfinds",
+   "tg:pandaxhoobuy",
+   "tg:universalfind",
+   "tg:hoobuy_find"
   ]
  }
 }
