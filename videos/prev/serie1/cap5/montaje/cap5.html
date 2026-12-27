@@ -1,0 +1,137 @@
+<!doctype html><meta charset="utf-8"><title>Serie 1 Cap 5 - Amanecer de viaje</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {boot, run, ready, clamp, lerp, L3, sm, seg, back} from '../../cap4/montaje/base.js';
+
+const ctx = await boot(THREE, {
+  duration: 40, preset: 'dia',
+  endCard: [['a', 'SERIE 2'], ['y', 'ZAPATILLAS'], ['b', 'MAÑANA']],
+  producto: {marca: 'JANSPORT', nombre: 'Mochila Jansport Superbreak 26L', tienda: 'OnCity', ahora: 85929, antes: 171859, pct: 50,
+    busqueda: 'mochila jansport', icono: 'mochila', colores: ['#e11d48', '#1f2937'], fotoLocal: 'producto.jpg'},
+});
+const {scene, camera, S, cast, grade, bloomP, skyMesh, tp} = ctx;
+const {hero, ninja, cocinero: chef, doctor: doc, policia: cop, presumido1: p1, presumido2: p2, presumido3: p3, presumido4: p4, presumido5: p5, carpintero, ejecutivo, vecina} = cast;
+const myst = await cast.makeCharacter('misterioso', 'g', {height: 1.08});
+
+// ---------------- look AMANECER (cielo rosa, sol bajo, polvito dorado)
+const DAWN = () => { S.setPreset('dia');
+  S.sun.color.set(0xffb27a); S.sun.intensity = 3.0; S.sun.position.set(S.sun.target.position.x - 46, 13, S.sun.target.position.z + 26);
+  S.hemi.color.set(0xffd2c4); S.hemi.groundColor.set(0x7a6a58); S.hemi.intensity = .55; scene.environmentIntensity = .25;
+  scene.fog.color.set(0xf4bfae); scene.fog.density = .0042; grade.uniforms.t.value.set(1.1, 1.0, .9); bloomP.strength = .3; ctx.renderer.toneMappingExposure = .98;
+  if (skyMesh) { skyMesh.material.uniforms.a.value.set(0x6477c4); skyMesh.material.uniforms.b.value.set(0xf2a3a0); skyMesh.material.uniforms.c.value.set(0xffd8a0); }
+  ctx.rain(0); ctx.dust(.9); };
+const GOLD = () => { DAWN(); S.sun.intensity = 3.6; grade.uniforms.t.value.set(1.14, 1.02, .88); bloomP.strength = .38; ctx.dust(1); };
+const looks = {amanecer: DAWN, oro: GOLD};
+
+// ---------------- celular del ninja
+const pc = document.createElement('canvas'); pc.width = 180; pc.height = 320; { const g = pc.getContext('2d');
+  g.fillStyle = '#dcfce7'; g.fillRect(0, 0, 180, 320); g.fillStyle = '#15803d'; g.fillRect(0, 0, 180, 26); g.fillStyle = '#fff'; g.font = 'bold 14px sans-serif'; g.fillText('RADAR', 10, 18);
+  [50, 116, 182].forEach(y => { g.fillStyle = '#fff'; g.fillRect(10, y, 160, 56); g.fillStyle = '#22c55e'; g.fillRect(14, y + 4, 40, 48); g.fillStyle = '#e8ece8'; g.fillRect(60, y + 12, 90, 8); g.fillRect(60, y + 28, 60, 8); }); }
+const phoneTex = new THREE.CanvasTexture(pc); phoneTex.colorSpace = THREE.SRGBColorSpace;
+const phone = (() => { const g = new THREE.Group(); g.add(new THREE.Mesh(new THREE.BoxGeometry(.46, .82, .05), new THREE.MeshStandardMaterial({color: 0x15181f, roughness: .4})));
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(.4, .72), new THREE.MeshBasicMaterial({map: phoneTex, toneMapped: false})); scr.position.z = .027; g.add(scr);
+  g.position.set(.2, -.82, .38); g.rotation.set(Math.PI / 2, 0, 0); ninja.bones.armL.add(g); g.visible = false; return g; })();
+
+// ---------------- mochilas de los presumidos + bolsa rota del heroe + zapatillas gastadas
+const BP = [[carpintero, 0xd62828], [ejecutivo, 0x1d4ed8], [vecina, 0xf4c20d]];
+BP.forEach(([c, col]) => ctx.makeBackpack(c, col));
+const heroBag = ctx.makeBackpack(hero, 0xe11d48, {y: .9, z: -.3, pocket: 0x1f2937}); heroBag.visible = false;   // la mochila nueva (se muestra al transformar)
+const bolsa = new THREE.Group(); { const bm = ctx.stdM(0xc9a26b, {roughness: .9});
+  const b = new THREE.Mesh(new THREE.BoxGeometry(.5, .46, .26), bm); b.castShadow = true; bolsa.add(b);
+  [-.14, .14].forEach(x => { const h = new THREE.Mesh(new THREE.TorusGeometry(.1, .015, 6, 12, Math.PI), bm); h.position.set(x, .27, 0); bolsa.add(h); }); scene.add(bolsa); }
+const ITEMS = [[0xff8a1f, -.9, .12], [0xff8a1f, .6, .3], [0xdd2222, -.3, .5], [0xe0b060, .9, .62]].map(([c, vx, vz], i) => {
+  const m = new THREE.Mesh(i === 3 ? new THREE.BoxGeometry(.22, .12, .12) : new THREE.SphereGeometry(.09, 10, 10), ctx.stdM(c)); m.castShadow = true; m.visible = false; scene.add(m); return {m, vx, vz}; });
+const shoes = []; [hero.bones.legL, hero.bones.legR].forEach((leg, i) => { const g = new THREE.Group();
+  const sole = new THREE.Mesh(new THREE.BoxGeometry(.3, .08, .52), ctx.stdM(0xe8e2d0)); const top = new THREE.Mesh(new THREE.BoxGeometry(.28, .13, .36), ctx.stdM(0x8c8f96));
+  const hole = new THREE.Mesh(new THREE.BoxGeometry(.12, .02, .1), ctx.stdM(0x101114)); const lace = new THREE.Mesh(new THREE.BoxGeometry(.2, .02, .03), ctx.stdM(0xcc3333));
+  sole.position.y = .04; top.position.set(0, .14, -.07); hole.position.set(i ? .05 : -.05, .212, .04); lace.position.set(0, .212, -.14);
+  g.add(sole, top, hole, lace); g.traverse(m => { if (m.isMesh) m.castShadow = true; }); const toe = new THREE.Mesh(new THREE.BoxGeometry(.16, .07, .03), ctx.stdM(0x101114)); toe.position.set(i ? .06 : -.06, .1, .21); g.add(toe);
+  g.scale.setScalar(1.3); g.position.set(0, -1.0, .12); g.visible = false; leg.add(g); shoes.push(g); });
+
+// misterioso del gancho: (no se usa en cap5; el gancho es de pies) -> se oculta lejos
+myst.placeAt([0, -50, -80], 0);
+
+// parches del heroe
+const patches = []; hero.group.traverse(o => { if (o.isMesh && o.material && o.material.color) { const h = o.material.color.getHex(); if ([0xb8892f, 0x7b3b34, 0x3f6d75, 0x8a6a3a, 0x3b2f2a, 0x8a7350].includes(h)) patches.push(o); } });
+const T_B = 28.1;
+
+// ---------------- guion (posiciones)
+const HP = [0, 0, -50];
+const PAR = [{who: carpintero, t0: 3.2, t1: 5.3, S: [-2.0, -45.0]}, {who: ejecutivo, t0: 5.3, t1: 7.5, S: [2.5, -41.0]}, {who: vecina, t0: 7.5, t1: 9.6, S: [-3.0, -37.0]}];
+{
+  hero.placeAt(HP, 0); hero.setMood('sad', {at: 0, dur: 0}); hero.setExpression('sad', {at: 0}); hero.setPose('holding-both', {timeScale: .5});
+  [[p1, -2.1, -52.6], [p3, 2.2, -54.0], [p2, -4.4, -55.5], [p4, 4.6, -56.3], [p5, -.2, -58.5]].forEach(([c, x, z], i) => { c.placeAt([x, 0, z], i * .7); c.setPose('idle', {timeScale: .8 + .05 * i}); });
+  [ejecutivo, vecina, carpintero, chef, doc, cop].forEach((c, i) => c.placeAt([20 + i * 3, 0, -60], 0)); ninja.placeAt([30, 0, -50], -1.57);
+  // desfile: llegan caminando de costado, se frenan y se dan vuelta para mostrar la mochila
+  PAR.forEach(P => { const xs = P.S[0], z = P.S[1]; tp(P.who, P.t0 - .02, [xs - 1.7, 0, z], Math.PI / 2); P.who.setMood('proud', {at: P.t0, dur: .2}); P.who.setExpression('smug', {at: P.t0});
+    P.who.moveTo([xs, 0, z], 1.1, {at: P.t0 + .1, clip: 'walk', after: 'idle'}); P.who.face(0, {at: P.t0 + 1.25, dur: .35});
+    P.who.emoteSequence([{clip: 'emote-yes', timeScale: .7}], {at: P.t0 + 1.55, after: 'idle'}); });
+  [[p1, -9, -66], [p2, 9.5, -68], [p3, -10.5, -58], [p4, 10.5, -59], [p5, -3, -72]].forEach(([c, x, z], i) => tp(c, 3.16, [x, 0, z], i % 2 ? -.9 : .9));
+  tp(hero, 3.16, [30, 0, -50], 0);
+  // plano 3: heroe con la bolsa, se rompe a los 10.9
+  tp(hero, 9.58, HP, 0); hero.setPose('holding-both', {at: 9.6, timeScale: .4}); hero.setExpression('sad', {at: 9.6}); hero.setPose('idle', {at: 11.0, fade: .2, timeScale: .4}); hero.setExpression('surprised', {at: 11.0}); hero.setExpression('sad', {at: 12.0});
+  // plano 4: ninja
+  tp(ninja, 12.78, [9.5, 0, -50.4], -1.57); ninja.moveTo([1.15, 0, -50.2], 1.4, {at: 12.8, clip: 'sprint', ease: 'out', after: false});
+  ninja.setPose('idle', {at: 14.3, fade: .2}); hero.lookAt([4, 0, -50.2], {at: 13.3, dur: .5}); hero.setExpression('surprised', {at: 14.6});
+  ninja.face(-.85, {at: 14.3, dur: .3}); ninja.emoteSequence([{clip: 'interact-right', timeScale: 1.1}], {at: 14.35, after: false}); ninja.setPose('holding-left', {at: 15.1, fade: .3});
+  hero.face(.85, {at: 14.35, dur: .3}); hero.setMood('scared', {at: 14.4, dur: .3});
+  hero.setExpression('happy', {at: 24.5}); hero.setMood('happy', {at: 24.5, dur: .3});
+  // plano 6: transformacion (mochila), orbita alrededor
+  tp(hero, 27.58, [0, 0, -53.0], 0); tp(ninja, 27.58, [-3.3, 0, -50.6], .9);
+  hero.setPose('idle', {at: 27.58, timeScale: .7}); hero.setGrade({sat: 1, bri: 1}, {at: T_B, dur: .6}); hero.setMood('proud', {at: T_B, dur: .3}); hero.setExpression('happy', {at: 27.6}); hero.setExpression('smug', {at: 29.6});
+  hero.emoteSequence([{clip: 'emote-yes', timeScale: .75}], {at: 29.4, after: 'idle'});
+  [[carpintero, -6.5, -56.0, 1.2], [ejecutivo, 6.5, -56.0, -1.2], [vecina, -5.6, -49.0, 1.0]].forEach(([c, x, z, y]) => { tp(c, 27.58, [x, 0, z], y); c.setPose('idle', {at: 27.58, timeScale: .9}); c.setExpression('surprised', {at: 28.2}); c.setMood('scared', {at: 28.2, dur: .3}); });
+  carpintero.emoteSequence([{clip: 'emote-no', timeScale: .8}], {at: 28.3, after: 'idle'}); ejecutivo.emoteSequence([{clip: 'emote-no', timeScale: .7}], {at: 28.5, after: 'idle'});
+  tp(p1, 27.58, [5.6, 0, -49.5], -1.0); tp(p3, 27.58, [0.5, 0, -60.5], 0);
+  // plano 7: cartel
+  tp(hero, 31.58, [-1.2, 0, -55.0], .25); [carpintero, ejecutivo, vecina, ninja].forEach((c, i) => tp(c, 31.58, [20 + i * 3, 0, -58], 0)); tp(p1, 31.58, [-6, 0, -60], .6); tp(p3, 31.58, [6, 0, -60], -.6);
+  hero.setExpression('happy', {at: 31.6}); hero.emoteSequence([{clip: 'interact-right', timeScale: .8}], {at: 32.0, after: 'idle'}); hero.face(.5, {at: 32.0, dur: .3});
+  // plano 8: calle al amanecer, el heroe mira para abajo y se ven las zapatillas rotas
+  tp(hero, 34.78, [0, 0, -6.0], 0); hero.setPose('idle', {at: 34.78, timeScale: .5}); hero.setMood('neutral', {at: 34.8, dur: .1}); hero.setExpression('happy', {at: 34.8}); hero.setExpression('surprised', {at: 36.9}); hero.setExpression('sad', {at: 38.0});
+  hero.bones.head; [[carpintero, -4.4, -9.5, 1.0], [ejecutivo, 4.5, -10.2, -1.0], [vecina, -3.2, -13.5, .8], [p1, 3.6, -14.5, -.8]].forEach(([c, x, z, y]) => { tp(c, 34.78, [x, 0, z], y); c.setPose('idle', {at: 34.78, timeScale: .5}); c.setExpression('surprised', {at: 37.0}); });
+}
+
+// ---------------- camaras
+const SHOTS = []; const add = (t0, t1, id, look, fn, o = {}) => SHOTS.push({t0, t1, id, look, fn, ...o});
+add(0, 1.7, '1a', 'amanecer', u => ({pos: [.4, 1.3, lerp(-46.2, -46.9, u)], look: [0, 1.1, -50], fov: 32}));
+add(1.7, 3.2, '1b', 'amanecer', u => ({pos: [lerp(-.7, -.3, u), 1.5, lerp(-43.6, -45.0, u)], look: [0, 1.0, -50.5], fov: 34}));
+PAR.forEach((P, i) => add(P.t0, P.t1, '2' + 'abc'[i], 'amanecer', u => ({pos: [P.S[0] + lerp(-.4, .2, u), 1.25, P.S[1] - lerp(6.8, 6.0, u)], look: [P.S[0] - .25, 1.1, P.S[1]], fov: 35})));
+add(9.6, 12.8, '3', 'amanecer', u => ({pos: [lerp(.5, 0, u), lerp(1.3, 1.0, u), lerp(-45.5, -44.2, u)], look: [0, lerp(1.1, .8, sm(seg(u, .3, .8))), -50], fov: lerp(30, 34, u)}));
+add(12.8, 16.8, '4', 'amanecer', u => { const pp = new THREE.Vector3(); phone.getWorldPosition(pp); const nn = new THREE.Vector3(0, 0, 1).transformDirection(phone.matrixWorld);
+  const k = sm(seg(u, .5, .97)); return {pos: L3([-.9, 1.4, -44.2], [pp.x + nn.x * 1.5, pp.y + .05, pp.z + nn.z * 1.5], k), look: [lerp(.6, pp.x, k), lerp(1.0, pp.y, k), lerp(-50, pp.z, k)], fov: lerp(42, 30, k)}; });
+add(16.8, 27.6, '5', 'amanecer', u => ({pos: [0, 1.4, -47], look: [0, 1.2, -50], fov: 30}), {ui: true, uiT0: 16.8, still: true});
+add(27.6, 31.6, '6', 'oro', u => { const az = lerp(.35, 2.45, sm(u)), r = lerp(5.0, 4.2, u); return {pos: [Math.sin(az) * r, lerp(.7, 1.0, u), -53 + Math.cos(az) * r], look: [0, lerp(1.25, 1.3, u), -53.2], fov: 38}; });
+add(31.6, 34.8, '7', 'oro', u => ({pos: [lerp(-.7, -.35, u), 1.5, lerp(-49.8, -51.0, u)], look: [-1.15, 1.8, -55], fov: lerp(35, 31, u)}));
+add(34.8, 36.6, '8a', 'oro', u => ({pos: [lerp(-.8, -.4, u), 1.15, lerp(-1.2, -2.6, u)], look: [0, 1.0, -6], fov: 38}), {still: true});
+add(36.6, 39.5, '8b', 'oro', u => ({pos: [lerp(-.5, -.25, u), lerp(.95, .55, sm(u)), lerp(-2.4, -3.3, u)], look: [0, lerp(.8, .22, sm(u)), -6], fov: lerp(36, 30, u)}), {still: true});
+
+// ---------------- efectos
+function post(t) {
+  const hb = t < T_B + .3; patches.forEach(p => p.visible = hb || true);
+  heroBag.visible = t >= T_B;
+  if (t >= T_B && t < T_B + .6) { const k = back(seg(t, T_B, T_B + .5)); heroBag.scale.setScalar(Math.max(.01, k)); } else heroBag.scale.setScalar(1);
+  // bolsa: en las manos hasta 10.9; despues cae
+  const inHands = t < 10.9; bolsa.visible = t < 12.6 && !(t >= 31); const hp = hero.group.position;
+  if (inHands) { bolsa.position.set(hp.x, hp.y + .8, hp.z + .42); bolsa.rotation.set(0, 0, 0); }
+  else { const d = t - 10.9, y = Math.max(.25, .8 - 4.9 * d * d); bolsa.position.set(hp.x, hp.y + y, hp.z + .42 + d * .15); bolsa.rotation.set(Math.min(1.2, d * 3), 0, Math.min(.6, d * 2)); }
+  ITEMS.forEach((it, i) => { const d = t - 10.9; const vis = t >= 10.9 && t < 12.9; it.m.visible = vis; if (!vis) return;
+    const g = 4.9; let y = .8 - g * d * d; let bounce = 0; if (y < .09) { const d2 = d - Math.sqrt((.8 - .09) / g); y = .09 + Math.abs(Math.sin(Math.max(0, d2) * 7)) * .18 * Math.exp(-d2 * 2.2); }
+    it.m.position.set(hp.x + it.vx * Math.min(d, .8) * .8, hp.y + y, hp.z + .42 + it.vz * Math.min(d, .8) * .7); it.m.rotation.set(d * 4, d * 3, 0); });
+  // temblor leve del viaje inicial y suspiro
+  const g = hero.group; if (t < 12.8) { g.rotation.z += Math.sin(t * 40) * .004; }
+  const sg = Math.sin(Math.PI * seg(t, 1.9, 2.9)); if (sg > 0) { hero.bones.head.rotateZ(.2 * sg); hero.bones.torso.rotateX(-.06 * sg); }
+  // zapatillas gastadas visibles en el gancho final
+  shoes.forEach(s => s.visible = t >= 34.7);
+  phone.visible = t >= 15.0 && t < 16.85;
+  // mochila de los presumidos: pequenio balanceo
+}
+run(ctx, {SHOTS, looks, post,
+  shadowFor: sh => { const cz = sh.t0 >= 34.8 ? -8 : (sh.t0 >= 3.2 && sh.t0 < 9.6 ? -48 : -54); S.setShadowCenter(0, cz);
+    const c = S.sun.shadow.camera; c.left = -34; c.right = 34; c.top = 34; c.bottom = -34; c.updateProjectionMatrix(); },
+  flash: t => { let f = 0; if (t >= 27.55 && t < 28.3) f = t < 27.7 ? seg(t, 27.55, 27.7) : 1 - sm(seg(t, 27.7, 28.3));
+    if (t >= 12.8 && t < 12.94) f = Math.max(f, .35 * (1 - seg(t, 12.8, 12.94))); return f; },
+  cartel: [31.6, 34.8], fadeAt: 39.0, endAt: 39.5});
+await ready(30);
+await window.setT(+(ctx.Q.get('t') || 0)); window.DONE = 1;
+</script>

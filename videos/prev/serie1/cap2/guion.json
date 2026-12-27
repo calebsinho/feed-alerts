@@ -1,0 +1,19 @@
+{
+  "titulo": "Serie 1 Cap 2: En este mundo todos corren con zapatillas nuevas... menos yo",
+  "duracion_s": 42,
+  "estilo": "NOCHE azul con farolas y neon, calle recta con arco META, zapatillas que brillan",
+  "producto": {"nombre": "Zapatillas Nike Air Max DN8", "tienda": "Grid", "precio_actual": 224999, "precio_antes": 449999, "pct": 50, "fecha": "26/12", "fuente": "videos/ofertas/radar3/radar-33-nike-air-max-dn8.json"},
+  "enlace_con_cap1": "Cap1 termina con 'llega alguien con algo que nadie vio' (el encapuchado). Cap2 abre con la carrera que lanza el encapuchado; el protagonista ya tiene su campera navy de Radar.",
+  "gancho_inicial": "Todos tienen zapatillas nuevas... menos yo. + Esta noche, la carrera.",
+  "gancho_final": "El encapuchado levanta la vista y empieza a llover. Parte tres, mañana.",
+  "shots": [
+    {"id": 1, "t0": 0.0, "t1": 5.2, "se_ve": "Plano cerrado del protagonista (campera navy del cap1, ojotas) tiritando de noche en la calle; atras los corredores calientan con zapatillas que brillan. Corte a plano largo: arco META y el encapuchado esperando al fondo.", "narracion": "Todos tienen zapatillas nuevas... menos yo. Esta noche, la carrera.", "subtitulo": "TODOS TIENEN ZAPATILLAS NUEVAS... MENOS YO ESTA NOCHE, LA CARRERA"},
+    {"id": 2, "t0": 5.2, "t1": 11.0, "se_ve": "Desfile: el chef (zapatillas rojas brillantes) y la doctora (verdes) posan; plano bajo a los pies del protagonista con ojotas.", "narracion": "El chef, zapatillas nuevas. La doctora, también. Y yo, en ojotas.", "subtitulo": "EL CHEF, ZAPATILLAS NUEVAS LA DOCTORA, TAMBIÉN Y YO, EN OJOTAS"},
+    {"id": 3, "t0": 11.0, "t1": 14.0, "se_ve": "Protagonista solo bajo la farola, mira al piso y suspira.", "narracion": "Así no llego ni a la esquina.", "subtitulo": "ASÍ NO LLEGO NI A LA ESQUINA"},
+    {"id": 4, "t0": 14.0, "t1": 18.0, "se_ve": "Llega el amigo ninja con el celular y se lo muestra; panning al celu.", "narracion": "Hasta que mi amigo me dice: esperá, mirá esto.", "subtitulo": "\"ESPERÁ, MIRÁ ESTO\""},
+    {"id": 5, "t0": 18.0, "t1": 30.0, "se_ve": "Pantalla de Radar (Zapatillas Nike Air Max DN8, Grid, $224.999, -50%, antes $449.999); inserto del protagonista con ojos brillantes.", "narracion": "Entro a Radar de Ofertas. Zapatillas Nike Air Max DN8, en Grid. Precio actual: doscientos veinticuatro mil novecientos noventa y nueve pesos. Menos cincuenta por ciento.", "subtitulo": "RADAR DE OFERTAS ZAPATILLAS NIKE AIR MAX DN8 - GRID PRECIO ACTUAL: $224.999 (-50%)"},
+    {"id": 6, "t0": 30.0, "t1": 34.5, "se_ve": "Flash: aparecen zapatillas blancas con luz cian; sprint por la calle, los demas quedan atras; rompe la cinta de la META.", "narracion": "Me las pongo... y salgo volando. Primero en la meta.", "subtitulo": "ME LAS PONGO... Y SALGO VOLANDO PRIMERO EN LA META"},
+    {"id": 7, "t0": 34.5, "t1": 37.5, "se_ve": "Protagonista en la meta, cartel Radar: verificá el precio en la web.", "narracion": "Chequeá el precio en Radar, link en la bio.", "subtitulo": "CHEQUEÁ EL PRECIO EN RADAR - LINK EN LA BIO"},
+    {"id": 8, "t0": 37.5, "t1": 42.0, "se_ve": "Contrapicado al encapuchado: levanta la vista, relampago, empieza a llover. Fundido a negro y cartel PARTE 3 MAÑANA.", "narracion": "Pero el encapuchado levanta la vista... y empieza a llover. Parte tres, mañana.", "subtitulo": "PERO EL ENCAPUCHADO LEVANTA LA VISTA... Y EMPIEZA A LLOVER"}
+  ]
+}

@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<title>Radar UI 1080x1920</title>
+<style>
+:root{--bg:#f2fbf4;--card:#fff;--txt:#1b1b1b;--sub:#6b6b6b;--line:#e4e2dc;--acc:#15803d;--acc2:#22c55e;--chip:#f1efe9}
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#dcfce7}
+/* La UI se maqueta como celu de 390px (igual que la web en max-width:640px) y se escala x2.769 a 1080 */
+#ui{position:absolute;left:0;top:0;width:390px;height:693.4px;transform:scale(2.76923);transform-origin:0 0;overflow:hidden;
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Inter",sans-serif;color:var(--txt);
+  background:linear-gradient(180deg,#dcfce7 0,#f2fbf4 260px,#fbfdfb 100%)}
+.reloj{background:linear-gradient(90deg,#15803d,#22c55e);color:#fff;font-size:13.5px;text-align:center;padding:8px 12px;letter-spacing:.2px}
+.reloj b{font-size:15px}
+header{padding:16px 14px 4px}
+h1{margin:0;font-size:30px;font-weight:850;letter-spacing:-.5px;display:flex;align-items:center;gap:6px}
+h1 .t{background:linear-gradient(90deg,#15803d,#22c55e);-webkit-background-clip:text;background-clip:text;color:transparent}
+.meta{font-size:14px;margin-top:4px;color:#000}
+.tabs{display:flex;gap:8px;padding:10px 14px 0;overflow:hidden}
+.tab{flex:none;border:1px solid #bbf7d0;background:#fff;border-radius:999px;padding:8px 14px;font-size:14.5px;font-weight:600;white-space:nowrap}
+.tab.on{background:linear-gradient(90deg,#15803d,#22c55e);color:#fff;border-color:transparent}
+.filtros{display:flex;gap:8px;padding:10px 14px}
+.inp{flex:1;border:1px solid var(--line);border-radius:10px;background:#fff;padding:9px 12px;font-size:14px;color:#8a8a8a}
+.sel{flex:none;border:1px solid var(--line);border-radius:10px;background:#fff;padding:9px 10px;font-size:13px}
+#vp{position:absolute;left:0;right:0;top:206px;bottom:0;overflow:hidden}
+#lista{padding:6px 12px;display:flex;flex-direction:column;gap:10px;will-change:transform}
+.card{background:#fff;border:1px solid #d9f0df;border-radius:16px;overflow:hidden;display:flex;flex-direction:row;box-shadow:0 2px 8px rgba(21,128,61,.07);height:112px;flex:none}
+.img{width:104px;flex:none;align-self:stretch;background:#fff;display:flex;align-items:center;justify-content:center;position:relative}
+.img img,.img svg.ph{max-width:88%;max-height:88%;object-fit:contain}
+.off{position:absolute;top:6px;left:6px;background:linear-gradient(135deg,#15803d,#22c55e);color:#fff;font-weight:700;font-size:12px;padding:2px 7px;border-radius:10px;box-shadow:0 2px 6px rgba(21,128,61,.4);z-index:2}
+.body{padding:8px 10px;display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.marca{font-size:11px;text-transform:uppercase;letter-spacing:.6px;color:var(--sub)}
+.nombre{font-size:13.5px;font-weight:600;line-height:1.3}
+.precio{font-size:18px;font-weight:750;color:#111}
+.lista{color:var(--sub);text-decoration:line-through;font-size:12.5px;margin-left:6px;font-weight:400}
+.tienda{font-size:12px;color:var(--sub)}
+.btn{display:block;text-align:center;background:linear-gradient(90deg,#1d4ed8,#3b82f6);color:#fff;padding:6px;border-radius:10px;font-weight:600;font-size:13px}
+/* tarjetas fantasma: los demas productos NO se muestran, solo bloques grises */
+.ghost .img{background:#f3f5f3}
+.g{background:#e8ece8;border-radius:6px}
+.ghost .body{gap:8px;padding:14px 12px}
+.ghost .off{display:none}
+/* Tarjeta real destacada */
+.real{border-color:#22c55e;box-shadow:0 0 0 2px rgba(34,197,94,.35),0 6px 18px rgba(21,128,61,.2)}
+.card:not(.x) .img .ph-lab{display:none}#zoom .ph-lab{display:block!important}.ph-lab{position:absolute;bottom:3px;left:0;right:0;text-align:center;font-size:8px;color:#9a9a9a;letter-spacing:.4px}
+/* Notificacion ping */
+#notif{position:absolute;left:10px;right:10px;top:8px;z-index:30;background:rgba(255,255,255,.96);border-radius:20px;padding:11px 13px;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);display:flex;gap:10px;align-items:flex-start;opacity:0}
+#notif .ic{width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,#15803d,#22c55e);display:flex;align-items:center;justify-content:center;flex:none}
+#notif .h{display:flex;justify-content:space-between;font-size:11px;color:#6b6b6b;font-weight:600;letter-spacing:.3px}
+#notif .ti{font-size:14px;font-weight:700;margin-top:2px;line-height:1.25}
+#notif .tx{font-size:13px;color:#333;margin-top:1px}
+#ping{position:absolute;left:50%;top:60px;width:10px;height:10px;margin:-5px;border-radius:50%;border:3px solid #22c55e;opacity:0;z-index:29}
+/* Zoom: tarjeta grande vertical (layout de escritorio de la web) */
+#dim{position:absolute;inset:0;background:rgba(240,252,243,.0);z-index:20;pointer-events:none}
+#zoom{position:absolute;left:18px;right:18px;top:92px;z-index:25;opacity:0;transform-origin:50% 40%}
+#zoom .card{flex-direction:column;height:auto;border-radius:20px;border-color:#22c55e;box-shadow:0 18px 44px rgba(21,128,61,.35)}
+#zoom .img{width:auto;aspect-ratio:1.25;align-self:auto}
+#zoom .img img,#zoom .img svg.ph{max-width:85%;max-height:85%}
+#zoom .off{top:12px;left:12px;font-size:22px;padding:6px 13px;border-radius:14px}
+#zoom .body{padding:14px 18px 18px;gap:7px}
+#zoom .marca{font-size:13px}
+#zoom .nombre{font-size:20px;line-height:1.25}
+#zoom .precio{font-size:36px;font-weight:800}
+#zoom .lista{font-size:19px}
+#zoom .tienda{font-size:15px}
+#zoom .ahorro{font-size:14px;font-weight:700;color:#15803d;background:#dcfce7;border-radius:20px;padding:4px 11px;align-self:flex-start}
+.comprar{display:block;text-align:center;background:linear-gradient(180deg,#22e05f,#00b341);color:#fff;font-weight:800;border-radius:12px;padding:13px;font-size:19px;box-shadow:0 3px 10px rgba(0,179,65,.45);margin-top:6px}
+.estrella{position:absolute;bottom:8px;right:8px;width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:19px;color:#9a9a9a;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+<div id="ui">
+  <div class="reloj" id="reloj">Precios del <b>26/12</b></div>
+  <header>
+    <h1><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="1.6"><circle cx="12" cy="12" r="10" opacity=".35"/><circle cx="12" cy="12" r="5.5" opacity=".5"/><circle id="onda" cx="12" cy="12" r="10" stroke="#22c55e" style="transform-origin:12px 12px"/><g id="barrido" style="transform-origin:12px 12px"><path d="M12 12L12 2" stroke="#22c55e" stroke-width="2" stroke-linecap="round"/></g><circle cx="12" cy="12" r="1.6" fill="#15803d" stroke="none"/></svg><span>Radar de <span class="t">Ofertas</span></span></h1>
+    <div class="meta">Las mejores promos de Argentina</div>
+  </header>
+  <nav class="tabs"><span class="tab on">Top ofertas</span><span class="tab">Bajó hoy</span><span class="tab">Más tiendas</span><span class="tab">Ofertas del exterior</span></nav>
+  <div class="filtros"><div class="inp">Buscá un producto o marca</div><div class="sel">Mayor descuento</div></div>
+  <div id="vp"><div id="lista"></div></div>
+  <div id="dim"></div>
+  <div id="ping"></div>
+  <div id="notif"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8"><circle cx="12" cy="12" r="10" opacity=".5"/><circle cx="12" cy="12" r="5.5"/><path d="M12 12L12 2" stroke-width="2.4" stroke-linecap="round"/></svg></div>
+    <div style="flex:1"><div class="h"><span>RADAR DE OFERTAS</span><span>ahora</span></div>
+    <div class="ti">¡Bajó -41%! Campera Puma Pumatech Raincell</div>
+    <div class="tx">Grid · $159.999 (antes $269.999)</div></div></div>
+  <div id="zoom"></div>
+</div>
+<script>
+const PH = `<svg class="ph" viewBox="0 0 200 200"><path d="M70 30 L100 42 L130 30 L170 52 L186 118 L158 124 L152 96 L152 176 L48 176 L48 96 L42 124 L14 118 L30 52 Z" fill="#e8b100"/><path d="M70 30 L100 62 L130 30" fill="none" stroke="#fff" stroke-width="5"/><path d="M100 62 L100 176" stroke="#fff" stroke-width="3"/><path d="M70 150 L130 150" stroke="#fff" stroke-width="5"/><path d="M70 160 L130 160" stroke="#fff" stroke-width="3"/></svg>`;
+function imgHTML(){
+  return `<img src="producto.jpg" onerror="this.outerHTML=PH_FALLBACK()" alt="">`;
+}
+function PH_FALLBACK(){ return PH; }
+const fmt = n => '$' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');
+const PRECIO=159999, LISTA=269999;
+function ghost(){return `<article class="card ghost"><div class="img"><div class="g" style="width:64px;height:64px;border-radius:12px"></div></div><div class="body"><div class="g" style="height:9px;width:40%"></div><div class="g" style="height:13px;width:90%"></div><div class="g" style="height:18px;width:55%"></div><div class="g" style="height:9px;width:30%"></div></div></article>`;}
+function real(id){return `<article class="card real" id="${id}"><div class="img"><span class="off">-41%</span>${imgHTML()}</div><div class="body"><div class="marca">PUMA</div><div class="nombre">Campera Puma Pumatech Raincell</div><div class="precio">${fmt(PRECIO)}<span class="lista">${fmt(LISTA)}</span></div><div class="tienda">en Grid</div></div></article>`;}
+document.getElementById('lista').innerHTML = ghost()+ghost()+ghost()+real('rc')+ghost()+ghost()+ghost();
+document.getElementById('zoom').innerHTML = `<article class="card"><div class="img"><span class="off" id="zoff">-41%</span>${imgHTML()}<span class="estrella">☆</span></div><div class="body"><div class="marca">PUMA</div><div class="nombre">Campera Puma Pumatech Raincell</div><div class="precio"><span id="zp">${fmt(PRECIO)}</span><span class="lista" id="zl">${fmt(LISTA)}</span></div><div class="tienda">en Grid</div><div class="ahorro" id="zah">Ahorrás ${fmt(LISTA-PRECIO)}</div><div class="comprar" id="zbuy">Comprar ↗</div></div></article>`;
+
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const back=x=>{x=Math.max(0,Math.min(1,x));const c=1.70158;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const seg=(t,a,b)=>Math.max(0,Math.min(1,(t-a)/(b-a)));
+const $=id=>document.getElementById(id);
+/* Linea de tiempo (s): 0-3 lista scrollea | 3.0-3.4 ping+notif entra | 3.4-4.8 notif visible | 4.8-5.2 sale
+   5.0-5.9 zoom a la tarjeta | 5.9-7.2 baja el precio (lista->oferta) | 7.2-9 boton late | dura 9s */
+window.DURATION = 9;
+window.setT = function(t){
+  // radar
+  $('barrido').style.transform=`rotate(${(t*120)%360}deg)`;
+  const o=(t%2.4)/2.4; $('onda').style.transform=`scale(${.2+.8*o})`; $('onda').style.opacity=.9*(1-o);
+  // scroll de la lista: tarjeta real (4ta, indice 3) termina visible arriba
+  const s=ease(seg(t,0,3.0)); $('lista').style.transform=`translateY(${-(0)-s*(3*122-0)+ 0}px)`;
+  // la tarjeta real queda a ~122*3=366 -> scroll 3*122-10 deja la real arriba de la lista
+  $('lista').style.transform=`translateY(${-s*356}px)`;
+  // ping
+  const pp=seg(t,3.0,3.9);
+  $('ping').style.opacity = pp>0&&pp<1 ? (1-pp)*.9 : 0; $('ping').style.transform=`scale(${1+pp*14})`;
+  // notificacion
+  const nin=back(seg(t,3.0,3.5)), nout=ease(seg(t,4.8,5.3));
+  const ny=-120*(1-nin) - 130*nout;
+  $('notif').style.opacity = (t>=3.0&&t<5.3)?1:0;
+  $('notif').style.transform=`translateY(${ny}px) scale(${.92+.08*nin})`;
+  // zoom
+  const z=ease(seg(t,5.0,5.9));
+  $('zoom').style.opacity=z;
+  $('zoom').style.transform=`scale(${.82+.18*back(seg(t,5.0,5.9))}) translateY(${(1-z)*40}px)`;
+  $('dim').style.background=`rgba(235,250,239,${.82*z})`;
+  $('lista').style.filter=`blur(${3*z}px)`;
+  // precio baja de tachado a oferta
+  const pr=ease(seg(t,5.9,7.2));
+  const cur = LISTA - (LISTA-PRECIO)*pr;
+  $('zp').textContent = fmt(cur);
+  $('zp').style.color = pr>=1 ? '#15803d' : '#111';
+  $('zl').style.opacity = .35+.65*pr;
+  const pop = 1+0.25*Math.sin(Math.PI*seg(t,6.9,7.5));
+  $('zoff').style.transform=`scale(${pop})`; $('zoff').style.transformOrigin='left top';
+  $('zah').style.opacity = pr; 
+  // boton late
+  const b = t>7.2 ? 1+0.06*Math.sin((t-7.2)*7) : 1;
+  $('zbuy').style.transform=`scale(${b})`;
+  $('zbuy').style.boxShadow = t>7.2 ? `0 0 ${10+8*Math.abs(Math.sin((t-7.2)*3.5))}px rgba(0,179,65,.8)` : '0 3px 10px rgba(0,179,65,.45)';
+};
+window.setT(+(new URLSearchParams(location.search).get('t')||0));
+</script></body></html>

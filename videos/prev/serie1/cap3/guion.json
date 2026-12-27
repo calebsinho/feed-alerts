@@ -1,0 +1,19 @@
+{
+  "titulo": "Serie 1 Cap 3: En este mundo todos tienen impermeable... menos yo",
+  "duracion_s": 42,
+  "estilo": "LLUVIA gris, calle y toldo de la tienda, charcos con ondas, relampagos, paraguas de colores; final en la plaza con la fuente",
+  "producto": {"nombre": "Campera Puma Pumatech Raincell", "tienda": "Grid", "precio_actual": 159999, "precio_antes": 269999, "pct": 41, "fecha": "26/12", "fuente": "videos/ofertas/radar2/radar-24-campera-puma-raincell.json"},
+  "enlace_con_cap2": "Cap2 termina con el encapuchado levantando la vista y empezando a llover. Cap3 abre con el aguacero ya cayendo.",
+  "gancho_inicial": "Llueve a baldazos. Todos con impermeable... menos yo.",
+  "gancho_final": "El encapuchado se baja la capucha: es alguien que conozco. Parte cuatro, mañana.",
+  "shots": [
+    {"id": 1, "t0": 0.0, "t1": 4.0, "se_ve": "Plano cerrado del protagonista empapado, gotas en la cara; plano abierto: los demas cruzan la calle con paraguas de colores. Relampago a los 2.4 s.", "narracion": "Llueve a baldazos. Todos con impermeable... menos yo.", "subtitulo": "LLUEVE A BALDAZOS TODOS CON IMPERMEABLE... MENOS YO"},
+    {"id": 2, "t0": 4.0, "t1": 11.0, "se_ve": "Desfile: chef (campera amarilla), doctora (verde) y policia secos; el protagonista chorreando en el borde del cuadro.", "narracion": "El chef, seco. La doctora, también. El policía, ni una gota. Yo, hecho sopa.", "subtitulo": "EL CHEF, SECO LA DOCTORA, TAMBIÉN EL POLICÍA, NI UNA GOTA YO, HECHO SOPA"},
+    {"id": 3, "t0": 11.0, "t1": 14.0, "se_ve": "Protagonista bajo el toldo de la tienda, tirita; trueno y relampago.", "narracion": "Me calé hasta los huesos.", "subtitulo": "ME CALÉ HASTA LOS HUESOS"},
+    {"id": 4, "t0": 14.0, "t1": 18.0, "se_ve": "Llega el amigo ninja con paraguas negro y el celular; panning al celu.", "narracion": "Hasta que llega mi amigo: esperá, mirá esto.", "subtitulo": "\"ESPERÁ, MIRÁ ESTO\""},
+    {"id": 5, "t0": 18.0, "t1": 30.0, "se_ve": "Pantalla de Radar (Campera Puma Pumatech Raincell, Grid, $159.999, -41%, antes $269.999); inserto del protagonista con ojos brillantes.", "narracion": "Entro a Radar de Ofertas. Campera Puma Raincell, en Grid. Precio actual: ciento cincuenta y nueve mil novecientos noventa y nueve pesos. Menos cuarenta y uno por ciento.", "subtitulo": "RADAR DE OFERTAS CAMPERA PUMA RAINCELL - GRID PRECIO ACTUAL: $159.999 (-41%)"},
+    {"id": 6, "t0": 30.0, "t1": 34.5, "se_ve": "Flash: campera amarilla puesta; sale al aguacero y salta en los charcos, los demas lo miran sorprendidos.", "narracion": "Me la pongo... y ya no me importa la lluvia.", "subtitulo": "ME LA PONGO... Y YA NO ME IMPORTA LA LLUVIA"},
+    {"id": 7, "t0": 34.5, "t1": 37.5, "se_ve": "Protagonista contento, cartel Radar: verificá el precio en la web.", "narracion": "Chequeá el precio en Radar, link en la bio.", "subtitulo": "CHEQUEÁ EL PRECIO EN RADAR - LINK EN LA BIO"},
+    {"id": 8, "t0": 37.5, "t1": 42.0, "se_ve": "Plaza bajo la lluvia: todos miran al encapuchado junto a la fuente; relampago, se baja la capucha y se ve una cara conocida en el destello. Fundido a negro y cartel PARTE 4 MAÑANA.", "narracion": "Pero el encapuchado se baja la capucha... y es alguien que conozco. Parte cuatro, mañana.", "subtitulo": "PERO EL ENCAPUCHADO SE BAJA LA CAPUCHA... Y ES ALGUIEN QUE CONOZCO"}
+  ]
+}

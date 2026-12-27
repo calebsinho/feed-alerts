@@ -1,0 +1,123 @@
+{
+  "titulo": "Serie 1 Cap 4: En este mundo todos tienen campera... menos yo",
+  "duracion_s": 40,
+  "estilo": "NOCHE CON NIEVE: cielo azul marino, farolas encendidas con bloom, nieve cayendo, relampagos al final. Presumidos con camperas de abrigo.",
+  "producto": "Campera Asics Road Lite, Sporting, $66.999 (-61%, antes $169.900). Precio del 26/12: decir \"precio actual\" y verificar antes de publicar.",
+  "shots": [
+    {
+      "id": 1,
+      "t0": 0.0,
+      "t1": 3.2,
+      "descripcion": "Plano cerrado del protagonista congelado y tiritando en la plaza de noche; atras pasan presumidos con camperas de abrigo.",
+      "narracion": "Todos tienen campera... menos yo.",
+      "subtitulo": "TODOS TIENEN CAMPERA... MENOS YO",
+      "personajes": [
+        "Protagonista, extras con camperas"
+      ],
+      "animacion": "Temblor + encogerse de hombros",
+      "camara": "Plano cerrado, push-in",
+      "sfx": "Viento y nieve, ambiente nocturno; silencio 0.4 s y entra beat bajo"
+    },
+    {
+      "id": 2,
+      "t0": 3.2,
+      "t1": 9.6,
+      "descripcion": "Desfile en 3 mini-planos: chef, doctora y policia posan; el protagonista tirita en el borde.",
+      "narracion": "El chef, abrigadísimo. La doctora, también. El policía, ni hablar.",
+      "subtitulo": "EL CHEF... LA DOCTORA... EL POLICÍA",
+      "personajes": [
+        "Chef, Doctora, Policia"
+      ],
+      "animacion": "Posar, acomodarse, sacar pecho",
+      "camara": "3 planos medios con corte rapido",
+      "sfx": "Whoosh por corte, ding brillante por pose"
+    },
+    {
+      "id": 3,
+      "t0": 9.6,
+      "t1": 12.8,
+      "descripcion": "Protagonista solo, se abraza, estornuda (vapor/gotas) y mira al piso.",
+      "narracion": "Y yo, congelado... Achís.",
+      "subtitulo": "Y YO, CONGELADO... ¡ACHÍS!",
+      "personajes": [
+        "Protagonista"
+      ],
+      "animacion": "Temblor fuerte, abrazarse, estornudo",
+      "camara": "Plano medio con zoom out lento",
+      "sfx": "Musica baja, estornudo comico en 11.0 s"
+    },
+    {
+      "id": 4,
+      "t0": 12.8,
+      "t1": 16.8,
+      "descripcion": "Entra corriendo el amigo ninja con el celular; panning rapido al celu.",
+      "narracion": "Hasta que mi amigo me grita: ¡ey, mirá esto!",
+      "subtitulo": "\"¡EY, MIRÁ ESTO!\"",
+      "personajes": [
+        "Ninja, Protagonista"
+      ],
+      "animacion": "Ninja: sprint + senalar celu",
+      "camara": "Medio dos personajes + panning al celular",
+      "sfx": "Whoosh, golpe en hombro, redoble"
+    },
+    {
+      "id": 5,
+      "t0": 16.8,
+      "t1": 27.6,
+      "descripcion": "Pantalla de Radar casi completa (UI 3D-overlay): busca \"campera asics road lite\", aparece Asics Road Lite de Sporting, el precio baja de $169.900 a $66.999 con -61%.",
+      "narracion": "Entro a Radar de Ofertas. Campera Asics Road Lite, en Sporting. Precio actual: sesenta y seis mil novecientos noventa y nueve pesos. Menos sesenta y un por ciento.",
+      "subtitulo": "RADAR DE OFERTAS / ASICS ROAD LITE - SPORTING / PRECIO ACTUAL: $66.999 (-61%)",
+      "personajes": [
+        "UI Radar"
+      ],
+      "animacion": "Tipeo, lista, zoom a la tarjeta, precio baja, boton late",
+      "camara": "Pantalla vertical full",
+      "sfx": "Ping al abrir, clicks, cha-ching suave en el precio (22.3-23.8 s)"
+    },
+    {
+      "id": 6,
+      "t0": 27.6,
+      "t1": 31.6,
+      "descripcion": "Flash: el protagonista ya tiene la campera azul y blanca; se le fue el frio. Alrededor los demas pelean con sus camperas que se dan vuelta por el viento.",
+      "narracion": "Me la pongo... y se me fue el frío.",
+      "subtitulo": "ME LA PONGO... Y SE ME FUE EL FRÍO",
+      "personajes": [
+        "Protagonista con campera, chef, doctora, policia"
+      ],
+      "animacion": "Pose de presumir; extras: sorpresa",
+      "camara": "Contrapicado + giro de camara de 90 grados",
+      "sfx": "Flash/whoosh, viento fuerte, viento, musica sube"
+    },
+    {
+      "id": 7,
+      "t0": 31.6,
+      "t1": 34.8,
+      "descripcion": "Protagonista sonriendo senala el cartel de Radar (verificar precio, link en la bio).",
+      "narracion": "Chequeá el precio en Radar, link en la bio.",
+      "subtitulo": "CHEQUEÁ EL PRECIO EN RADAR / LINK EN LA BIO",
+      "personajes": [
+        "Protagonista, cartel"
+      ],
+      "animacion": "Senalar",
+      "camara": "Plano medio, leve push-in",
+      "sfx": "Musica baja un poco, nieve suave"
+    },
+    {
+      "id": 8,
+      "t0": 34.8,
+      "t1": 40.0,
+      "descripcion": "GANCHO FINAL: calle de noche, relampagos. Todos miran al fondo; avanza una silueta encapuchada con una MOCHILA GIGANTE con luces de neon y se da vuelta para mostrarla. Corte a negro y cartel PARTE 5 / MAÑANA.",
+      "narracion": "Pero alguien llega... cargando algo enorme. Parte cinco, mañana.",
+      "subtitulo": "PERO ALGUIEN LLEGA... CARGANDO ALGO ENORME / PARTE 5",
+      "personajes": [
+        "Todos + misterioso con mochila gigante"
+      ],
+      "animacion": "Quietos de miedo; misterioso camina y gira",
+      "camara": "Dolly lento hacia atras, contraluz de farolas",
+      "sfx": "Trueno en 36.0, 37.3; latido grave; corte seco a negro"
+    }
+  ],
+  "voz_completa": "Todos tienen campera... menos yo. El chef, abrigadísimo. La doctora, también. El policía, ni hablar. Y yo, congelado... Achís. Hasta que mi amigo me grita: ¡ey, mirá esto! Entro a Radar de Ofertas. Campera Asics Road Lite, en Sporting. Precio actual: sesenta y seis mil novecientos noventa y nueve pesos. Menos sesenta y un por ciento. Me la pongo... y se me fue el frío. Chequeá el precio en Radar, link en la bio. Pero alguien llega... cargando algo enorme. Parte cinco, mañana.",
+  "descripcion": "En este mundo todos tienen campera... menos yo. Mirá cómo zafó: Campera Asics Road Lite en Sporting, precio actual $66.999 (-61% según la web; antes $169.900, precio del 26/12, verificá antes de comprar). Parte 5 mañana, no te la pierdas.\n#RadarDeOfertas #Ofertas #Argentina #Roblox #Campera",
+  "comentario": "Acá buscás la campera y comparás precios en tiendas argentinas: https://calebsinho.github.io/radar-perfumes/ (precio del 26/12, puede cambiar: verificá en la tienda antes de comprar). Parte 5 mañana."
+}

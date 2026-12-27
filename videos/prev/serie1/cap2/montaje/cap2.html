@@ -1,0 +1,247 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Serie 1 Cap 2 - La carrera (noche)</title>
+<style>
+  html,body{margin:0;background:#000;overflow:hidden}
+  #wrap{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:#000}
+  canvas{display:block}
+  .layer{position:absolute;inset:0;pointer-events:none}
+  #ui{opacity:0;background:rgba(5,8,22,.66);backdrop-filter:blur(9px)}
+  #uiBox{position:absolute;left:50%;top:2.2%;width:70%;aspect-ratio:9/16;transform:translateX(-50%);border-radius:5.2%;overflow:hidden;background:#000;
+    box-shadow:0 0 0 .9vw #0d1117, 0 0 0 1.1vw #3a4252, 0 2vw 6vw rgba(0,0,0,.6)}
+  #uiFrame{width:1080px;height:1920px;border:0;display:block}
+  #flash{background:#fff;opacity:0}
+  #fade{background:#000;opacity:0}
+  #cartel{position:absolute;left:50%;top:4%;width:54%;transform:translateX(-50%);perspective:1400px;opacity:0}
+  #cartelIn{background:linear-gradient(160deg,#ffffff,#eaffef);border:.9vw solid #15803d;border-radius:5vw;padding:4.2vw 4.6vw 4vw;text-align:center;
+    font-family:'Archivo Black','Inter',sans-serif;color:#0f3d22;box-shadow:0 3vw 7vw rgba(0,0,0,.45)}
+  #cartelIn .lg{display:flex;align-items:center;justify-content:center;gap:2vw;font-size:5.6vw;letter-spacing:-.2vw}
+  #cartelIn .t1{font-size:6.6vw;line-height:1.05;margin-top:2.2vw;color:#111}
+  #cartelIn .t2{font-family:'Inter',sans-serif;font-weight:700;font-size:3.4vw;color:#4b5563;margin-top:2vw}
+  #cartelIn .t3{font-size:4.4vw;margin-top:2.4vw;background:linear-gradient(90deg,#15803d,#22c55e);color:#fff;border-radius:99px;padding:1.6vw 3vw;display:inline-block}
+  #parte{background:#000;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Archivo Black','Inter',sans-serif;color:#fff}
+  #parte .a{font-size:15vw;letter-spacing:.4vw;line-height:1}
+  #parte .n{font-size:30vw;line-height:1;color:#ffe600;text-shadow:0 0 5vw rgba(255,230,0,.55)}
+  #parte .b{font-size:11vw;line-height:1.1;margin-top:1vw}
+  #dbg{position:absolute;left:4px;top:4px;color:#0f0;font:14px monospace;z-index:9;display:none}
+</style>
+<div id="wrap">
+  <div class="layer" id="cv"></div>
+  <div class="layer" id="ui"><div id="uiBox"><iframe id="uiFrame" src="../radar_ui/pantalla.html"></iframe></div></div>
+  <div id="cartel"><div id="cartelIn">
+    <div class="lg"><svg width="9vw" height="9vw" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="1.8"><circle cx="12" cy="12" r="10" opacity=".4"/><circle cx="12" cy="12" r="5.5" opacity=".6"/><path d="M12 12 L19 6" stroke-width="2.2"/><circle cx="12" cy="12" r="1.6" fill="#15803d"/></svg>RADAR</div>
+    <div class="t1">VERIFICÁ EL PRECIO EN LA WEB</div>
+    <div class="t2">Precio del 26/12 · puede cambiar</div>
+    <div class="t3">LINK EN LA BIO &#8593;</div>
+  </div></div>
+  <div class="layer" id="flash"></div>
+  <div class="layer" id="fade"></div>
+  <div class="layer" id="parte"><div class="a">PARTE</div><div class="n">3</div><div class="b">MAÑANA</div></div>
+  <div id="dbg"></div>
+</div>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {initWorld, THREE, clamp, lerp, L3, sm, seg, back, $, dir, makeParticles, waitFrame, fitFrame, addShoes, makeMyst, glowPulse, textPlane} from './lib.js';
+
+window.DURATION = 42;
+const {Q, W, H, scene, camera, S, cast, grade, bloomP, skyMesh, tp} = await initWorld({preset: 'noche'});
+const SHIFT = .095;
+const {hero, ninja, cocinero: chef, doctor: doc, policia: cop, presumido1: p1, presumido2: p2, presumido3: p3, presumido4: p4, presumido5: p5, carpintero, ejecutivo, vecina} = cast;
+const myst = await makeMyst(cast);
+
+// ---------------------------------------------------------------- mundo: autos fuera, arco META, linea de SALIDA
+S.root.children.filter(o => o.isGroup && ((Math.abs(o.position.x - 2.1) < .3 && Math.abs(o.position.z + 8) < .5) || (Math.abs(o.position.x + 2.1) < .3 && Math.abs(o.position.z + 22) < .5))).forEach(o => o.visible = false);
+const Z_START = -12.5, Z_META = -31;
+const race = new THREE.Group(); scene.add(race);
+{
+  const postM = new THREE.MeshStandardMaterial({color: 0x1b2440, roughness: .6, emissive: 0x2a63ff, emissiveIntensity: .9});
+  [-3.4, 3.4].forEach(x => { const m = new THREE.Mesh(new THREE.BoxGeometry(.28, 4.2, .28), postM); m.position.set(x, 2.1, Z_META); m.castShadow = true; race.add(m); });
+  const ban = textPlane('META', {w: 7, h: 1.25, bg: '#0a1226', fg: '#ffe600', glow: '#ffb300'}); ban.position.set(0, 4.2, Z_META + .2); race.add(ban);
+  const ban2 = ban.clone(); ban2.rotation.y = Math.PI; ban2.position.z = Z_META - .2; race.add(ban2);
+  const tapeM = new THREE.MeshBasicMaterial({color: 0x39ffd0, toneMapped: false});
+  race.userData.tape = new THREE.Mesh(new THREE.BoxGeometry(6.8, .09, .03), tapeM); race.userData.tape.position.set(0, 1.0, Z_META); race.add(race.userData.tape);
+  race.userData.tapeL = new THREE.Mesh(new THREE.BoxGeometry(3.4, .09, .03), tapeM); race.userData.tapeL.position.set(-1.8, 1.0, Z_META); race.userData.tapeL.visible = false; race.add(race.userData.tapeL);
+  race.userData.tapeR = race.userData.tapeL.clone(); race.userData.tapeR.position.x = 1.8; race.add(race.userData.tapeR);
+  const line = new THREE.Mesh(new THREE.PlaneGeometry(6, .35), new THREE.MeshBasicMaterial({color: 0xffffff, toneMapped: false})); line.rotation.x = -Math.PI / 2; line.position.set(0, .03, Z_START); race.add(line);
+  const sal = textPlane('SALIDA', {w: 3.6, h: .8, bg: '#0a1226', fg: '#ffffff', glow: '#4da3ff'}); sal.position.set(-3.1, 1.2, Z_START + .1); race.add(sal);
+}
+
+// ---------------------------------------------------------------- zapatillas y utilidades
+const SH = {};
+const shoeCol = [[chef, 0xff4a4a, 0xff2d2d], [doc, 0x7dffb5, 0x20ff8f], [cop, 0x6aa8ff, 0x2f7bff], [p1, 0xfff25a, 0xffe600], [p2, 0xff78e8, 0xff3df0], [p3, 0x7ffcff, 0x00e5ff], [p4, 0xffffff, 0x9dff00], [p5, 0xffb35a, 0xff8a00]];
+shoeCol.forEach(([c, col, gl]) => { SH[c.group.id] = addShoes(c, {color: col, glow: gl}); });
+const heroOjotas = addShoes(hero, {flat: true, sole: 0x6b4a2e, height: .05});
+const heroShoes = addShoes(hero, {color: 0xffffff, glow: 0x00f0ff}); heroShoes.show(false);
+const patches = []; hero.group.traverse(o => { if (o.isMesh && o.material && o.material.color) { const h = o.material.color.getHex(); if ([0xb8892f, 0x7b3b34, 0x3f6d75, 0x8a6a3a, 0x3b2f2a, 0x8a7350].includes(h)) patches.push(o); } });
+patches.forEach(o => o.visible = false);
+const legMeshes = []; [hero.bones.legL, hero.bones.legR].forEach(l => l.traverse(o => { if (o.isMesh && o.material && o.material.color && !patches.includes(o) && !heroOjotas.groups.some(g => g === o.parent) && !heroShoes.groups.some(g => g.children.includes(o))) legMeshes.push(o); }));
+legMeshes.forEach(m => m.material.color.set(0x5b86d6));
+const heroTrail = (() => { const s = new THREE.Sprite(new THREE.SpriteMaterial({color: 0x00f0ff, transparent: true, opacity: 0, depthWrite: false, blending: THREE.AdditiveBlending, fog: false})); s.scale.set(1.8, .5, 1); scene.add(s); return s; })();
+const sprTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); const gr = g.createRadialGradient(32, 32, 0, 32, 32, 30); gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.5, 'rgba(255,255,255,.6)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+heroTrail.material.map = sprTex;
+const stars = []; const starTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.translate(64, 64); g.fillStyle = '#fff'; g.beginPath(); for (let i = 0; i < 8; i++) { const r = i % 2 ? 9 : 60, a = i * Math.PI / 4; g.lineTo(Math.cos(a) * r, Math.sin(a) * r); } g.closePath(); g.fill(); return new THREE.CanvasTexture(c); })();
+for (let i = 0; i < 2; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: starTex, color: 0xfff6a8, transparent: true, depthWrite: false, depthTest: false, fog: false})); s.renderOrder = 10; s.material.opacity = 0; scene.add(s); stars.push(s); }
+const STAR_WIN = [[23.3, 24.1], [29.0, 30.0]];
+
+const rain = makeParticles(W, scene, camera, {n: 1500, rain: true}); rain.amount = 0;
+
+// ---------------------------------------------------------------- guion (T = segundos)
+const T_SHOE = 30.15;
+const HP = [-.7, 0, -12.2];
+function spot(Sx, Sz, az, d, h, lookDy, fov, shiftRight = .3) { const r = [Math.cos(az), -Math.sin(az)]; return {pos: [Sx + Math.sin(az) * d + r[0] * shiftRight * .8, h, Sz + Math.cos(az) * d + r[1] * shiftRight * .8], look: [Sx + r[0] * shiftRight, lookDy, Sz + r[1] * shiftRight], fov}; }
+function heroEdge(Sx, Sz, az, off = 1.15, back_ = .5) { const r = [Math.cos(az), -Math.sin(az)], f = [-Math.sin(az), -Math.cos(az)]; return {pos: [Sx + r[0] * off + f[0] * back_, 0, Sz + r[1] * off + f[1] * back_], yaw: az - .8}; }
+const PARADE = [{who: chef, t0: 5.2, t1: 7.2, S: [2.4, -15.5], az: -.8, jacket: 'rojo'}, {who: doc, t0: 7.2, t1: 9.2, S: [-2.6, -15.5], az: .8, jacket: 'celeste'}];
+
+{
+  cast.equipJacket(hero, 'navy'); cast.equipJacket(chef, 'rojo'); cast.equipJacket(doc, 'celeste');
+  cast.equipJacket(cop, {body: 0x2a3340, sleeve: 0x2a3340, trim: 0x111418, stripe: 0x5d6f8a, zip: 0xcfd6df, pocket: 0x1b2129});
+  hero.setGrade({sat: 1, bri: 1}, {at: 0, dur: 0});
+  // ===== 1 (0-3.2): heroe solo adelante, corredores calentando atras
+  hero.placeAt(HP, 0); hero.setMood('sad', {at: 0, dur: 0}); hero.setExpression('sad', {at: 0}); hero.setPose('idle', {timeScale: .6});
+  const run = [[chef, -2.4, -15.8], [doc, 2.2, -16.0], [cop, -.2, -17.4], [p1, 4.2, -14.6], [p2, -4.4, -14.8], [p3, 1.2, -19.0], [p4, -2.6, -20.2], [p5, 3.6, -19.4]];
+  run.forEach(([c, x, z], i) => { c.placeAt([x, 0, z], Math.PI + (i % 3 - 1) * .15); c.setPose('idle', {timeScale: 1.1 + .1 * (i % 3)}); c.setMood('proud', {at: 0, dur: 0}); c.setExpression('smug', {at: 0});
+    c.emoteSequence([{clip: i % 2 ? 'emote-yes' : 'interact-left', timeScale: 1.2}], {at: .4 + i * .25, after: 'idle'}); });
+  [carpintero, ejecutivo, vecina].forEach((c, i) => { c.placeAt([[-7, 0, -13], [7.6, 0, -16], [-7.4, 0, -24]][i], i % 2 ? -1 : 1); });
+  ninja.placeAt([30, 0, -12], -1.57); myst.placeAt([0, 0, Z_META - 4.0], 0);   // espera en la meta mirando a la salida
+  myst.setPose('idle', {timeScale: .25}); myst.setMood('proud', {at: 0, dur: 0});
+  hero.face(.35, {at: 3.2, dur: .1});
+
+  // ===== 2 (5.2-11): desfile. Cada uno se acomoda en su punto en el corte
+  PARADE.forEach((P, i) => {
+    tp(P.who, P.t0 - .02, [P.S[0], 0, P.S[1]], P.az); const he = heroEdge(P.S[0], P.S[1], P.az); tp(hero, P.t0 - .02, he.pos, he.yaw);
+    hero.setExpression('sad', {at: P.t0}); P.who.setMood('proud', {at: P.t0, dur: .3}); P.who.setExpression('smug', {at: P.t0}); });
+  chef.emoteSequence([{clip: 'emote-yes', timeScale: .8}, {clip: 'interact-right', timeScale: .9}], {at: 5.4, after: 'idle'});
+  doc.emoteSequence([{clip: 'emote-yes', timeScale: .7}], {at: 7.5, after: 'idle'});
+  [[p1, -9, -26], [p2, 9, -27], [p3, -8, -30], [p4, 9, -33], [p5, 6, -22], [cop, -10, -22], [carpintero, -11, -20], [ejecutivo, 11, -24], [vecina, 8, -35]].forEach(([c, x, z], i) => tp(c, 5.16, [x, 0, z], i % 2 ? -.9 : .9));
+  // 2c (9.2-11): pies del heroe con ojotas, de cerca
+  tp(hero, 9.18, [.2, 0, -12.6], .1); hero.setExpression('sad', {at: 9.2});
+  // ===== 3 (11-14): heroe solo, mira al piso, suspira
+  tp(hero, 10.98, HP, .15); hero.setPose('idle', {at: 11, timeScale: .4}); hero.face(.5, {at: 12.2, dur: .8});
+  // ===== 4 (14-18): llega el ninja
+  tp(ninja, 13.98, [9.5, 0, -12.4], -1.57);
+  ninja.moveTo([.5, 0, -12.2], 1.45, {at: 14.0, clip: 'sprint', ease: 'out', after: false}); ninja.setPose('idle', {at: 15.5, fade: .2});
+  hero.lookAt([4, 0, -12.2], {at: 14.5, dur: .5}); hero.setExpression('surprised', {at: 15.8}); ninja.face(-.85, {at: 15.5, dur: .3});
+  ninja.emoteSequence([{clip: 'interact-right', timeScale: 1.1}], {at: 15.55, after: false}); ninja.setPose('holding-left', {at: 16.3, fade: .3});
+  hero.face(.85, {at: 15.55, dur: .3}); hero.setMood('scared', {at: 15.6, dur: .3});
+  // ===== 5 (18-30): radar; insert del heroe
+  tp(hero, 17.98, HP, 0); tp(ninja, 17.98, [1.4, 0, -11.2], -.6);
+  hero.setPose('idle', {at: 23.3, fade: .1, timeScale: .9}); hero.setMood('happy', {at: 23.35, dur: .2}); hero.setExpression('happy', {at: 23.3}); hero.setExpression('happy', {at: 29.0}); hero.face(.55, {at: 23.3, dur: .1});
+  hero.face(0, {at: 29.0, dur: .1});
+  // ===== 6 (30-34.5): zapatillas puestas, sprint a la meta
+  tp(hero, 30.0, [0, 0, Z_START + .3], Math.PI);
+  hero.setPose('idle', {at: 30.0, timeScale: 1}); hero.setMood('proud', {at: 30.0, dur: .2}); hero.setExpression('smug', {at: 30.2});
+  hero.moveTo([0, 0, Z_META - 1.3], 3.7, {at: 30.45, clip: 'sprint', ease: 'inout', face: true, after: 'idle'});
+  hero.setExpression('happy', {at: 33.0});
+  // los demas se quedan atras, resoplando
+  [[chef, -1.9, -18], [doc, 1.9, -19], [cop, 0, -22], [p1, 3, -20], [p2, -3.3, -21], [p3, 1.3, -24], [p4, -1.6, -25], [p5, 3.2, -26]].forEach(([c, x, z], i) => {
+    tp(c, 30.0, [x, 0, Z_START - 1.2 - (i % 3) * .8 + (i < 3 ? 0 : .4)], Math.PI); c.setPose('idle', {at: 30.0, timeScale: 1.1});
+    c.moveTo([x, 0, z], 4.4 + i * .08, {at: 30.7 + i * .04, clip: 'sprint', ease: 'inout', after: 'idle'}); });
+  tp(ninja, 29.98, [6, 0, -14], -1.0); ninja.setPose('holding-left', {at: 29.98, timeScale: .6});
+  // ===== 7 (34.5-37.5): heroe en la meta, cartel
+  tp(hero, 34.48, [-1.3, 0, Z_META + 1.2], .4); hero.setExpression('happy', {at: 34.5}); hero.setMood('proud', {at: 34.5, dur: .1});
+  hero.emoteSequence([{clip: 'interact-right', timeScale: .8}], {at: 34.9, after: 'idle'}); hero.face(.7, {at: 34.9, dur: .3});
+  [[chef, -4.4, Z_META + 3.2], [doc, 4.5, Z_META + 3.4], [cop, 6, Z_META + 5], [p1, -6.2, Z_META + 4.4], [p2, 3.4, Z_META + 6.2], [p3, -3.6, Z_META + 6.5], [p4, 5.8, Z_META + 7.2], [p5, -6.5, Z_META + 8]].forEach(([c, x, z], i) => { tp(c, 34.48, [x, 0, z], Math.PI + .3 * (i % 3 - 1)); c.setExpression('surprised', {at: 34.5}); c.setMood('scared', {at: 34.5, dur: .3}); c.setPose('idle', {at: 34.48, timeScale: 1.3}); });
+  tp(ninja, 34.48, [2.6, 0, Z_META + 2.4], 3.5);
+  // ===== 8 (37.5-42): el encapuchado mira el cielo; empieza a llover
+  tp(hero, 37.48, [-.6, 0, Z_META + 4.2], 0.1); [chef, doc, cop, p1, p2, p3, p4, p5, ninja].forEach((c, i) => tp(c, 37.48, [[-3.2, 4, -5.8, -2.4, 2.6, -4.6, 5.2, 1.2, -6.5][i], 0, Z_META + [4.4, 4.8, 6.4, 7.6, 8.2, 9.4, 9.6, 11, 5.6][i]], 0));
+  tp(myst, 37.48, [0, 0, Z_META - 4.0], 0);
+  myst.setMood('proud', {at: 37.5, dur: .1});
+  myst.emoteSequence([{clip: 'emote-yes', timeScale: .5}], {at: 38.4, after: 'idle'});
+}
+
+// ---------------------------------------------------------------- camaras
+const SHOTS = []; const add = (t0, t1, id, look, fn, o = {}) => SHOTS.push({t0, t1, id, look, fn, ...o});
+const worldPos = (ch, o = [0, 1, 0]) => { ch.group.updateMatrixWorld(true); const p = new THREE.Vector3(...o); ch.group.localToWorld(p); return p; };
+add(0, 1.6, '1a', 'noche', u => ({pos: [.2, 1.25, lerp(-6.3, -7.4, u)], look: [-.6, 1.05, -12.2], fov: 31}));
+add(1.6, 3.2, '1b', 'noche', u => ({pos: [lerp(1.4, .8, u), .35, lerp(-8.4, -9.4, u)], look: [-.2, .3, -14.5], fov: 36}));
+add(3.2, 5.2, '1c', 'noche', u => ({pos: [0, lerp(1.2, 1.5, u), lerp(-5.5, -7.5, u)], look: [0, 1.8, Z_META], fov: lerp(34, 28, u)}));
+PARADE.forEach((P, i) => add(P.t0, P.t1, '2' + 'ab'[i], 'noche', u => spot(P.S[0], P.S[1], P.az + lerp(.06, -.06, u), lerp(6.0, 5.2, u), 1.4, 0.95, 32, .28)));
+add(9.2, 11.0, '2c', 'noche', u => ({pos: [lerp(2.6, 2.2, u), .6, lerp(-8.2, -8.6, u)], look: [.2, .5, -12.6], fov: 40}));
+add(11, 14, '3', 'noche', u => ({pos: [lerp(1.2, .8, u), 1.45, lerp(-8.0, -6.0, sm(u))], look: [-.3, 1.0, -12.2], fov: lerp(31, 35, u)}));
+add(14, 18, '4', 'noche', u => {
+  const pp = worldPos(ninja, [.5, .95, .5]); const k = sm(seg(u, .5, .97)); const a = [-.4, 1.4, -6.6], b = [pp.x + .2, pp.y + .05, pp.z + 1.5];
+  return {pos: L3(a, b, k), look: [lerp(.2, pp.x, k), lerp(1.0, pp.y, k), lerp(-12.2, pp.z, k)], fov: lerp(42, 30, k)}; });
+add(18, 23.3, '5a', 'noche', u => ({pos: [0, 1.4, -8.8], look: [0, 1.2, -12.2], fov: 30}), {ui: true});
+add(23.3, 24.1, '5b', 'noche', u => ({pos: [lerp(.3, .1, u), 1.45, lerp(-9.2, -10.0, u)], look: [0, 1.4, -12.2], fov: 28}));
+add(24.1, 29.0, '5c', 'noche', u => ({pos: [0, 1.4, -8.8], look: [0, 1.2, -12.2], fov: 30}), {ui: true});
+add(29.0, 30.0, '5d', 'noche', u => ({pos: [lerp(-.2, .1, u), 1.35, lerp(-9.0, -9.6, u)], look: [0, 1.1, -12.2], fov: 31}));
+add(30.0, 30.45, '6a', 'noche', u => ({pos: [.6, .35, Z_START + 2.1], look: [0, .12, Z_START - .2], fov: 34}));
+add(30.45, 34.5, '6b', 'noche', u => { const h = worldPos(hero, [0, .9, 0]); const k = sm(u); return {pos: [lerp(1.0, .5, k), lerp(.95, 1.0, k), Math.max(h.z - lerp(4.6, 3.8, k), Z_META - 3.6)], look: [0, lerp(1.0, 1.15, k), h.z], fov: lerp(38, 42, k)}; });
+add(34.5, 37.5, '7', 'noche', u => ({pos: [lerp(-.6, -.3, u), 1.5, lerp(Z_META + 6.4, Z_META + 5.3, u)], look: [-1.0, 1.75, Z_META + 0], fov: lerp(34, 31, u)}));
+add(37.5, 41.0, '8', 'lluvia', u => { const k = sm(u); return {pos: [0, lerp(.95, 1.1, u), lerp(Z_META + 3.4, Z_META + .4, u)], look: [0, lerp(1.1, 3.2, sm(seg(u, .35, .8))), Z_META - 4.0], fov: lerp(40, 34, u)}; });
+add(41.0, 42.01, '8b', 'lluvia', u => ({pos: [0, 1.1, Z_META + .4], look: [0, 3.2, Z_META - 4.0], fov: 34}));
+const shotAt = t => { for (const s of SHOTS) if (t >= s.t0 && t < s.t1) return s; return SHOTS[SHOTS.length - 1]; };
+
+// ---------------------------------------------------------------- looks
+const LOOKS = {
+  noche: () => { S.setPreset('noche'); rain.amount = 0; },
+  lluvia: () => { S.setPreset('noche'); scene.fog.color.set(0x2b3550); scene.fog.density = .0075; S.sun.intensity *= .55; rain.amount = 1; },
+};
+let curLook = null; const setLook = n => { if (curLook !== n) { LOOKS[n](); curLook = n; } };
+
+// ---------------------------------------------------------------- post-animacion por tiempo
+function post(t) {
+  const showN = t >= T_SHOE;
+  heroOjotas.show(!showN); heroShoes.show(showN);
+  if (t >= T_SHOE && t < T_SHOE + .5) { const k = seg(t, T_SHOE, T_SHOE + .5); heroShoes.setScale(1 + .9 * (1 - back(k))); } else heroShoes.setScale(1);
+  heroShoes.groups.forEach(g => g.userData.glow && g.userData.glow.material.color.setHex(0x00f0ff).multiplyScalar(.9 + .4 * Math.sin(t * 9)));
+  // runners: glow breathing
+  for (const id in SH) SH[id].groups.forEach(g => { if (g.userData.glow) g.userData.glow.material.color.multiplyScalar(1); });
+  let sh = 0; if (t < 3.2) sh = .012; else if (t < 14) sh = .018; else if (t < 18) sh = .01; else if (t < 30) sh = .004; if (t >= 30) sh = 0;
+  const g = hero.group; if (sh) { g.rotation.z += Math.sin(t * 70) * sh; hero.bones.torso.rotateZ(Math.sin(t * 57) * sh * .8); }
+  const su = Math.sin(Math.PI * seg(t, 12.0, 13.2)); if (su > 0) { hero.bones.head.rotateX(-.12 * su); hero.bones.torso.rotateX(-.06 * su); }
+  if (t >= 29 && t < 30) { const k = (t - 29.0); g.position.y += Math.abs(Math.sin(k * Math.PI * 2)) * .2; hero.bones.armL.rotateZ(-.9); hero.bones.armR.rotateZ(.9); }
+  ninja.group.visible = true;
+  // meta: la cinta se rompe cuando el heroe la cruza
+  const tape = t < 33.9; race.userData.tape.visible = tape; race.userData.tapeL.visible = race.userData.tapeR.visible = !tape && t < 37.5;
+  if (!tape) { const k = seg(t, 33.9, 34.5); race.userData.tapeL.position.set(-1.8 - k * 1.2, 1.0 - k * .7, Z_META); race.userData.tapeL.rotation.z = -k * .9; race.userData.tapeR.position.set(1.8 + k * 1.2, 1.0 - k * .7, Z_META); race.userData.tapeR.rotation.z = k * .9; }
+  // estela de sprint
+  const hp = new THREE.Vector3(); hero.group.getWorldPosition(hp); const sp = t >= 30.45 && t < 34.4;
+  heroTrail.material.opacity = sp ? .55 : 0; heroTrail.position.set(hp.x, .12, hp.z + 1.0); heroTrail.scale.set(.6, 2.6, 1); heroTrail.material.rotation = 0;
+  // encapuchado: viento + brillo; mira arriba al final
+  if (t >= 37.5) { myst.bones.torso.rotateZ(Math.sin(t * 2.2) * .03); const up = sm(seg(t, 38.6, 39.6)); myst.bones.head.rotateX(.55 * up); }
+  glowPulse(myst, t);
+}
+function updateStars(t) {
+  const on = STAR_WIN.some(([a, b]) => t >= a && t <= b);
+  stars.forEach((s, i) => { if (!on) { s.material.opacity = 0; return; } const p = new THREE.Vector3(); hero.headAnchor.localToWorld(p.set((i ? .19 : -.19), .5, .6)); s.position.copy(p); s.scale.setScalar(.13 + .035 * Math.sin(t * 22 + i * 2)); s.material.opacity = .95; s.material.rotation = t * 2.2; });
+}
+function shadowFor(sh) { const cz = sh.t0 >= 30 ? -22 : -14; S.setShadowCenter(0, cz); const c = S.sun.shadow.camera; const R = 34; c.left = -R; c.right = R; c.top = R; c.bottom = -R; c.updateProjectionMatrix(); }
+
+// ---------------------------------------------------------------- overlays DOM
+const frame = $('uiFrame'); await waitFrame(frame);
+function overlays(t, sh) {
+  let fl = 0; if (t >= 29.95 && t < 30.7) fl = t < 30.12 ? seg(t, 29.95, 30.12) : 1 - sm(seg(t, 30.12, 30.7));
+  if (t >= 14.0 && t < 14.14) fl = Math.max(fl, .35 * (1 - seg(t, 14.0, 14.14)));
+  if (t >= 39.0 && t < 39.12) fl = Math.max(fl, .5);        // destello: primer relampago
+  if (t >= 39.4 && t < 39.8) fl = Math.max(fl, .25 * (1 - seg(t, 39.4, 39.8)));
+  $('flash').style.opacity = fl;
+  const ui = $('ui'), on = sh.ui; let a = 0;
+  if (on) { const rt = clamp((t - 18) * .75, 0, 8.99); try { frame.contentWindow.setT(rt); } catch (e) { }
+    fitFrame(frame, $('uiBox')); const pop = sm(seg(t, sh.t0, sh.t0 + .18)); $('uiBox').style.transform = `translateX(-50%) scale(${.94 + .06 * pop})`; a = pop; }
+  ui.style.opacity = a;
+  const c7 = $('cartel'); if (t >= 34.5 && t < 37.5) { const k = sm(seg(t, 34.6, 35.0)); c7.style.opacity = k * (1 - seg(t, 37.3, 37.5));
+    c7.style.transform = `translateX(-50%) translateY(${(1 - k) * -8 + Math.sin(t * 2.6) * 1.1}vw) scale(${.7 + .3 * k})`;
+    $('cartelIn').style.transform = `rotateY(${Math.sin(t * 1.7) * 9}deg) rotateX(${Math.sin(t * 1.3) * 3}deg)`; } else c7.style.opacity = 0;
+  const pe = $('parte');
+  if (t >= 40.6) { $('fade').style.opacity = sm(seg(t, 40.6, 41.0)); } else $('fade').style.opacity = 0;
+  if (t >= 41.0) { const k = seg(t, 41.0, 41.18); pe.style.opacity = 1; pe.firstChild.style.transform = `scale(${1 + .35 * (1 - back(k))})`; pe.children[1].style.transform = `scale(${1 + .8 * (1 - back(k))})`; pe.children[2].style.opacity = seg(t, 41.25, 41.45); } else pe.style.opacity = 0;
+}
+
+// ---------------------------------------------------------------- API
+window.DBG = {hero, ninja, cast, myst, camera, S, THREE};
+window.setT = async function (t) {
+  t = clamp(t, 0, 42); const sh = shotAt(t); setLook(sh.look);
+  cast.update(t); post(t);
+  const u = (t - sh.t0) / (sh.t1 - sh.t0); let c = sh.fn(clamp(u)); if (window.CAMX) c = window.CAMX;
+  const sw = (sh.id[0] === '8' || sh.id[0] === '6') ? 0 : 1;
+  camera.position.set(c.pos[0] + Math.sin(t * 1.3) * .012 * sw, c.pos[1] + Math.sin(t * 1.9 + 1) * .01 * sw, c.pos[2]);
+  camera.lookAt(c.look[0], c.look[1], c.look[2]); camera.fov = c.fov; camera.updateProjectionMatrix();
+  camera.setViewOffset(W, H, 0, Math.round(SHIFT * H), W, H);
+  shadowFor(sh); S.update(t); rain.update(t); updateStars(t); overlays(t, sh); S.composer.render();
+  if (Q.get('dbg')) { const d = $('dbg'); d.style.display = 'block'; d.textContent = `t=${t.toFixed(2)} shot=${sh.id}`; }
+  return sh.id;
+};
+await window.setT(0); await window.setT(30);
+window.setT(+(Q.get('t') || 0)).then(() => { window.DONE = 1; });
+</script>
