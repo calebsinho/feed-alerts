@@ -2699,14 +2699,22 @@
    "usd": 7.49,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "APM Monaco conjunto pendientes, collar o pulsera",
+   "link": "https://t.me/hacooeu/29040",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.42,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7771003667": 1798392667.4536629,
-  "txt:burberry sunglasses|price$9.71": 1798392667.4536629,
   "item:weidian:7938105097": 1798394523.3884535,
   "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798394523.3884535,
   "item:weidian:7390789929": 1798395035.443643,
@@ -2716,7 +2724,8 @@
   "item:weidian:7892503750": 1798395628.7020996,
   "txt:zalerxfinds|price8.11€": 1798395628.7020996,
   "item:weidian:7933510480": 1798395628.7020996,
-  "txt:zalerxfinds|price7€": 1798395628.7020996
+  "txt:zalerxfinds|price7€": 1798395628.7020996,
+  "txt:apm monaco conjunto pendientes collar o pulsera|apmmonacoconjuntopendientes,collaropulseradesde6€9opciones": 1798396818.027857
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42784,7 +42793,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 67,
+ "yupoo_cursor": 220,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43807,7 +43816,8 @@
     "hypeallie/781815",
     "hypeallie/781817",
     "hypeallie/781819",
-    "hypeallie/781821"
+    "hypeallie/781821",
+    "hypeallie/781823"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -45083,7 +45093,9 @@
     "hacooeu/29036",
     "hacooeu/29037",
     "hacooeu/29038",
-    "hacooeu/29039"
+    "hacooeu/29039",
+    "hacooeu/29040",
+    "hacooeu/29041"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
@@ -45500,7 +45512,8 @@
    "yupoo:hcxb",
    "tg:hoobuy_links",
    "tg:kakobuyfinds",
-   "tg:cnfans_findsss"
+   "tg:cnfans_findsss",
+   "tg:hacooeu"
   ],
   "blocked": [
    "tg:dress_and_more",
