@@ -2849,6 +2849,16 @@
    "usd": 8.97,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/274",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2864,7 +2874,9 @@
   "txt:trendy gorro ralph lauren|trendygorroralphlaurenrlgorro,rl,gorrolana,gorroinvierno4.80": 1798404018.8638303,
   "txt:calido gorro the north face|calidogorrothenorthfacegorroinvierno,tnfgorro,gorrolana,gorr": 1798404018.8638303,
   "item:weidian:7941231382": 1798405224.0591323,
-  "txt:60 cdg logo hooded sweatshirt|¥60cdglogohoodedsweatshirt": 1798405224.0591323
+  "txt:60 cdg logo hooded sweatshirt|¥60cdglogohoodedsweatshirt": 1798405224.0591323,
+  "item:weidian:7938105097": 1798406418.485379,
+  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798406418.485379
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42936,7 +42948,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 226,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
