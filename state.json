@@ -2859,16 +2859,25 @@
    "usd": 8.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Elite Crew Socks",
+   "link": "https://t.me/kakobuyfinds/6883",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 4.47,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7941231382": 1798405224.0591323,
-  "txt:60 cdg logo hooded sweatshirt|¥60cdglogohoodedsweatshirt": 1798405224.0591323,
   "item:weidian:7938105097": 1798406418.485379,
-  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798406418.485379
+  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798406418.485379,
+  "txt:nike elite crew socks|nikeelitecrewsocks$4.47": 1798409426.499253
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42940,7 +42949,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 216,
+ "yupoo_cursor": 163,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -45321,7 +45330,9 @@
    "tg:kakobuyfinds": [
     "kakobuyfinds/6877",
     "kakobuyfinds/6878",
-    "kakobuyfinds/6882"
+    "kakobuyfinds/6882",
+    "kakobuyfinds/6883",
+    "kakobuyfinds/6887"
    ],
    "tg:lienrojii": [
     "lienrojii/12848",
