@@ -2569,30 +2569,30 @@
    "usd": 8.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/194966",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.04,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7827542998": 1798386017.8406372,
-  "txt:repshub  repshub official store product corteiz tracksuit offer price 8 usfans link kakobuy link oopbuy link any trouble follow |repshubofficialstoreproductcorteiztracksuitofferprice8$usfan": 1798386017.8406372,
-  "item:weidian:7910567058": 1798386017.8406372,
-  "txt:repshub  repshub official store product nike brasil football jacket long sleeves offer price 10 usfans link kakobuy link oopbuy |repshubofficialstoreproductnikebrasilfootballjacketlongsleev": 1798386017.8406372,
-  "item:weidian:7907473309": 1798386017.8406372,
-  "txt:repshub  repshub official store product rimowa phonecase offer price 2 usfans link kakobuy link oopbuy link any trouble follow o|repshubofficialstoreproductrimowaphonecaseofferprice2$usfans": 1798386017.8406372,
-  "item:weidian:7892455790": 1798386017.8406372,
-  "txt:zalerxfinds|price9.58€": 1798386017.8406372,
-  "item:weidian:7892503750": 1798386017.8406372,
-  "txt:zalerxfinds|price8.11€": 1798386017.8406372,
-  "item:weidian:7933510480": 1798386017.8406372,
-  "txt:zalerxfinds|price7€": 1798386017.8406372,
   "item:weidian:7827833574": 1798386629.439932,
   "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798386629.439932,
   "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798387242.3212898,
   "txt:universal top find|price11.28$": 1798388326.1099246,
   "item:weidian:7927083917": 1798389020.2329535,
-  "txt:moncler beanie 39 styles|price$8.63": 1798389020.2329535
+  "txt:moncler beanie 39 styles|price$8.63": 1798389020.2329535,
+  "item:weidian:7892689378": 1798389637.27357,
+  "txt:darticle|price€11.25": 1798389637.27357
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -25198,6 +25198,7 @@
     "96587676",
     "96587568",
     "96587557",
+    "268410057",
     "268357938",
     "268357904",
     "268357875",
@@ -42645,7 +42646,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 72,
+ "yupoo_cursor": 141,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43578,7 +43579,8 @@
     "hacoouk/221014",
     "hacoouk/221022",
     "hacoouk/221032",
-    "hacoouk/221042"
+    "hacoouk/221042",
+    "hacoouk/221047"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -43661,7 +43663,8 @@
     "hypeallie/781805",
     "hypeallie/781807",
     "hypeallie/781809",
-    "hypeallie/781812"
+    "hypeallie/781812",
+    "hypeallie/781815"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -44075,7 +44078,8 @@
     "enlaces_hacoo/39275",
     "enlaces_hacoo/39276",
     "enlaces_hacoo/39277",
-    "enlaces_hacoo/39278"
+    "enlaces_hacoo/39278",
+    "enlaces_hacoo/39279"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -45047,7 +45051,8 @@
     "daubarfinds/194938",
     "daubarfinds/194947",
     "daubarfinds/194956",
-    "daubarfinds/194965"
+    "daubarfinds/194965",
+    "daubarfinds/194966"
    ],
    "tg:thecnfindz": [
     "thecnfindz/1183",
@@ -45356,7 +45361,8 @@
    "tg:iammmchannel",
    "tg:cssbuyfinds",
    "tg:repplug1",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "tg:enlaces_hacoo"
   ]
  }
 }
