@@ -2349,23 +2349,22 @@
    "usd": 8.24,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Brazil national team Barcelona  Germain  Real Madrid  Manchester Argentina windbreaker football jacket  hooded coat",
+   "link": "https://t.me/smilingggg_Face/323456",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7742768254": 1798379418.155941,
-  "txt:nike jordan nba basketball sport dri fit casual beach shorts|nikejordannbabasketballsportdrifitcasualbeachshortscssbuykak": 1798379418.155941,
-  "item:weidian:7739507462": 1798379418.155941,
-  "txt:ralph lauren burberry dior fendi prada corteiz ess essentials ua under armour lacoste moncler stone island shorts|ralphlaurenburberrydiorfendipradacorteizessessentialsuaunder": 1798379418.155941,
-  "item:weidian:7738902382": 1798379418.155941,
-  "txt:burberry polo shirts louis vuitton lv t shirt fendi gucci dior pure cotton short sleeved t shirt|burberrypoloshirtslouisvuittonlvtshirtfendiguccidiorpurecott": 1798379418.155941,
-  "item:weidian:7756363357": 1798379418.155941,
-  "txt:nike mind 001 002 balenciaga burberry fear of god essentials yeezy slippers|nikemind001002balenciagaburberryfearofgodessentialsyeezyslip": 1798379418.155941,
-  "item:weidian:7927083917": 1798379958.7127612,
-  "txt:moncler beanie 39 styles|price$8.63": 1798379958.7127612,
-  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1798379958.7127612,
   "item:weidian:7925643670": 1798380177.0952625,
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798380177.0952625,
   "item:weidian:7937543988": 1798380177.0952625,
@@ -2383,7 +2382,9 @@
   "item:weidian:7891150398": 1798383018.1328232,
   "txt:articolo|price$8.35": 1798383018.1328232,
   "item:weidian:7714601378": 1798383018.1328232,
-  "txt:chrome hearts glasses lv prada sunglasses|chromeheartsglasseslvpradasunglassescssbuykakobuy7.7€highver": 1798383018.1328232
+  "txt:chrome hearts glasses lv prada sunglasses|chromeheartsglasseslvpradasunglassescssbuykakobuy7.7€highver": 1798383018.1328232,
+  "item:weidian:7906795758": 1798383643.9131486,
+  "txt:brazil national team barcelona germain real madrid manchester argentina windbreaker football jacket hooded coat|price$9.00": 1798383643.9131486
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42415,7 +42416,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 170,
+ "yupoo_cursor": 1,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -44476,7 +44477,8 @@
     "Cnfansofficial/201784",
     "Cnfansofficial/201788",
     "Cnfansofficial/201792",
-    "Cnfansofficial/201796"
+    "Cnfansofficial/201796",
+    "Cnfansofficial/201799"
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/8094"
@@ -44749,6 +44751,10 @@
    ],
    "tg:hipobuyfindsrep": [
     "hipobuyfindsrep/63073"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/323456",
+    "smilingggg_Face/323457"
    ]
   },
   "sent": [
@@ -44799,7 +44805,8 @@
    "yupoo:huskyreps",
    "tg:cnfansofficial",
    "yupoo:kickgost",
-   "tg:bestusfansfind"
+   "tg:bestusfansfind",
+   "tg:smilingggg_face"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -44865,7 +44872,8 @@
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
    "tg:designer_outlet_uk_stock",
-   "yupoo:jinlaifu888"
+   "yupoo:jinlaifu888",
+   "tg:cnfansofficial"
   ]
  }
 }
