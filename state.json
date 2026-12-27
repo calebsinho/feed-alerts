@@ -1359,6 +1359,26 @@
    "usd": 11.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Stone Island Prada Moncler Acne Corteiz Forget Raven C.P. Company Nike Hellstar Dior Chrome Hearts BAPE Burberry Ralph Lauren Hoodie",
+   "link": "https://t.me/lovegobuyf/556351",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.45,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77398",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.35,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1478,7 +1498,11 @@
   "item:weidian:7932096400": 1798362901.3804395,
   "txt:articolo|price$15": 1798362901.3804395,
   "item:weidian:7932141318": 1798362901.3804395,
-  "txt:articolo|price$11": 1798362901.3804395
+  "txt:articolo|price$11": 1798362901.3804395,
+  "item:weidian:7920993049": 1798363214.479353,
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798363214.479353,
+  "item:weidian:7891150398": 1798363214.479353,
+  "txt:articolo|price$8.35": 1798363214.479353
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -2368,10 +2392,9 @@
     "239067494",
     "239551072",
     "70664935",
+    "268366112",
     "268365557",
     "268365281",
-    "268364970",
-    "268364376",
     "239887413",
     "249077948",
     "239992202",
@@ -2476,6 +2499,8 @@
     "260782034",
     "260781693",
     "260781218",
+    "268364970",
+    "268364376",
     "260781036",
     "260780895",
     "260780762",
@@ -4983,7 +5008,7 @@
      "特价处理饰品"
     ]
    ],
-   "cats_at": 1798276832.4243336,
+   "cats_at": 1798363233.9356182,
    "seen": [
     "77508127",
     "268037209",
@@ -6249,7 +6274,7 @@
      "🔥Hot Sale"
     ]
    ],
-   "cats_at": 1798275732.400853,
+   "cats_at": 1798363233.9356182,
    "seen": [
     "264958539",
     "204487963",
@@ -41293,7 +41318,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 220,
+ "yupoo_cursor": 92,
  "tandas": {
   "下架 kh1199 男款长袖 xs-xl": [
    {
@@ -42055,7 +42080,8 @@
     "yupoo:summer-original:268364376",
     "yupoo:summer-original:268364970",
     "yupoo:summer-original:268365281",
-    "yupoo:summer-original:268365557"
+    "yupoo:summer-original:268365557",
+    "yupoo:summer-original:268366112"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820450",
@@ -42749,7 +42775,13 @@
     "PandaBuy_buy_finds_italia/1312158",
     "PandaBuy_buy_finds_italia/1312159",
     "PandaBuy_buy_finds_italia/1312165",
-    "PandaBuy_buy_finds_italia/1312166"
+    "PandaBuy_buy_finds_italia/1312166",
+    "PandaBuy_buy_finds_italia/1312173",
+    "PandaBuy_buy_finds_italia/1312179",
+    "PandaBuy_buy_finds_italia/1312185",
+    "PandaBuy_buy_finds_italia/1312186",
+    "PandaBuy_buy_finds_italia/1312190",
+    "PandaBuy_buy_finds_italia/1312191"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1299163",
@@ -42763,7 +42795,15 @@
     "HOOBUY_BUY_TOP_FINDS/1299191",
     "HOOBUY_BUY_TOP_FINDS/1299192",
     "HOOBUY_BUY_TOP_FINDS/1299199",
-    "HOOBUY_BUY_TOP_FINDS/1299200"
+    "HOOBUY_BUY_TOP_FINDS/1299200",
+    "HOOBUY_BUY_TOP_FINDS/1299206",
+    "HOOBUY_BUY_TOP_FINDS/1299207",
+    "HOOBUY_BUY_TOP_FINDS/1299208",
+    "HOOBUY_BUY_TOP_FINDS/1299209",
+    "HOOBUY_BUY_TOP_FINDS/1299210",
+    "HOOBUY_BUY_TOP_FINDS/1299217",
+    "HOOBUY_BUY_TOP_FINDS/1299223",
+    "HOOBUY_BUY_TOP_FINDS/1299224"
    ],
    "tg:pelefinds": [
     "pelefinds/4917",
@@ -42840,7 +42880,30 @@
     "tiagoxfinds/77304",
     "tiagoxfinds/77305",
     "tiagoxfinds/77306",
-    "tiagoxfinds/77307"
+    "tiagoxfinds/77307",
+    "tiagoxfinds/77382",
+    "tiagoxfinds/77386",
+    "tiagoxfinds/77390",
+    "tiagoxfinds/77394",
+    "tiagoxfinds/77398",
+    "tiagoxfinds/77401"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7521",
+    "canfansoopbuy/7522",
+    "canfansoopbuy/7523",
+    "canfansoopbuy/7524",
+    "canfansoopbuy/7525",
+    "canfansoopbuy/7526"
+   ],
+   "tg:hacoolinkfinds": [
+    "hacoolinkfinds/2575",
+    "hacoolinkfinds/2576",
+    "hacoolinkfinds/2577",
+    "hacoolinkfinds/2578",
+    "hacoolinkfinds/2579",
+    "hacoolinkfinds/2580",
+    "hacoolinkfinds/2581"
    ]
   },
   "sent": [
