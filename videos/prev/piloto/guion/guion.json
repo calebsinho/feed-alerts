@@ -1,0 +1,134 @@
+{
+  "titulo": "Serie 1 Cap 1: En este mundo todos presumen su campera... menos yo",
+  "duracion_s": 41,
+  "shots": [
+    {
+      "id": 1,
+      "t0": 0.0,
+      "t1": 3.5,
+      "descripcion": "Plano cerrado del protagonista (avatar Roblox generico: ropa gris gastada, parche en el codo, cara triste) parado solo en la plaza, nieve/viento. Detras, desenfocados, todos con camperas de colores. Corte seco a plano medio: el protagonista mira a camara y se encoge de hombros.",
+      "narracion": "Todos tienen campera nueva... menos yo.",
+      "subtitulo": "TODOS TIENEN CAMPERA NUEVA... MENOS YO",
+      "personajes": [
+        "Protagonista (generico, gris, parche)",
+        "Extras con camperas de colores (fondo)"
+      ],
+      "animacion": "Protagonista: idle con temblor leve + encogerse de hombros. Fondo: idle.",
+      "camara": "Plano cerrado a medio, push-in lento",
+      "sfx": "Viento frio, silbido corto. Sin musica (silencio incomodo 0.5 s) y entra beat bajo en 2.5 s"
+    },
+    {
+      "id": 2,
+      "t0": 3.5,
+      "t1": 11.0,
+      "descripcion": "Desfile de presumidos en 3 mini-planos de ~2.3 s: (1) Chef con campera acolchada roja, posa y se acomoda el cuello. (2) Doctora (bata debajo) con campera de plumas, saca pecho. (3) Policia con campera tactica nueva, se la acaricia. El protagonista aparece en un costado de cada plano, temblando y mirando.",
+      "narracion": "El chef, campera nueva. La doctora, tambien. El policia, ni hablar. Yo, con este trapo.",
+      "subtitulo": "EL CHEF... LA DOCTORA... EL POLICIA... YO, CON ESTE TRAPO",
+      "personajes": [
+        "Chef",
+        "Doctora",
+        "Policia",
+        "Protagonista"
+      ],
+      "animacion": "Posar/flexionar (pose 'presumir'), acomodar cuello, temblar (protagonista)",
+      "camara": "3 planos medios con corte rapido; protagonista en el borde del cuadro",
+      "sfx": "Whoosh de corte entre planos, 'ding' brillante por cada campera presumida, tembleque (castanetear dientes) en protagonista"
+    },
+    {
+      "id": 3,
+      "t0": 11.0,
+      "t1": 14.0,
+      "descripcion": "Plano del protagonista solo, nieve cayendo, se abraza los brazos, castaneteo. Corte de ritmo: musica y sonido bajan a casi nada. Mira al piso y suspira.",
+      "narracion": "Hace un frio que pela.",
+      "subtitulo": "HACE UN FRIO QUE PELA",
+      "personajes": [
+        "Protagonista"
+      ],
+      "animacion": "Temblar fuerte + abrazarse + suspiro (vapor)",
+      "camara": "Plano medio fijo, leve zoom out para dar sensacion de soledad",
+      "sfx": "Musica baja 80%, solo viento y dientes castaneteando. Silencio de 0.4 s antes del siguiente plano"
+    },
+    {
+      "id": 4,
+      "t0": 14.0,
+      "t1": 18.0,
+      "descripcion": "Entra por la derecha un amigo ninja (avatar generico con capucha) deslizandose, celular en la mano. Le da un golpecito en el hombro y le muestra el celular.",
+      "narracion": "Hasta que mi amigo me dice: espera, mira esto.",
+      "subtitulo": "\"ESPERA, MIRA ESTO\"",
+      "personajes": [
+        "Ninja (amigo)",
+        "Protagonista"
+      ],
+      "animacion": "Ninja: correr/deslizar + senalar el celular. Protagonista: darse vuelta, ojos grandes",
+      "camara": "Plano medio dos personajes, panning rapido hacia el celular",
+      "sfx": "Whoosh de entrada, golpe suave en hombro, musica vuelve con redoble"
+    },
+    {
+      "id": 5,
+      "t0": 18.0,
+      "t1": 29.0,
+      "descripcion": "Pantalla del celular a pantalla casi completa (capturas reales de Radar de Ofertas, la agente de pantalla las prepara): buscador, resultado 'Campera MLB New York Yankees', tienda Grid, precio $82.499, antes $164.999, -50%. Overlay del ping/notificacion de Radar. Corte rapido al protagonista con ojos brillantes y vuelta al celular. Zoom al precio al decirlo.",
+      "narracion": "Entro a Radar de Ofertas. Campera MLB Yankees, en Grid. Precio actual: ochenta y dos mil cuatrocientos noventa y nueve pesos. Menos cincuenta por ciento.",
+      "subtitulo": "RADAR DE OFERTAS\nCAMPERA MLB YANKEES - GRID\nPRECIO ACTUAL: $82.499 (-50%)",
+      "personajes": [
+        "Protagonista",
+        "Ninja (fuera de cuadro o en borde)"
+      ],
+      "animacion": "Protagonista: ojos brillantes, boca abierta, saltito. UI: tap, scroll, ping",
+      "camara": "Pantalla en vertical full, zoom en precio (18-27 s), 0.8 s de corte al protagonista",
+      "sfx": "'Ping' de notificacion al abrir, clicks de UI, 'cha-ching' suave al mostrar el precio, musica sube con bajo animado"
+    },
+    {
+      "id": 6,
+      "t0": 29.0,
+      "t1": 33.0,
+      "descripcion": "Corte con flash: el protagonista ya tiene la campera Yankees puesta (azul marino con logo NY), ropa nueva debajo, sin parche. Posa. Alrededor, chef, doctora y policia se dan vuelta y lo miran con la boca abierta.",
+      "narracion": "Me la pongo... y ahora me miran todos.",
+      "subtitulo": "ME LA PONGO... Y AHORA ME MIRAN TODOS",
+      "personajes": [
+        "Protagonista (con campera Yankees)",
+        "Chef",
+        "Doctora",
+        "Policia"
+      ],
+      "animacion": "Protagonista: pose de presumir. Extras: sorpresa (manos a la cara, mandibula caida)",
+      "camara": "Plano medio-contrapicado, giro de camara 90 grados alrededor del protagonista",
+      "sfx": "Flash + 'tada' corto, murmullos de asombro, aplausos ligeros"
+    },
+    {
+      "id": 7,
+      "t0": 33.0,
+      "t1": 36.0,
+      "descripcion": "Plano limpio sobre fondo del mundo: el celular del protagonista flota con el logo de Radar y el texto de aviso. Cartel con 'Verifica el precio en la web' y flecha al link en la bio.",
+      "narracion": "Chequea el precio en Radar, link en la bio.",
+      "subtitulo": "CHEQUEA EL PRECIO EN RADAR - LINK EN LA BIO",
+      "personajes": [
+        "Protagonista (sonriendo, senalando)"
+      ],
+      "animacion": "Protagonista: senalar al cartel, guino",
+      "camara": "Plano medio, leve zoom in al logo",
+      "sfx": "Pop suave, musica mantiene energia"
+    },
+    {
+      "id": 8,
+      "t0": 36.0,
+      "t1": 41.0,
+      "descripcion": "Cambio de tono: se apaga la musica, viento fuerte. Entra caminando en contraluz una silueta (personaje misterioso con capucha larga) con una campera que brilla con un patron raro que no se ve bien. Todos, incluido el protagonista, se quedan helados. Corte negro con cartel 'PARTE 2 - MANANA'.",
+      "narracion": "Pero llega alguien con algo que nadie vio. Parte dos, manana.",
+      "subtitulo": "PERO LLEGA ALGUIEN CON ALGO QUE NADIE VIO...\nPARTE 2 - MANANA",
+      "personajes": [
+        "Personaje misterioso (silueta)",
+        "Protagonista",
+        "Chef",
+        "Doctora",
+        "Policia"
+      ],
+      "animacion": "Misterioso: caminar lento con capa/campera al viento. Resto: congelarse (idle sorprendido)",
+      "camara": "Contraluz, dolly lento hacia el misterioso, ultimo 1 s corte a negro con cartel",
+      "sfx": "Musica se corta, bajo grave tipo 'stinger', viento fuerte, golpe seco al cartel"
+    }
+  ],
+  "voz_completa": "Todos tienen campera nueva... menos yo. El chef, campera nueva. La doctora, tambien. El policia, ni hablar. Yo, con este trapo. Hace un frio que pela. Hasta que mi amigo me dice: espera, mira esto. Entro a Radar de Ofertas. Campera MLB Yankees, en Grid. Precio actual: ochenta y dos mil cuatrocientos noventa y nueve pesos. Menos cincuenta por ciento. Me la pongo... y ahora me miran todos. Chequea el precio en Radar, link en la bio. Pero llega alguien con algo que nadie vio. Parte dos, manana.",
+  "descripcion": "En este mundo todos presumen su campera... menos yo. Mirá cómo la consiguió: Campera MLB Yankees en Grid, precio actual $82.499 (-50% según la web; antes $164.999, precio del 26/12, verificá antes de comprar). Parte 2 mañana, no te la pierdas.\n#RadarDeOfertas #Ofertas #Argentina #Roblox #Campera",
+  "comentario": "Acá buscás la campera y comparás precios en tiendas argentinas: https://calebsinho.github.io/radar-perfumes/ (precio del 26/12, puede cambiar: verificá en la tienda antes de comprar). Parte 2 mañana."
+}

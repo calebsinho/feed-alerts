@@ -1,0 +1,10 @@
+<script type="importmap">{"imports":{"three":"../node_modules/three/build/three.module.js","three/addons/":"../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const L=new GLTFLoader();const o=[];
+for(const n of ['character-a']){const g=await L.loadAsync('k/blocky-characters/Models/GLB format/'+n+'.glb');
+o.push(n+' anims='+g.animations.map(a=>a.name+':'+a.duration.toFixed(2)).join(','));
+g.scene.traverse(m=>{if(m.isBone||m.isSkinnedMesh)o.push(m.type+' '+m.name)});}
+const g2=await L.loadAsync('k/nature-kit/Models/GLTF format/tree_oak.glb');g2.scene.traverse(m=>{if(m.isMesh)o.push('tree mesh '+m.name+' mat='+m.material.name+' vc='+!!m.geometry.attributes.color)});
+console.log(o.join('\n'));window.DONE=1;
+</script>

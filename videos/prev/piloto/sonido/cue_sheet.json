@@ -1,0 +1,169 @@
+{
+  "bpm": 120,
+  "sample_rate": 44100,
+  "duracion_video_s": 40.0,
+  "nota": "gain_db es relativo al WAV (pico -3 dBFS). musica.wav ya esta a -20 LUFS (bajo la voz). t en segundos desde el inicio del video.",
+  "musica": {
+    "archivo": "musica.wav",
+    "t": 0.0,
+    "gain_db": 0.0,
+    "duracion_s": 42.0,
+    "fade_out_s": 0.6,
+    "secciones": [
+      {
+        "t": 0,
+        "fin": 4,
+        "nombre": "gancho: frio/triste (La menor, music box, sin bateria)"
+      },
+      {
+        "t": 4,
+        "fin": 14,
+        "nombre": "presumen: groove pícaro (Do mayor)"
+      },
+      {
+        "t": 14,
+        "fin": 18,
+        "nombre": "corte: tension lenta (Re menor / Mi7)"
+      },
+      {
+        "t": 18,
+        "fin": 28,
+        "nombre": "Radar: 4x4 + arpegios brillantes"
+      },
+      {
+        "t": 28,
+        "fin": 34,
+        "nombre": "transformacion: triunfo (Fa-Sol-Do, metales)"
+      },
+      {
+        "t": 34,
+        "fin": 42,
+        "nombre": "cliffhanger: suspenso, acorde abierto Mi7b9 (loop vuelve a La menor)"
+      }
+    ]
+  },
+  "sfx": [
+    {
+      "archivo": "sfx/viento_frio.wav",
+      "t": 0.0,
+      "gain_db": -9
+    },
+    {
+      "archivo": "sfx/temblor.wav",
+      "t": 0.5,
+      "gain_db": -9
+    },
+    {
+      "archivo": "sfx/temblor.wav",
+      "t": 2.3,
+      "gain_db": -12
+    },
+    {
+      "archivo": "sfx/murmullo.wav",
+      "t": 4.0,
+      "gain_db": -15
+    },
+    {
+      "archivo": "sfx/risitas.wav",
+      "t": 5.2,
+      "gain_db": -12
+    },
+    {
+      "archivo": "sfx/risitas.wav",
+      "t": 8.6,
+      "gain_db": -13
+    },
+    {
+      "archivo": "sfx/risitas.wav",
+      "t": 11.6,
+      "gain_db": -13
+    },
+    {
+      "archivo": "sfx/corte_stinger.wav",
+      "t": 14.0,
+      "gain_db": -7
+    },
+    {
+      "archivo": "sfx/whoosh.wav",
+      "t": 14.8,
+      "gain_db": -10
+    },
+    {
+      "archivo": "sfx/pasos_nieve.wav",
+      "t": 15.2,
+      "gain_db": -15
+    },
+    {
+      "archivo": "sfx/pop_sorpresa.wav",
+      "t": 17.2,
+      "gain_db": -9
+    },
+    {
+      "archivo": "sfx/whoosh_corto.wav",
+      "t": 17.65,
+      "gain_db": -11
+    },
+    {
+      "archivo": "sfx/ping_radar.wav",
+      "t": 18.9,
+      "gain_db": -6
+    },
+    {
+      "archivo": "sfx/ping_radar.wav",
+      "t": 22.4,
+      "gain_db": -9
+    },
+    {
+      "archivo": "sfx/riser.wav",
+      "t": 24.0,
+      "gain_db": -9
+    },
+    {
+      "archivo": "sfx/whoosh_corto.wav",
+      "t": 27.55,
+      "gain_db": -10
+    },
+    {
+      "archivo": "sfx/ta_dan.wav",
+      "t": 28.0,
+      "gain_db": -5
+    },
+    {
+      "archivo": "sfx/gasp_multitud.wav",
+      "t": 30.8,
+      "gain_db": -10
+    },
+    {
+      "archivo": "sfx/pop_sorpresa.wav",
+      "t": 32.2,
+      "gain_db": -13
+    },
+    {
+      "archivo": "sfx/riser_oscuro.wav",
+      "t": 32.3,
+      "gain_db": -10
+    },
+    {
+      "archivo": "sfx/golpe_tension.wav",
+      "t": 34.5,
+      "gain_db": -4
+    },
+    {
+      "archivo": "sfx/viento_frio.wav",
+      "t": 35.2,
+      "gain_db": -17
+    },
+    {
+      "archivo": "sfx/pasos_nieve.wav",
+      "t": 36.8,
+      "gain_db": -17
+    }
+  ],
+  "ducking": {
+    "musica_db": -9,
+    "sfx_db": -3,
+    "attack_ms": 80,
+    "release_ms": 400,
+    "hold_ms": 150
+  }
+}

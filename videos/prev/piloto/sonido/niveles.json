@@ -1,0 +1,159 @@
+{
+ "musica": {
+  "lufs": -20.0,
+  "lra": 3.4,
+  "true_peak_dbfs": -5.1,
+  "salto_loop": 0.0
+ },
+ "mezcla_demo": {
+  "lufs": -19.0,
+  "lra": 4.1,
+  "true_peak_dbfs": -4.0
+ },
+ "sfx": {
+  "ping_radar": {
+   "dur_s": 1.6,
+   "lufs": -13.1,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0,
+   "max_salto": 0.183
+  },
+  "whoosh": {
+   "dur_s": 0.9,
+   "lufs": -12.3,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0,
+   "max_salto": 0.437
+  },
+  "whoosh_corto": {
+   "dur_s": 0.45,
+   "lufs": -12.5,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0,
+   "max_salto": 0.442
+  },
+  "viento_frio": {
+   "dur_s": 6.0,
+   "lufs": -16.8,
+   "lra": 3.2,
+   "true_peak_dbfs": -2.9,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0,
+   "max_salto": 0.282
+  },
+  "temblor": {
+   "dur_s": 2.4,
+   "lufs": -15.7,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0008,
+   "fin_abs": 0.0008,
+   "max_salto": 0.284
+  },
+  "risitas": {
+   "dur_s": 2.6,
+   "lufs": -14.9,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0003,
+   "fin_abs": 0.0,
+   "max_salto": 0.132
+  },
+  "murmullo": {
+   "dur_s": 6.0,
+   "lufs": -19.6,
+   "lra": 0.7,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0001,
+   "fin_abs": 0.0001,
+   "max_salto": 0.146
+  },
+  "pop_sorpresa": {
+   "dur_s": 0.35,
+   "lufs": -70.0,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0095,
+   "fin_abs": 0.0002,
+   "max_salto": 0.218
+  },
+  "ta_dan": {
+   "dur_s": 3.0,
+   "lufs": -13.9,
+   "lra": 20.0,
+   "true_peak_dbfs": -2.9,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0,
+   "max_salto": 0.369
+  },
+  "pasos_nieve": {
+   "dur_s": 2.38,
+   "lufs": -21.1,
+   "lra": 0.0,
+   "true_peak_dbfs": -2.9,
+   "inicio_abs": 0.0015,
+   "fin_abs": 0.0015,
+   "max_salto": 0.174
+  },
+  "golpe_tension": {
+   "dur_s": 4.5,
+   "lufs": -19.2,
+   "lra": 8.4,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0004,
+   "fin_abs": 0.0,
+   "max_salto": 0.049
+  },
+  "riser": {
+   "dur_s": 4.0,
+   "lufs": -12.9,
+   "lra": 7.9,
+   "true_peak_dbfs": -2.9,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0006,
+   "max_salto": 0.399
+  },
+  "riser_corto": {
+   "dur_s": 1.5,
+   "lufs": -14.0,
+   "lra": 0.0,
+   "true_peak_dbfs": -2.9,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0019,
+   "max_salto": 0.378
+  },
+  "riser_oscuro": {
+   "dur_s": 2.2,
+   "lufs": -14.8,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0003,
+   "max_salto": 0.149
+  },
+  "gasp_multitud": {
+   "dur_s": 1.0,
+   "lufs": -14.5,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0,
+   "fin_abs": 0.0,
+   "max_salto": 0.294
+  },
+  "corte_stinger": {
+   "dur_s": 0.9,
+   "lufs": -18.7,
+   "lra": 0.0,
+   "true_peak_dbfs": -3.0,
+   "inicio_abs": 0.0055,
+   "fin_abs": 0.0,
+   "max_salto": 0.095
+  }
+ }
+}

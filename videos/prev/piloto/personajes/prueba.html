@@ -1,0 +1,57 @@
+<!doctype html><meta charset=utf-8>
+<style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"../../../node_modules/three/build/three.module.js","three/addons/":"../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {createCast} from './personajes.js';
+const Q=new URLSearchParams(location.search),MODE=Q.get('m')||'lineup';
+const W=+(Q.get('w')||720),H=+(Q.get('h')||1280);
+const r=new THREE.WebGLRenderer({antialias:true});r.setSize(W,H);r.setPixelRatio(1);document.body.appendChild(r.domElement);
+r.shadowMap.enabled=true;r.toneMapping=THREE.ACESFilmicToneMapping;
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xa9c8e8);
+scene.add(new THREE.HemisphereLight(0xffffff,0x7a8a6a,1.4));
+const sun=new THREE.DirectionalLight(0xfff1dc,3);sun.position.set(-4,8,6);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-8,right:8,top:8,bottom:-8,near:1,far:30});sun.shadow.bias=-.0005;scene.add(sun);
+const fill=new THREE.DirectionalLight(0xbcd4ff,.8);fill.position.set(4,3,8);scene.add(fill);
+const g=new THREE.Mesh(new THREE.PlaneGeometry(60,60),new THREE.MeshStandardMaterial({color:0x8fb36a,roughness:1}));g.rotation.x=-Math.PI/2;g.receiveShadow=true;scene.add(g);
+const cam=new THREE.PerspectiveCamera(34,W/H,.1,100);
+const cast=await createCast(THREE,scene,{height:1.7});
+const C=cast;
+if(MODE==='lineup'){
+  const rows=(Q.get('rows')||'hero,ninja,presumido1,presumido2,presumido3;presumido4,presumido5,doctor,carpintero,cocinero;policia,ejecutivo,vecina').split(';').map(r=>r.split(','));
+  const all=new Set(rows.flat());C.list.forEach(c=>{if(!all.has(c.name))c.show(false)});
+  const sp=+(Q.get('sp')||1.05),dz=+(Q.get('dz')||1.6);
+  rows.forEach((row,j)=>row.forEach((k,i)=>C[k].placeAt([(i-(row.length-1)/2)*sp,0,(rows.length-1-j)*dz-(rows.length-1)*dz/2+ (rows.length-1)*dz/2*0],0)));
+  const ex={hero:'sad',presumido1:'smug',presumido2:'happy',presumido3:'surprised',presumido4:'angry',doctor:'happy',carpintero:'smug'};
+  if(Q.get('face')!=='0')for(const k in ex)C[k].setExpression(ex[k]);
+  const d=+(Q.get('d')||15);cam.position.set(0,+(Q.get('cy')||2.6),d);cam.lookAt(0,+(Q.get('ly')||0.9),0);cam.fov=+(Q.get('fov')||34);cam.updateProjectionMatrix();
+  window.setT=t=>{C.update(t);r.render(scene,cam)};
+} else if(MODE==='jacket'){
+  const h=C.hero;
+  C.list.forEach(c=>{if(c!==h)c.show(false)});
+  h.placeAt([0,0,0],0);
+  h.setPose('idle',{timeScale:.55});h.setPose('holding-both',{at:.9,fade:.3});
+  h.setExpression('sad');h.setExpression('surprised',{at:2.0});h.setExpression('happy',{at:2.8});
+  C.equipJacket(h,'navy',{at:1.9,dur:1.2,propFrom:.9});
+  h.emoteSequence(['emote-yes'],{at:2.1,after:'idle'});
+  h.moveTo([1.0,0,.4],1.8,{at:3.5});
+  cam.position.set(0,1.55,5.2);cam.lookAt(0,1.0,0);cam.fov=34;cam.updateProjectionMatrix();
+  window.setT=t=>{C.update(t);r.render(scene,cam)};
+} else if(MODE==='grid'){
+  const cl=(Q.get('cl')||'idle,walk,sprint,sit,die,pick-up,emote-yes,emote-no,holding-right,interact-right,attack-melee-right,attack-kick-right,holding-both-shoot,drive,holding-left,interact-left').split(',');
+  C.list.forEach(c=>c.show(false));
+  const cols=+(Q.get('cols')||4);const L='bcfkpeijmqan';
+  for(let i=0;i<cl.length;i++){const ch=await C.makeCharacter('g'+i,L[i%L.length],{});ch.placeAt([((i%cols)-(cols-1)/2)*2.3,0,0],0);ch.setPose(cl[i]);ch._c.group.position.z=-Math.floor(i/cols)*0;ch.placeAt([((i%cols)-(cols-1)/2)*2.3,0,-Math.floor(i/cols)*3.4],0);}
+  const rows=Math.ceil(cl.length/cols);
+  cam.fov=+(Q.get('fov')||34);cam.position.set(0,+(Q.get('cy')||7),+(Q.get('d')||19));cam.lookAt(0,0.7,-(rows-1)*1.5);cam.updateProjectionMatrix();
+  window.setT=t=>{C.update(t);r.render(scene,cam)};
+} else if(MODE==='clip'){
+  const n=Q.get('c')||'idle';
+  C.list.forEach(c=>c.show(false));
+  const names=(Q.get('who')||'hero,presumido1,doctor,carpintero').split(',');
+  names.forEach((k,i)=>{C[k].show(true).placeAt([(i-(names.length-1)/2)*1.2,0,0],0).setPose(n)});
+  cam.position.set(0,1.6,7.5);cam.lookAt(0,1.0,0);
+  window.setT=t=>{C.update(t);r.render(scene,cam)};
+}
+window.setT(+(Q.get('t')||0));window.DONE=1;
+</script>

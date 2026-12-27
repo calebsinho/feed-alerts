@@ -1,0 +1,456 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Piloto Cap 1 - montaje 3D</title>
+<style>
+  html,body{margin:0;background:#000;overflow:hidden}
+  #wrap{position:relative;width:var(--W);height:var(--H);overflow:hidden;background:#000}
+  canvas{display:block}
+  .layer{position:absolute;inset:0;pointer-events:none}
+  /* pantalla de Radar a pantalla casi completa */
+  #ui{opacity:0;background:rgba(8,14,26,.62);backdrop-filter:blur(9px)}
+  #uiBox{position:absolute;left:50%;top:2.2%;width:70%;aspect-ratio:9/16;transform:translateX(-50%);border-radius:5.2%;overflow:hidden;background:#000;
+    box-shadow:0 0 0 .9vw #0d1117, 0 0 0 1.1vw #3a4252, 0 2vw 6vw rgba(0,0,0,.6)}
+  #uiImg{width:100%;height:100%;display:block;transform-origin:50% 50%}
+  #flash{background:#fff;opacity:0}
+  #fade{background:#000;opacity:0}
+  #bubble{opacity:0}
+  /* cartel del plano 7 */
+  #cartel{position:absolute;left:50%;top:4%;width:54%;transform:translateX(-50%);perspective:1400px;opacity:0}
+  #cartelIn{background:linear-gradient(160deg,#ffffff,#eaffef);border:.9vw solid #15803d;border-radius:5vw;padding:4.2vw 4.6vw 4vw;text-align:center;
+    font-family:'Archivo Black','Inter',sans-serif;color:#0f3d22;box-shadow:0 3vw 7vw rgba(0,0,0,.45);transform-origin:50% 50%}
+  #cartelIn .lg{display:flex;align-items:center;justify-content:center;gap:2vw;font-size:5.6vw;letter-spacing:-.2vw}
+  #cartelIn .t1{font-size:6.6vw;line-height:1.05;margin-top:2.2vw;color:#111}
+  #cartelIn .t2{font-family:'Inter',sans-serif;font-weight:700;font-size:3.4vw;color:#4b5563;margin-top:2vw}
+  #cartelIn .t3{font-size:4.4vw;margin-top:2.4vw;background:linear-gradient(90deg,#15803d,#22c55e);color:#fff;border-radius:99px;padding:1.6vw 3vw;display:inline-block}
+  /* cartel final */
+  #parte2{background:#000;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:'Archivo Black','Inter',sans-serif;color:#fff}
+  #parte2 .a{font-size:15vw;letter-spacing:.4vw;line-height:1}
+  #parte2 .n{font-size:30vw;line-height:1;color:#ffe600;text-shadow:0 0 5vw rgba(255,230,0,.55)}
+  #parte2 .b{font-size:11vw;line-height:1.1;margin-top:1vw}
+  #dbg{position:absolute;left:4px;top:4px;color:#0f0;font:14px monospace;z-index:9;display:none}
+</style>
+<div id="wrap">
+  <div class="layer" id="cv"></div>
+  <div class="layer" id="ui"><div id="uiBox"><img id="uiImg" alt=""></div></div>
+  <div id="cartel"><div id="cartelIn">
+    <div class="lg"><svg width="9vw" height="9vw" viewBox="0 0 24 24" fill="none" stroke="#15803d" stroke-width="1.8"><circle cx="12" cy="12" r="10" opacity=".4"/><circle cx="12" cy="12" r="5.5" opacity=".6"/><path d="M12 12 L19 6" stroke-width="2.2"/><circle cx="12" cy="12" r="1.6" fill="#15803d"/></svg>RADAR</div>
+    <div class="t1">VERIFICÁ EL PRECIO EN LA WEB</div>
+    <div class="t2">Precio del 26/12 · puede cambiar</div>
+    <div class="t3">LINK EN LA BIO &#8593;</div>
+  </div></div>
+  <div class="layer" id="flash"></div>
+  <div class="layer" id="fade"></div>
+  <div class="layer" id="parte2"><div class="a">PARTE</div><div class="n">2</div><div class="b">MAÑANA</div></div>
+  <div id="dbg"></div>
+</div>
+<script type="importmap">{"imports":{"three":"../../../node_modules/three/build/three.module.js","three/addons/":"../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {buildScene} from '../escena/escena.js';
+import {createCast} from '../personajes/personajes.js';
+
+const Q = new URLSearchParams(location.search);
+const W = +(Q.get('w') || 720), H = +(Q.get('h') || 1280);
+document.documentElement.style.setProperty('--W', W + 'px'); document.documentElement.style.setProperty('--H', H + 'px');
+const SHADOW = +(Q.get('sr') || 2048);
+window.DURATION = 41;
+
+const renderer = new THREE.WebGLRenderer({antialias: true}); renderer.setSize(W, H); renderer.setPixelRatio(1);
+document.getElementById('cv').appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(32, W / H, 0.1, 600);
+scene.add(camera);
+const S = await buildScene(THREE, scene, {renderer, camera, kenney: '../../k/', width: W, height: H, preset: 'dia', shadowRes: SHADOW});
+const cast = await createCast(THREE, scene, {height: 1.7});
+const AN = S.getAnchors();
+const grade = S.composer.passes[2], bloomP = S.composer.passes[1];
+
+// ------------------------------------------------------------------ utilidades
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const lerp = (a, b, u) => a + (b - a) * u;
+const L3 = (a, b, u) => [lerp(a[0], b[0], u), lerp(a[1], b[1], u), lerp(a[2], b[2], u)];
+const sm = u => { u = clamp(u); return u * u * (3 - 2 * u); };
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const $ = id => document.getElementById(id);
+const dir = y => [Math.sin(y), Math.cos(y)];     // direccion hacia donde mira un personaje con yaw y
+
+const {hero, ninja, cocinero: chef, doctor: doc, policia: cop, presumido1: p1, presumido2: p2, presumido3: p3, presumido4: p4, presumido5: p5, carpintero, ejecutivo, vecina} = cast;
+// misterioso
+const myst = await cast.makeCharacter('misterioso', 'g', {height: 1.08});
+const trap = ch => ch.group.position;   // (por si hace falta)
+
+// teletransporte (en un corte): posicion + yaw
+function tp(ch, t, pos, yaw) {
+  ch.moveTo(pos, 0.001, {at: t, clip: false, face: false, after: false});
+  if (yaw != null) ch.face(yaw, {at: t, dur: 0.001});
+}
+const hide = (ch, t0 = 0) => tp(ch, t0, [0, -50, 0]);      // fuera del mundo
+
+// ------------------------------------------------------------------ parches del heroe (se ocultan al ponerse la campera)
+const T_JACKET = 29.15;
+const patches = [];
+hero.group.traverse(o => { if (o.isMesh && o.material && o.material.color) { const h = o.material.color.getHex();
+  if ([0xb8892f, 0x7b3b34, 0x3f6d75, 0x8a6a3a, 0x3b2f2a, 0x8a7350].includes(h)) patches.push(o); } });
+
+const legMeshes = []; [hero.bones.legL, hero.bones.legR].forEach(l => l.traverse(o => { if (o.isMesh && o.material && o.material.color && !patches.includes(o)) legMeshes.push(o); }));
+const LEG_OLD = new THREE.Color(0x7a7268), LEG_NEW = new THREE.Color(0x2f4468);
+// ------------------------------------------------------------------ celular 3D (mano del ninja)
+const phoneImg = new Image(); phoneImg.crossOrigin = 'anonymous';
+const phoneTex = new THREE.Texture(phoneImg); phoneTex.colorSpace = THREE.SRGBColorSpace;
+function makePhone(parent, p) {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.BoxGeometry(.46, .82, .05), new THREE.MeshStandardMaterial({color: 0x15181f, roughness: .4}));
+  const scr = new THREE.Mesh(new THREE.PlaneGeometry(.4, .4 * 16 / 9 * .98), new THREE.MeshBasicMaterial({map: phoneTex, toneMapped: false}));
+  scr.position.z = .027; scr.scale.set(1, 1, 1);
+  scr.geometry = new THREE.PlaneGeometry(.4, .72);
+  g.add(body, scr); g.position.set(...p.pos); g.rotation.set(...p.rot); g.scale.setScalar(p.s || 1);
+  g.traverse(o => { if (o.isMesh) o.castShadow = true; });
+  parent.add(g); return g;
+}
+const phoneN = makePhone(ninja.bones.armL, {pos: [.2, -.82, .38], rot: [Math.PI / 2, 0, 0]});
+phoneN.visible = false;
+
+// ------------------------------------------------------------------ nieve y vapor (deterministicos)
+const NF = 900; const flakes = new THREE.BufferGeometry(); const fpos = new Float32Array(NF * 3);
+const fseed = new Float32Array(NF * 3); { let s = 12345; const r = () => (s = (s * 16807) % 2147483647) / 2147483647; for (let i = 0; i < NF * 3; i++) fseed[i] = r(); }
+flakes.setAttribute('position', new THREE.BufferAttribute(fpos, 3));
+const sprTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 64; const g = c.getContext('2d'); const gr = g.createRadialGradient(32, 32, 0, 32, 32, 30);
+  gr.addColorStop(0, 'rgba(255,255,255,1)'); gr.addColorStop(.5, 'rgba(255,255,255,.7)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = gr; g.fillRect(0, 0, 64, 64); return new THREE.CanvasTexture(c); })();
+const snowMat = new THREE.PointsMaterial({map: sprTex, size: .075, sizeAttenuation: true, transparent: true, depthWrite: false, opacity: .95, fog: false});
+const snow = new THREE.Points(flakes, snowMat); snow.frustumCulled = false; scene.add(snow);
+let snowAmt = 1;
+function updateSnow(t) {
+  const cx = camera.position.x, cy = camera.position.y, cz = camera.position.z;
+  const f = new THREE.Vector3(); camera.getWorldDirection(f);
+  const BX = 11, BY = 7, BZ = 11;
+  for (let i = 0; i < NF; i++) {
+    const a = fseed[i * 3], b = fseed[i * 3 + 1], c = fseed[i * 3 + 2];
+    const speed = .9 + b * .9;
+    let y = ((b * BY * 3 - t * speed) % BY + BY) % BY;
+    let x = ((a * BX * 4 + Math.sin(t * .8 + a * 20) * .35 + t * .25) % BX + BX) % BX;
+    let z = ((c * BZ * 5 + Math.cos(t * .7 + c * 20) * .3) % BZ + BZ) % BZ;
+    // caja centrada adelante de la camara
+    const px = cx + f.x * 5 + (x - BX / 2), pz = cz + f.z * 5 + (z - BZ / 2), py = cy - 2 + y;
+    fpos[i * 3] = px; fpos[i * 3 + 1] = py; fpos[i * 3 + 2] = pz;
+  }
+  flakes.attributes.position.needsUpdate = true; snow.visible = snowAmt > .01;
+  flakes.setDrawRange(0, Math.floor(NF * snowAmt));
+}
+// vapor de aliento (sprites)
+const puffs = []; for (let i = 0; i < 6; i++) { const m = new THREE.Sprite(new THREE.SpriteMaterial({map: sprTex, transparent: true, depthWrite: false, opacity: 0, fog: false})); scene.add(m); puffs.push(m); }
+function updatePuffs(t) {
+  const times = [12.0, 12.7, 13.4, 16.6];     // suspiros
+  puffs.forEach((p, i) => {
+    const t0 = times[Math.floor(i / 2) % times.length] + (i % 2) * .12, u = (t - t0) / 1.1;
+    if (u < 0 || u > 1) { p.material.opacity = 0; return; }
+    const hp = new THREE.Vector3(); hero.headAnchor.localToWorld(hp.set(0, .3, .5));
+    const yaw = hero.group.rotation.y; const d = dir(yaw);
+    p.position.set(hp.x + d[0] * (.15 + u * .5), hp.y + u * .35, hp.z + d[1] * (.15 + u * .5));
+    p.scale.setScalar(.12 + u * .42); p.material.opacity = .55 * (1 - u);
+  });
+}
+// estrellitas de ojos brillantes
+const stars = []; const starTex = (() => { const c = document.createElement('canvas'); c.width = c.height = 128; const g = c.getContext('2d'); g.translate(64, 64); g.fillStyle = '#fff';
+  g.beginPath(); for (let i = 0; i < 8; i++) { const r = i % 2 ? 9 : 60, a = i * Math.PI / 4; g.lineTo(Math.cos(a) * r, Math.sin(a) * r); } g.closePath(); g.fill(); return new THREE.CanvasTexture(c); })();
+for (let i = 0; i < 2; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: starTex, color: 0xfff6a8, transparent: true, depthWrite: false, depthTest: false, fog: false})); s.renderOrder = 10; s.material.opacity = 0; scene.add(s); stars.push(s); }
+const STAR_WIN = [[21.9, 22.8], [27.0, 28.3]];
+function updateStars(t) {
+  const on = STAR_WIN.some(([a, b]) => t >= a && t <= b);
+  stars.forEach((s, i) => {
+    if (!on) { s.material.opacity = 0; return; }
+    const p = new THREE.Vector3(); hero.headAnchor.localToWorld(p.set((i ? .19 : -.19), .5, .6));
+    s.position.copy(p); const k = .13 + .035 * Math.sin(t * 22 + i * 2); s.scale.setScalar(k); s.material.opacity = .95; s.material.rotation = t * 2.2;
+  });
+}
+
+// ------------------------------------------------------------------ ambientes ("looks")
+const skyMesh = (() => { let m = null; scene.traverse(o => { if (o.material && o.material.uniforms && o.material.uniforms.a && o.material.side === THREE.BackSide) m = o; }); return m; })();
+const LOOKS = {
+  frio: () => { S.setPreset('dia');
+    S.sun.color.set(0xdbe6ff); S.sun.intensity *= .78; S.hemi.color.set(0xd6e4ff); S.hemi.groundColor.set(0x6f7f8c); S.hemi.intensity = .85;
+    scene.fog.color.set(0xd5dee8); scene.fog.density = .0075; grade.uniforms.t.value.set(.93, .99, 1.1); bloomP.strength = .08; snowAmt = 1;
+    if (skyMesh) { skyMesh.material.uniforms.a.value.set(0x9fb2c6); skyMesh.material.uniforms.b.value.set(0xd9e2ea); skyMesh.material.uniforms.c.value.set(0x8fa6c0); } },
+  calido: () => { S.setPreset('dia'); S.sun.intensity *= 1.08; scene.fog.density = .0035; grade.uniforms.t.value.set(1.07, 1.02, .93); bloomP.strength = .22; snowAmt = .2; },
+  atardecer: () => { S.setPreset('atardecer'); snowAmt = .0; },
+};
+let curLook = null;
+const carsHide = S.root.children.filter(o => o.isGroup && ((Math.abs(o.position.x - 2.1) < .3 && Math.abs(o.position.z + 8) < .5) || (Math.abs(o.position.x + 2.1) < .3 && Math.abs(o.position.z + 22) < .5)));
+function setLook(n) { carsHide.forEach(o => o.visible = n !== 'atardecer'); if (curLook !== n) { LOOKS[n](); curLook = n; } }
+
+// ------------------------------------------------------------------ guion: escenarios, camaras y actores
+// Mundo: plaza centrada en (0,-60). Camara de calle mira hacia -z. Yaw 0 = mira hacia +z (hacia la camara de calle).
+const HP = [0, 0, -50];             // posicion base del heroe
+const SHIFT = .095;                 // corre la imagen hacia arriba (deja libre la zona de subtitulos / UI de TikTok)
+
+// helper: plano "medio" sobre un actor en spot S con azimut az (camara en S + d*(sin az, cos az))
+function spot(Sx, Sz, az, d, h, lookDy, fov, shiftRight = .3) {
+  const r = [Math.cos(az), -Math.sin(az)];
+  return {pos: [Sx + Math.sin(az) * d + r[0] * shiftRight * .8, h, Sz + Math.cos(az) * d + r[1] * shiftRight * .8], look: [Sx + r[0] * shiftRight, lookDy, Sz + r[1] * shiftRight], fov};
+}
+// ubicacion del heroe en el borde del cuadro (a la derecha de pantalla, algo atras) mirando de 3/4 al actor
+function heroEdge(Sx, Sz, az, off = 1.15, back = .5) {
+  const r = [Math.cos(az), -Math.sin(az)], f = [-Math.sin(az), -Math.cos(az)];
+  return {pos: [Sx + r[0] * off + f[0] * back, 0, Sz + r[1] * off + f[1] * back], yaw: az - .8};
+}
+
+// Sub-planos del desfile (plano 2)
+const PARADE = [
+  {who: chef, t0: 3.5, t1: 5.7, S: [6.0, -31.0], az: -1.45, jacket: 'rojo', phr: 'chef'},
+  {who: doc, t0: 5.7, t1: 7.9, S: [-6.0, -18.0], az: 1.4, jacket: 'celeste', phr: 'doc'},
+  {who: cop, t0: 7.9, t1: 9.7, S: [7.6, -19.0], az: -1.15, jacket: {body: 0x2a3340, sleeve: 0x2a3340, trim: 0x111418, stripe: 0x5d6f8a, zip: 0xcfd6df, pocket: 0x1b2129}, phr: 'cop'},
+];
+
+// ---- elenco: posiciones y animaciones
+{
+  // jackets de los oficios
+  cast.equipJacket(chef, PARADE[0].jacket); cast.equipJacket(doc, PARADE[1].jacket); cast.equipJacket(cop, PARADE[2].jacket);
+  [chef, doc, cop].forEach(c => { c.setMood('smug', {at: 0, dur: 0}); c.setPose('idle', {timeScale: .9}); });
+
+  // ===== PLANO 1 (0-3.5): heroe solo en la plaza, presumidos detras
+  hero.placeAt(HP, 0); hero.setMood('sad', {at: 0, dur: 0}); hero.setExpression('sad', {at: 0});
+  p1.placeAt([-1.15, 0, -52.6], .35); p3.placeAt([1.2, 0, -54.0], -.3); p2.placeAt([-3.4, 0, -55.5], .2); p4.placeAt([3.6, 0, -56.3], -.2); p5.placeAt([-.2, 0, -58.5], 0);
+  carpintero.placeAt([-7, 0, -52], .8); ejecutivo.placeAt([8, 0, -52.5], -1.0); vecina.placeAt([-5.5, 0, -62], .6);
+  [p1, p2, p3, p4, p5].forEach((c, i) => { c.setPose('idle', {timeScale: .8 + .05 * i}); });
+  ninja.placeAt([30, 0, -50], -1.57); myst.placeAt([0, -50, -80], 0);
+  chef.placeAt([20, 0, -58], 0); doc.placeAt([-20, 0, -58], 0); cop.placeAt([20, 0, -62], 0);
+
+  // ===== PLANO 2 (3.5-11): desfile. Cada actor se coloca en su spot en el corte; heroe a un costado
+  PARADE.forEach((P, i) => {
+    tp(P.who, P.t0 - .02, [P.S[0], 0, P.S[1]], P.az);
+    const he = heroEdge(P.S[0], P.S[1], P.az); tp(hero, P.t0 - .02, he.pos, he.yaw);
+    hero.setExpression('sad', {at: P.t0});
+    if (i === 0) tp(hero, P.t0 - .02, he.pos, he.yaw);
+    P.who.setMood('proud', {at: P.t0, dur: .3});
+  });
+  // chef: se acomoda el cuello
+  chef.emoteSequence([{clip: 'emote-yes', timeScale: .8}, {clip: 'interact-right', timeScale: .9}], {at: 3.7, after: 'idle'});
+  chef.setExpression('smug', {at: 3.5});
+  // doctora: saca pecho
+  doc.setMood('proud', {at: 5.7, dur: .2}); doc.setExpression('smug', {at: 5.7});
+  doc.emoteSequence([{clip: 'emote-yes', timeScale: .7}], {at: 6.0, after: 'idle'});
+  // policia: se la acaricia
+  cop.setExpression('smug', {at: 7.9}); cop.emoteSequence([{clip: 'interact-left', timeScale: .8}, {clip: 'emote-yes', timeScale: .8}], {at: 8.1, after: 'idle'});
+  // extras se corren de los fondos del desfile (hasta 28.9 quedan lejos)
+  [[p1, -9, -66], [p2, 9.5, -68], [p3, -10.5, -58], [p4, 10.5, -59], [p5, -3, -72], [carpintero, -11, -62], [ejecutivo, 11.5, -64], [vecina, 6, -72]].forEach(([c, x, z], i) => tp(c, 3.46, [x, 0, z], i % 2 ? -.9 : .9));
+  // 2d (9.7-11): heroe de frente, mira su manga
+  tp(hero, 9.68, [1.0, 0, -50.5], .15); hero.setExpression('sad', {at: 9.7});
+  [p1, p3, p2, p4, p5].forEach(c => { /* quedan detras */ });
+
+  // ===== PLANO 3 (11-14): heroe solo, tiembla fuerte, se abraza
+  tp(hero, 10.98, HP, 0.0);
+  hero.setPose('idle', {at: 11.35, fade: .2, timeScale: .4});
+  // ===== PLANO 4 (14-18): llega el ninja desde la derecha
+  hero.setPose('idle', {at: 13.95, fade: .2, timeScale: .55});
+  tp(ninja, 13.98, [9.5, 0, -50.4], -1.57);
+  ninja.moveTo([1.15, 0, -50.2], 1.45, {at: 14.0, clip: 'sprint', ease: 'out', after: false});
+  ninja.setPose('idle', {at: 15.5, fade: .2});
+  hero.lookAt([4, 0, -50.2], {at: 14.5, dur: .5});
+  hero.setExpression('surprised', {at: 15.8});
+  ninja.face(-.85, {at: 15.5, dur: .3});
+  ninja.emoteSequence([{clip: 'interact-right', timeScale: 1.1}], {at: 15.55, after: false});
+  ninja.setPose('holding-left', {at: 16.3, fade: .3});
+  hero.face(.85, {at: 15.55, dur: .3}); hero.setMood('scared', {at: 15.6, dur: .3});
+
+  // ===== PLANO 5 (18-29): pantalla; inserto del heroe
+  hero.setPose('idle', {at: 21.8, fade: .1, timeScale: .9}); hero.setMood('happy', {at: 21.9, dur: .2});
+  hero.setExpression('happy', {at: 21.9}); hero.setExpression('happy', {at: 26.9});
+  hero.face(.55, {at: 21.9, dur: .1});
+  // saltito del heroe en 27-28.2 (en el update, abajo)
+  hero.face(0, {at: 27.0, dur: .1});
+
+  // ===== PLANO 6 (29-33): transformacion. Heroe en el centro, ring de presumidos mirandolo
+  const HC = [0, 0, -53.0];
+  tp(hero, 28.98, HC, 0); tp(ninja, 28.98, [-3.9, 0, -49.5], .9);
+  cast.equipJacket(hero, 'navy', {at: T_JACKET, dur: 1.1, propFrom: 28.3, mood: 'proud'});
+  hero.setPose('idle', {at: 28.98, timeScale: .7});
+  hero.setExpression('happy', {at: 29.0}); hero.setExpression('smug', {at: 30.4});
+  hero.emoteSequence([{clip: 'emote-yes', timeScale: .75}], {at: 30.3, after: 'idle'});
+  // ring detras del heroe (lejos de la camara). camara orbita desde el frente.
+  const ring = [[chef, -1.5, -55.0], [doc, 0.0, -58.4], [cop, 1.5, -55.4]];
+  ring.forEach(([c, px, pz]) => {
+    tp(c, 28.98, [px, 0, pz], Math.atan2(HC[0] - px, HC[2] - pz)); c.setPose('idle', {at: 28.98, timeScale: .9}); c.setMood('smug', {at: 28.98, dur: 0});
+    c.setExpression('smug', {at: 28.98}); c.setExpression('surprised', {at: 29.5});
+    c.setMood('scared', {at: 29.6, dur: .3}); });
+  chef.emoteSequence([{clip: 'emote-no', timeScale: .8}], {at: 29.5, after: 'idle'});
+  doc.setPose('holding-both', {at: 29.7, fade: .3, timeScale: .5}); cop.emoteSequence([{clip: 'emote-no', timeScale: .7}], {at: 29.8, after: 'idle'});
+  tp(p1, 28.98, [-3.9, 0, -56.0], .9); tp(p3, 28.98, [4.0, 0, -56.6], -.9);
+  [p1, p3].forEach(c => { c.setExpression('surprised', {at: 29.7}); c.setMood('scared', {at: 29.7, dur: .3}); });
+
+  // ===== PLANO 7 (33-36): heroe sonriendo, senalando el cartel
+  tp(hero, 32.98, [-1.2, 0, -55.0], .25); tp(chef, 32.98, [20, 0, -58], 0); tp(doc, 32.98, [-20, 0, -58], 0); tp(cop, 32.98, [20, 0, -62], 0); tp(ninja, 32.98, [20, 0, -56], 0);
+  tp(p1, 32.98, [-6, 0, -60], .6); tp(p3, 32.98, [6, 0, -60], -.6);
+  hero.setExpression('happy', {at: 33}); hero.setMood('proud', {at: 33, dur: .1});
+  hero.emoteSequence([{clip: 'interact-right', timeScale: .8}], {at: 33.4, after: 'idle'});
+  hero.face(.0, {at: 33.0, dur: .1}); hero.face(.5, {at: 33.4, dur: .3});
+
+  // ===== PLANO 8 (36-41): atardecer, contraluz, en la calle. Grupo a los lados mirando el camino; el misterioso viene del fondo
+  tp(hero, 35.98, [-1.45, 0, -9.2], 1.3); tp(chef, 35.98, [-1.95, 0, -11.6], 1.3); tp(doc, 35.98, [1.45, 0, -9.8], -1.3); tp(cop, 35.98, [1.95, 0, -12.2], -1.3);
+  tp(p1, 35.98, [-4.4, 0, -13.4], 1.0); tp(p3, 35.98, [4.5, 0, -14.2], -1.0); tp(p2, 35.98, [-5.0, 0, -8.8], 1.2); tp(p4, 35.98, [5.0, 0, -9.0], -1.2);
+  tp(p5, 35.98, [-6.6, 0, -17.5], 1.0); tp(carpintero, 35.98, [6.8, 0, -17.5], -1.0);
+  [hero, chef, doc, cop, p1, p2, p3, p4, p5, carpintero].forEach(c => { c.setPose('idle', {at: 35.98, timeScale: .2}); c.setMood('scared', {at: 36.0, dur: .4}); c.setExpression('surprised', {at: 36.0}); });
+  tp(myst, 35.98, [0, 0, -18.5], 0);
+  myst.walkAlong([[0, -9.6]], 1.9, {at: 36.3, clip: 'walk', after: 'idle'});
+  myst.setMood('proud', {at: 36, dur: .1}); myst.setGrade({sat: 0, bri: .14}, {at: 35.9, dur: 0});
+}
+// capucha larga + campera brillante del misterioso
+{
+  const H_ = myst.headAnchor, T_ = myst.bones.torso;
+  const hoodMat = new THREE.MeshStandardMaterial({color: 0x090a0f, roughness: 1});
+  const mk = (p, s) => { const m = new THREE.Mesh(new THREE.BoxGeometry(...s), hoodMat); m.position.set(...p); m.castShadow = true; return m; };
+  H_.add(mk([0, .5, -.02], [.98, .98, .98]));            // capucha envolvente
+  H_.add(mk([0, .94, -.12], [.8, .3, .8]));
+  const tail = mk([0, .15, -.46], [.7, 1.15, .22]); H_.add(tail);
+  const eyeM = new THREE.MeshBasicMaterial({color: 0xbafff2, toneMapped: false}); [-.17, .17].forEach(x => { const e = new THREE.Mesh(new THREE.BoxGeometry(.16, .045, .02), eyeM); e.position.set(x, .46, .5); H_.add(e); });   // cola de capucha/capa
+  cast.equipJacket(myst, {body: 0x1a0a2e, sleeve: 0x1a0a2e, trim: 0x2a1450, stripe: 0xff3df0, zip: 0x7fffd4, pocket: 0x120622});
+  // patron brillante (no legible) en la campera
+  const glowMat = new THREE.MeshBasicMaterial({color: 0xff4df0, toneMapped: false}); const glow2 = new THREE.MeshBasicMaterial({color: 0x45ffe0, toneMapped: false});
+  for (let i = 0; i < 7; i++) { const g = new THREE.Mesh(new THREE.BoxGeometry(.5 - i * .04, .035, .02), i % 2 ? glow2 : glowMat); g.position.set((i % 3 - 1) * .08, .55 + i * .09, .345); g.rotation.z = (i % 2 ? .35 : -.3); T_.add(g); }
+  for (let i = 0; i < 5; i++) { const g = new THREE.Mesh(new THREE.BoxGeometry(.08, .55, .02), i % 2 ? glowMat : glow2); g.position.set(-.32 + i * .16, .9, -.345); T_.add(g); }
+  myst._glow = [glowMat, glow2];
+}
+
+// ------------------------------------------------------------------ camaras por plano
+// devuelve {pos, look, fov}
+const SHOTS = [];
+const add = (t0, t1, id, look, fn, o = {}) => SHOTS.push({t0, t1, id, look, fn, ...o});
+
+const HCAM = (t, ch) => { const p = new THREE.Vector3(); ch.bones.head.getWorldPosition(p); return p; };
+
+add(0, 1.8, '1a', 'frio', u => ({pos: [.4, 1.3, lerp(-46.2, -46.9, u)], look: [0, 1.1, -50], fov: 32}));
+add(1.8, 3.5, '1b', 'frio', u => ({pos: [lerp(-.7, -.3, u), 1.5, lerp(-43.6, -45.0, u)], look: [0, 1.0, -50.5], fov: 34}));
+PARADE.forEach((P, i) => add(P.t0, P.t1, '2' + 'abc'[i], 'frio', u => {
+  const c = spot(P.S[0], P.S[1], P.az + lerp(.06, -.06, u), lerp(6.0, 5.2, u), 1.4, 0.95, 32, .28); return c; }));
+add(9.7, 11.0, '2d', 'frio', u => ({pos: [lerp(1.9, 1.7, u), 1.3, lerp(-46.6, -47.2, u)], look: [1.45, lerp(1.3, 1.15, u), -50.5], fov: 31}));
+add(11.0, 14.0, '3', 'frio', u => ({pos: [lerp(.4, -.1, u), 1.45, lerp(-45.0, -42.8, sm(u))], look: [0, 1.05, -50], fov: lerp(31, 35, u)}));
+add(14.0, 18.0, '4', 'frio', u => {
+  const k0 = 0;
+  // dos personajes; panning rapido hacia el celular al final
+  const pp = new THREE.Vector3(); phoneN.getWorldPosition(pp); const nn = new THREE.Vector3(0, 0, 1).transformDirection(phoneN.matrixWorld);
+  const k = sm(seg(u, .5, .97)); const a = [-.9, 1.4, -44.2], b = [pp.x + nn.x * 1.5, pp.y + .05, pp.z + nn.z * 1.5];
+  const pos = L3(a, b, k); const look = [lerp(.6, pp.x, k), lerp(1.0, pp.y, k), lerp(-50, pp.z, k)];
+  return {pos, look, fov: lerp(42, 30, k)}; });
+add(18.0, 21.9, '5a', 'frio', u => ({pos: [0, 1.4, -47], look: [0, 1.2, -50], fov: 30}), {ui: true});
+add(21.9, 22.7, '5b', 'frio', u => ({pos: [lerp(.3, .1, u), 1.45, lerp(-47.2, -48.0, u)], look: [0, 1.4, -50], fov: 28}));
+add(22.7, 27.0, '5c', 'frio', u => ({pos: [0, 1.4, -47], look: [0, 1.2, -50], fov: 30}), {ui: true});
+add(27.0, 28.2, '5d', 'frio', u => ({pos: [lerp(-.2, .1, u), 1.35, lerp(-47.0, -47.6, u)], look: [0, 1.1, -50], fov: 31}));
+add(28.2, 29.0, '5e', 'frio', u => ({pos: [0, 1.4, -47], look: [0, 1.2, -50], fov: 30}), {ui: true});
+add(29.0, 33.0, '6', 'calido', u => {
+  const _x = 0;   // contrapicado + giro de ~90 grados alrededor del heroe
+  const az = lerp(-.85, .7, sm(u)), r = lerp(5.6, 4.4, u);
+  return {pos: [0 + Math.sin(az) * r * -1 + 0, lerp(.55, .75, u), -53 + Math.cos(az) * r], look: [0, lerp(1.3, 1.4, u), -53.5], fov: 38}; });
+add(33.0, 36.0, '7', 'calido', u => ({pos: [lerp(-.7, -.35, u), 1.5, lerp(-49.8, -51.0, u)], look: [-1.15, 1.8, -55], fov: lerp(35, 31, u)}));
+add(36.0, 40.0, '8', 'atardecer', u => ({pos: [0, lerp(1.05, 1.25, u), lerp(-.2, -2.2, sm(u))], look: [0, lerp(1.2, 1.45, u), -20], fov: lerp(46, 36, u)}));
+add(40.0, 41.01, '8b', 'atardecer', u => ({pos: [0, 1.25, -2.2], look: [0, 1.45, -20], fov: 36}));
+
+function shotAt(t) { for (const s of SHOTS) if (t >= s.t0 && t < s.t1) return s; return SHOTS[SHOTS.length - 1]; }
+
+// ------------------------------------------------------------------ estado por tiempo t
+let radarFrame = -1;
+async function loadRadar(rt) {
+  const idx = clamp(Math.round(rt * 24), 0, 215);
+  if (idx !== radarFrame) {
+    radarFrame = idx; const im = $('uiImg'); const src = `radar24/r${String(idx).padStart(4, '0')}.jpg`;
+    await new Promise(res => { im.onload = res; im.onerror = res; im.src = src; });
+    try { await im.decode(); } catch (e) { }
+  }
+}
+async function loadPhoneTex() { if (!phoneImg.src) { await new Promise(res => { phoneImg.onload = res; phoneImg.onerror = res; phoneImg.src = 'radar24/r0000.jpg'; }); phoneTex.needsUpdate = true; } }
+await loadPhoneTex();
+
+// efectos sobre los personajes despues de cast.update
+function post(t) {
+  for (const c of [chef, doc]) { const j = c._c.jacket; if (j) { j.body.scale.multiplyScalar(1.075); j.sleeves.forEach(x => { x.scale.x *= 1.1; x.scale.z *= 1.1; }); } }
+  // parches del heroe
+  const showP = t < T_JACKET + .3; patches.forEach(p => p.visible = showP);
+  legMeshes.forEach(m => m.material.color.copy(showP ? LEG_OLD : LEG_NEW));
+  // temblor
+  let sh = 0;
+  if (t < 3.5) sh = .014; else if (t < 11) sh = .01; else if (t < 14) sh = lerp(.03, .05, sm((t - 11) / 3)); else if (t < 15.5) sh = .018; else if (t < 21.9) sh = .006;
+  if (t >= 29 && t < 41) sh = 0;
+  const g = hero.group;
+  if (sh) { g.rotation.z += Math.sin(t * 70) * sh; g.position.x += Math.sin(t * 83 + 1) * sh * .06; hero.bones.torso.rotateZ(Math.sin(t * 57) * sh * .8); }
+  // encogerse de hombros (2.3 - 3.3)
+  const sg = Math.sin(Math.PI * seg(t, 2.35, 3.35)) ;
+  if (sg > 0) { hero.bones.armL.rotateZ(.5 * sg); hero.bones.armR.rotateZ(-.5 * sg); hero.bones.head.rotateZ(.2 * sg); hero.bones.torso.rotateX(-.08 * sg); }
+  // abrazarse (11.3 - 14)
+  const hg = seg(t, 11.3, 11.9) * (1 - seg(t, 13.8, 14.0));
+  if (hg > 0) { hero.bones.armL.rotateX(-.35 * hg); hero.bones.armR.rotateX(-.35 * hg); hero.bones.armL.rotateZ(-.45 * hg); hero.bones.armR.rotateZ(.45 * hg); }
+  // suspiro: baja la cabeza (12-12.9)
+  const su = Math.sin(Math.PI * seg(t, 12.0, 13.2)); if (su > 0) { hero.bones.head.rotateX(-.1 * su); hero.bones.torso.rotateX(-.05 * su); }
+  // saltito en 27-28.2
+  if (t >= 27 && t < 28.2) { const k = (t - 27.0) / 1.2; g.position.y += Math.abs(Math.sin(k * Math.PI * 2)) * .22 * (1 - k * .3); hero.bones.armL.rotateZ(-.9); hero.bones.armR.rotateZ(.9); }
+  // pose de victoria (29.5-33): brazos en jarras / flex
+  if (t >= 30.6 && t < 33) { const k = sm(seg(t, 30.6, 31.0)); hero.bones.armL.rotateZ(-.35 * k); hero.bones.armR.rotateZ(.35 * k); hero.bones.torso.rotateX(-.07 * k); }
+  // celular del ninja
+  phoneN.visible = t >= 16.2 && t < 18.05;
+  // misterioso: capucha, balanceo al viento
+  if (t >= 36) { myst.bones.torso.rotateZ(Math.sin(t * 2.2) * .03); }
+  const gl = .75 + .25 * Math.sin(t * 6); myst._glow && myst._glow.forEach((m, i) => m.color.setScalar(1).multiplyScalar(.8 + .3 * Math.sin(t * 5 + i)).multiply(new THREE.Color(i ? 0x45ffe0 : 0xff4df0)));
+}
+
+// luces / sombra siguen la accion
+function shadowFor(sh) {
+  const cz = sh.t0 >= 36 ? -14 : (sh.t0 >= 3.5 && sh.t0 < 9.7 ? -24 : -54); S.setShadowCenter(0, cz);
+  const c = S.sun.shadow.camera; const R = 34; c.left = -R; c.right = R; c.top = R; c.bottom = -R; c.updateProjectionMatrix();
+}
+
+// ------------------------------------------------------------------ overlays DOM
+function overlays(t, sh) {
+  // flash de transformacion (29.0-29.55) y destello inicial
+  let fl = 0; if (t >= 28.95 && t < 29.7) fl = t < 29.1 ? seg(t, 28.95, 29.1) : 1 - sm(seg(t, 29.1, 29.7));
+  if (t >= 14.0 && t < 14.14) fl = Math.max(fl, .35 * (1 - seg(t, 14.0, 14.14)));
+  $('flash').style.opacity = fl;
+  // pantalla de Radar (5a, 5c, 5e)
+  const ui = $('ui'); const on = sh.ui;
+  let a = 0;
+  if (on) { a = 1; }
+  ui.style.opacity = a;
+  const rt = clamp(t - 18 - (t >= 22.7 ? 0 : 0), 0, 8.99);
+  $('uiBox').style.transform = 'translateX(-50%)';
+  if (on) {
+    // zoom al precio durante la bajada (rt 5.9-7.2), vuelve a escala 1 sobre el final
+    const z = sm(seg(rt, 5.6, 6.6)) * (1 - sm(seg(rt, 8.0, 8.9)) * .85);
+    const sc = 1 + .32 * z;
+    $('uiImg').style.transform = `scale(${sc})`; $('uiImg').style.transformOrigin = '8% 100%';
+    // entrada rapida (pop) al inicio de cada tramo
+    const t0 = sh.t0, pop = sm(seg(t, t0, t0 + .18));
+    $('uiBox').style.transform = `translateX(-50%) scale(${.94 + .06 * pop})`; ui.style.opacity = pop;
+  }
+  // cartel 7
+  const c7 = $('cartel'); if (t >= 33 && t < 36) { const k = sm(seg(t, 33.1, 33.5)); c7.style.opacity = k * (1 - seg(t, 35.8, 36));
+    c7.style.transform = `translateX(-50%) translateY(${(1 - k) * -8 + Math.sin(t * 2.6) * 1.1}vw) scale(${.7 + .3 * k})`;
+    $('cartelIn').style.transform = `rotateY(${Math.sin(t * 1.7) * 9}deg) rotateX(${Math.sin(t * 1.3) * 3}deg)`; } else c7.style.opacity = 0;
+  // fundido a negro del cierre + cartel PARTE 2 (40.0-41)
+  const p2e = $('parte2');
+  if (t >= 39.55) { const k = seg(t, 39.55, 40.0); $('fade').style.opacity = sm(k); } else $('fade').style.opacity = 0;
+  if (t >= 40.0) { const k = seg(t, 40.0, 40.18); p2e.style.opacity = 1; const s = 1 + .35 * (1 - back(k)); p2e.firstChild.style.transform = `scale(${s})`; p2e.children[1].style.transform = `scale(${1 + .8 * (1 - back(k))})`; p2e.children[2].style.opacity = seg(t, 40.25, 40.45); } else { p2e.style.opacity = 0; }
+}
+const back = x => { x = clamp(x); const c = 1.70158; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+
+// ------------------------------------------------------------------ API publica
+let _busy = Promise.resolve();
+window.DBG = {phoneN, hero, ninja, cast, myst, camera, S, THREE};
+window.setT = async function (t) {
+  t = clamp(t, 0, 41);
+  const sh = shotAt(t);
+  setLook(sh.look);
+  if (sh.ui || (t >= 18 && t < 29)) await loadRadar(clamp(t - 18, 0, 8.99));
+  cast.update(t); post(t);
+  const u = (t - sh.t0) / (sh.t1 - sh.t0); let c = sh.fn(clamp(u));
+  if (window.CAMX) c = window.CAMX;
+  // mano alzada (bamboleo sutil, determinista)
+  const sw = (sh.id === '8' || sh.id === '8b') ? 0 : 1;
+  camera.position.set(c.pos[0] + Math.sin(t * 1.3) * .012 * sw, c.pos[1] + Math.sin(t * 1.9 + 1) * .01 * sw, c.pos[2]);
+  camera.lookAt(c.look[0], c.look[1], c.look[2]); camera.fov = c.fov; camera.updateProjectionMatrix();
+  camera.setViewOffset(W, H, 0, Math.round(SHIFT * H), W, H);
+  shadowFor(sh);
+  S.update(t); updateSnow(t); updatePuffs(t); updateStars(t);
+  overlays(t, sh);
+  S.composer.render();
+  if (Q.get('dbg')) { const d = $('dbg'); d.style.display = 'block'; d.textContent = `t=${t.toFixed(2)} shot=${sh.id}`; }
+  return sh.id;
+};
+// precalienta (compila shaders, texturas)
+await window.setT(0); await window.setT(30);
+window.setT(+(Q.get('t') || 0)).then(() => { window.DONE = 1; });
+</script>

@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><style>html,body{margin:0;background:#000;overflow:hidden}</style>
+<script type="importmap">{"imports":{"three":"../../../node_modules/three/build/three.module.js","three/addons/":"../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import {buildScene, getAnchors} from './escena.js';
+const Q = new URLSearchParams(location.search);
+const W = 720, H = 1280;
+const renderer = new THREE.WebGLRenderer({antialias: true}); renderer.setSize(W, H); renderer.setPixelRatio(1); document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene(); const camera = new THREE.PerspectiveCamera(44, W / H, 0.1, 600);
+const S = await buildScene(THREE, scene, {renderer, camera, kenney: '../../k/', width: W, height: H, preset: Q.get('p') || 'dia', shadowRes: +(Q.get('sr') || 4096)});
+window.S = S; window.ANCH = getAnchors();
+window.shot = (cam, t = 0, preset) => { if (preset) S.setPreset(preset); S.setCam(cam, t); S.render(t); };
+window.shot(Q.get('c') || 'calle_frente', 0);
+window.DONE = 1;
+</script>
