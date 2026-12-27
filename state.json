@@ -2579,6 +2579,26 @@
    "usd": 12.04,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/270",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/272",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.5,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2592,7 +2612,11 @@
   "item:weidian:7927083917": 1798389020.2329535,
   "txt:moncler beanie 39 styles|price$8.63": 1798389020.2329535,
   "item:weidian:7892689378": 1798389637.27357,
-  "txt:darticle|price€11.25": 1798389637.27357
+  "txt:darticle|price€11.25": 1798389637.27357,
+  "item:weidian:7925643670": 1798390217.1113276,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798390217.1113276,
+  "item:weidian:7937543988": 1798390217.1113276,
+  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798390217.1113276
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -33306,6 +33330,12 @@
     "166143191",
     "166142727",
     "166237495",
+    "268411400",
+    "268410888",
+    "268410560",
+    "268410216",
+    "268409741",
+    "268409269",
     "268408859",
     "268408222",
     "268407838",
@@ -33323,12 +33353,6 @@
     "268390656",
     "268390167",
     "268388908",
-    "268387769",
-    "268383506",
-    "268327866",
-    "268327662",
-    "268327332",
-    "268327070",
     "190833797",
     "183049891",
     "183049563",
@@ -33389,6 +33413,12 @@
     "267484918",
     "267484904",
     "267484902",
+    "268387769",
+    "268383506",
+    "268327866",
+    "268327662",
+    "268327332",
+    "268327070",
     "268326969",
     "268326731",
     "268326503",
@@ -33581,13 +33611,7 @@
     "267958445",
     "267957951",
     "267957639",
-    "267957401",
-    "267957190",
-    "267956904",
-    "267955796",
-    "267955423",
-    "267955165",
-    "267954882"
+    "267957401"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42646,7 +42670,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 141,
+ "yupoo_cursor": 54,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -44359,7 +44383,8 @@
     "hipobuyfindsesp/112993",
     "hipobuyfindsesp/112996",
     "hipobuyfindsesp/113003",
-    "hipobuyfindsesp/113004"
+    "hipobuyfindsesp/113004",
+    "hipobuyfindsesp/113010"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -44386,7 +44411,8 @@
     "daubuyfinds/139744",
     "daubuyfinds/139747",
     "daubuyfinds/139756",
-    "daubuyfinds/139757"
+    "daubuyfinds/139757",
+    "daubuyfinds/139762"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -44907,7 +44933,8 @@
     "hacooeu/29029",
     "hacooeu/29030",
     "hacooeu/29031",
-    "hacooeu/29032"
+    "hacooeu/29032",
+    "hacooeu/29033"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
@@ -45362,7 +45389,9 @@
    "tg:cssbuyfinds",
    "tg:repplug1",
    "yupoo:repsunofficial",
-   "tg:enlaces_hacoo"
+   "tg:enlaces_hacoo",
+   "tg:daubuyfinds",
+   "tg:hipobuyfindsesp"
   ]
  }
 }
