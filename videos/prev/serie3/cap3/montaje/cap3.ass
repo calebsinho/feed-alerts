@@ -1,0 +1,86 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: TikTok,Archivo Black,124,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,10,5,2,70,150,610,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.12,0:00:00.60,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}TODOS {\1c&HFFFFFF&\fscx100\fscy100}HUELEN {\1c&HFFFFFF&\fscx100\fscy100}A
+Dialogue: 0,0:00:00.60,0:00:01.17,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}TODOS {\1c&H00E6FF&\fscx112\fscy112}HUELEN {\1c&HFFFFFF&\fscx100\fscy100}A
+Dialogue: 0,0:00:01.17,0:00:01.36,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}TODOS {\1c&HFFFFFF&\fscx100\fscy100}HUELEN {\1c&H00E6FF&\fscx112\fscy112}A
+Dialogue: 0,0:00:01.36,0:00:01.75,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}CAFÉ {\1c&HFFFFFF&\fscx100\fscy100}Y\N{\1c&HFFFFFF&\fscx100\fscy100}COLONIA...
+Dialogue: 0,0:00:01.75,0:00:01.94,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}CAFÉ {\1c&H00E6FF&\fscx112\fscy112}Y\N{\1c&HFFFFFF&\fscx100\fscy100}COLONIA...
+Dialogue: 0,0:00:01.94,0:00:02.61,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}CAFÉ {\1c&HFFFFFF&\fscx100\fscy100}Y\N{\1c&H00E6FF&\fscx112\fscy112}COLONIA...
+Dialogue: 0,0:00:02.61,0:00:03.09,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}MENOS {\1c&HFFFFFF&\fscx100\fscy100}YO
+Dialogue: 0,0:00:03.09,0:00:03.28,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}MENOS {\1c&H00E6FF&\fscx112\fscy112}YO
+Dialogue: 0,0:00:03.32,0:00:03.50,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}LA {\1c&HFFFFFF&\fscx100\fscy100}DOCTORA,\N{\1c&HFFFFFF&\fscx100\fscy100}COLONIA
+Dialogue: 0,0:00:03.50,0:00:04.12,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}LA {\1c&H00E6FF&\fscx112\fscy112}DOCTORA,\N{\1c&HFFFFFF&\fscx100\fscy100}COLONIA
+Dialogue: 0,0:00:04.12,0:00:04.74,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}LA {\1c&HFFFFFF&\fscx100\fscy100}DOCTORA,\N{\1c&H00E6FF&\fscx112\fscy112}COLONIA
+Dialogue: 0,0:00:04.74,0:00:05.09,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}FINA
+Dialogue: 0,0:00:05.13,0:00:05.36,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}EL {\1c&HFFFFFF&\fscx100\fscy100}POLICÍA,\N{\1c&HFFFFFF&\fscx100\fscy100}TAMBIÉN
+Dialogue: 0,0:00:05.36,0:00:06.15,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}EL {\1c&H00E6FF&\fscx112\fscy112}POLICÍA,\N{\1c&HFFFFFF&\fscx100\fscy100}TAMBIÉN
+Dialogue: 0,0:00:06.15,0:00:06.95,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}EL {\1c&HFFFFFF&\fscx100\fscy100}POLICÍA,\N{\1c&H00E6FF&\fscx112\fscy112}TAMBIÉN
+Dialogue: 0,0:00:06.99,0:00:07.26,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}Y {\1c&HFFFFFF&\fscx100\fscy100}EL {\1c&HFFFFFF&\fscx100\fscy100}COCINERO,
+Dialogue: 0,0:00:07.26,0:00:07.53,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}Y {\1c&H00E6FF&\fscx112\fscy112}EL {\1c&HFFFFFF&\fscx100\fscy100}COCINERO,
+Dialogue: 0,0:00:07.53,0:00:08.60,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}Y {\1c&HFFFFFF&\fscx100\fscy100}EL {\1c&H00E6FF&\fscx112\fscy112}COCINERO,
+Dialogue: 0,0:00:08.60,0:00:08.87,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}NI {\1c&HFFFFFF&\fscx100\fscy100}HABLAR
+Dialogue: 0,0:00:08.87,0:00:09.68,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}NI {\1c&H00E6FF&\fscx112\fscy112}HABLAR
+Dialogue: 0,0:00:09.72,0:00:10.21,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}YO {\1c&HFFFFFF&\fscx100\fscy100}HUELO {\1c&HFFFFFF&\fscx100\fscy100}A...
+Dialogue: 0,0:00:10.21,0:00:11.42,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}YO {\1c&H00E6FF&\fscx112\fscy112}HUELO {\1c&HFFFFFF&\fscx100\fscy100}A...
+Dialogue: 0,0:00:11.42,0:00:11.91,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}YO {\1c&HFFFFFF&\fscx100\fscy100}HUELO {\1c&H00E6FF&\fscx112\fscy112}A...
+Dialogue: 0,0:00:11.91,0:00:12.88,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}TREN
+Dialogue: 0,0:00:12.92,0:00:13.54,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}HASTA {\1c&HFFFFFF&\fscx100\fscy100}QUE {\1c&HFFFFFF&\fscx100\fscy100}MI
+Dialogue: 0,0:00:13.54,0:00:13.91,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}HASTA {\1c&H00E6FF&\fscx112\fscy112}QUE {\1c&HFFFFFF&\fscx100\fscy100}MI
+Dialogue: 0,0:00:13.91,0:00:14.16,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}HASTA {\1c&HFFFFFF&\fscx100\fscy100}QUE {\1c&H00E6FF&\fscx112\fscy112}MI
+Dialogue: 0,0:00:14.16,0:00:14.78,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}AMIGO {\1c&HFFFFFF&\fscx100\fscy100}ME\N{\1c&HFFFFFF&\fscx100\fscy100}ESCRIBE:
+Dialogue: 0,0:00:14.78,0:00:15.02,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}AMIGO {\1c&H00E6FF&\fscx112\fscy112}ME\N{\1c&HFFFFFF&\fscx100\fscy100}ESCRIBE:
+Dialogue: 0,0:00:15.02,0:00:15.89,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}AMIGO {\1c&HFFFFFF&\fscx100\fscy100}ME\N{\1c&H00E6FF&\fscx112\fscy112}ESCRIBE:
+Dialogue: 0,0:00:15.89,0:00:16.39,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}MIRÁ {\1c&HFFFFFF&\fscx100\fscy100}ESTO
+Dialogue: 0,0:00:16.39,0:00:16.88,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}MIRÁ {\1c&H00E6FF&\fscx112\fscy112}ESTO
+Dialogue: 0,0:00:16.92,0:00:17.56,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}RADAR {\1c&HFFFFFF&\fscx100\fscy100}DE\N{\1c&HFFFFFF&\fscx100\fscy100}OFERTAS
+Dialogue: 0,0:00:17.56,0:00:17.82,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}RADAR {\1c&H00E6FF&\fscx112\fscy112}DE\N{\1c&HFFFFFF&\fscx100\fscy100}OFERTAS
+Dialogue: 0,0:00:17.82,0:00:18.71,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}RADAR {\1c&HFFFFFF&\fscx100\fscy100}DE\N{\1c&H00E6FF&\fscx112\fscy112}OFERTAS
+Dialogue: 0,0:00:18.75,0:00:19.02,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}PERFUME {\1c&HFFFFFF&\fscx100\fscy100}D {\1c&HFFFFFF&\fscx100\fscy100}BY
+Dialogue: 0,0:00:19.02,0:00:19.10,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PERFUME {\1c&H00E6FF&\fscx112\fscy112}D {\1c&HFFFFFF&\fscx100\fscy100}BY
+Dialogue: 0,0:00:19.10,0:00:19.18,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PERFUME {\1c&HFFFFFF&\fscx100\fscy100}D {\1c&H00E6FF&\fscx112\fscy112}BY
+Dialogue: 0,0:00:19.18,0:00:19.41,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}DIESEL {\1c&HFFFFFF&\fscx100\fscy100}- {\1c&HFFFFFF&\fscx100\fscy100}ROUGE
+Dialogue: 0,0:00:19.41,0:00:19.49,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}DIESEL {\1c&H00E6FF&\fscx112\fscy112}- {\1c&HFFFFFF&\fscx100\fscy100}ROUGE
+Dialogue: 0,0:00:19.49,0:00:19.68,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}DIESEL {\1c&HFFFFFF&\fscx100\fscy100}- {\1c&H00E6FF&\fscx112\fscy112}ROUGE
+Dialogue: 0,0:00:19.72,0:00:22.23,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}PRECIO {\1c&HFFFFFF&\fscx100\fscy100}ACTUAL:\N{\1c&HFFFFFF&\fscx100\fscy100}$88.375
+Dialogue: 0,0:00:22.23,0:00:24.75,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PRECIO {\1c&H00E6FF&\fscx112\fscy112}ACTUAL:\N{\1c&HFFFFFF&\fscx100\fscy100}$88.375
+Dialogue: 0,0:00:24.75,0:00:26.84,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PRECIO {\1c&HFFFFFF&\fscx100\fscy100}ACTUAL:\N{\1c&H00E6FF&\fscx112\fscy112}$88.375
+Dialogue: 0,0:00:26.84,0:00:27.68,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}(-65%)
+Dialogue: 0,0:00:27.72,0:00:27.95,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}ME {\1c&HFFFFFF&\fscx100\fscy100}LO {\1c&HFFFFFF&\fscx100\fscy100}PONGO...
+Dialogue: 0,0:00:27.95,0:00:28.17,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}ME {\1c&H00E6FF&\fscx112\fscy112}LO {\1c&HFFFFFF&\fscx100\fscy100}PONGO...
+Dialogue: 0,0:00:28.17,0:00:28.74,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}ME {\1c&HFFFFFF&\fscx100\fscy100}LO {\1c&H00E6FF&\fscx112\fscy112}PONGO...
+Dialogue: 0,0:00:28.74,0:00:28.96,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}Y {\1c&HFFFFFF&\fscx100\fscy100}LA {\1c&HFFFFFF&\fscx100\fscy100}OFICINA
+Dialogue: 0,0:00:28.96,0:00:29.19,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}Y {\1c&H00E6FF&\fscx112\fscy112}LA {\1c&HFFFFFF&\fscx100\fscy100}OFICINA
+Dialogue: 0,0:00:29.19,0:00:29.98,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}Y {\1c&HFFFFFF&\fscx100\fscy100}LA {\1c&H00E6FF&\fscx112\fscy112}OFICINA
+Dialogue: 0,0:00:29.98,0:00:30.66,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}ENTERA {\1c&HFFFFFF&\fscx100\fscy100}ME\N{\1c&HFFFFFF&\fscx100\fscy100}APLAUDE
+Dialogue: 0,0:00:30.66,0:00:30.89,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}ENTERA {\1c&H00E6FF&\fscx112\fscy112}ME\N{\1c&HFFFFFF&\fscx100\fscy100}APLAUDE
+Dialogue: 0,0:00:30.89,0:00:31.68,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}ENTERA {\1c&HFFFFFF&\fscx100\fscy100}ME\N{\1c&H00E6FF&\fscx112\fscy112}APLAUDE
+Dialogue: 0,0:00:31.72,0:00:32.35,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}CHEQUEÁ {\1c&HFFFFFF&\fscx100\fscy100}EL\N{\1c&HFFFFFF&\fscx100\fscy100}PRECIO
+Dialogue: 0,0:00:32.35,0:00:32.53,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}CHEQUEÁ {\1c&H00E6FF&\fscx112\fscy112}EL\N{\1c&HFFFFFF&\fscx100\fscy100}PRECIO
+Dialogue: 0,0:00:32.53,0:00:33.07,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}CHEQUEÁ {\1c&HFFFFFF&\fscx100\fscy100}EL\N{\1c&H00E6FF&\fscx112\fscy112}PRECIO
+Dialogue: 0,0:00:33.07,0:00:33.25,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}EN {\1c&HFFFFFF&\fscx100\fscy100}RADAR {\1c&HFFFFFF&\fscx100\fscy100}-
+Dialogue: 0,0:00:33.25,0:00:33.71,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}EN {\1c&H00E6FF&\fscx112\fscy112}RADAR {\1c&HFFFFFF&\fscx100\fscy100}-
+Dialogue: 0,0:00:33.71,0:00:33.89,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}EN {\1c&HFFFFFF&\fscx100\fscy100}RADAR {\1c&H00E6FF&\fscx112\fscy112}-
+Dialogue: 0,0:00:33.89,0:00:34.25,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}LINK {\1c&HFFFFFF&\fscx100\fscy100}EN {\1c&HFFFFFF&\fscx100\fscy100}LA
+Dialogue: 0,0:00:34.25,0:00:34.43,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}LINK {\1c&H00E6FF&\fscx112\fscy112}EN {\1c&HFFFFFF&\fscx100\fscy100}LA
+Dialogue: 0,0:00:34.43,0:00:34.61,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}LINK {\1c&HFFFFFF&\fscx100\fscy100}EN {\1c&H00E6FF&\fscx112\fscy112}LA
+Dialogue: 0,0:00:34.61,0:00:34.88,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}BIO
+Dialogue: 0,0:00:34.92,0:00:35.31,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}PERO {\1c&HFFFFFF&\fscx100\fscy100}ESTA\N{\1c&HFFFFFF&\fscx100\fscy100}NOCHE...
+Dialogue: 0,0:00:35.31,0:00:35.71,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PERO {\1c&H00E6FF&\fscx112\fscy112}ESTA\N{\1c&HFFFFFF&\fscx100\fscy100}NOCHE...
+Dialogue: 0,0:00:35.71,0:00:36.20,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PERO {\1c&HFFFFFF&\fscx100\fscy100}ESTA\N{\1c&H00E6FF&\fscx112\fscy112}NOCHE...
+Dialogue: 0,0:00:36.20,0:00:36.69,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}TENGO {\1c&HFFFFFF&\fscx100\fscy100}UNA {\1c&HFFFFFF&\fscx100\fscy100}CITA
+Dialogue: 0,0:00:36.69,0:00:36.99,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}TENGO {\1c&H00E6FF&\fscx112\fscy112}UNA {\1c&HFFFFFF&\fscx100\fscy100}CITA
+Dialogue: 0,0:00:36.99,0:00:37.38,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}TENGO {\1c&HFFFFFF&\fscx100\fscy100}UNA {\1c&H00E6FF&\fscx112\fscy112}CITA
+Dialogue: 0,0:00:37.42,0:00:38.00,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&H00E6FF&\fscx112\fscy112}PARTE {\1c&HFFFFFF&\fscx100\fscy100}CUATRO,\N{\1c&HFFFFFF&\fscx100\fscy100}MAÑANA
+Dialogue: 0,0:00:38.00,0:00:38.70,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PARTE {\1c&H00E6FF&\fscx112\fscy112}CUATRO,\N{\1c&HFFFFFF&\fscx100\fscy100}MAÑANA
+Dialogue: 0,0:00:38.70,0:00:39.40,TikTok,,0,0,0,,{\an2\fad(0,0)}{\1c&HFFFFFF&\fscx100\fscy100}PARTE {\1c&HFFFFFF&\fscx100\fscy100}CUATRO,\N{\1c&H00E6FF&\fscx112\fscy112}MAÑANA

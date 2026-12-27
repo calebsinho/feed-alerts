@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>Serie 3 Cap 1 - Ascensor</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+
+
+await makeCap({n:1, preset:'noche', dust:0, frasco:['#7a4a1d','#e8c27a'], aura:[0xffd27a,0xff9ad0,0x9ad0ff], heroAura:0xffd966,
+  trio:['ejecutivo','vecina','carpintero'], extras:[],
+  set:{zc:-50, hero:[0,-50], stations:[[-.8,-.9],[.8,-1.1],[-.15,.9]], camD:3.4, camH:1.35},
+  endCard:[['a','PARTE'],['n','2'],['b','MAÑANA']],
+  producto:{marca:'CLEAN RESERVE', nombre:'Clean Reserve Sueded Oud EDP 100 ml', tienda:'Rouge', ahora:71050, antes:203000, pct:65, busqueda:'clean reserve oud'},
+  look: c=>{ c.S.setPreset('noche'); c.S.sun.intensity=.25; c.scene.fog.density=.0016; c.grade.uniforms.t.value.set(1.06,1.0,.92); c.bloomP.strength=.3; c.renderer.toneMappingExposure=1.0; },
+  buildSet:(c,T)=>{ const s=c.scene, Z=-50.6;
+    box(s,0,-.05,Z,3.5,.1,5.4,0x3b3d44,{metal:.3}); box(s,0,1.4,Z-2.7,3.5,2.8,.2,0xaab2bb,{metal:.7,rough:.35});
+    box(s,0,1.45,Z-2.58,2.2,1.5,.04,0xbfe6ff,{emissive:0x9fd8ff});
+    box(s,-1.78,1.4,Z,.2,2.8,5.4,0x8e97a1,{metal:.6,rough:.4}); box(s,1.78,1.4,Z,.2,2.8,5.4,0x8e97a1,{metal:.6,rough:.4});
+    box(s,0,2.88,Z,3.6,.16,5.6,0x70767e); box(s,0,2.78,Z,1.4,.05,3.4,0xfff3d9,{emissive:0xfff3d9});
+    box(s,1.66,1.45,Z+.2,.06,.9,.4,0x20242b); box(s,1.62,1.7,Z+.2,.03,.08,.08,0,{emissive:0xff4040}); box(s,1.62,1.3,Z+.2,.03,.5,.06,0,{emissive:0xfff0c0});
+    box(s,0,2.55,Z+2.7,1.4,.3,.05,0x0e1014); box(s,0,2.55,Z+2.67,.5,.18,.02,0,{emissive:0xff4040});
+    box(s,-1.66,1.0,Z,.08,.06,4.6,0xc9ced4,{metal:.9}); box(s,1.66,1.0,Z-.7,.08,.06,3.2,0xc9ced4,{metal:.9});
+    box(s,0,-.1,Z+4.5,16,.08,12,0x1c1f26,{noShadow:true});
+    c.S.sun.castShadow=false; T; const l=light(s,0xfff1d6,2.6,0,2.4,-50,10); } });
+await 0;
+</script>

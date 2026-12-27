@@ -1,0 +1,82 @@
+{
+ "titulo": "Serie 2 Cap 3: Todos entrenan de noche... menos yo. Esta noche, hay cancha.",
+ "duracion_s": 42,
+ "estilo": "noche",
+ "producto": {
+  "nombre": "Zapatillas Umpire",
+  "tienda": "Topper",
+  "precio_actual": 49900,
+  "precio_antes": 109900,
+  "pct": 55,
+  "fecha": "27/12",
+  "fuente": "Radar (data/ropa.json) 27/12"
+ },
+ "gancho_inicial": "Todos entrenan de noche... menos yo. Esta noche, hay cancha.",
+ "gancho_final": "Pero cae un rayo... y el encapuchado me mira. Parte cuatro, mañana.",
+ "shots": [
+  {
+   "id": 1,
+   "t0": 0,
+   "t1": 5.2,
+   "se_ve": "Plano cerrado del protagonista (campera navy, ojotas) mientras los demás calientan; corte al arco de meta.",
+   "narracion": "Todos entrenan de noche... menos yo. Esta noche, hay cancha.",
+   "subtitulo": "TODOS ENTRENAN DE NOCHE... MENOS YO. ESTA NOCHE, HAY CANCHA."
+  },
+  {
+   "id": 2,
+   "t0": 5.2,
+   "t1": 11.0,
+   "se_ve": "Desfile: dos personajes posan con zapatillas brillantes; plano a los pies del protagonista en ojotas.",
+   "narracion": "El de amarillo, zapatillas nuevas. El de celeste, también. Y yo, en ojotas.",
+   "subtitulo": "EL DE AMARILLO, ZAPATILLAS NUEVAS. EL DE CELESTE, TAMBIÉN. Y YO, EN OJOTAS."
+  },
+  {
+   "id": 3,
+   "t0": 11.0,
+   "t1": 14.0,
+   "se_ve": "Protagonista solo, mira al piso y suspira.",
+   "narracion": "Así no piso ni la línea.",
+   "subtitulo": "ASÍ NO PISO NI LA LÍNEA."
+  },
+  {
+   "id": 4,
+   "t0": 14.0,
+   "t1": 18.0,
+   "se_ve": "Llega el amigo ninja con el celular y se lo muestra.",
+   "narracion": "Hasta que mi amigo me frena: pará, mirá esto.",
+   "subtitulo": "HASTA QUE MI AMIGO ME FRENA: PARÁ, MIRÁ ESTO."
+  },
+  {
+   "id": 5,
+   "t0": 18.0,
+   "t1": 30.0,
+   "se_ve": "Pantalla de Radar con el producto, precio actual y descuento; inserto del protagonista con ojos brillantes.",
+   "narracion": "Entro a Radar de Ofertas. Zapatillas Topper Umpire, en Topper. Precio actual: cuarenta y nueve mil novecientos pesos. Menos cincuenta y cinco por ciento.",
+   "subtitulo": "ENTRO A RADAR DE OFERTAS. ZAPATILLAS TOPPER UMPIRE, EN TOPPER. PRECIO ACTUAL: CUARENTA Y NUEVE MIL NOVECIENTOS PESOS. MENOS CINCUENTA Y CINCO POR CIENTO."
+  },
+  {
+   "id": 6,
+   "t0": 30.0,
+   "t1": 34.5,
+   "se_ve": "Flash: aparecen las zapatillas nuevas; sprint hasta la meta, rompe la cinta.",
+   "narracion": "Me las pongo... y cruzo la cancha como un rayo.",
+   "subtitulo": "ME LAS PONGO... Y CRUZO LA CANCHA COMO UN RAYO."
+  },
+  {
+   "id": 7,
+   "t0": 34.5,
+   "t1": 37.5,
+   "se_ve": "Protagonista en la meta; cartel Radar: verificá el precio en la web.",
+   "narracion": "Chequeá el precio en Radar, link en la bio.",
+   "subtitulo": "CHEQUEÁ EL PRECIO EN RADAR, LINK EN LA BIO."
+  },
+  {
+   "id": 8,
+   "t0": 37.5,
+   "t1": 42.0,
+   "se_ve": "Gancho final con el encapuchado; fundido y cartel de la siguiente parte.",
+   "narracion": "Pero cae un rayo... y el encapuchado me mira. Parte cuatro, mañana.",
+   "subtitulo": "PERO CAE UN RAYO... Y EL ENCAPUCHADO ME MIRA. PARTE CUATRO, MAÑANA."
+  }
+ ]
+}

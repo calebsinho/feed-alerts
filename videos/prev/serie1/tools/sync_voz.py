@@ -3,10 +3,11 @@
 Alinea trozos de texto (por puntuacion) con segmentos de audio (por silencios) via DP sobre silabas, luego
 acomoda cada plano para que arranque en t0+LEAD (acelerando hasta 1.18x o recortando silencios si no entra)."""
 import sys, json, re, subprocess, os, wave, numpy as np
-N = int(sys.argv[1]); D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', f'cap{N}')
-gj = os.path.join(D, 'guion.json') if N < 4 else os.path.join(D, 'guion', 'guion.json')
+N = int(sys.argv[1]); S = int(os.environ.get('SERIE', '1')); D = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', f'serie{S}', f'cap{N}')
+fp = lambda *c: next((p for p in c if os.path.exists(p)), c[0])
+gj = fp(os.path.join(D, 'guion.json'), os.path.join(D, 'guion', 'guion.json'))
 G = json.load(open(gj, encoding='utf8')); shots = G['shots']; DUR = float(G.get('duracion_s', 42))
-vt = os.path.join(D, 'voz.txt') if N < 4 else os.path.join(D, 'guion', 'voz.txt')
+vt = fp(os.path.join(D, 'voz.txt'), os.path.join(D, 'guion', 'voz.txt'))
 text = open(vt, encoding='utf8').read().strip()
 raw = os.path.join(D, 'voz_raw.wav')
 w = wave.open(raw); sr = w.getframerate(); x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768; w.close()
@@ -85,7 +86,7 @@ for i, (T, q) in enumerate(plan):
                 parts.append(x[int(cur * sr):int((a + .15) * sr)]); cur = bb - .15
         parts.append(x[int(cur * sr):int(r1 * sr)]); seg = np.concatenate(parts); L = len(seg) / sr
     if L > room:
-        f = min(1.15, L / room); seg = tempo(seg, f)
+        f = min(float(os.environ.get('MAXT', '1.15')), L / room); seg = tempo(seg, f)
         L = len(seg) / sr
         if L > room:  # aun largo: recorta silencios internos largos
             seg = seg[:int(room * sr)]; rep.append(f'plano {i + 1}: RECORTADO final {L - room:.2f}s')

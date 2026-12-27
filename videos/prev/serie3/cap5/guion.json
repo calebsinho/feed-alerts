@@ -1,0 +1,72 @@
+{
+ "titulo": "Serie 3 Cap 5: Todos huelen bien... menos yo (boliche al amanecer)",
+ "duracion_s": 40,
+ "estilo": "boliche al amanecer",
+ "producto": {
+  "nombre": "Fragancia Paco Rabanne Fame EDP Mujer Refill 200 ml",
+  "tienda": "Provincia Compras",
+  "precio_actual": 186840,
+  "precio_lista": 692000,
+  "pct": 73,
+  "fecha": "27/12",
+  "fuente": "data/perfumes.json de Radar"
+ },
+ "shots": [
+  {
+   "id": 1,
+   "t0": 0,
+   "t1": 3.2,
+   "se_ve": "Hook: protagonista solo, nube de olor verde sobre su cabeza",
+   "narracion": "Todos salen oliendo bien... menos yo."
+  },
+  {
+   "id": 2,
+   "t0": 3.2,
+   "t1": 9.6,
+   "se_ve": "Desfile: tres personajes con aura perfumada posan uno por uno",
+   "narracion": "La de rojo, perfume de lujo. El de verde, también. Y el patovica, ni hablar."
+  },
+  {
+   "id": 3,
+   "t0": 9.6,
+   "t1": 12.8,
+   "se_ve": "Se huele la axila; cara de asco",
+   "narracion": "Yo huelo a... humo."
+  },
+  {
+   "id": 4,
+   "t0": 12.8,
+   "t1": 16.8,
+   "se_ve": "El amigo ninja llega con el celu",
+   "narracion": "Hasta que mi amigo me dice: la última, mirá."
+  },
+  {
+   "id": 5,
+   "t0": 16.8,
+   "t1": 27.6,
+   "se_ve": "Pantalla de Radar: busqueda, tarjeta, precio actual, % y tienda",
+   "narracion": "Entro a Radar de Ofertas. Paco Rabanne Fame, refill de doscientos mililitros. Precio actual: ciento ochenta y seis mil ochocientos cuarenta pesos. Menos setenta y tres por ciento."
+  },
+  {
+   "id": 6,
+   "t0": 27.6,
+   "t1": 31.6,
+   "se_ve": "Se echa el perfume; flash, aura dorada; todos se dan vuelta",
+   "narracion": "Me lo pongo... y todo el boliche me mira."
+  },
+  {
+   "id": 7,
+   "t0": 31.6,
+   "t1": 34.8,
+   "se_ve": "Cartel Radar: verificá el precio en la web, link en la bio",
+   "narracion": "Chequeá el precio en Radar, link en la bio."
+  },
+  {
+   "id": 8,
+   "t0": 34.8,
+   "t1": 40.0,
+   "se_ve": "Gancho final: aparece el misterioso/gancho; cartel de PARTE o SERIE",
+   "narracion": "Y así termina la noche. Serie cuatro: tecnología. Mañana."
+  }
+ ]
+}

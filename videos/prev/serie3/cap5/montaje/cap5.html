@@ -1,0 +1,19 @@
+<!doctype html><meta charset="utf-8"><title>Serie 3 Cap 5 - Boliche al amanecer</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+import {textPlane} from '../../../serie1/cap2/montaje/lib.js';
+
+await makeCap({n:5, preset:'dia', dust:.9, frasco:['#1a2a4a','#d9b04a'], aura:[0xff6b6b,0x6bff9a,0xffd96b], heroAura:0xffd966,
+  trio:['presumido1','presumido2','presumido3'], extras:[['presumido4',-4.2,-3.6,.5],['presumido5',4.4,-3.2,-.4],['vecina',-1.0,-6.0,.1]],
+  set:{zc:-50, hero:[0,-50], stations:[[-1.9,-1.4],[1.9,-1.8],[0,1.6]], camD:5.6, camH:1.35},
+  endCard:[['a','SERIE 4'],['y','TECNOLOGÍA'],['b','MAÑANA']],
+  producto:{marca:'PACO RABANNE', nombre:'Fragancia Paco Rabanne Fame EDP Mujer Refill 200 ml', tienda:'Provincia Compras', ahora:186840, antes:692000, pct:73, busqueda:'paco rabanne fame'},
+  look: c=>{ const S=c.S, sc=c.scene; S.setPreset('dia'); S.sun.color.set(0xffb27a); S.sun.intensity=3.0; S.sun.position.set(S.sun.target.position.x-46,13,S.sun.target.position.z+26);
+    S.hemi.color.set(0xffd2c4); S.hemi.groundColor.set(0x7a6a58); S.hemi.intensity=.55; sc.environmentIntensity=.25; sc.fog.color.set(0xf4bfae); sc.fog.density=.0042; c.grade.uniforms.t.value.set(1.12,1.0,.9); c.bloomP.strength=.34; c.renderer.toneMappingExposure=.98;
+    if(c.skyMesh){ c.skyMesh.material.uniforms.a.value.set(0x6477c4); c.skyMesh.material.uniforms.b.value.set(0xf2a3a0); c.skyMesh.material.uniforms.c.value.set(0xffd8a0); } },
+  buildSet:(c,T)=>{ const s=c.scene;
+    box(s,0,2.6,-58,12,5.2,.6,0x2a1d3a); box(s,0,1.2,-57.6,1.8,2.4,.1,0x0c0a12); const sign=textPlane('BOLICHE',{w:6,h:1.2,bg:'#140a24',fg:'#ff5bd1',glow:'#ff2fd2'}); sign.position.set(0,4.4,-57.62); s.add(sign);
+    [-2.4,2.4].forEach(x=>{ box(s,x,.5,-56,.08,1.0,.08,0xd4af37,{metal:.8}); }); box(s,0,.85,-56,4.8,.07,.07,0xc0121f);
+    box(s,0,-.05,-53,16,.1,14,0x4a4048); box(s,-7,1.5,-52,.3,3,10,0x34283e); box(s,7,1.5,-52,.3,3,10,0x34283e); } });
+</script>

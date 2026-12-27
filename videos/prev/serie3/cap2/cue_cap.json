@@ -1,0 +1,150 @@
+{
+ "bpm": 120,
+ "sample_rate": 44100,
+ "duracion_video_s": 40.0,
+ "musica": {
+  "archivo": "/home/claude/feed-alerts/videos/prev/serie3/cap2/musica_cap.wav",
+  "t": 0.0,
+  "gain_db": 0.0,
+  "fade_out_s": 0.05
+ },
+ "sfx": [
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/viento_frio.wav",
+   "t": 0.0,
+   "gain_db": -11
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 3.1,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/murmullo.wav",
+   "t": 3.2,
+   "gain_db": -16
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/pop_sorpresa.wav",
+   "t": 4.4,
+   "gain_db": -15
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/risitas.wav",
+   "t": 5.2,
+   "gain_db": -15
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/pop_sorpresa.wav",
+   "t": 6.2,
+   "gain_db": -15
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 9.5,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/temblor.wav",
+   "t": 10.0,
+   "gain_db": -10
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 12.7,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/corte_stinger.wav",
+   "t": 12.8,
+   "gain_db": -8
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/pop_sorpresa.wav",
+   "t": 14.3,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 16.7,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/ping_radar.wav",
+   "t": 17.0,
+   "gain_db": -9
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/ping_radar.wav",
+   "t": 20.0,
+   "gain_db": -9
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/riser.wav",
+   "t": 22.8,
+   "gain_db": -10
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/ping_radar.wav",
+   "t": 23.8,
+   "gain_db": -6
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 27.5,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/ta_dan.wav",
+   "t": 27.6,
+   "gain_db": -5
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/gasp_multitud.wav",
+   "t": 28.3,
+   "gain_db": -11
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 31.5,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/pop_sorpresa.wav",
+   "t": 32.6,
+   "gain_db": -11
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/whoosh_corto.wav",
+   "t": 34.7,
+   "gain_db": -12
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/riser_oscuro.wav",
+   "t": 35.1,
+   "gain_db": -10
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/viento_frio.wav",
+   "t": 35.5,
+   "gain_db": -10
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/golpe_tension.wav",
+   "t": 36.8,
+   "gain_db": -5
+  },
+  {
+   "archivo": "/home/claude/feed-alerts/videos/prev/piloto/sonido/sfx/golpe_tension.wav",
+   "t": 38.5,
+   "gain_db": -3
+  }
+ ],
+ "ducking": {
+  "musica_db": -9,
+  "sfx_db": -3,
+  "attack_ms": 80,
+  "release_ms": 400,
+  "hold_ms": 150
+ }
+}

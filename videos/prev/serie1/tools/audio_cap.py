@@ -2,14 +2,15 @@
 """Audio final de un capitulo: musica + SFX en los cortes + voz_sync (ducking, -16 LUFS) via piloto/sonido/mezclar.py.
 Uso: python3 audio_cap.py N -> capN/capN_audio.wav"""
 import sys, os, json, subprocess
-N = int(sys.argv[1]); H = os.path.dirname(os.path.abspath(__file__)); D = os.path.abspath(f'{H}/../cap{N}')
+N = int(sys.argv[1]); S = int(os.environ.get('SERIE', '1')); H = os.path.dirname(os.path.abspath(__file__)); D = os.path.abspath(f'{H}/../../serie{S}/cap{N}')
+fp = lambda *c: next((p for p in c if os.path.exists(p)), c[0])
 SND = os.path.abspath(f'{H}/../../piloto/sonido')
-G = json.load(open(f'{D}/guion.json' if N < 4 else f'{D}/guion/guion.json', encoding='utf8')); sh = G['shots']; DUR = float(G.get('duracion_s', 42))
+G = json.load(open(fp(f'{D}/guion.json', f'{D}/guion/guion.json'), encoding='utf8')); sh = G['shots']; DUR = float(G.get('duracion_s', 42))
 S = lambda f, t, g: {'archivo': f'{SND}/sfx/{f}.wav', 't': round(t, 2), 'gain_db': g}
 # musica: la de 42 s del piloto, recortada a DUR con fade-out
 subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', f'{SND}/musica.wav', '-t', str(DUR), '-af', f'afade=t=out:st={DUR - 0.5:.2f}:d=0.50', '-ar', '44100', '-c:a', 'pcm_s16le', f'{D}/musica_cap.wav'], check=True)
 t0s = [float(s.get('t0', s.get('inicio'))) for s in sh]
-amb = {2: 'viento_frio', 3: 'viento_frio', 4: 'viento_frio', 5: 'pasos_nieve'}[N]
+amb = 'pasos_nieve' if (S == 1 and N == 5) else 'viento_frio'
 sfx = [S(amb, 0.0, -11), S(amb, DUR - 4.5, -10)]
 for i, t in enumerate(t0s):
     if i: sfx.append(S('whoosh_corto', t - .1, -12))

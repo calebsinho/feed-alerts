@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>Serie 3 Cap 2 - Fiesta</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+
+
+let disco=[];
+await makeCap({n:2, preset:'noche', dust:.5, frasco:['#3a2a1a','#d7a860'], aura:[0xff5bd1,0x5bd1ff,0xb7ff5b], heroAura:0xffd966,
+  trio:['presumido1','presumido2','presumido3'], extras:[['presumido4',-3.4,-3.2,.5],['presumido5',3.6,-3.8,-.4],['vecina',-1.2,-5.0,.2],['carpintero',1.8,-5.6,-.2]],
+  set:{zc:-50, hero:[0,-50], stations:[[-1.9,-1.4],[1.9,-1.8],[0,1.5]], camD:5.6, camH:1.35},
+  endCard:[['a','PARTE'],['n','3'],['b','MAÑANA']],
+  producto:{marca:'WOOD', nombre:'Wood Pour Homme EDT 30 ml', tienda:'Rouge', ahora:44765, antes:127900, pct:65, busqueda:'wood pour homme'},
+  look: c=>{ c.S.setPreset('noche'); c.S.sun.intensity=.2; c.scene.fog.color.set(0x140a24); c.scene.fog.density=.012; c.grade.uniforms.t.value.set(1.1,.96,1.14); c.bloomP.strength=.55; c.renderer.toneMappingExposure=1.05; },
+  buildSet:(c,T)=>{ const s=c.scene;
+    box(s,0,-.05,-52,16,.1,14,0x1a1230,{rough:.3,metal:.2}); box(s,0,3,-58.5,16,6,.3,0x110a22);
+    [[-3,0xff2fd2],[0,0x2fd2ff],[3,0xb7ff2f]].forEach(([x,col])=>{ for(let i=0;i<5;i++) box(s,x+(i-2)*.5,.02,-50,.4,.02,.4,0,{emissive:col}); });
+    box(s,-6.5,1.2,-56.5,1.6,2.4,1.2,0x15151a); box(s,6.5,1.2,-56.5,1.6,2.4,1.2,0x15151a); box(s,0,1.0,-57.4,4,1.0,1.0,0x20202a); box(s,0,1.55,-57.4,3.6,.06,.7,0,{emissive:0xff2fd2});
+    const ball=new THREE.Mesh(new THREE.SphereGeometry(.55,16,12),new THREE.MeshStandardMaterial({color:0xdddddd,metalness:1,roughness:.15})); ball.position.set(0,4.4,-52); s.add(ball); box(s,0,5.5,-52,.04,2,.04,0x555555);
+    disco=[0xff2fd2,0x2fd2ff,0xb7ff2f,0xffa12f].map((col,i)=>light(s,col,9,0,3.2,-52,16)); window.__disco=disco;
+    for(let i=0;i<10;i++) box(s,-7+i*1.55,5.0,-58.2,.9,.14,.14,0,{emissive:[0xff2fd2,0x2fd2ff,0xb7ff2f][i%3]});
+    box(s,0,-.1,-45,40,.08,30,0x0b0816,{noShadow:true}); },
+  post:(t,c)=>{ (window.__disco||[]).forEach((l,i)=>{ const a=t*1.2+i*1.6; l.position.set(Math.cos(a)*3.5,3.0,-52+Math.sin(a)*3.0); }); } });
+</script>

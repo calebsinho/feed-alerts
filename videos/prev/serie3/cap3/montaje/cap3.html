@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>Serie 3 Cap 3 - Oficina</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+
+
+await makeCap({n:3, preset:'dia', dust:0, frasco:['#1c1c22','#d44a4a'], aura:[0x9ad0ff,0xffe08a,0xff9ad0], heroAura:0xffd966,
+  trio:['doctor','policia','cocinero'], extras:[['ejecutivo',-3.6,-4.4,.3],['vecina',3.8,-4.8,-.3]],
+  set:{zc:-50, hero:[0,-50], stations:[[-1.7,-1.2],[1.7,-1.6],[0,1.4]], camD:5.4, camH:1.35},
+  endCard:[['a','PARTE'],['n','4'],['b','MAÑANA']],
+  producto:{marca:'DIESEL', nombre:'D by Diesel EDT 100 ml', tienda:'Rouge', ahora:88375, antes:252500, pct:65, busqueda:'diesel perfume d'},
+  look: c=>{ c.S.setPreset('dia'); c.S.sun.intensity=2.2; c.scene.fog.color.set(0xdde6ee); c.scene.fog.density=.003; c.grade.uniforms.t.value.set(1.0,1.02,1.06); c.bloomP.strength=.18; c.renderer.toneMappingExposure=1.0; },
+  buildSet:(c,T)=>{ const s=c.scene;
+    box(s,0,-.05,-53,16,.1,14,0x9aa1a8); box(s,0,2.6,-60,16,5.2,.3,0xe8edf2); box(s,0,2.2,-59.8,12,2.4,.06,0xbfdcf5,{emissive:0xa9cdea});
+    [-5,-2.5,2.5,5].forEach((x,i)=>{ box(s,x,.38,-55.6,2.0,.76,.9,0x7a5a3a); box(s,x,1.05,-55.9,.9,.55,.06,0x111418); box(s,x,1.05,-55.86,.78,.43,.02,0,{emissive:0x8fd0ff}); });
+    [-6.5,6.5].forEach(x=>{ box(s,x,.4,-54,.8,.8,.8,0x6b4a2a); box(s,x,1.1,-54,.6,.7,.6,0x2e8b3e); });
+    box(s,-7.7,1.6,-52,.2,3.2,12,0xdfe4e9); box(s,7.7,1.6,-52,.2,3.2,12,0xdfe4e9);
+    box(s,0,2.45,-58.2,3.2,.7,.1,0x20242b); box(s,0,2.45,-58.14,2.8,.5,.02,0,{emissive:0xffffff});
+    box(s,0,-.1,-45,40,.08,30,0x6f757c,{noShadow:true}); } });
+</script>
