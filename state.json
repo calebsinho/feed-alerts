@@ -979,14 +979,42 @@
    "usd": 8.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172301",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "18Y 盲盒Blind Box Knit Cap",
+   "link": "https://yolo66.x.yupoo.com/albums/268362717?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "下架 KH1199 男款长袖 XS-XL 70",
+   "link": "https://adidas666888.x.yupoo.com/albums/207094457?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7831921944": 1798357610.1433523,
-  "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1798357610.1433523,
   "item:weidian:7526902695": 1798359017.3211508,
   "txt:chrome hearts bracelet|price$8": 1798359017.3211508,
   "item:weidian:7745648768": 1798360136.5876477,
@@ -1046,7 +1074,11 @@
   "item:weidian:7852518671": 1798360358.1824977,
   "txt:adidas originals handball spezial moral training shoes|price15$": 1798360358.1824977,
   "item:weidian:7917152539": 1798360819.9344907,
-  "txt:ralph lauren essentials|price8$": 1798360819.9344907
+  "txt:ralph lauren essentials|price8$": 1798360819.9344907,
+  "item:weidian:7844498247": 1798361419.4147265,
+  "txt:repshub  repshub official store product nike running jackets pants coat hoodie offer price 10 usfans link kakobuy link oopbuy li|repshubofficialstoreproductnikerunningjacketspantscoathoodie": 1798361419.4147265,
+  "txt:18y 盲盒blind box knit cap|18yblindboxknitcapfactoryspecialofferpromotion": 1798361419.4147265,
+  "txt:下架 kh1199 男款长袖 xs xl 70|kh1199xsxl70": 1798361419.4147265
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -1057,7 +1089,7 @@
      "大跳水特价区（处理结束随时更新下架）"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "206445671",
     "179977338",
@@ -1617,7 +1649,7 @@
      "On Sale"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "268265625",
     "268265617",
@@ -2205,7 +2237,7 @@
      "热卖款与特价"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "262936171",
     "262935942",
@@ -2387,7 +2419,7 @@
      "Big 2026 Discount for thanks"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "215950135",
     "215950152",
@@ -2808,7 +2840,7 @@
      "🔥🔥ON SALE!!🔥🔥"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "205622926",
     "120630597",
@@ -3644,7 +3676,7 @@
      "🔥SALE"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "251009503",
     "251009488",
@@ -4278,7 +4310,7 @@
      "50% off"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "220548812",
     "220548763",
@@ -4429,7 +4461,7 @@
      "New Release 15TH (10% OFF)"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "224931968",
     "266900297",
@@ -7113,7 +7145,7 @@
      "🔥🔥🔥HOT SALES PRODUCTS"
     ]
    ],
-   "cats_at": 1798275032.7755744,
+   "cats_at": 1798361438.914416,
    "seen": [
     "267986618",
     "267986604",
@@ -7536,7 +7568,7 @@
      "Discount(Won't Restock if sold out)"
     ]
    ],
-   "cats_at": 1798275032.7755744,
+   "cats_at": 1798361438.914416,
    "seen": [
     "250813194",
     "198289561",
@@ -10557,6 +10589,7 @@
    ],
    "cats_at": 1798307438.550011,
    "seen": [
+    "207094457",
     "221708645",
     "197055118",
     "213747312",
@@ -10676,7 +10709,6 @@
     "187179197",
     "161821963",
     "118955176",
-    "107263717",
     "4392729",
     "4392728",
     "4392727",
@@ -10776,6 +10808,7 @@
     "242675823",
     "241750403",
     "241750324",
+    "107263717",
     "253601201",
     "138635519",
     "138635532",
@@ -38407,6 +38440,7 @@
    ],
    "cats_at": 1798308734.467366,
    "seen": [
+    "268362717",
     "268101332",
     "268101272",
     "268101174",
@@ -38526,7 +38560,6 @@
     "258914256",
     "258914229",
     "258914220",
-    "258914199",
     "266972260",
     "266972164",
     "266971995",
@@ -38568,6 +38601,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914199",
     "258913602",
     "258913587",
     "258913578",
@@ -38784,7 +38818,7 @@
      "》Ties SALE"
     ]
    ],
-   "cats_at": 1798274454.2899818,
+   "cats_at": 1798361438.914416,
    "seen": [
     "266381178",
     "266381114",
@@ -40852,7 +40886,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 193,
+ "yupoo_cursor": 102,
  "tandas": {
   "new balance sports shoes": [
    {
@@ -40861,6 +40895,15 @@
     "lo": 9060,
     "hi": 9060,
     "src": null
+   }
+  ],
+  "下架 kh1199 男款长袖 xs-xl": [
+   {
+    "start": 1798361419.4147265,
+    "first": "70",
+    "lo": null,
+    "hi": null,
+    "src": "adidas666888|下架断码不补货（可以接订单）"
    }
   ]
  },
@@ -41757,7 +41800,10 @@
     "USFANS_OOPBUY_LITBUY/172285",
     "USFANS_OOPBUY_LITBUY/172288",
     "USFANS_OOPBUY_LITBUY/172289",
-    "USFANS_OOPBUY_LITBUY/172293"
+    "USFANS_OOPBUY_LITBUY/172293",
+    "USFANS_OOPBUY_LITBUY/172297",
+    "USFANS_OOPBUY_LITBUY/172301",
+    "USFANS_OOPBUY_LITBUY/172302"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157091",
@@ -41765,7 +41811,11 @@
     "CNFans_Official_Channel/157097",
     "CNFans_Official_Channel/157098",
     "CNFans_Official_Channel/157101",
-    "CNFans_Official_Channel/157102"
+    "CNFans_Official_Channel/157102",
+    "CNFans_Official_Channel/157106",
+    "CNFans_Official_Channel/157110",
+    "CNFans_Official_Channel/157114",
+    "CNFans_Official_Channel/157115"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44275",
@@ -41955,7 +42005,8 @@
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39200",
-    "enlaces_hacoo/39206"
+    "enlaces_hacoo/39206",
+    "enlaces_hacoo/39212"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -42062,7 +42113,8 @@
     "hacooi/4822",
     "hacooi/4823",
     "hacooi/4824",
-    "hacooi/4825"
+    "hacooi/4825",
+    "hacooi/4826"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/383490",
@@ -42129,6 +42181,12 @@
     "allchinabuyfinds/259764",
     "allchinabuyfinds/259765",
     "allchinabuyfinds/259766"
+   ],
+   "yupoo:yolo66": [
+    "yupoo:yolo66:268362717"
+   ],
+   "yupoo:adidas666888": [
+    "yupoo:adidas666888:207094457"
    ]
   },
   "sent": [
@@ -42157,7 +42215,9 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "yupoo:yolo66",
+   "yupoo:adidas666888"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -42190,7 +42250,8 @@
    "yupoo:jm8888",
    "yupoo:alishop88",
    "yupoo:rainbowreps",
-   "tg:pandabuyfind"
+   "tg:pandabuyfind",
+   "tg:hacooi"
   ]
  }
 }
