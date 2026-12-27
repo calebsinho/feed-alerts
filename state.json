@@ -659,6 +659,16 @@
    "usd": 16.2,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton/Dior/SL/Saint Laurent/MC/Moncler Sweater Jumper Pullover Cardigan Polo neck Crewneck sweater",
+   "link": "https://t.me/hoobuyfindsw/820455",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -679,7 +689,9 @@
   "item:weidian:7937460108": 1798356639.0453038,
   "txt:article  article chrome hearts belts 40 styles price 8 86 litbuy link acbuy link kakoduy link usfans link hipobuy link lovegobuy|price8.86$": 1798356639.0453038,
   "item:weidian:7937468054": 1798356639.0453038,
-  "txt:article  article chrome hearts dior ralph lauren stone island hoodie top 1 1 top quality price 16 2 litbuy link acbuy link kakod|price$16.2": 1798356639.0453038
+  "txt:article  article chrome hearts dior ralph lauren stone island hoodie top 1 1 top quality price 16 2 litbuy link acbuy link kakod|price$16.2": 1798356639.0453038,
+  "item:weidian:7467900509": 1798357217.9828374,
+  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|price$20": 1798357217.9828374
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -18602,6 +18614,7 @@
     "261057379",
     "261055712",
     "142158084",
+    "268357470",
     "268353875",
     "224231067",
     "268308277",
@@ -23148,6 +23161,23 @@
     "96587676",
     "96587568",
     "96587557",
+    "268357904",
+    "268357875",
+    "268357849",
+    "268357817",
+    "268357786",
+    "268357747",
+    "268357711",
+    "268357675",
+    "268357656",
+    "268357616",
+    "268357589",
+    "268356678",
+    "268356640",
+    "268356618",
+    "268356590",
+    "268356559",
+    "268356544",
     "268355708",
     "268355677",
     "268355646",
@@ -40424,7 +40454,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 88,
+ "yupoo_cursor": 186,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -41228,7 +41258,8 @@
     "hacoouk/220845",
     "hacoouk/220855",
     "hacoouk/220865",
-    "hacoouk/220875"
+    "hacoouk/220875",
+    "hacoouk/220885"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -41412,7 +41443,8 @@
    ],
    "yupoo:eskp": [
     "yupoo:eskp:224231067",
-    "yupoo:eskp:268353875"
+    "yupoo:eskp:268353875",
+    "yupoo:eskp:268357470"
    ],
    "yupoo:jm8888": [
     "yupoo:jm8888:268355535",
@@ -41420,7 +41452,17 @@
     "yupoo:jm8888:268355613",
     "yupoo:jm8888:268355646",
     "yupoo:jm8888:268355677",
-    "yupoo:jm8888:268355708"
+    "yupoo:jm8888:268355708",
+    "yupoo:jm8888:268356544",
+    "yupoo:jm8888:268356559",
+    "yupoo:jm8888:268356590",
+    "yupoo:jm8888:268356618",
+    "yupoo:jm8888:268356640",
+    "yupoo:jm8888:268356678",
+    "yupoo:jm8888:268357589",
+    "yupoo:jm8888:268357616",
+    "yupoo:jm8888:268357656",
+    "yupoo:jm8888:268357675"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/346194",
@@ -41507,7 +41549,8 @@
    "tg:repcn",
    "tg:oopbuysheets",
    "tg:pandabuyvip",
-   "tg:kakobuy_officials"
+   "tg:kakobuy_officials",
+   "yupoo:jm8888"
   ]
  }
 }
