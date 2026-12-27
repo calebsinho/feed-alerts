@@ -1649,14 +1649,22 @@
    "usd": 15.69,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172322",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7689101141": 1798365622.2030897,
-  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798365622.2030897,
   "item:weidian:7519241301": 1798366216.057574,
   "txt:gallery dept sweater|price$10": 1798366216.057574,
   "item:weidian:7509849339": 1798366216.057574,
@@ -1677,7 +1685,9 @@
   "txt:top quality goyard wallet card pack storage bag travel bag 40styles|topqualitygoyardwalletcardpackstoragebagtravelbag40styles6$l": 1798367618.7587204,
   "txt:ralph lauren hoodie zip hoodie pants sweater v neck sweater zip sweater full zip sweater set|ralphlaurenhoodieziphoodiepantssweatervnecksweaterzipsweater": 1798367618.7587204,
   "txt:moncler maglione tricot hooded down cardigan gilet barant vest ghany cp company parajumpers pjs dior oblique coat paneled jacket outerwear sweatshirts|monclermaglionetricothoodeddowncardigangiletbarantvestghanyc": 1798367618.7587204,
-  "txt:diesel lv gucci burberry dior lacoste goyard bag|price14.66€": 1798368017.7802637
+  "txt:diesel lv gucci burberry dior lacoste goyard bag|price14.66€": 1798368017.7802637,
+  "item:weidian:7851774201": 1798369227.398396,
+  "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798369227.398396
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -2571,16 +2581,8 @@
     "268372300",
     "268372218",
     "268372079",
-    "268371933",
-    "268371842",
-    "268371769",
-    "268371697",
-    "268371479",
-    "268371264",
     "268371052",
     "268370780",
-    "268370572",
-    "268370287",
     "268369651",
     "268369297",
     "268369066",
@@ -2672,6 +2674,14 @@
     "261199343",
     "261198943",
     "261198695",
+    "268371933",
+    "268371842",
+    "268371769",
+    "268371697",
+    "268371479",
+    "268371264",
+    "268370572",
+    "268370287",
     "261198482",
     "261195661",
     "261195411",
@@ -41541,7 +41551,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 1,
+ "yupoo_cursor": 130,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42535,7 +42545,12 @@
     "USFANS_OOPBUY_LITBUY/172293",
     "USFANS_OOPBUY_LITBUY/172297",
     "USFANS_OOPBUY_LITBUY/172301",
-    "USFANS_OOPBUY_LITBUY/172302"
+    "USFANS_OOPBUY_LITBUY/172302",
+    "USFANS_OOPBUY_LITBUY/172306",
+    "USFANS_OOPBUY_LITBUY/172311",
+    "USFANS_OOPBUY_LITBUY/172314",
+    "USFANS_OOPBUY_LITBUY/172319",
+    "USFANS_OOPBUY_LITBUY/172322"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157091",
@@ -42547,7 +42562,12 @@
     "CNFans_Official_Channel/157106",
     "CNFans_Official_Channel/157110",
     "CNFans_Official_Channel/157114",
-    "CNFans_Official_Channel/157115"
+    "CNFans_Official_Channel/157115",
+    "CNFans_Official_Channel/157119",
+    "CNFans_Official_Channel/157124",
+    "CNFans_Official_Channel/157127",
+    "CNFans_Official_Channel/157132",
+    "CNFans_Official_Channel/157135"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44275",
@@ -42816,7 +42836,8 @@
     "enlaces_hacoo/39235",
     "enlaces_hacoo/39242",
     "enlaces_hacoo/39249",
-    "enlaces_hacoo/39253"
+    "enlaces_hacoo/39253",
+    "enlaces_hacoo/39257"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -43019,7 +43040,13 @@
     "HappycnfansABC/1816116",
     "HappycnfansABC/1816117",
     "HappycnfansABC/1816118",
-    "HappycnfansABC/1816119"
+    "HappycnfansABC/1816119",
+    "HappycnfansABC/1816136",
+    "HappycnfansABC/1816140",
+    "HappycnfansABC/1816144",
+    "HappycnfansABC/1816148",
+    "HappycnfansABC/1816149",
+    "HappycnfansABC/1816153"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112894",
@@ -43356,6 +43383,9 @@
     "Cnfansofficial/201719",
     "Cnfansofficial/201723",
     "Cnfansofficial/201726"
+   ],
+   "tg:hacoolinkssesp": [
+    "hacoolinkssesp/8094"
    ]
   },
   "sent": [
@@ -43440,7 +43470,8 @@
    "tg:pandabuy_buy_finds_italia",
    "tg:hoobuy_buy_top_finds",
    "yupoo:13434602055",
-   "yupoo:summer-original"
+   "yupoo:summer-original",
+   "tg:happycnfansabc"
   ]
  }
 }
