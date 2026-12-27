@@ -1299,6 +1299,66 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77290",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.68,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77291",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.15,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77302",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77303",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77305",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77307",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1406,7 +1466,19 @@
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798362621.4076412,
   "item:weidian:7937543988": 1798362621.4076412,
   "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798362621.4076412,
-  "txt:15y 盲盒blind box baseball cap|15yblindboxbaseballcapfactoryspecialofferpromotion": 1798362621.4076412
+  "txt:15y 盲盒blind box baseball cap|15yblindboxbaseballcapfactoryspecialofferpromotion": 1798362621.4076412,
+  "item:weidian:7889597064": 1798362901.3804395,
+  "txt:articolo|price$10.68": 1798362901.3804395,
+  "item:weidian:7878359422": 1798362901.3804395,
+  "txt:articolo|price$9.15": 1798362901.3804395,
+  "item:weidian:7928837333": 1798362901.3804395,
+  "txt:articolo|price$9": 1798362901.3804395,
+  "item:weidian:7932099810": 1798362901.3804395,
+  "txt:articolo|price$8": 1798362901.3804395,
+  "item:weidian:7932096400": 1798362901.3804395,
+  "txt:articolo|price$15": 1798362901.3804395,
+  "item:weidian:7932141318": 1798362901.3804395,
+  "txt:articolo|price$11": 1798362901.3804395
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -20474,6 +20546,23 @@
     "147608904",
     "147608727",
     "147608534",
+    "268365549",
+    "268365479",
+    "268365446",
+    "268365399",
+    "268365356",
+    "268365294",
+    "268365255",
+    "268365204",
+    "268365172",
+    "268365132",
+    "268365105",
+    "268365057",
+    "268365018",
+    "268364986",
+    "268364963",
+    "268364850",
+    "268364812",
     "268364769",
     "268364692",
     "268364633",
@@ -20750,24 +20839,7 @@
     "266756770",
     "266756669",
     "266755930",
-    "266755855",
-    "266755760",
-    "266755703",
-    "266755464",
-    "266755341",
-    "266755285",
-    "266755221",
-    "266755047",
-    "266754343",
-    "266754258",
-    "266754166",
-    "266754108",
-    "266754021",
-    "266753982",
-    "266753933",
-    "266753827",
-    "266753757",
-    "266753641"
+    "266755855"
    ],
    "cats_done": [
     "SALE 特价区"
@@ -41221,7 +41293,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 68,
+ "yupoo_cursor": 220,
  "tandas": {
   "下架 kh1199 男款长袖 xs-xl": [
    {
@@ -42410,7 +42482,8 @@
     "enlaces_hacoo/39200",
     "enlaces_hacoo/39206",
     "enlaces_hacoo/39212",
-    "enlaces_hacoo/39220"
+    "enlaces_hacoo/39220",
+    "enlaces_hacoo/39228"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -42629,7 +42702,15 @@
     "yupoo:funny1:268364572",
     "yupoo:funny1:268364633",
     "yupoo:funny1:268364692",
-    "yupoo:funny1:268364769"
+    "yupoo:funny1:268364769",
+    "yupoo:funny1:268364812",
+    "yupoo:funny1:268364850",
+    "yupoo:funny1:268364963",
+    "yupoo:funny1:268364986",
+    "yupoo:funny1:268365018",
+    "yupoo:funny1:268365057",
+    "yupoo:funny1:268365105",
+    "yupoo:funny1:268365132"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86933",
@@ -42663,14 +42744,26 @@
     "PandaBuy_buy_finds_italia/1312141",
     "PandaBuy_buy_finds_italia/1312142",
     "PandaBuy_buy_finds_italia/1312148",
-    "PandaBuy_buy_finds_italia/1312149"
+    "PandaBuy_buy_finds_italia/1312149",
+    "PandaBuy_buy_finds_italia/1312152",
+    "PandaBuy_buy_finds_italia/1312158",
+    "PandaBuy_buy_finds_italia/1312159",
+    "PandaBuy_buy_finds_italia/1312165",
+    "PandaBuy_buy_finds_italia/1312166"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1299163",
     "HOOBUY_BUY_TOP_FINDS/1299164",
     "HOOBUY_BUY_TOP_FINDS/1299170",
     "HOOBUY_BUY_TOP_FINDS/1299171",
-    "HOOBUY_BUY_TOP_FINDS/1299177"
+    "HOOBUY_BUY_TOP_FINDS/1299177",
+    "HOOBUY_BUY_TOP_FINDS/1299183",
+    "HOOBUY_BUY_TOP_FINDS/1299189",
+    "HOOBUY_BUY_TOP_FINDS/1299190",
+    "HOOBUY_BUY_TOP_FINDS/1299191",
+    "HOOBUY_BUY_TOP_FINDS/1299192",
+    "HOOBUY_BUY_TOP_FINDS/1299199",
+    "HOOBUY_BUY_TOP_FINDS/1299200"
    ],
    "tg:pelefinds": [
     "pelefinds/4917",
@@ -42721,10 +42814,33 @@
     "cnfans_findsss/89236",
     "cnfans_findsss/89237",
     "cnfans_findsss/89238",
-    "cnfans_findsss/89242"
+    "cnfans_findsss/89242",
+    "cnfans_findsss/89246",
+    "cnfans_findsss/89247",
+    "cnfans_findsss/89248",
+    "cnfans_findsss/89249"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:268364900"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/77288",
+    "tiagoxfinds/77289",
+    "tiagoxfinds/77290",
+    "tiagoxfinds/77291",
+    "tiagoxfinds/77292",
+    "tiagoxfinds/77293",
+    "tiagoxfinds/77294",
+    "tiagoxfinds/77295",
+    "tiagoxfinds/77299",
+    "tiagoxfinds/77300",
+    "tiagoxfinds/77301",
+    "tiagoxfinds/77302",
+    "tiagoxfinds/77303",
+    "tiagoxfinds/77304",
+    "tiagoxfinds/77305",
+    "tiagoxfinds/77306",
+    "tiagoxfinds/77307"
    ]
   },
   "sent": [
@@ -42761,7 +42877,8 @@
    "tg:cnfansfindsforyouu",
    "tg:pandaxhoobuy",
    "tg:usfans",
-   "tg:repfound"
+   "tg:repfound",
+   "tg:tiagoxfinds"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -42798,7 +42915,8 @@
    "tg:hacooi",
    "tg:goodrepsfinds",
    "tg:modernluxury1",
-   "tg:agtfind"
+   "tg:agtfind",
+   "yupoo:funny1"
   ]
  }
 }
