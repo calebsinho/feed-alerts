@@ -83,10 +83,11 @@ let G=null;
 const L=(a,b,t)=>a+(b-a)*Math.max(0,Math.min(1,t)),E=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
 const ST=[['room',0,34],['store',20,34],['room',34,46],['sofi',46,52],['dil',52,60]];
 function show(id,v){$(id).style.opacity=v}
-function setCap(t){const sh=G.shots;let c='';for(const s of sh){if(t>=s.t0&&t<s.t1){const parts=s.narracion.split(/(?<=[.!?…:])\s+/).filter(Boolean);const tot=parts.reduce((a,p)=>a+p.length,0);let acc=s.t0;const dur=s.t1-s.t0;for(const p of parts){const d=dur*p.length/tot;if(t>=acc&&t<acc+d){const w=p.replace(/[.]+$/,'').split(' ');const k=Math.floor((t-acc)/d*w.length);c=w.map((x,i)=>i===k?`<em>${x}</em>`:x).join(' ');break}acc+=d}}}
- $('cap').innerHTML=c}
+function setCap(t){let c='';const C=CUE.chunks;for(let i=0;i<C.length;i++){const k=C[i],nx=C[i+1];const end=Math.min(nx?nx.t0:k.t1+1,k.t1+.6);if(t>=k.t0-.05&&t<end){const w=k.text.replace(/[.¿?:]+/g,'').replace(/\.\.\./g,'').split(' ').filter(Boolean);const f=Math.max(0,Math.min(.999,(t-k.t0)/Math.max(.3,k.t1-k.t0)));const j=Math.floor(f*w.length);c=w.map((x,q)=>q===j?`<em>${x}</em>`:x).join(' ');break}}$('cap').innerHTML=c}
 function hud(d,m,g,red){$('hd').textContent=d;$('hm').textContent='$'+m.toLocaleString('es-AR');$('hg').textContent=Math.round(g)+'%';$('hgb').style.width=g+'%';$('hgb').style.background=g<50?'#e44':'#4d9'}
-window.setT=function(t){
+let CUE=null;
+function warp(v){const A=CUE.anclas;for(let i=0;i<A.length-1;i++){const[d0,v0]=A[i],[d1,v1]=A[i+1];if(v<=v1||i===A.length-2)return d0+(d1-d0)*Math.max(0,(v-v0)/(v1-v0))}return A[A.length-1][0]}
+window.setT=function(V){const t=warp(V);
  // scenes
  const room=t<20||(t>=34&&t<46),store=t>=20&&t<34;
  show('room',room?1:0);show('store',store?1:0);show('sofi',t>=46&&t<52?1:0);show('dil',t>=52?1:0);
@@ -125,7 +126,7 @@ window.setT=function(t){
  $('s1').style.opacity=t>=48?1:0;
  // hearts
  $('hearts').innerHTML=t>=54?[...Array(6)].map((_,i)=>`<div style="position:absolute;left:${60+i*70}px;top:${600+Math.sin(t*2+i)*20-((t*40+i*60)%200)}px;font-size:26px">${i%2?'💙':'❤️'}</div>`).join(''):'';
- setCap(t);
+ setCap(V);
 };
-fetch('../guion.json').then(r=>r.json()).then(j=>{G=j;window.DURATION=j.duracion_s;window.DONE=1;window.setT(0)});
+fetch('../cue.json').then(r=>r.json()).then(j=>{CUE=j;window.DURATION=j.dur;window.DONE=1;window.setT(0)});
 </script></body></html>

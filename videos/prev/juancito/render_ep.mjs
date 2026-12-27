@@ -19,7 +19,7 @@ for (const n of eps) {
   for (let i = 0; i < N; i++) { await page.evaluate((t) => window.setT(t), i / FPS); await page.screenshot({ path: path.join(frames, `f${String(i).padStart(4, "0")}.jpg`), type: "jpeg", quality: 93 }); if (i % 90 === 0) console.log(`ep${n} ${i}/${N}`); }
   await page.close();
   const audio = path.join(root, `prev/juancito/ep${n}/ep${n}_audio.wav`), out = path.join(root, `juancito_ep${n}_${W}.mp4`), hasA = fs.existsSync(audio);
-  execFileSync("ffmpeg", ["-y", "-framerate", String(FPS), "-i", path.join(frames, "f%04d.jpg"), ...(hasA ? ["-i", audio] : []), "-vf", "format=yuv420p", "-c:v", "libx264", "-crf", "17", "-preset", "medium", ...(hasA ? ["-c:a", "aac", "-b:a", "192k", "-shortest"] : []), "-movflags", "+faststart", out], { stdio: "inherit" });
+  execFileSync("ffmpeg", ["-y", "-framerate", String(FPS), "-i", path.join(frames, "f%04d.jpg"), ...(hasA ? ["-i", audio] : []), "-vf", "format=yuv420p", "-c:v", "libx264", "-crf", "17", "-preset", "medium", ...(hasA ? ["-c:a", "aac", "-b:a", "192k"] : []), "-movflags", "+faststart", out], { stdio: "inherit" });
   console.log("listo ->", out, hasA ? "(con voz)" : "(SIN voz todavia)");
 }
 await browser.close(); server.close();
