@@ -2249,19 +2249,82 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gucci/Dior Bag",
+   "link": "https://t.me/CnFansFindsForYouu/86933",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.32,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler Beanie",
+   "link": "https://t.me/CnFansFindsForYouu/86937",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.58,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gucci/Louis Vuitton/Lacoste Bag",
+   "link": "https://t.me/CnFansFindsForYouu/86938",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.58,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cartier Sunglasses",
+   "link": "https://t.me/CnFansFindsForYouu/86940",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.26,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Prada/Goyard/Coach ID Badge Holders",
+   "link": "https://t.me/CnFansFindsForYouu/86941",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.89,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton Bag",
+   "link": "https://t.me/CnFansFindsForYouu/86942",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIRI/Gucci/Hermes/LV Louis Vuitton/ARCTERYX/Levi's/Lacoste/ARMAN/SUP Supreme belt",
+   "link": "https://t.me/daubuyfinds/139701",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.66,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7827833574": 1798377617.7961345,
-  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798377617.7961345,
-  "item:weidian:7893538529": 1798378219.394843,
-  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|louisvuittondiorslsaintlaurentmcmonclersweaterjumperpullover": 1798378219.394843,
-  "item:weidian:7703490614": 1798378219.394843,
-  "txt:nike x nocta tech fleece hoodie suits set|nikexnoctatechfleecehoodiesuitssetcssbuykakobuy13$highversio": 1798378219.394843,
-  "txt:28y 盲盒 blind box scarf 围巾|28yblindboxscarffactoryspecialofferpromotion": 1798378219.394843,
   "item:weidian:7851774201": 1798378815.8336535,
   "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798378815.8336535,
   "item:weidian:7742768254": 1798379418.155941,
@@ -2279,7 +2342,14 @@
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798380177.0952625,
   "item:weidian:7937543988": 1798380177.0952625,
   "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798380177.0952625,
-  "txt:17y 30y盲盒 blind box billfold card holder 钱包 卡包|17y30yblindboxbillfold,cardholderfactoryspecialofferpromotio": 1798381215.2580063
+  "txt:17y 30y盲盒 blind box billfold card holder 钱包 卡包|17y30yblindboxbillfold,cardholderfactoryspecialofferpromotio": 1798381215.2580063,
+  "txt:gucci dior bag|precio12.45€": 1798381819.5686336,
+  "txt:moncler beanie|precio6.15€": 1798381819.5686336,
+  "txt:gucci louis vuitton lacoste bag|precio6.15€": 1798381819.5686336,
+  "txt:cartier sunglasses|precio7.72€": 1798381819.5686336,
+  "txt:prada goyard coach id badge holders|precio4.57€": 1798381819.5686336,
+  "txt:louis vuitton bag|precio9.3€": 1798381819.5686336,
+  "txt:amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt|price8.09€": 1798381819.5686336
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -22640,6 +22710,8 @@
     "235967950",
     "235967880",
     "235967817",
+    "268390454",
+    "268389281",
     "268388369",
     "268386523",
     "268385161",
@@ -42307,7 +42379,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 45,
+ "yupoo_cursor": 157,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43623,7 +43695,8 @@
     "pandabuysng/5235",
     "pandabuysng/5238",
     "pandabuysng/5244",
-    "pandabuysng/5250"
+    "pandabuysng/5250",
+    "pandabuysng/5255"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268358131",
@@ -43963,7 +44036,8 @@
     "hipobuyfindsesp/112952",
     "hipobuyfindsesp/112953",
     "hipobuyfindsesp/112954",
-    "hipobuyfindsesp/112955"
+    "hipobuyfindsesp/112955",
+    "hipobuyfindsesp/112956"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -43978,7 +44052,8 @@
     "daubuyfinds/139687",
     "daubuyfinds/139688",
     "daubuyfinds/139694",
-    "daubuyfinds/139695"
+    "daubuyfinds/139695",
+    "daubuyfinds/139701"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -44476,7 +44551,8 @@
     "hacooeu/29022",
     "hacooeu/29023",
     "hacooeu/29024",
-    "hacooeu/29025"
+    "hacooeu/29025",
+    "hacooeu/29026"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
@@ -44553,7 +44629,9 @@
    "yupoo:hanfei001-011": [
     "yupoo:hanfei001-011:268385161",
     "yupoo:hanfei001-011:268386523",
-    "yupoo:hanfei001-011:268388369"
+    "yupoo:hanfei001-011:268388369",
+    "yupoo:hanfei001-011:268389281",
+    "yupoo:hanfei001-011:268390454"
    ],
    "tg:repreviews0": [
     "repreviews0/108851",
