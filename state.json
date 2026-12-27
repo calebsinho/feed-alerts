@@ -695,12 +695,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7482044470": 1798356017.827656,
-  "txt:ralph lauren lacoste hoodie suit|price$10.53": 1798356017.827656,
-  "item:weidian:7581335995": 1798356017.827656,
-  "txt:ralph lauren polo sweatshirt|price$11.30": 1798356017.827656,
-  "item:weidian:7482094106": 1798356017.827656,
-  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798356017.827656,
   "txt:ugg winter warm suede shoes fleece lined platform mules slippers snow boots lace up sneakers fuzzy fur trim indoor outdoor footwear|price13.53$": 1798356639.0453038,
   "txt:gallery dept paint splatter track pants hollywood ca logo t shirt short tee splatter wide leg jeans hoodie long sleeve t shirt jean jac|price9$": 1798356639.0453038,
   "txt:ua under armor bape bape x miami jersey dior prada burberry off white moncler nike stussy hellstar eyeball vlone chrome hearts|price7$": 1798356639.0453038,
@@ -7037,6 +7031,43 @@
     "212624869",
     "191779779",
     "193738362",
+    "265196257",
+    "265196129",
+    "264927549",
+    "265196263",
+    "264927544",
+    "264927546",
+    "264927543",
+    "264927539",
+    "264927537",
+    "265196128",
+    "264927534",
+    "264927532",
+    "264927552",
+    "264927526",
+    "264927525",
+    "264927564",
+    "265196125",
+    "264927561",
+    "265196121",
+    "264927579",
+    "264927572",
+    "264927583",
+    "264927569",
+    "265196287",
+    "265196283",
+    "265196289",
+    "265196285",
+    "265196270",
+    "265196274",
+    "265196264",
+    "265196278",
+    "264927506",
+    "264927521",
+    "264927522",
+    "264927592",
+    "264830113",
+    "264927562",
     "188664610",
     "233302857",
     "229721205",
@@ -7152,30 +7183,7 @@
     "267461034",
     "267845798",
     "267845782",
-    "267845788",
-    "267845856",
-    "267845770",
-    "267845767",
-    "267845758",
-    "267845754",
-    "267845744",
-    "267986595",
-    "267986537",
-    "267986534",
-    "267986543",
-    "267986533",
-    "267986532",
-    "267986588",
-    "267986581",
-    "267986541",
-    "267986530",
-    "267986591",
-    "267986584",
-    "267845842",
-    "267845824",
-    "267845890",
-    "267845886",
-    "267845877"
+    "267845788"
    ],
    "init": true,
    "cats_done": [
@@ -34237,6 +34245,7 @@
     "268276879",
     "268276871",
     "268276866",
+    "268360140",
     "268359546",
     "268358848",
     "268120130",
@@ -34373,8 +34382,7 @@
     "267851312",
     "267851205",
     "267048677",
-    "267048659",
-    "267048651"
+    "267048659"
    ],
    "cats_done": [
     "SALE",
@@ -40507,7 +40515,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 151,
+ "yupoo_cursor": 46,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -41558,7 +41566,8 @@
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268358131",
     "yupoo:tianjin-no1:268358848",
-    "yupoo:tianjin-no1:268359546"
+    "yupoo:tianjin-no1:268359546",
+    "yupoo:tianjin-no1:268360140"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/171303",
@@ -41591,6 +41600,27 @@
     "yupoo:lady-mia:267488962",
     "yupoo:lady-mia:267489226",
     "yupoo:lady-mia:267489388"
+   ],
+   "tg:enlaces_hacoo": [
+    "enlaces_hacoo/39200"
+   ],
+   "yupoo:rainbowreps": [
+    "yupoo:rainbowreps:264830113",
+    "yupoo:rainbowreps:264927506",
+    "yupoo:rainbowreps:264927521",
+    "yupoo:rainbowreps:264927522",
+    "yupoo:rainbowreps:264927525",
+    "yupoo:rainbowreps:264927526",
+    "yupoo:rainbowreps:264927532",
+    "yupoo:rainbowreps:264927534",
+    "yupoo:rainbowreps:264927537",
+    "yupoo:rainbowreps:264927539",
+    "yupoo:rainbowreps:264927543",
+    "yupoo:rainbowreps:264927544",
+    "yupoo:rainbowreps:264927546",
+    "yupoo:rainbowreps:264927549",
+    "yupoo:rainbowreps:264927552",
+    "yupoo:rainbowreps:264927561"
    ]
   },
   "sent": [
@@ -41644,7 +41674,8 @@
    "tg:pandabuyvip",
    "tg:kakobuy_officials",
    "yupoo:jm8888",
-   "yupoo:alishop88"
+   "yupoo:alishop88",
+   "yupoo:rainbowreps"
   ]
  }
 }
