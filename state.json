@@ -2389,6 +2389,46 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Hoodies",
+   "link": "https://t.me/daubuyfinds/139744",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.84,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry puffer down jacket sweater Zip up hoodie Long sleeve sweatshirt Outdoor jacket Shell jacket ( 64+ styles )",
+   "link": "https://t.me/smilingggg_Face/323467",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Corteiz Allstarz Talismo Club RTW Football Jersey Elitework Shell Jacket T-shirt tee shorts jeans denim pants hoodie",
+   "link": "https://t.me/smilingggg_Face/323469",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.27,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "7️⃣色P145/P140折叠盒 Chanel香奈儿 菱格链条包新款系列 气质百搭 种草款 可甜可咸 又A又飒 尺寸：27 15/20 12",
+   "link": "https://hcxb.x.yupoo.com/albums/268396682?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2416,7 +2456,13 @@
   "item:weidian:7874437236": 1798384208.6164558,
   "txt:timberland|price$27.00": 1798384208.6164558,
   "item:weidian:7876930024": 1798384208.6164558,
-  "txt:louis vuitton lv goyard sprayground essentials supreme carhart the north face stone island nike dior 130 world arc teryx chrome hearts shoulder bags h|price$10.00": 1798384208.6164558
+  "txt:louis vuitton lv goyard sprayground essentials supreme carhart the north face stone island nike dior 130 world arc teryx chrome hearts shoulder bags h|price$10.00": 1798384208.6164558,
+  "txt:ralph lauren hoodies|price12€": 1798384404.7579355,
+  "item:weidian:7878575656": 1798384404.7579355,
+  "txt:burberry puffer down jacket sweater zip up hoodie long sleeve sweatshirt outdoor jacket shell jacket 64 styles|price$16.00": 1798384404.7579355,
+  "item:weidian:7769668064": 1798384404.7579355,
+  "txt:corteiz allstarz talismo club rtw football jersey elitework shell jacket t shirt tee shorts jeans denim pants hoodie|price$7.27": 1798384404.7579355,
+  "txt:7 色p145 p140折叠盒 chanel香奈儿 菱格链条包新款系列 气质百搭 种草款 可甜可咸 又a又飒 尺寸 27 15 20 12|7p145p140chanela27152012": 1798384404.7579355
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -22777,6 +22823,8 @@
     "235967950",
     "235967880",
     "235967817",
+    "268395691",
+    "268394275",
     "268393087",
     "268391898",
     "268390454",
@@ -23089,7 +23137,14 @@
     "107185450",
     "107184441",
     "105192100",
-    "263247140",
+    "268396682",
+    "268396393",
+    "268396159",
+    "268396035",
+    "268395859",
+    "268395389",
+    "268395163",
+    "268395017",
     "263246985",
     "263246762",
     "263246638",
@@ -23105,6 +23160,7 @@
     "256211333",
     "256211250",
     "256211194",
+    "263247140",
     "256211118",
     "256211047",
     "256210902",
@@ -33108,6 +33164,10 @@
     "166143191",
     "166142727",
     "166237495",
+    "268394210",
+    "268393499",
+    "268392931",
+    "268391974",
     "268391370",
     "268390656",
     "268390167",
@@ -33127,10 +33187,6 @@
     "268325809",
     "268325586",
     "268325360",
-    "268325256",
-    "268324422",
-    "268324214",
-    "268323992",
     "190833797",
     "183049891",
     "183049563",
@@ -33191,6 +33247,10 @@
     "267484918",
     "267484904",
     "267484902",
+    "268325256",
+    "268324422",
+    "268324214",
+    "268323992",
     "268323809",
     "268323643",
     "268323458",
@@ -33385,11 +33445,7 @@
     "267953204",
     "267952860",
     "267949457",
-    "267948461",
-    "267947487",
-    "267946487",
-    "267946110",
-    "267945385"
+    "267948461"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -42448,8 +42504,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 88,
- "tandas": {},
+ "yupoo_cursor": 220,
+ "tandas": {
+  "7️⃣色p145/p140折叠盒 chanel香奈儿 菱格链条包新款系列 气质百搭 种草款 可甜可咸 又a又飒 尺寸:27 15/20": [
+   {
+    "start": 1798384404.7579355,
+    "first": "12",
+    "lo": null,
+    "hi": null,
+    "src": "hcxb|"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-27",
   "src": {
@@ -44118,7 +44184,14 @@
     "hipobuyfindsesp/112954",
     "hipobuyfindsesp/112955",
     "hipobuyfindsesp/112956",
-    "hipobuyfindsesp/112957"
+    "hipobuyfindsesp/112957",
+    "hipobuyfindsesp/112971",
+    "hipobuyfindsesp/112980",
+    "hipobuyfindsesp/112981",
+    "hipobuyfindsesp/112982",
+    "hipobuyfindsesp/112983",
+    "hipobuyfindsesp/112989",
+    "hipobuyfindsesp/112993"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -44135,7 +44208,14 @@
     "daubuyfinds/139694",
     "daubuyfinds/139695",
     "daubuyfinds/139701",
-    "daubuyfinds/139702"
+    "daubuyfinds/139702",
+    "daubuyfinds/139722",
+    "daubuyfinds/139731",
+    "daubuyfinds/139732",
+    "daubuyfinds/139733",
+    "daubuyfinds/139734",
+    "daubuyfinds/139740",
+    "daubuyfinds/139744"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -44690,7 +44770,11 @@
     "yupoo:repsunofficial:268388908",
     "yupoo:repsunofficial:268390167",
     "yupoo:repsunofficial:268390656",
-    "yupoo:repsunofficial:268391370"
+    "yupoo:repsunofficial:268391370",
+    "yupoo:repsunofficial:268391974",
+    "yupoo:repsunofficial:268392931",
+    "yupoo:repsunofficial:268393499",
+    "yupoo:repsunofficial:268394210"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14661",
@@ -44721,7 +44805,9 @@
     "yupoo:hanfei001-011:268389281",
     "yupoo:hanfei001-011:268390454",
     "yupoo:hanfei001-011:268391898",
-    "yupoo:hanfei001-011:268393087"
+    "yupoo:hanfei001-011:268393087",
+    "yupoo:hanfei001-011:268394275",
+    "yupoo:hanfei001-011:268395691"
    ],
    "tg:repreviews0": [
     "repreviews0/108851",
@@ -44799,7 +44885,10 @@
     "smilingggg_Face/323463",
     "smilingggg_Face/323464",
     "smilingggg_Face/323465",
-    "smilingggg_Face/323466"
+    "smilingggg_Face/323466",
+    "smilingggg_Face/323467",
+    "smilingggg_Face/323468",
+    "smilingggg_Face/323469"
    ],
    "tg:cnfanssfind": [
     "cnfanssfind/402046",
@@ -44807,7 +44896,18 @@
     "cnfanssfind/402054",
     "cnfanssfind/402058",
     "cnfanssfind/402062",
-    "cnfanssfind/402066"
+    "cnfanssfind/402066",
+    "cnfanssfind/402070"
+   ],
+   "yupoo:hcxb": [
+    "yupoo:hcxb:268395017",
+    "yupoo:hcxb:268395163",
+    "yupoo:hcxb:268395389",
+    "yupoo:hcxb:268395859",
+    "yupoo:hcxb:268396035",
+    "yupoo:hcxb:268396159",
+    "yupoo:hcxb:268396393",
+    "yupoo:hcxb:268396682"
    ]
   },
   "sent": [
@@ -44859,7 +44959,8 @@
    "tg:cnfansofficial",
    "yupoo:kickgost",
    "tg:bestusfansfind",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "yupoo:hcxb"
   ],
   "blocked": [
    "tg:dress_and_more",
