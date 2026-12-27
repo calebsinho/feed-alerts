@@ -1799,17 +1799,82 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike x Nocta Tech Fleece Hoodie suits set",
+   "link": "https://t.me/hoobuyfindsw/820460",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna world tracksuit / set",
+   "link": "https://t.me/hoobuyfindsw/820461",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyfindsw/820464",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/hoobuyfindsw/820465",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIRI/Gucci/Hermes/LV Louis Vuitton/ARCTERYX/Levi's/Lacoste/ARMAN/SUP Supreme belt",
+   "link": "https://t.me/hipobuyfindsesp/112933",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.66,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "corteiz suit",
+   "link": "https://t.me/COSTPRICEBUY/171391",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "moncler hat",
+   "link": "https://t.me/COSTPRICEBUY/171403",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.74,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:essentials 3|essentials3€": 1798366833.4984858,
-  "item:weidian:7257682431": 1798366833.4984858,
-  "txt:stone island sweatshirt|price$10": 1798366833.4984858,
-  "item:weidian:7856521228": 1798367408.657637,
-  "txt:gorro gorra chanel bufanda rl ralph lauren guantes nike|price$6.32": 1798367408.657637,
   "txt:gucci fendi dior hat caps 150 style|guccifendidiorhatcaps150style11€lienlovegobuycreeruncompteic": 1798367618.7587204,
   "txt:burberry scarf|burberryscarf9€lienlovegobuycreeruncompteicipouravoir40surlo": 1798367618.7587204,
   "txt:top quality goyard wallet card pack storage bag travel bag 40styles|topqualitygoyardwalletcardpackstoragebagtravelbag40styles6$l": 1798367618.7587204,
@@ -1839,7 +1904,20 @@
   "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798370418.6309154,
   "item:weidian:7937543988": 1798370418.6309154,
   "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798370418.6309154,
-  "txt:h111 h132 50 off guc i hair accessories|h111h13250offgucihairaccessoriessaleitems5070off": 1798370418.6309154
+  "txt:h111 h132 50 off guc i hair accessories|h111h13250offgucihairaccessoriessaleitems5070off": 1798370418.6309154,
+  "item:weidian:7815612154": 1798371022.730234,
+  "txt:nike x nocta tech fleece hoodie suits set|price$9": 1798371022.730234,
+  "item:weidian:7855061577": 1798371022.730234,
+  "txt:syna world tracksuit set|price$11": 1798371022.730234,
+  "item:weidian:7811920815": 1798371022.730234,
+  "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798371022.730234,
+  "item:weidian:7831663508": 1798371022.730234,
+  "txt:nike af1 air force 1 shoes sneakers|price$7": 1798371022.730234,
+  "txt:amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt|price8.09€": 1798371022.730234,
+  "item:weidian:7537558591": 1798371022.730234,
+  "txt:corteiz suit|price9.88$": 1798371022.730234,
+  "item:weidian:7520460249": 1798371022.730234,
+  "txt:moncler hat|price8.74$": 1798371022.730234
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -41711,7 +41789,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 10,
+ "yupoo_cursor": 142,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42954,7 +43032,8 @@
    "tg:pandabuysng": [
     "pandabuysng/5230",
     "pandabuysng/5235",
-    "pandabuysng/5238"
+    "pandabuysng/5238",
+    "pandabuysng/5244"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268358131",
@@ -42979,7 +43058,14 @@
     "COSTPRICEBUY/171365",
     "COSTPRICEBUY/171370",
     "COSTPRICEBUY/171374",
-    "COSTPRICEBUY/171378"
+    "COSTPRICEBUY/171378",
+    "COSTPRICEBUY/171385",
+    "COSTPRICEBUY/171388",
+    "COSTPRICEBUY/171391",
+    "COSTPRICEBUY/171395",
+    "COSTPRICEBUY/171399",
+    "COSTPRICEBUY/171402",
+    "COSTPRICEBUY/171403"
    ],
    "yupoo:alishop88": [
     "yupoo:alishop88:259335963",
@@ -43016,7 +43102,8 @@
     "enlaces_hacoo/39249",
     "enlaces_hacoo/39253",
     "enlaces_hacoo/39257",
-    "enlaces_hacoo/39262"
+    "enlaces_hacoo/39262",
+    "enlaces_hacoo/39265"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -43257,7 +43344,8 @@
     "hipobuyfindsesp/112910",
     "hipobuyfindsesp/112919",
     "hipobuyfindsesp/112925",
-    "hipobuyfindsesp/112926"
+    "hipobuyfindsesp/112926",
+    "hipobuyfindsesp/112933"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -43265,7 +43353,8 @@
     "daubuyfinds/139672",
     "daubuyfinds/139673",
     "daubuyfinds/139674",
-    "daubuyfinds/139675"
+    "daubuyfinds/139675",
+    "daubuyfinds/139676"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
