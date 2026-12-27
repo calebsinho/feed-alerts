@@ -969,14 +969,22 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren & ESSENTIALS",
+   "link": "https://t.me/allchinabuyfinds/259751",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7467900509": 1798357217.9828374,
-  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|price$20": 1798357217.9828374,
   "item:weidian:7831921944": 1798357610.1433523,
   "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1798357610.1433523,
   "item:weidian:7526902695": 1798359017.3211508,
@@ -1036,7 +1044,9 @@
   "item:weidian:7752188431": 1798360358.1824977,
   "txt:gucci old fanny pack and chest bag women s shoulder bag crossbody bag|price10.7$": 1798360358.1824977,
   "item:weidian:7852518671": 1798360358.1824977,
-  "txt:adidas originals handball spezial moral training shoes|price15$": 1798360358.1824977
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1798360358.1824977,
+  "item:weidian:7917152539": 1798360819.9344907,
+  "txt:ralph lauren essentials|price8$": 1798360819.9344907
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -40842,7 +40852,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 68,
+ "yupoo_cursor": 193,
  "tandas": {
   "new balance sports shoes": [
    {
@@ -41715,7 +41725,8 @@
     "kakobuy/122643"
    ],
    "tg:hypeallie": [
-    "hypeallie/781773"
+    "hypeallie/781773",
+    "hypeallie/781783"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -41744,14 +41755,17 @@
     "USFANS_OOPBUY_LITBUY/172279",
     "USFANS_OOPBUY_LITBUY/172284",
     "USFANS_OOPBUY_LITBUY/172285",
-    "USFANS_OOPBUY_LITBUY/172288"
+    "USFANS_OOPBUY_LITBUY/172288",
+    "USFANS_OOPBUY_LITBUY/172289",
+    "USFANS_OOPBUY_LITBUY/172293"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157091",
     "CNFans_Official_Channel/157092",
     "CNFans_Official_Channel/157097",
     "CNFans_Official_Channel/157098",
-    "CNFans_Official_Channel/157101"
+    "CNFans_Official_Channel/157101",
+    "CNFans_Official_Channel/157102"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44275",
@@ -42028,7 +42042,27 @@
     "hacooi/4798",
     "hacooi/4799",
     "hacooi/4800",
-    "hacooi/4801"
+    "hacooi/4801",
+    "hacooi/4806",
+    "hacooi/4807",
+    "hacooi/4808",
+    "hacooi/4809",
+    "hacooi/4810",
+    "hacooi/4811",
+    "hacooi/4812",
+    "hacooi/4813",
+    "hacooi/4814",
+    "hacooi/4815",
+    "hacooi/4816",
+    "hacooi/4817",
+    "hacooi/4818",
+    "hacooi/4819",
+    "hacooi/4820",
+    "hacooi/4821",
+    "hacooi/4822",
+    "hacooi/4823",
+    "hacooi/4824",
+    "hacooi/4825"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/383490",
@@ -42073,6 +42107,28 @@
     "generalfind/233557",
     "generalfind/233558",
     "generalfind/233559"
+   ],
+   "tg:allchinabuyfinds": [
+    "allchinabuyfinds/259747",
+    "allchinabuyfinds/259748",
+    "allchinabuyfinds/259749",
+    "allchinabuyfinds/259750",
+    "allchinabuyfinds/259751",
+    "allchinabuyfinds/259752",
+    "allchinabuyfinds/259753",
+    "allchinabuyfinds/259754",
+    "allchinabuyfinds/259755",
+    "allchinabuyfinds/259756",
+    "allchinabuyfinds/259757",
+    "allchinabuyfinds/259758",
+    "allchinabuyfinds/259759",
+    "allchinabuyfinds/259760",
+    "allchinabuyfinds/259761",
+    "allchinabuyfinds/259762",
+    "allchinabuyfinds/259763",
+    "allchinabuyfinds/259764",
+    "allchinabuyfinds/259765",
+    "allchinabuyfinds/259766"
    ]
   },
   "sent": [
@@ -42100,7 +42156,8 @@
    "tg:cssbuyfinds",
    "tg:universalfind",
    "tg:hoobuy_find",
-   "tg:generalfind"
+   "tg:generalfind",
+   "tg:allchinabuyfinds"
   ],
   "blocked": [
    "tg:dress_and_more",
