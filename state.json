@@ -1655,7 +1655,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price5.37€": 1798365016.301735,
   "item:weidian:7689101141": 1798365622.2030897,
   "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798365622.2030897,
   "item:weidian:7519241301": 1798366216.057574,
@@ -41542,7 +41541,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 109,
+ "yupoo_cursor": 1,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42479,7 +42478,15 @@
     "globalfind/617956",
     "globalfind/617960",
     "globalfind/617964",
-    "globalfind/617965"
+    "globalfind/617965",
+    "globalfind/617997",
+    "globalfind/618001",
+    "globalfind/618006",
+    "globalfind/618010",
+    "globalfind/618011",
+    "globalfind/618014",
+    "globalfind/618015",
+    "globalfind/618016"
    ],
    "tg:kakobuy": [
     "kakobuy/122627",
@@ -43336,7 +43343,8 @@
     "DavidTheTester/2362",
     "DavidTheTester/2363",
     "DavidTheTester/2364",
-    "DavidTheTester/2365"
+    "DavidTheTester/2365",
+    "DavidTheTester/2366"
    ],
    "yupoo:jimioptical": [
     "yupoo:jimioptical:268371251"
