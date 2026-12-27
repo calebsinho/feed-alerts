@@ -2119,15 +2119,42 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Louis Vuitton/Dior/SL/Saint Laurent/MC/Moncler Sweater Jumper Pullover Cardigan Polo neck Crewneck sweater",
+   "link": "https://t.me/cssbuyfinds/514008",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike x Nocta Tech Fleece Hoodie suits set",
+   "link": "https://t.me/cssbuyfinds/514009",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "28Y 盲盒 Blind Box scarf 围巾",
+   "link": "https://yolo66.x.yupoo.com/albums/268383110?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:dior b22 b23 b25 b30 mesh skateboard shoes platform sneakers 40 styles|diorb22b23b25b30meshskateboardshoesplatformsneakers40styles$": 1798374153.1888082,
-  "item:weidian:7882882536": 1798374153.1888082,
-  "txt:tf 2025 hv0949 539 255 zip up coat hv0959 539 245 pants im 180cm 68kg iwear size s in the photo|tf2025hv0949539¥255zipupcoathv0959539¥245pantsim180cm68kgiwe": 1798374153.1888082,
   "item:weidian:7520474217": 1798375819.7871137,
   "txt:burberry sunglasses|price8.00$": 1798375819.7871137,
   "item:weidian:7521173769": 1798375819.7871137,
@@ -2145,7 +2172,12 @@
   "txt:calvin kleinck series|price5€": 1798377359.923774,
   "txt:88y 盲盒 blind box windbreaker 风衣|88yblindboxwindbreakerfactoryspecialofferpromotion": 1798377359.923774,
   "item:weidian:7827833574": 1798377617.7961345,
-  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798377617.7961345
+  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798377617.7961345,
+  "item:weidian:7893538529": 1798378219.394843,
+  "txt:louis vuitton dior sl saint laurent mc moncler sweater jumper pullover cardigan polo neck crewneck sweater|louisvuittondiorslsaintlaurentmcmonclersweaterjumperpullover": 1798378219.394843,
+  "item:weidian:7703490614": 1798378219.394843,
+  "txt:nike x nocta tech fleece hoodie suits set|nikexnoctatechfleecehoodiesuitssetcssbuykakobuy13$highversio": 1798378219.394843,
+  "txt:28y 盲盒 blind box scarf 围巾|28yblindboxscarffactoryspecialofferpromotion": 1798378219.394843
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -39718,6 +39750,7 @@
    ],
    "cats_at": 1798308734.467366,
    "seen": [
+    "268383110",
     "268380128",
     "268375631",
     "268365380",
@@ -39837,7 +39870,6 @@
     "258914312",
     "258914295",
     "258914284",
-    "258914268",
     "266972260",
     "266972164",
     "266971995",
@@ -39879,6 +39911,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914268",
     "258914256",
     "258914229",
     "258914220",
@@ -42168,7 +42201,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 80,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43370,7 +43403,11 @@
     "FashionRep/682111",
     "FashionRep/682115",
     "FashionRep/682118",
-    "FashionRep/682122"
+    "FashionRep/682122",
+    "FashionRep/682264",
+    "FashionRep/682268",
+    "FashionRep/682272",
+    "FashionRep/682276"
    ],
    "yupoo:eskp": [
     "yupoo:eskp:224231067",
@@ -43595,7 +43632,12 @@
     "cssbuyfinds/514004",
     "cssbuyfinds/514005",
     "cssbuyfinds/514006",
-    "cssbuyfinds/514007"
+    "cssbuyfinds/514007",
+    "cssbuyfinds/514008",
+    "cssbuyfinds/514009",
+    "cssbuyfinds/514010",
+    "cssbuyfinds/514011",
+    "cssbuyfinds/514012"
    ],
    "tg:universalfind": [
     "Universalfind/830667",
@@ -43741,7 +43783,8 @@
     "yupoo:yolo66:268362717",
     "yupoo:yolo66:268365380",
     "yupoo:yolo66:268375631",
-    "yupoo:yolo66:268380128"
+    "yupoo:yolo66:268380128",
+    "yupoo:yolo66:268383110"
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:207094457"
@@ -44427,7 +44470,8 @@
    "tg:costpricebuy",
    "yupoo:chaosmade",
    "yupoo:kickgost",
-   "tg:globalfind"
+   "tg:globalfind",
+   "tg:fashionrep"
   ]
  }
 }
