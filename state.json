@@ -1869,18 +1869,32 @@
    "usd": 8.74,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "YSL Saint Laurent / AMI / LV Louis Vuitton / Stone Island / Ralph Lauren / Moncler / Saint Alexander / Prada / Celine / Burberry / Gucci / CB Cole Bux",
+   "link": "https://t.me/daubuyfinds/139654",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.04,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "40Y 盲盒 Blind Box Blind Box Sweatshirt 卫衣",
+   "link": "https://yolo66.x.yupoo.com/albums/268375631?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:gucci fendi dior hat caps 150 style|guccifendidiorhatcaps150style11€lienlovegobuycreeruncompteic": 1798367618.7587204,
-  "txt:burberry scarf|burberryscarf9€lienlovegobuycreeruncompteicipouravoir40surlo": 1798367618.7587204,
-  "txt:top quality goyard wallet card pack storage bag travel bag 40styles|topqualitygoyardwalletcardpackstoragebagtravelbag40styles6$l": 1798367618.7587204,
-  "txt:ralph lauren hoodie zip hoodie pants sweater v neck sweater zip sweater full zip sweater set|ralphlaurenhoodieziphoodiepantssweatervnecksweaterzipsweater": 1798367618.7587204,
-  "txt:moncler maglione tricot hooded down cardigan gilet barant vest ghany cp company parajumpers pjs dior oblique coat paneled jacket outerwear sweatshirts|monclermaglionetricothoodeddowncardigangiletbarantvestghanyc": 1798367618.7587204,
-  "txt:diesel lv gucci burberry dior lacoste goyard bag|price14.66€": 1798368017.7802637,
   "item:weidian:7851774201": 1798369227.398396,
   "txt:repshub  repshub official store product chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shir|repshubofficialstoreproductchromeheartsmonclernikediorstonei": 1798369227.398396,
   "txt:community hauls|communityhaulshauls1nikeleatherjacket€53.362eyeoftruthtshirt": 1798369491.2343001,
@@ -1917,7 +1931,9 @@
   "item:weidian:7537558591": 1798371022.730234,
   "txt:corteiz suit|price9.88$": 1798371022.730234,
   "item:weidian:7520460249": 1798371022.730234,
-  "txt:moncler hat|price8.74$": 1798371022.730234
+  "txt:moncler hat|price8.74$": 1798371022.730234,
+  "txt:ysl saint laurent ami lv louis vuitton stone island ralph lauren moncler saint alexander prada celine burberry gucci cb cole bux|price11.25€": 1798371619.8126311,
+  "txt:40y 盲盒 blind box blind box sweatshirt 卫衣|40yblindboxblindboxsweatshirtfactoryspecialofferpromotion": 1798371619.8126311
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -26312,6 +26328,7 @@
     "190717539",
     "190717079",
     "254274278",
+    "268352587",
     "268161575",
     "266755599",
     "265775187",
@@ -29976,6 +29993,29 @@
     "180999525",
     "180999524",
     "180999522",
+    "268376389",
+    "268376388",
+    "268376385",
+    "268376379",
+    "268376375",
+    "268376371",
+    "268376367",
+    "268376365",
+    "268376361",
+    "268376358",
+    "268376357",
+    "268376354",
+    "268376346",
+    "268376341",
+    "268376339",
+    "268376337",
+    "268376331",
+    "268376327",
+    "268376325",
+    "268376318",
+    "268376317",
+    "268376313",
+    "268376300",
     "267491460",
     "267491457",
     "267491453",
@@ -34030,6 +34070,13 @@
     "239532340",
     "239532326",
     "239532277",
+    "268375226",
+    "268375212",
+    "268375197",
+    "268375156",
+    "268375130",
+    "268375091",
+    "268375067",
     "268374961",
     "268374908",
     "268374863",
@@ -34046,13 +34093,6 @@
     "268337099",
     "268337083",
     "268337070",
-    "268337056",
-    "268337037",
-    "268337002",
-    "268336986",
-    "268336980",
-    "268336974",
-    "268336956",
     "256441442",
     "256441429",
     "256441414",
@@ -34099,6 +34139,13 @@
     "258305154",
     "258305140",
     "257642856",
+    "268337056",
+    "268337037",
+    "268337002",
+    "268336986",
+    "268336980",
+    "268336974",
+    "268336956",
     "268336945",
     "268336934",
     "267682592",
@@ -39341,6 +39388,7 @@
    ],
    "cats_at": 1798308734.467366,
    "seen": [
+    "268375631",
     "268365380",
     "268362717",
     "268101332",
@@ -39460,7 +39508,6 @@
     "258914284",
     "258914268",
     "258914256",
-    "258914229",
     "266972260",
     "266972164",
     "266971995",
@@ -39502,6 +39549,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914229",
     "258914220",
     "258914199",
     "258913602",
@@ -41789,7 +41837,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 142,
+ "yupoo_cursor": 39,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42648,7 +42696,8 @@
     "ItaliaUniversal/534243",
     "ItaliaUniversal/534244",
     "ItaliaUniversal/534245",
-    "ItaliaUniversal/534246"
+    "ItaliaUniversal/534246",
+    "ItaliaUniversal/534271"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268338613",
@@ -42683,7 +42732,8 @@
     "hacoouk/220925",
     "hacoouk/220934",
     "hacoouk/220944",
-    "hacoouk/220954"
+    "hacoouk/220954",
+    "hacoouk/220964"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:237375239",
@@ -42753,7 +42803,8 @@
     "hypeallie/781786",
     "hypeallie/781788",
     "hypeallie/781790",
-    "hypeallie/781792"
+    "hypeallie/781792",
+    "hypeallie/781794"
    ],
    "tg:lovegobuyf": [
     "lovegobuyf/556347",
@@ -43089,7 +43140,8 @@
     "yupoo:lady-mia:267488760",
     "yupoo:lady-mia:267488962",
     "yupoo:lady-mia:267489226",
-    "yupoo:lady-mia:267489388"
+    "yupoo:lady-mia:267489388",
+    "yupoo:lady-mia:268352587"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39200",
@@ -43305,7 +43357,8 @@
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:268362717",
-    "yupoo:yolo66:268365380"
+    "yupoo:yolo66:268365380",
+    "yupoo:yolo66:268375631"
    ],
    "yupoo:adidas666888": [
     "yupoo:adidas666888:207094457"
@@ -43648,7 +43701,12 @@
     "hacooesp/47936",
     "hacooesp/47937",
     "hacooesp/47938",
-    "hacooesp/47946"
+    "hacooesp/47946",
+    "hacooesp/47949",
+    "hacooesp/47950",
+    "hacooesp/47951",
+    "hacooesp/47952",
+    "hacooesp/47953"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/737972",
@@ -43734,7 +43792,32 @@
     "yupoo:spjy:268374830",
     "yupoo:spjy:268374863",
     "yupoo:spjy:268374908",
-    "yupoo:spjy:268374961"
+    "yupoo:spjy:268374961",
+    "yupoo:spjy:268375067",
+    "yupoo:spjy:268375091",
+    "yupoo:spjy:268375130",
+    "yupoo:spjy:268375156",
+    "yupoo:spjy:268375197",
+    "yupoo:spjy:268375212",
+    "yupoo:spjy:268375226"
+   ],
+   "yupoo:oujia-factory-supplier": [
+    "yupoo:oujia-factory-supplier:268376300",
+    "yupoo:oujia-factory-supplier:268376313",
+    "yupoo:oujia-factory-supplier:268376317",
+    "yupoo:oujia-factory-supplier:268376318",
+    "yupoo:oujia-factory-supplier:268376325",
+    "yupoo:oujia-factory-supplier:268376327",
+    "yupoo:oujia-factory-supplier:268376331",
+    "yupoo:oujia-factory-supplier:268376337",
+    "yupoo:oujia-factory-supplier:268376339",
+    "yupoo:oujia-factory-supplier:268376341",
+    "yupoo:oujia-factory-supplier:268376346",
+    "yupoo:oujia-factory-supplier:268376354",
+    "yupoo:oujia-factory-supplier:268376357",
+    "yupoo:oujia-factory-supplier:268376358",
+    "yupoo:oujia-factory-supplier:268376361",
+    "yupoo:oujia-factory-supplier:268376365"
    ]
   },
   "sent": [
@@ -43831,7 +43914,10 @@
    "tg:generalfind",
    "tg:allchinabuyfinds",
    "tg:findslovegobuyy97",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:italiauniversal",
+   "tg:hacooesp",
+   "yupoo:oujia-factory-supplier"
   ]
  }
 }
