@@ -2329,6 +2329,26 @@
    "usd": 9.71,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77398",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.35,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chrome Hearts Glasses\\LV\\Prada Sunglasses",
+   "link": "https://t.me/cssbuyfinds/514018",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.24,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2359,7 +2379,11 @@
   "txt:louis vuitton bag|precio9.3€": 1798381819.5686336,
   "txt:amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt|price8.09€": 1798381819.5686336,
   "item:weidian:7771003667": 1798382417.3490837,
-  "txt:burberry sunglasses|price$9.71": 1798382417.3490837
+  "txt:burberry sunglasses|price$9.71": 1798382417.3490837,
+  "item:weidian:7891150398": 1798383018.1328232,
+  "txt:articolo|price$8.35": 1798383018.1328232,
+  "item:weidian:7714601378": 1798383018.1328232,
+  "txt:chrome hearts glasses lv prada sunglasses|chromeheartsglasseslvpradasunglassescssbuykakobuy7.7€highver": 1798383018.1328232
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -22720,6 +22744,8 @@
     "235967950",
     "235967880",
     "235967817",
+    "268393087",
+    "268391898",
     "268390454",
     "268389281",
     "268388369",
@@ -42389,7 +42415,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 96,
+ "yupoo_cursor": 170,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43787,7 +43813,8 @@
     "enlaces_hacoo/39268",
     "enlaces_hacoo/39269",
     "enlaces_hacoo/39270",
-    "enlaces_hacoo/39271"
+    "enlaces_hacoo/39271",
+    "enlaces_hacoo/39272"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -43855,7 +43882,12 @@
     "cssbuyfinds/514009",
     "cssbuyfinds/514010",
     "cssbuyfinds/514011",
-    "cssbuyfinds/514012"
+    "cssbuyfinds/514012",
+    "cssbuyfinds/514018",
+    "cssbuyfinds/514019",
+    "cssbuyfinds/514020",
+    "cssbuyfinds/514026",
+    "cssbuyfinds/514032"
    ],
    "tg:universalfind": [
     "Universalfind/830667",
@@ -44050,7 +44082,8 @@
     "hipobuyfindsesp/112953",
     "hipobuyfindsesp/112954",
     "hipobuyfindsesp/112955",
-    "hipobuyfindsesp/112956"
+    "hipobuyfindsesp/112956",
+    "hipobuyfindsesp/112957"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -44066,7 +44099,8 @@
     "daubuyfinds/139688",
     "daubuyfinds/139694",
     "daubuyfinds/139695",
-    "daubuyfinds/139701"
+    "daubuyfinds/139701",
+    "daubuyfinds/139702"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -44565,7 +44599,8 @@
     "hacooeu/29023",
     "hacooeu/29024",
     "hacooeu/29025",
-    "hacooeu/29026"
+    "hacooeu/29026",
+    "hacooeu/29027"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
@@ -44647,7 +44682,9 @@
     "yupoo:hanfei001-011:268386523",
     "yupoo:hanfei001-011:268388369",
     "yupoo:hanfei001-011:268389281",
-    "yupoo:hanfei001-011:268390454"
+    "yupoo:hanfei001-011:268390454",
+    "yupoo:hanfei001-011:268391898",
+    "yupoo:hanfei001-011:268393087"
    ],
    "tg:repreviews0": [
     "repreviews0/108851",
@@ -44709,6 +44746,9 @@
     "yupoo:jinlaifu888:268388349",
     "yupoo:jinlaifu888:268388356",
     "yupoo:jinlaifu888:268388365"
+   ],
+   "tg:hipobuyfindsrep": [
+    "hipobuyfindsrep/63073"
    ]
   },
   "sent": [
