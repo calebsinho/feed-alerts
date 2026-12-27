@@ -1979,6 +1979,16 @@
    "usd": 9.71,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77398",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.35,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2017,7 +2027,9 @@
   "item:weidian:7920993049": 1798373419.8010042,
   "txt:fendi burberry gucci louis vuitton lv moncler dior lacoste coach t shirt short sleeves tee polo shirt|fendiburberryguccilouisvuittonlvmonclerdiorlacostecoachtshir": 1798373419.8010042,
   "item:weidian:7771003667": 1798373419.8010042,
-  "txt:burberry sunglasses|price$9.71": 1798373419.8010042
+  "txt:burberry sunglasses|price$9.71": 1798373419.8010042,
+  "item:weidian:7891150398": 1798373946.3108726,
+  "txt:articolo|price$8.35": 1798373946.3108726
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -19582,6 +19594,7 @@
     "247613218",
     "247613020",
     "244799838",
+    "251964233",
     "258517229",
     "267771837",
     "267771282",
@@ -19602,7 +19615,6 @@
     "265093002",
     "265119463",
     "258980221",
-    "265093280",
     "267206451",
     "267206236",
     "267052274",
@@ -19638,7 +19650,6 @@
     "244215244",
     "244799890",
     "244799902",
-    "247028842",
     "267638200",
     "266894054",
     "266912635",
@@ -19662,6 +19673,8 @@
     "266908972",
     "266908869",
     "266908685",
+    "265093280",
+    "247028842",
     "265093526",
     "254214795",
     "253626465",
@@ -41944,7 +41957,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 77,
+ "yupoo_cursor": 138,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42719,7 +42732,9 @@
     "repplug1/889126",
     "repplug1/889127",
     "repplug1/889128",
-    "repplug1/889129"
+    "repplug1/889129",
+    "repplug1/889139",
+    "repplug1/889140"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -43520,7 +43535,8 @@
     "hipobuyfindsesp/112925",
     "hipobuyfindsesp/112926",
     "hipobuyfindsesp/112933",
-    "hipobuyfindsesp/112934"
+    "hipobuyfindsesp/112934",
+    "hipobuyfindsesp/112943"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -43530,7 +43546,8 @@
     "daubuyfinds/139674",
     "daubuyfinds/139675",
     "daubuyfinds/139676",
-    "daubuyfinds/139681"
+    "daubuyfinds/139681",
+    "daubuyfinds/139686"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -43965,6 +43982,9 @@
     "usfansfindofficial/350531",
     "usfansfindofficial/350534",
     "usfansfindofficial/350537"
+   ],
+   "yupoo:eliterep": [
+    "yupoo:eliterep:251964233"
    ]
   },
   "sent": [
