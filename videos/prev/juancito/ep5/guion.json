@@ -1,0 +1,69 @@
+{
+ "serie": "Juancito",
+ "episodio": 5,
+ "dia": 5,
+ "duracion_s": 58,
+ "producto": {
+  "nombre": "Perfume EDT Get The Look Scandalous x 50 ml",
+  "tienda": "Farmacity",
+  "precio_actual": 7995,
+  "precio_lista": 15990,
+  "pct": 50,
+  "fecha": "27/12",
+  "url": "https://www.farmacity.com/edt-get-the-look-scandalous-x-50-ml/p",
+  "imagen": "https://farmacityar.vteximg.com.br/arquivos/ids/292570/243427_edt-get-the-look-scandalous-x-50-ml_imagen-1.jpg?v=639147035597500000",
+  "nota": "descuento_real del sitio = 0; decir 'precio actual', mostrar -50% como el resto de episodios; verificar precio antes de publicar"
+ },
+ "hud": {
+  "inicio": {
+   "dias": 16,
+   "dinero": 14782,
+   "glow": 72
+  },
+  "tras_ordenar": {
+   "glow": 75
+  },
+  "tras_compra": {
+   "dinero": 6787,
+   "glow": 80
+  },
+  "cierre_dias": 15,
+  "evento_malo": {
+   "que": "se tira medio frasco, se marea, tropieza con el cable y se cae el energizante encima; lentes rotos",
+   "glow": 35,
+   "nota": "caída grande a pedido de Caleb para alargar la serie"
+  }
+ },
+ "shots": [
+  {
+   "t0": 0,
+   "t1": 10,
+   "narracion": "Ayer ganó la opción A: Juancito ordena el cuarto. Para los que recién llegan: Juancito es un gamer desprolijo, y tiene veinte días antes de su cita con Sofi."
+  },
+  {
+   "t0": 10,
+   "t1": 20,
+   "narracion": "Hoy, día cinco. Levanta una lata. Después otra. Dos horas después, piso a la vista. Glow-up, setenta y cinco por ciento."
+  },
+  {
+   "t0": 20,
+   "t1": 34,
+   "narracion": "Y debajo de la cama, un perfume. Vacío. Entra a Radar de Ofertas: Get The Look Scandalous, en Farmacity. Precio actual: siete mil novecientos noventa y cinco pesos. Menos cincuenta por ciento. Lo compra. Glow-up, ochenta por ciento."
+  },
+  {
+   "t0": 34,
+   "t1": 46,
+   "narracion": "Feliz, se tira medio frasco... se marea, tropieza con el cable del headset, y se come la bandeja de energizante encima. Remera empapada, lentes rotos, el pelo pegoteado."
+  },
+  {
+   "t0": 46,
+   "t1": 52,
+   "narracion": "Y justo, Sofi le hace videollamada. Ve todo. Glow-up: treinta y cinco por ciento. Le quedan seis mil setecientos ochenta y siete pesos."
+  },
+  {
+   "t0": 52,
+   "t1": 58,
+   "narracion": "Mañana, faltan quince días. ¿Compra lentes nuevos... o se presenta con cinta? Voten en comentarios."
+  }
+ ]
+}
