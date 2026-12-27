@@ -1,0 +1,17 @@
+[
+  {
+    "nombre": "radar-31-camiseta-talleres",
+    "json": "ofertas/radar13/radar-31-camiseta-talleres.json",
+    "voz": "public/voz-radar-31-camiseta-talleres.wav"
+  },
+  {
+    "nombre": "radar-32-camiseta-boca-3ra",
+    "json": "ofertas/radar13/radar-32-camiseta-boca-3ra.json",
+    "voz": "public/voz-radar-32-camiseta-boca-3ra.wav"
+  },
+  {
+    "nombre": "radar-33-camiseta-river",
+    "json": "ofertas/radar13/radar-33-camiseta-river.json",
+    "voz": "public/voz-radar-33-camiseta-river.wav"
+  }
+]
