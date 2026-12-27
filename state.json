@@ -1759,22 +1759,52 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/usfans/132236",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.55,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/270",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 32.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/272",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "H111/H132 50% Off Guc*i Hair Accessories",
+   "link": "https://minnebackup.x.yupoo.com/albums/155256250?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7519241301": 1798366216.057574,
-  "txt:gallery dept sweater|price$10": 1798366216.057574,
-  "item:weidian:7509849339": 1798366216.057574,
-  "txt:article dior hoodie sweatshirt 27 styles|price$20": 1798366216.057574,
-  "item:weidian:7521858538": 1798366216.057574,
-  "txt:calvin kleinck series|price5€": 1798366216.057574,
-  "item:weidian:7838617775": 1798366216.057574,
-  "txt:lv beanie knitted hat moncler three piece set|price4$": 1798366216.057574,
-  "item:weidian:7704195658": 1798366216.057574,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798366216.057574,
   "txt:essentials 3|essentials3€": 1798366833.4984858,
   "item:weidian:7257682431": 1798366833.4984858,
   "txt:stone island sweatshirt|price$10": 1798366833.4984858,
@@ -1803,7 +1833,13 @@
   "item:weidian:7756363357": 1798369815.2383063,
   "txt:nike mind 001 002 balenciaga burberry fear of god essentials yeezy slippers|nikemind001002balenciagaburberryfearofgodessentialsyeezyslip": 1798369815.2383063,
   "item:weidian:7785429241": 1798369815.2383063,
-  "txt:groupe de discussion|groupedediscussionairjordan23backpacks12$lovegobuylinklitbuy": 1798369815.2383063
+  "txt:groupe de discussion|groupedediscussionairjordan23backpacks12$lovegobuylinklitbuy": 1798369815.2383063,
+  "txt:nike  article nike jordan 5 aj5 18 styles scarpa shoe zapato price 23 55 usfans linkqclink 40 sur usfans |price23.55$": 1798370418.6309154,
+  "item:weidian:7925643670": 1798370418.6309154,
+  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798370418.6309154,
+  "item:weidian:7937543988": 1798370418.6309154,
+  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798370418.6309154,
+  "txt:h111 h132 50 off guc i hair accessories|h111h13250offgucihairaccessoriessaleitems5070off": 1798370418.6309154
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -28678,7 +28714,6 @@
     "210479189",
     "184849841",
     "210489089",
-    "212877154",
     "210479096",
     "267022844",
     "184871300",
@@ -28779,6 +28814,7 @@
     "210358300",
     "155245365",
     "210359267",
+    "155256250",
     "268131450",
     "268131443",
     "268131436",
@@ -28895,6 +28931,7 @@
     "264310257",
     "264310247",
     "264310237",
+    "212877154",
     "264310227",
     "210407501",
     "210358610",
@@ -33915,6 +33952,13 @@
     "239532340",
     "239532326",
     "239532277",
+    "268374961",
+    "268374908",
+    "268374863",
+    "268374830",
+    "268374744",
+    "268374686",
+    "268374554",
     "268337165",
     "268337153",
     "268337142",
@@ -33931,13 +33975,6 @@
     "268336980",
     "268336974",
     "268336956",
-    "268336945",
-    "268336934",
-    "267682592",
-    "267682538",
-    "267682386",
-    "267682322",
-    "267682294",
     "256441442",
     "256441429",
     "256441414",
@@ -33984,6 +34021,13 @@
     "258305154",
     "258305140",
     "257642856",
+    "268336945",
+    "268336934",
+    "267682592",
+    "267682538",
+    "267682386",
+    "267682322",
+    "267682294",
     "267682258",
     "267682197",
     "267682140",
@@ -41667,7 +41711,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 144,
+ "yupoo_cursor": 10,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42435,7 +42479,9 @@
     "repplug1/889108",
     "repplug1/889116",
     "repplug1/889125",
-    "repplug1/889126"
+    "repplug1/889126",
+    "repplug1/889127",
+    "repplug1/889128"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -43362,7 +43408,13 @@
     "usfans/132181",
     "usfans/132182",
     "usfans/132183",
-    "usfans/132184"
+    "usfans/132184",
+    "usfans/132236",
+    "usfans/132237",
+    "usfans/132238",
+    "usfans/132239",
+    "usfans/132240",
+    "usfans/132241"
    ],
    "tg:repfound": [
     "repfound/68411",
@@ -43553,6 +43605,47 @@
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/8094"
+   ],
+   "tg:designer_outlet_uk_stock": [
+    "Designer_Outlet_UK_Stock/178776",
+    "Designer_Outlet_UK_Stock/178780",
+    "Designer_Outlet_UK_Stock/178784",
+    "Designer_Outlet_UK_Stock/178788",
+    "Designer_Outlet_UK_Stock/178792",
+    "Designer_Outlet_UK_Stock/178796"
+   ],
+   "tg:kakobuyfindd": [
+    "kakobuyfindd/266",
+    "kakobuyfindd/270",
+    "kakobuyfindd/271",
+    "kakobuyfindd/272",
+    "kakobuyfindd/273"
+   ],
+   "tg:usfansitems": [
+    "usfansitems/260",
+    "usfansitems/264",
+    "usfansitems/265",
+    "usfansitems/266",
+    "usfansitems/267"
+   ],
+   "tg:kakobuysfindss": [
+    "kakobuysfindss/262",
+    "kakobuysfindss/266",
+    "kakobuysfindss/267",
+    "kakobuysfindss/268",
+    "kakobuysfindss/269"
+   ],
+   "yupoo:minnebackup": [
+    "yupoo:minnebackup:155256250"
+   ],
+   "yupoo:spjy": [
+    "yupoo:spjy:268374554",
+    "yupoo:spjy:268374686",
+    "yupoo:spjy:268374744",
+    "yupoo:spjy:268374830",
+    "yupoo:spjy:268374863",
+    "yupoo:spjy:268374908",
+    "yupoo:spjy:268374961"
    ]
   },
   "sent": [
@@ -43596,7 +43689,9 @@
    "tg:hacooesp",
    "tg:alphafinds",
    "tg:cnfansfranca",
-   "tg:w2cfinds"
+   "tg:w2cfinds",
+   "tg:kakobuyfindd",
+   "yupoo:minnebackup"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -43646,7 +43741,8 @@
    "tg:hoobuy_find",
    "tg:generalfind",
    "tg:allchinabuyfinds",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:usfans"
   ]
  }
 }
