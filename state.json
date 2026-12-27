@@ -2739,6 +2739,46 @@
    "usd": 8.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/751757",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.19,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Estilo Gorra Stussy",
+   "link": "https://t.me/hacoolinkfinds/2583",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.66,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Gafas de Sol Miu",
+   "link": "https://t.me/hacoolinkfinds/2585",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.02,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Anillos Chic Acero Inoxidable",
+   "link": "https://t.me/hacoolinkfinds/2586",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.14,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2748,7 +2788,11 @@
   "txt:cartier conjunto pulsera pendientes collar o anillo|cartierconjuntopulsera,pendientes,collaroanillodesde5€13opci": 1798398020.964099,
   "txt:universal top find|price11.28$": 1798399238.684594,
   "item:weidian:7927083917": 1798399468.167825,
-  "txt:moncler beanie 39 styles|price$8.63": 1798399468.167825
+  "txt:moncler beanie 39 styles|price$8.63": 1798399468.167825,
+  "txt:universal top find|price4.19$": 1798401018.3717823,
+  "txt:estilo gorra stussy|estilogorrastussygorracamuflaje,stussygorra,gorrabeisbol,som": 1798401018.3717823,
+  "txt:gafas de sol miu|gafasdesolmiugafassol,miugafas,gafassincaja,miusol6.56€miusu": 1798401018.3717823,
+  "txt:anillos chic acero inoxidable|anilloschicaceroinoxidableconjunto3p,anillosacero,setnewlove": 1798401018.3717823
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42816,7 +42860,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 76,
+ "yupoo_cursor": 229,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -44812,7 +44856,14 @@
     "hacoolinkfinds/2578",
     "hacoolinkfinds/2579",
     "hacoolinkfinds/2580",
-    "hacoolinkfinds/2581"
+    "hacoolinkfinds/2581",
+    "hacoolinkfinds/2582",
+    "hacoolinkfinds/2583",
+    "hacoolinkfinds/2584",
+    "hacoolinkfinds/2585",
+    "hacoolinkfinds/2586",
+    "hacoolinkfinds/2587",
+    "hacoolinkfinds/2588"
    ],
    "yupoo:13434602055": [
     "yupoo:13434602055:268367380",
@@ -44984,7 +45035,13 @@
     "hacoolinkssesp/8105",
     "hacoolinkssesp/8106",
     "hacoolinkssesp/8107",
-    "hacoolinkssesp/8108"
+    "hacoolinkssesp/8108",
+    "hacoolinkssesp/8109",
+    "hacoolinkssesp/8110",
+    "hacoolinkssesp/8111",
+    "hacoolinkssesp/8112",
+    "hacoolinkssesp/8113",
+    "hacoolinkssesp/8114"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/178776",
@@ -45136,7 +45193,8 @@
     "hacooeu/29040",
     "hacooeu/29041",
     "hacooeu/29042",
-    "hacooeu/29043"
+    "hacooeu/29043",
+    "hacooeu/29044"
    ],
    "yupoo:chaosmade": [
     "yupoo:chaosmade:268379763",
@@ -45464,7 +45522,12 @@
     "cnfansuniversal/751641",
     "cnfansuniversal/751642",
     "cnfansuniversal/751643",
-    "cnfansuniversal/751644"
+    "cnfansuniversal/751644",
+    "cnfansuniversal/751741",
+    "cnfansuniversal/751745",
+    "cnfansuniversal/751748",
+    "cnfansuniversal/751753",
+    "cnfansuniversal/751757"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54853",
@@ -45554,7 +45617,8 @@
    "tg:hoobuy_links",
    "tg:kakobuyfinds",
    "tg:cnfans_findsss",
-   "tg:hacooeu"
+   "tg:hacooeu",
+   "tg:hacoolinkfinds"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -45634,7 +45698,8 @@
    "tg:hacoouk",
    "tg:usfans_oopbuy_litbuy",
    "tg:daubarfinds",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:hacooeu"
   ]
  }
 }
