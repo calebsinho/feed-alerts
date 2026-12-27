@@ -2529,16 +2529,22 @@
    "usd": 7.49,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172335",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7891150398": 1798383018.1328232,
-  "txt:articolo|price$8.35": 1798383018.1328232,
-  "item:weidian:7714601378": 1798383018.1328232,
-  "txt:chrome hearts glasses lv prada sunglasses|chromeheartsglasseslvpradasunglassescssbuykakobuy7.7€highver": 1798383018.1328232,
   "item:weidian:7906795758": 1798383643.9131486,
   "txt:brazil national team barcelona germain real madrid manchester argentina windbreaker football jacket hooded coat|price$9.00": 1798383643.9131486,
   "item:weidian:7906819952": 1798384208.6164558,
@@ -2572,7 +2578,9 @@
   "item:weidian:7892503750": 1798386017.8406372,
   "txt:zalerxfinds|price8.11€": 1798386017.8406372,
   "item:weidian:7933510480": 1798386017.8406372,
-  "txt:zalerxfinds|price7€": 1798386017.8406372
+  "txt:zalerxfinds|price7€": 1798386017.8406372,
+  "item:weidian:7827833574": 1798386629.439932,
+  "txt:repshub  repshub official store product hermes louis vuitton lv salvatore ferragamo amiri gucci burberry wallet belt gift box of|repshubofficialstoreproducthermeslouisvuittonlvsalvatoreferr": 1798386629.439932
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -42619,7 +42627,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 80,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -43404,7 +43412,8 @@
     "repplug1/889150",
     "repplug1/889151",
     "repplug1/889160",
-    "repplug1/889161"
+    "repplug1/889161",
+    "repplug1/889162"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -44036,7 +44045,8 @@
     "enlaces_hacoo/39272",
     "enlaces_hacoo/39273",
     "enlaces_hacoo/39274",
-    "enlaces_hacoo/39275"
+    "enlaces_hacoo/39275",
+    "enlaces_hacoo/39276"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -44995,7 +45005,8 @@
     "daubarfinds/194925",
     "daubarfinds/194926",
     "daubarfinds/194927",
-    "daubarfinds/194928"
+    "daubarfinds/194928",
+    "daubarfinds/194938"
    ],
    "tg:thecnfindz": [
     "thecnfindz/1183",
