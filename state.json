@@ -359,14 +359,72 @@
    "usd": 9.46,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/ItaliaUniversal/534210",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Ski MaskHip Hop MaskNike gloves",
+   "link": "https://t.me/ItaliaUniversal/534211",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "UGG/Moncler/LV/Louis Vuitton/RALPH LAUREN cap/hat scarf gloves",
+   "link": "https://t.me/ItaliaUniversal/534212",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/ItaliaUniversal/534215",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/ItaliaUniversal/534217",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "APPLE SERIES",
+   "link": "https://t.me/ItaliaUniversal/534221",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7630995410": 1798343417.0325127,
-  "txt:best spreadshee|price$5.79": 1798343417.0325127,
   "item:weidian:7490555999": 1798344024.5997488,
   "txt:dior tee|price$18.60": 1798344024.5997488,
   "item:weidian:7771715534": 1798344024.5997488,
@@ -390,7 +448,19 @@
   "item:weidian:7492497954": 1798345822.132385,
   "txt:burberry t shirt|price$9.50": 1798345822.132385,
   "item:weidian:7411550999": 1798346418.3928485,
-  "txt:ami t shirt 24 cp|price$9.46": 1798346418.3928485
+  "txt:ami t shirt 24 cp|price$9.46": 1798346418.3928485,
+  "item:weidian:7806748373": 1798347034.7532618,
+  "txt:goyard shoulder bag|price9$": 1798347034.7532618,
+  "item:weidian:7812778440": 1798347034.7532618,
+  "txt:nike ski maskhip hop masknike gloves|price2$": 1798347034.7532618,
+  "item:weidian:7930916373": 1798347034.7532618,
+  "txt:ugg moncler lv louis vuitton ralph lauren cap hat scarf gloves|price8$": 1798347034.7532618,
+  "item:weidian:7831705232": 1798347034.7532618,
+  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798347034.7532618,
+  "item:weidian:7833488866": 1798347034.7532618,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1798347034.7532618,
+  "item:weidian:7930974041": 1798347034.7532618,
+  "txt:apple series|price6$": 1798347034.7532618
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -20128,6 +20198,86 @@
     "264233802",
     "264233346",
     "263653719",
+    "207908702",
+    "207908174",
+    "234006993",
+    "233338183",
+    "248949819",
+    "232999315",
+    "233002692",
+    "207908964",
+    "233005052",
+    "233001963",
+    "231526766",
+    "261225586",
+    "258026207",
+    "268040840",
+    "268044464",
+    "261444726",
+    "260784568",
+    "264018777",
+    "267101286",
+    "262636687",
+    "258609298",
+    "261987222",
+    "261450014",
+    "260724461",
+    "260784606",
+    "260732586",
+    "267767845",
+    "267769726",
+    "266650757",
+    "261442539",
+    "257760558",
+    "260741777",
+    "261985040",
+    "255173403",
+    "268052297",
+    "268052044",
+    "268051707",
+    "268047325",
+    "268046417",
+    "245819105",
+    "248454043",
+    "266244546",
+    "266243826",
+    "261225329",
+    "261225162",
+    "260873240",
+    "259205084",
+    "259204551",
+    "258334606",
+    "258333657",
+    "258333619",
+    "254603571",
+    "250378521",
+    "250378318",
+    "248449892",
+    "248449564",
+    "248452086",
+    "252012952",
+    "237375239",
+    "253793419",
+    "252003416",
+    "267770804",
+    "267770254",
+    "264782589",
+    "263906939",
+    "263907028",
+    "264780617",
+    "264781290",
+    "264783077",
+    "260295456",
+    "263907818",
+    "265486530",
+    "264783513",
+    "261223965",
+    "260302522",
+    "260302140",
+    "260296347",
+    "260295672",
+    "258819256",
+    "258818703",
     "268302809",
     "268302807",
     "268302808",
@@ -20190,64 +20340,7 @@
     "268169122",
     "268165603",
     "268165595",
-    "207908702",
-    "207908174",
-    "234006993",
-    "233338183",
-    "248949819",
-    "232999315",
-    "233002692",
-    "207908964",
-    "233005052",
-    "233001963",
-    "231526766",
-    "261225586",
-    "258026207",
-    "268040840",
-    "268044464",
-    "261444726",
-    "260784568",
-    "264018777",
-    "267101286",
-    "262636687",
-    "258609298",
-    "261987222",
-    "261450014",
-    "260724461",
-    "260784606",
-    "260732586",
-    "267767845",
-    "267769726",
-    "266650757",
-    "261442539",
-    "257760558",
-    "260741777",
-    "261985040",
-    "255173403",
     "261252255",
-    "268052297",
-    "268052044",
-    "268051707",
-    "268047325",
-    "268046417",
-    "245819105",
-    "248454043",
-    "266244546",
-    "266243826",
-    "261225329",
-    "261225162",
-    "260873240",
-    "259205084",
-    "259204551",
-    "258334606",
-    "258333657",
-    "258333619",
-    "254603571",
-    "250378521",
-    "250378318",
-    "248449892",
-    "248449564",
-    "248452086",
     "267101294",
     "248454035",
     "245819785",
@@ -40086,7 +40179,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 101,
+ "yupoo_cursor": 167,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -40116,7 +40209,8 @@
     "cnbuysheets/838072",
     "cnbuysheets/838075",
     "cnbuysheets/838079",
-    "cnbuysheets/838083"
+    "cnbuysheets/838083",
+    "cnbuysheets/838087"
    ],
    "tg:oopbuysheets": [
     "oopbuysheets/355165",
@@ -40129,7 +40223,8 @@
     "oopbuysheets/355200",
     "oopbuysheets/355205",
     "oopbuysheets/355209",
-    "oopbuysheets/355214"
+    "oopbuysheets/355214",
+    "oopbuysheets/355219"
    ],
    "tg:oopbuy": [
     "oopbuy/316119",
@@ -40146,7 +40241,9 @@
     "oopbuy/316185",
     "oopbuy/316191",
     "oopbuy/316197",
-    "oopbuy/316203"
+    "oopbuy/316203",
+    "oopbuy/316209",
+    "oopbuy/316215"
    ],
    "tg:cnfansbuyvip": [
     "cnfansbuyvip/616524",
@@ -40168,7 +40265,9 @@
     "cnfansbuyvip/616580",
     "cnfansbuyvip/616584",
     "cnfansbuyvip/616587",
-    "cnfansbuyvip/616591"
+    "cnfansbuyvip/616591",
+    "cnfansbuyvip/616594",
+    "cnfansbuyvip/616597"
    ],
    "tg:hoobuy": [
     "hoobuy/255870",
@@ -40185,7 +40284,9 @@
     "hoobuy/255936",
     "hoobuy/255942",
     "hoobuy/255948",
-    "hoobuy/255954"
+    "hoobuy/255954",
+    "hoobuy/255960",
+    "hoobuy/255966"
    ],
    "tg:dress_and_more": [
     "dress_and_more/484292",
@@ -40263,7 +40364,9 @@
     "cnfansvi/462113",
     "cnfansvi/462117",
     "cnfansvi/462121",
-    "cnfansvi/462125"
+    "cnfansvi/462125",
+    "cnfansvi/462129",
+    "cnfansvi/462133"
    ],
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/329552",
@@ -40285,7 +40388,9 @@
     "zhenskiy_vybor_stil/329599",
     "zhenskiy_vybor_stil/329603",
     "zhenskiy_vybor_stil/329606",
-    "zhenskiy_vybor_stil/329610"
+    "zhenskiy_vybor_stil/329610",
+    "zhenskiy_vybor_stil/329616",
+    "zhenskiy_vybor_stil/329617"
    ],
    "tg:cnfans_hoobuy_find": [
     "CNfans_Hoobuy_Find/736520",
@@ -40307,7 +40412,9 @@
     "CNfans_Hoobuy_Find/736579",
     "CNfans_Hoobuy_Find/736583",
     "CNfans_Hoobuy_Find/736587",
-    "CNfans_Hoobuy_Find/736591"
+    "CNfans_Hoobuy_Find/736591",
+    "CNfans_Hoobuy_Find/736598",
+    "CNfans_Hoobuy_Find/736601"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/605682",
@@ -40329,7 +40436,9 @@
     "fashionrepfind/605742",
     "fashionrepfind/605744",
     "fashionrepfind/605748",
-    "fashionrepfind/605752"
+    "fashionrepfind/605752",
+    "fashionrepfind/605755",
+    "fashionrepfind/605758"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/479030",
@@ -40351,7 +40460,9 @@
     "cnfansbuyfinds/479081",
     "cnfansbuyfinds/479084",
     "cnfansbuyfinds/479087",
-    "cnfansbuyfinds/479090"
+    "cnfansbuyfinds/479090",
+    "cnfansbuyfinds/479094",
+    "cnfansbuyfinds/479097"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/426770",
@@ -40363,7 +40474,8 @@
     "pandabuyvip/426796",
     "pandabuyvip/426799",
     "pandabuyvip/426803",
-    "pandabuyvip/426807"
+    "pandabuyvip/426807",
+    "pandabuyvip/426810"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/655626",
@@ -40385,7 +40497,9 @@
     "Dr_Stone_480pp1/655686",
     "Dr_Stone_480pp1/655693",
     "Dr_Stone_480pp1/655696",
-    "Dr_Stone_480pp1/655701"
+    "Dr_Stone_480pp1/655701",
+    "Dr_Stone_480pp1/655705",
+    "Dr_Stone_480pp1/655710"
    ],
    "tg:obraz_gentleman": [
     "obraz_gentleman/721435",
@@ -40407,7 +40521,9 @@
     "obraz_gentleman/721488",
     "obraz_gentleman/721491",
     "obraz_gentleman/721494",
-    "obraz_gentleman/721497"
+    "obraz_gentleman/721497",
+    "obraz_gentleman/721501",
+    "obraz_gentleman/721504"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/715015",
@@ -40434,7 +40550,8 @@
     "cnbuyvip/715090",
     "cnbuyvip/715093",
     "cnbuyvip/715096",
-    "cnbuyvip/715099"
+    "cnbuyvip/715099",
+    "cnbuyvip/715102"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/891550",
@@ -40461,7 +40578,8 @@
     "yupoochinabuy/891632",
     "yupoochinabuy/891636",
     "yupoochinabuy/891640",
-    "yupoochinabuy/891644"
+    "yupoochinabuy/891644",
+    "yupoochinabuy/891647"
    ],
    "tg:oopbuy_official": [
     "oopbuy_official/382368",
@@ -40483,7 +40601,9 @@
     "oopbuy_official/382425",
     "oopbuy_official/382429",
     "oopbuy_official/382432",
-    "oopbuy_official/382436"
+    "oopbuy_official/382436",
+    "oopbuy_official/382439",
+    "oopbuy_official/382442"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/641521",
@@ -40505,7 +40625,9 @@
     "Fashionrepsfind/641579",
     "Fashionrepsfind/641583",
     "Fashionrepsfind/641586",
-    "Fashionrepsfind/641589"
+    "Fashionrepsfind/641589",
+    "Fashionrepsfind/641592",
+    "Fashionrepsfind/641595"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/443635",
@@ -40526,7 +40648,9 @@
     "CNfanskakobuyFind/443701",
     "CNfanskakobuyFind/443706",
     "CNfanskakobuyFind/443712",
-    "CNfanskakobuyFind/443716"
+    "CNfanskakobuyFind/443716",
+    "CNfanskakobuyFind/443722",
+    "CNfanskakobuyFind/443726"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/420786",
@@ -40548,7 +40672,9 @@
     "Cncnfansnet/420848",
     "Cncnfansnet/420852",
     "Cncnfansnet/420858",
-    "Cncnfansnet/420861"
+    "Cncnfansnet/420861",
+    "Cncnfansnet/420865",
+    "Cncnfansnet/420869"
    ],
    "tg:joyagoobuy": [
     "joyagoobuy/508743",
@@ -40569,7 +40695,9 @@
     "joyagoobuy/508793",
     "joyagoobuy/508796",
     "joyagoobuy/508799",
-    "joyagoobuy/508802"
+    "joyagoobuy/508802",
+    "joyagoobuy/508805",
+    "joyagoobuy/508809"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/834904",
@@ -40590,7 +40718,9 @@
     "SGtopluxury/834954",
     "SGtopluxury/834957",
     "SGtopluxury/834960",
-    "SGtopluxury/834963"
+    "SGtopluxury/834963",
+    "SGtopluxury/834966",
+    "SGtopluxury/834970"
    ],
    "tg:repcn": [
     "RepCN/294038",
@@ -40606,7 +40736,9 @@
     "RepCN/294098",
     "RepCN/294104",
     "RepCN/294110",
-    "RepCN/294116"
+    "RepCN/294116",
+    "RepCN/294122",
+    "RepCN/294128"
    ],
    "tg:cnw2c": [
     "cnw2c/2308010",
@@ -40650,7 +40782,8 @@
     "kakobuy_officials/327670",
     "kakobuy_officials/327673",
     "kakobuy_officials/327676",
-    "kakobuy_officials/327679"
+    "kakobuy_officials/327679",
+    "kakobuy_officials/327682"
    ],
    "tg:repplug1": [
     "repplug1/889101",
@@ -40713,6 +40846,24 @@
    ],
    "tg:hacoouk": [
     "hacoouk/220825"
+   ],
+   "yupoo:guangzhouyunying": [
+    "yupoo:guangzhouyunying:237375239",
+    "yupoo:guangzhouyunying:252003416",
+    "yupoo:guangzhouyunying:252012952",
+    "yupoo:guangzhouyunying:253793419",
+    "yupoo:guangzhouyunying:258818703",
+    "yupoo:guangzhouyunying:258819256",
+    "yupoo:guangzhouyunying:260295456",
+    "yupoo:guangzhouyunying:260295672",
+    "yupoo:guangzhouyunying:260296347",
+    "yupoo:guangzhouyunying:260302140",
+    "yupoo:guangzhouyunying:260302522",
+    "yupoo:guangzhouyunying:261223965",
+    "yupoo:guangzhouyunying:263906939",
+    "yupoo:guangzhouyunying:263907028",
+    "yupoo:guangzhouyunying:263907818",
+    "yupoo:guangzhouyunying:264780617"
    ]
   },
   "sent": [
@@ -40732,7 +40883,11 @@
   "blocked": [
    "tg:dress_and_more",
    "tg:cnbuyfinds",
-   "tg:cnw2c"
+   "tg:cnw2c",
+   "tg:cnbuysheets",
+   "tg:cnbuyvip",
+   "tg:yupoochinabuy",
+   "yupoo:guangzhouyunying"
   ]
  }
 }
