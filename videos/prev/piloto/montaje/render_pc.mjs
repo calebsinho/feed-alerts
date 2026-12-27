@@ -42,8 +42,9 @@ for (let i = 0; i < N; i++) {
 await browser.close(); server.close();
 // subtitulos (.ass, generado con make_subs.py) + audio (piloto_audio.wav) -> mp4
 const ass = path.join(here, "piloto.ass").replace(/\\/g, "/").replace(/^([A-Za-z]):/, "$1\\:");
+const fdir = here.replace(/\\/g, "/").replace(/^([A-Za-z]):/, "$1\\:");
 const audio = path.join(here, "piloto_audio.wav");
 const inputs = ["-framerate", String(FPS), "-i", path.join(frames, "f%04d.jpg")].concat(fs.existsSync(audio) ? ["-i", audio] : []);
-execFileSync("ffmpeg", ["-y", ...inputs, "-vf", `ass='${ass}',format=yuv420p`, "-c:v", "libx264", "-crf", "17", "-preset", "medium",
+execFileSync("ffmpeg", ["-y", ...inputs, "-vf", `ass='${ass}':fontsdir='${fdir}',format=yuv420p`, "-c:v", "libx264", "-crf", "17", "-preset", "medium",
   ...(fs.existsSync(audio) ? ["-c:a", "aac", "-b:a", "192k", "-shortest"] : []), "-movflags", "+faststart", out], { stdio: "inherit" });
 console.log("listo ->", out);
