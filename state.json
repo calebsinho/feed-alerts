@@ -559,6 +559,36 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren/Lacoste Hoodie Suit",
+   "link": "https://t.me/FashionRep/681849",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.53,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Polo Sweatshirt",
+   "link": "https://t.me/FashionRep/681853",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.3,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AirPods",
+   "link": "https://t.me/FashionRep/681863",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.9,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -588,7 +618,13 @@
   "item:weidian:7854196555": 1798353020.4026778,
   "txt:groupe de discussion|groupedediscussionmonclerhoodiescrewnecksweatshirtspantspuff": 1798353020.4026778,
   "item:weidian:7933944522": 1798353020.4026778,
-  "txt:groupe de discussion|groupedediscussionthenorthfacemonclerralphlaurencanadagooseb": 1798353020.4026778
+  "txt:groupe de discussion|groupedediscussionthenorthfacemonclerralphlaurencanadagooseb": 1798353020.4026778,
+  "item:weidian:7482044470": 1798356017.827656,
+  "txt:ralph lauren lacoste hoodie suit|price$10.53": 1798356017.827656,
+  "item:weidian:7581335995": 1798356017.827656,
+  "txt:ralph lauren polo sweatshirt|price$11.30": 1798356017.827656,
+  "item:weidian:7482094106": 1798356017.827656,
+  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798356017.827656
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -18511,6 +18547,8 @@
     "261057379",
     "261055712",
     "142158084",
+    "268353875",
+    "224231067",
     "268308277",
     "268307946",
     "268307664",
@@ -23055,6 +23093,12 @@
     "96587676",
     "96587568",
     "96587557",
+    "268355708",
+    "268355677",
+    "268355646",
+    "268355613",
+    "268355577",
+    "268355535",
     "249300781",
     "249300756",
     "191137808",
@@ -40325,7 +40369,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 162,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -40383,7 +40427,8 @@
     "oopbuysheets/355269",
     "oopbuysheets/355279",
     "oopbuysheets/355286",
-    "oopbuysheets/355290"
+    "oopbuysheets/355290",
+    "oopbuysheets/355294"
    ],
    "tg:oopbuy": [
     "oopbuy/316119",
@@ -40690,7 +40735,8 @@
     "pandabuyvip/426848",
     "pandabuyvip/426852",
     "pandabuyvip/426855",
-    "pandabuyvip/426859"
+    "pandabuyvip/426859",
+    "pandabuyvip/426863"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/655626",
@@ -41056,7 +41102,8 @@
     "kakobuy_officials/327717",
     "kakobuy_officials/327720",
     "kakobuy_officials/327724",
-    "kakobuy_officials/327726"
+    "kakobuy_officials/327726",
+    "kakobuy_officials/327730"
    ],
    "tg:repplug1": [
     "repplug1/889101",
@@ -41293,6 +41340,26 @@
    ],
    "yupoo:xiaochen3344": [
     "yupoo:xiaochen3344:268353381"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/681849",
+    "FashionRep/681853",
+    "FashionRep/681856",
+    "FashionRep/681860",
+    "FashionRep/681863",
+    "FashionRep/681867"
+   ],
+   "yupoo:eskp": [
+    "yupoo:eskp:224231067",
+    "yupoo:eskp:268353875"
+   ],
+   "yupoo:jm8888": [
+    "yupoo:jm8888:268355535",
+    "yupoo:jm8888:268355577",
+    "yupoo:jm8888:268355613",
+    "yupoo:jm8888:268355646",
+    "yupoo:jm8888:268355677",
+    "yupoo:jm8888:268355708"
    ]
   },
   "sent": [
@@ -41311,7 +41378,8 @@
    "tg:globalfind",
    "tg:lovegobuyf",
    "tg:usfans_oopbuy_litbuy",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:fashionrep"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -41337,7 +41405,9 @@
    "tg:cnfanskakobuyfind",
    "tg:oopbuy",
    "tg:hoobuy",
-   "tg:repcn"
+   "tg:repcn",
+   "tg:oopbuysheets",
+   "tg:pandabuyvip"
   ]
  }
 }
