@@ -1949,6 +1949,16 @@
    "usd": 9.95,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Lacoste Tee",
+   "link": "https://t.me/usfansfindofficial/350252",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.71,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1999,7 +2009,9 @@
   "txt:gucci louis vuitton lacoste bag|precio6.15€": 1798371852.2552478,
   "txt:cartier sunglasses|precio7.72€": 1798371852.2552478,
   "txt:prada goyard coach id badge holders|precio4.57€": 1798371852.2552478,
-  "txt:louis vuitton bag|precio9.3€": 1798371852.2552478
+  "txt:louis vuitton bag|precio9.3€": 1798371852.2552478,
+  "item:weidian:7424378525": 1798372825.9251993,
+  "txt:lacoste tee|price$9.71": 1798372825.9251993
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -41926,7 +41938,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 206,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42696,7 +42708,8 @@
     "repplug1/889125",
     "repplug1/889126",
     "repplug1/889127",
-    "repplug1/889128"
+    "repplug1/889128",
+    "repplug1/889129"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -43244,7 +43257,8 @@
     "enlaces_hacoo/39253",
     "enlaces_hacoo/39257",
     "enlaces_hacoo/39262",
-    "enlaces_hacoo/39265"
+    "enlaces_hacoo/39265",
+    "enlaces_hacoo/39266"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -43487,7 +43501,8 @@
     "hipobuyfindsesp/112919",
     "hipobuyfindsesp/112925",
     "hipobuyfindsesp/112926",
-    "hipobuyfindsesp/112933"
+    "hipobuyfindsesp/112933",
+    "hipobuyfindsesp/112934"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
@@ -43496,7 +43511,8 @@
     "daubuyfinds/139673",
     "daubuyfinds/139674",
     "daubuyfinds/139675",
-    "daubuyfinds/139676"
+    "daubuyfinds/139676",
+    "daubuyfinds/139681"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -43914,6 +43930,15 @@
     "yupoo:oujia-factory-supplier:268376358",
     "yupoo:oujia-factory-supplier:268376361",
     "yupoo:oujia-factory-supplier:268376365"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/350249",
+    "usfansfindofficial/350252",
+    "usfansfindofficial/350255",
+    "usfansfindofficial/350258",
+    "usfansfindofficial/350261",
+    "usfansfindofficial/350264",
+    "usfansfindofficial/350267"
    ]
   },
   "sent": [
@@ -43959,7 +43984,8 @@
    "tg:cnfansfranca",
    "tg:w2cfinds",
    "tg:kakobuyfindd",
-   "yupoo:minnebackup"
+   "yupoo:minnebackup",
+   "tg:usfansfindofficial"
   ],
   "blocked": [
    "tg:dress_and_more",
