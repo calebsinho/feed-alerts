@@ -1499,6 +1499,16 @@
    "usd": 5.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Lacoste",
+   "link": "https://t.me/FashionRep/682006",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1580,7 +1590,9 @@
   "txt:psg x jb 26 27 fourth away long sleeve jersey s 4xl|psgxjb2627fourthawaylongsleevejerseys4xl": 1798364416.2337453,
   "txt:psg 27 28 away player version pre match preview jersey s 3xl|psg2728awayplayerversionprematchpreviewjerseys3xl": 1798364416.2337453,
   "txt:psg 27 28 third away player version pre match preview jersey s 3xl|psg2728thirdawayplayerversionprematchpreviewjerseys3xl": 1798364416.2337453,
-  "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price5.37€": 1798365016.301735
+  "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price5.37€": 1798365016.301735,
+  "item:weidian:7689101141": 1798365622.2030897,
+  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798365622.2030897
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -25851,7 +25863,6 @@
     "261167913",
     "261166179",
     "259525901",
-    "261164608",
     "261194987",
     "261164008",
     "261162684",
@@ -26014,6 +26025,7 @@
     "226477721",
     "226478161",
     "235049404",
+    "261164608",
     "267489388",
     "267489226",
     "267488962",
@@ -36660,12 +36672,21 @@
    ],
    "cats_at": 1798306668.142834,
    "seen": [
+    "119327",
+    "268369570",
+    "268369516",
+    "268369484",
+    "268369436",
+    "268369366",
+    "268369304",
+    "268369253",
+    "268369182",
+    "268369116",
     "268369055",
     "268369002",
     "268368960",
     "268368924",
     "268368899",
-    "119327",
     "268279409",
     "268279227",
     "268279181",
@@ -41418,7 +41439,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 47,
+ "yupoo_cursor": 220,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42163,7 +42184,8 @@
     "repplug1/889105",
     "repplug1/889106",
     "repplug1/889107",
-    "repplug1/889108"
+    "repplug1/889108",
+    "repplug1/889116"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468",
@@ -42476,7 +42498,12 @@
     "FashionRep/681958",
     "FashionRep/681962",
     "FashionRep/681966",
-    "FashionRep/681970"
+    "FashionRep/681970",
+    "FashionRep/682002",
+    "FashionRep/682006",
+    "FashionRep/682010",
+    "FashionRep/682014",
+    "FashionRep/682018"
    ],
    "yupoo:eskp": [
     "yupoo:eskp:224231067",
@@ -42560,7 +42587,8 @@
    ],
    "tg:pandabuysng": [
     "pandabuysng/5230",
-    "pandabuysng/5235"
+    "pandabuysng/5235",
+    "pandabuysng/5238"
    ],
    "yupoo:tianjin-no1": [
     "yupoo:tianjin-no1:268358131",
@@ -43063,7 +43091,16 @@
     "yupoo:vipno1:268368924",
     "yupoo:vipno1:268368960",
     "yupoo:vipno1:268369002",
-    "yupoo:vipno1:268369055"
+    "yupoo:vipno1:268369055",
+    "yupoo:vipno1:268369116",
+    "yupoo:vipno1:268369182",
+    "yupoo:vipno1:268369253",
+    "yupoo:vipno1:268369304",
+    "yupoo:vipno1:268369366",
+    "yupoo:vipno1:268369436",
+    "yupoo:vipno1:268369484",
+    "yupoo:vipno1:268369516",
+    "yupoo:vipno1:268369570"
    ]
   },
   "sent": [
