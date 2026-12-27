@@ -1559,57 +1559,32 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "ESSENTIALS —-> 3€",
+   "link": "https://t.me/hacooesp/47930",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Stone Island Sweatshirt",
+   "link": "https://t.me/COSTPRICEBUY/171365",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7938739604": 1798362621.4076412,
-  "txt:patagonia cap|price6.69€": 1798362621.4076412,
-  "item:weidian:7936165601": 1798362621.4076412,
-  "txt:nike ralph lauren bape a bathing ape ankle|price2€": 1798362621.4076412,
-  "txt:gucci dior bag|precio12.45€": 1798362621.4076412,
-  "txt:moncler beanie|precio6.15€": 1798362621.4076412,
-  "txt:gucci louis vuitton lacoste bag|precio6.15€": 1798362621.4076412,
-  "item:weidian:7872924559": 1798362621.4076412,
-  "txt:best spread sheet|price12$": 1798362621.4076412,
-  "txt:cartier sunglasses|precio7.72€": 1798362621.4076412,
-  "txt:prada goyard coach id badge holders|precio4.57€": 1798362621.4076412,
-  "txt:louis vuitton bag|precio9.3€": 1798362621.4076412,
-  "item:weidian:7941069174": 1798362621.4076412,
-  "txt:article  article supreme hoodie pants tracksuit price 15 litbuy link acbuy link kakoduy link usfans link hipobuy link lovegobuy |price15$": 1798362621.4076412,
-  "txt:nike under armour ua reflective sports suit quick drying clothes t shirt tee athletic shorts tracksuit|price8.8$": 1798362621.4076412,
-  "txt:lv louis vuitton sweater sweatshirt caftan long sleeve hoodie 34 styles|price9.86$": 1798362621.4076412,
-  "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 cdg play den|price11.53$": 1798362621.4076412,
-  "txt:adidas original samba og|price11.53$": 1798362621.4076412,
-  "txt:chanel cc runner shoes hermes bouncing gucci sneakers rick owens shoes|price19.53$": 1798362621.4076412,
-  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price15.53$": 1798362621.4076412,
-  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|price15.53$": 1798362621.4076412,
-  "txt:ralph lauren sweater hoodie 40 style|price15.53$": 1798362621.4076412,
-  "txt:chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shirt|price7.88$": 1798362621.4076412,
-  "txt:dior b22 b30 shoes dior b23 b25 mesh skateboard sneakers|price21.55$": 1798362621.4076412,
-  "item:weidian:7925643670": 1798362621.4076412,
-  "txt:  item moncler maya puffer jacket 40 styles price 32 weidian link usfans link lovegobuy link hipobuy link kakobuy link lo|price32$": 1798362621.4076412,
-  "item:weidian:7937543988": 1798362621.4076412,
-  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798362621.4076412,
-  "txt:15y 盲盒blind box baseball cap|15yblindboxbaseballcapfactoryspecialofferpromotion": 1798362621.4076412,
-  "item:weidian:7889597064": 1798362901.3804395,
-  "txt:articolo|price$10.68": 1798362901.3804395,
-  "item:weidian:7878359422": 1798362901.3804395,
-  "txt:articolo|price$9.15": 1798362901.3804395,
-  "item:weidian:7928837333": 1798362901.3804395,
-  "txt:articolo|price$9": 1798362901.3804395,
-  "item:weidian:7932099810": 1798362901.3804395,
-  "txt:articolo|price$8": 1798362901.3804395,
-  "item:weidian:7932096400": 1798362901.3804395,
-  "txt:articolo|price$15": 1798362901.3804395,
-  "item:weidian:7932141318": 1798362901.3804395,
-  "txt:articolo|price$11": 1798362901.3804395,
-  "item:weidian:7920993049": 1798363214.479353,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798363214.479353,
-  "item:weidian:7891150398": 1798363214.479353,
-  "txt:articolo|price$8.35": 1798363214.479353,
   "item:weidian:7934546196": 1798363819.955446,
   "txt:groupe de discussion|groupedediscussionralphlaurenhoodieziphoodiepantssweatervnec": 1798363819.955446,
   "item:weidian:7934488544": 1798363819.955446,
@@ -1641,7 +1616,10 @@
   "item:weidian:7838617775": 1798366216.057574,
   "txt:lv beanie knitted hat moncler three piece set|price4$": 1798366216.057574,
   "item:weidian:7704195658": 1798366216.057574,
-  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798366216.057574
+  "txt:airpods pro airpods max jbl razer beats beoplay hx auricolare bluetooth|price7$": 1798366216.057574,
+  "txt:essentials 3|essentials3€": 1798366833.4984858,
+  "item:weidian:7257682431": 1798366833.4984858,
+  "txt:stone island sweatshirt|price$10": 1798366833.4984858
  },
  "last_summary": "2026-12-26",
  "yupoo": {
@@ -33911,6 +33889,7 @@
     "267101025",
     "267101011",
     "267100994",
+    "267100965",
     "267100914",
     "267100895",
     "267100871",
@@ -33937,6 +33916,7 @@
     "267100172",
     "267100152",
     "267100129",
+    "267100108",
     "267100083",
     "267100027",
     "267100005",
@@ -41490,7 +41470,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 152,
+ "yupoo_cursor": 216,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -42695,7 +42675,12 @@
     "COSTPRICEBUY/171342",
     "COSTPRICEBUY/171346",
     "COSTPRICEBUY/171349",
-    "COSTPRICEBUY/171353"
+    "COSTPRICEBUY/171353",
+    "COSTPRICEBUY/171361",
+    "COSTPRICEBUY/171365",
+    "COSTPRICEBUY/171370",
+    "COSTPRICEBUY/171374",
+    "COSTPRICEBUY/171378"
    ],
    "yupoo:alishop88": [
     "yupoo:alishop88:259335963",
@@ -42729,7 +42714,8 @@
     "enlaces_hacoo/39228",
     "enlaces_hacoo/39235",
     "enlaces_hacoo/39242",
-    "enlaces_hacoo/39249"
+    "enlaces_hacoo/39249",
+    "enlaces_hacoo/39253"
    ],
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:264830113",
@@ -42937,12 +42923,14 @@
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/112894",
     "hipobuyfindsesp/112901",
-    "hipobuyfindsesp/112910"
+    "hipobuyfindsesp/112910",
+    "hipobuyfindsesp/112919"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139654",
     "daubuyfinds/139663",
-    "daubuyfinds/139672"
+    "daubuyfinds/139672",
+    "daubuyfinds/139673"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268364333",
@@ -43181,7 +43169,9 @@
     "yupoo:steven-1989:264356196",
     "yupoo:steven-1989:267099213",
     "yupoo:steven-1989:267099564",
-    "yupoo:steven-1989:267099978"
+    "yupoo:steven-1989:267099978",
+    "yupoo:steven-1989:267100108",
+    "yupoo:steven-1989:267100965"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:268368899",
@@ -43206,7 +43196,16 @@
     "hacooesp/47920",
     "hacooesp/47921",
     "hacooesp/47922",
-    "hacooesp/47923"
+    "hacooesp/47923",
+    "hacooesp/47924",
+    "hacooesp/47925",
+    "hacooesp/47928",
+    "hacooesp/47929",
+    "hacooesp/47930",
+    "hacooesp/47931",
+    "hacooesp/47932",
+    "hacooesp/47933",
+    "hacooesp/47934"
    ]
   },
   "sent": [
@@ -43246,7 +43245,8 @@
    "tg:repfound",
    "tg:tiagoxfinds",
    "yupoo:13434602055",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:hacooesp"
   ],
   "blocked": [
    "tg:dress_and_more",
