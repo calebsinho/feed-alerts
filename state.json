@@ -425,16 +425,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:darticle|price€6": 1798344619.520639,
-  "item:weidian:7722086453": 1798344619.520639,
-  "txt:darticle|price€25": 1798344619.520639,
-  "txt:darticle|price€9": 1798344619.520639,
-  "item:weidian:7906928514": 1798344619.520639,
-  "txt:darticle|price€8": 1798344619.520639,
-  "item:weidian:7490561989": 1798344619.520639,
-  "txt:lv burberry belt 34style|price$8.68": 1798344619.520639,
-  "item:weidian:7840728451": 1798344619.520639,
-  "txt:article  article article lv beanie knitted hat louis vuitton scarf set 28 styles ralph lauren cap ralph lauren scarf price 7 usd|price7usd": 1798344619.520639,
   "txt:universal top find|price14.8$": 1798345822.132385,
   "txt:universal top find|price20.8$": 1798345822.132385,
   "item:weidian:7889054053": 1798345822.132385,
@@ -40173,7 +40163,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 160,
+ "yupoo_cursor": 41,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -40242,7 +40232,8 @@
     "oopbuy/316215",
     "oopbuy/316221",
     "oopbuy/316227",
-    "oopbuy/316233"
+    "oopbuy/316233",
+    "oopbuy/316239"
    ],
    "tg:cnfansbuyvip": [
     "cnfansbuyvip/616524",
@@ -40292,7 +40283,8 @@
     "hoobuy/255966",
     "hoobuy/255972",
     "hoobuy/255978",
-    "hoobuy/255984"
+    "hoobuy/255984",
+    "hoobuy/255990"
    ],
    "tg:dress_and_more": [
     "dress_and_more/484292",
@@ -40503,7 +40495,8 @@
     "pandabuyvip/426807",
     "pandabuyvip/426810",
     "pandabuyvip/426814",
-    "pandabuyvip/426818"
+    "pandabuyvip/426818",
+    "pandabuyvip/426821"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/655626",
@@ -40698,7 +40691,8 @@
     "CNfanskakobuyFind/443733",
     "CNfanskakobuyFind/443737",
     "CNfanskakobuyFind/443741",
-    "CNfanskakobuyFind/443749"
+    "CNfanskakobuyFind/443749",
+    "CNfanskakobuyFind/443756"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/420786",
@@ -40753,7 +40747,8 @@
     "joyagoobuy/508812",
     "joyagoobuy/508815",
     "joyagoobuy/508818",
-    "joyagoobuy/508821"
+    "joyagoobuy/508821",
+    "joyagoobuy/508824"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/834904",
@@ -40780,7 +40775,8 @@
     "SGtopluxury/834973",
     "SGtopluxury/834976",
     "SGtopluxury/834979",
-    "SGtopluxury/834982"
+    "SGtopluxury/834982",
+    "SGtopluxury/834985"
    ],
    "tg:repcn": [
     "RepCN/294038",
@@ -40801,7 +40797,8 @@
     "RepCN/294128",
     "RepCN/294134",
     "RepCN/294140",
-    "RepCN/294146"
+    "RepCN/294146",
+    "RepCN/294152"
    ],
    "tg:cnw2c": [
     "cnw2c/2308010",
@@ -40855,7 +40852,9 @@
     "repplug1/889102",
     "repplug1/889103",
     "repplug1/889104",
-    "repplug1/889105"
+    "repplug1/889105",
+    "repplug1/889106",
+    "repplug1/889107"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:260780468"
@@ -40964,7 +40963,10 @@
    "tg:obraz_gentleman",
    "tg:fashionrepsfind",
    "tg:cncnfansnet",
-   "tg:oopbuy_official"
+   "tg:oopbuy_official",
+   "tg:joyagoobuy",
+   "tg:sgtopluxury",
+   "tg:cnfanskakobuyfind"
   ]
  }
 }
