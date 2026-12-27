@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Serie 4 Cap 4 - Terraza de fiesta de noche</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+import {textPlane} from '../../../serie1/cap2/montaje/lib.js';
+await makeCap({n:4, preset:'noche', dust:.6, icon:'speaker', frasco:['#b4232a','#ffd2d2'], dev:{s:[.14,.2,.14]}, aura:[0xff4f6e,0x7cff5c,0xffd24f], heroAura:0xff9ad0,
+  trio:['presumido1','presumido2','presumido3'], extras:[['vecina',-3.8,-4.2,.4],['carpintero',3.9,-4.6,-.4],['presumido5',0,-6.2,0]],
+  set:{zc:-50, hero:[0,-50], stations:[[-1.9,-1.4],[1.9,-1.8],[0,1.6]], camD:5.6, camH:1.35},
+  endCard:[["a", "PARTE"], ["n", "5"], ["b", "MAÑANA"]], producto:{marca:"TRONSMART", nombre:"Parlante Tronsmart T6 Mini", tienda:"OnCity", ahora:53005, antes:151442, pct:65, busqueda:"parlante tronsmart t6"},
+  look: c=>{ c.S.setPreset('noche'); c.S.sun.intensity=.2; c.scene.fog.color.set(0x10142e); c.scene.fog.density=.007; c.grade.uniforms.t.value.set(1.06,.98,1.1); c.bloomP.strength=.55; c.renderer.toneMappingExposure=1.1; },
+  buildSet:(c,T)=>{ const s=c.scene;
+    box(s,0,-.05,-53,16,.1,14,0x3c3a46); box(s,0,.55,-59.2,16,1.1,.2,0x2a2833); box(s,-8,.55,-53,.2,1.1,14,0x2a2833); box(s,8,.55,-53,.2,1.1,14,0x2a2833);
+    [[-6,-58],[0,-58.5],[6,-58]].forEach(([x,z],i)=>{ box(s,x,3.4,z-.5,.3,6.8,.3,0x20202a); });
+    for(let i=0;i<14;i++){ const x=-7.5+i*1.15; box(s,x,3.3+Math.sin(i)*.2,-58.5,.12,.12,.12,0,{emissive:[0xffd24f,0xff4f6e,0x7cff5c,0x4fd2ff][i%4]}); }
+    const sk=[[-6,5],[-3.5,7],[-1,4],[2,8],[4.5,5.5],[7,9]]; sk.forEach(([x,h],i)=>{ box(s,x*1.6,h/2-.4,-66,2.1,h+.8,1.2,0x15152a); for(let j=0;j<4;j++) box(s,x*1.6-.5+j*.4,1.4+j*1.2,-65.3,.18,.22,.04,0,{emissive:0xffe08a}); });
+    box(s,0,.5,-55,3.4,.5,1.1,0x15151a); box(s,0,.85,-55,3.0,.06,.8,0,{emissive:0xff4f6e}); box(s,-4.8,.7,-55.6,.9,1.4,.9,0x1b1b22); box(s,4.8,.7,-55.6,.9,1.4,.9,0x1b1b22);
+    light(s,0xff4f6e,5,-3,2.4,-54,12); light(s,0x4fd2ff,5,3,2.4,-54,12); box(s,0,-.1,-45,40,.08,30,0x16161f,{noShadow:true}); } });
+</script>

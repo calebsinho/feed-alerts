@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>Serie 4 Cap 2 - Oficina de día</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+import {textPlane} from '../../../serie1/cap2/montaje/lib.js';
+await makeCap({n:2, preset:'dia', dust:0, icon:'keyboard', frasco:['#20242b','#5cd1ff'], dev:{s:[.34,.04,.12]}, aura:[0x9ad0ff,0xffe08a,0xff9ad0], heroAura:0x9ad0ff,
+  trio:['doctor','ejecutivo','policia'], extras:[['carpintero',-3.8,-4.4,.3],['vecina',3.9,-4.8,-.3]],
+  set:{zc:-50, hero:[0,-50], stations:[[-1.7,-1.2],[1.7,-1.6],[0,1.4]], camD:5.4, camH:1.35},
+  endCard:[["a", "PARTE"], ["n", "3"], ["b", "MAÑANA"]], producto:{marca:"RAPOO", nombre:"Teclado Gamer Mec\u00e1nico Rapoo V500Pro-87 TKL retroiluminado", tienda:"OnCity", ahora:48330, antes:138002, pct:65, busqueda:"teclado mecanico rapoo"},
+  look: c=>{ c.S.setPreset('dia'); c.S.sun.intensity=2.0; c.scene.fog.color.set(0xe3eaf1); c.scene.fog.density=.003; c.grade.uniforms.t.value.set(.98,1.02,1.08); c.bloomP.strength=.18; c.renderer.toneMappingExposure=1.0; },
+  buildSet:(c,T)=>{ const s=c.scene;
+    box(s,0,-.05,-53,16,.1,14,0xa7aeb6); box(s,0,2.6,-60,16,5.2,.3,0xf0f3f6); box(s,0,2.3,-59.8,12,2.2,.06,0xc7e0f5,{emissive:0xb6d6ee});
+    [-5.4,-2.7,2.7,5.4].forEach(x=>{ box(s,x,.38,-56.4,2.1,.76,1.0,0x8a6a46); box(s,x,1.12,-56.8,1.0,.62,.06,0x101318); box(s,x,1.12,-56.76,.88,.5,.02,0,{emissive:0x8fd0ff}); box(s,x,.8,-56.1,.8,.04,.26,0x30343c); box(s,x,.76,-55.9,.1,.1,.1,0x20242b); });
+    box(s,-7.7,1.6,-52,.2,3.2,12,0xe3e8ed); box(s,7.7,1.6,-52,.2,3.2,12,0xe3e8ed);
+    [-6.3,6.3].forEach(x=>{ box(s,x,.4,-54,.8,.8,.8,0x6b4a2a); box(s,x,1.1,-54,.6,.7,.6,0x2e8b3e); });
+    box(s,0,2.6,-58.2,3.2,.6,.1,0x20242b); box(s,0,2.6,-58.14,2.8,.4,.02,0,{emissive:0xffffff}); box(s,0,-.1,-45,40,.08,30,0x757b83,{noShadow:true}); } });
+</script>

@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>Serie 4 Cap 1 - Cuarto gamer de noche</title>
+<script type="importmap">{"imports":{"three":"../../../../node_modules/three/build/three.module.js","three/addons/":"../../../../node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import {makeCap, box, light, THREE} from '../../engine.js';
+import {textPlane} from '../../../serie1/cap2/montaje/lib.js';
+let rgb=[];
+await makeCap({n:1, preset:'noche', dust:.3, icon:'headset', frasco:['#16181f','#7c5cff'], dev:{s:[.22,.2,.1]}, aura:[0x7c5cff,0x38d6ff,0xff4fa8], heroAura:0xb18cff,
+  trio:['presumido1','presumido2','presumido3'], extras:[['presumido4',-3.6,-4.2,.4],['vecina',3.8,-4.6,-.4]],
+  set:{zc:-50, hero:[0,-50], stations:[[-1.8,-1.4],[1.8,-1.8],[0,1.5]], camD:5.4, camH:1.35},
+  endCard:[["a", "PARTE"], ["n", "2"], ["b", "MAÑANA"]], producto:{marca:"RAPOO", nombre:"Auriculares Gamer Rapoo VH310 7.1 RGB USB con micr\u00f3fono", tienda:"OnCity", ahora:47422, antes:175002, pct:73, busqueda:"auriculares gamer rapoo"},
+  look: c=>{ c.S.setPreset('noche'); c.S.sun.intensity=.18; c.scene.fog.color.set(0x0a0820); c.scene.fog.density=.011; c.grade.uniforms.t.value.set(.98,.96,1.18); c.bloomP.strength=.6; c.renderer.toneMappingExposure=1.1; },
+  buildSet:(c,T)=>{ const s=c.scene;
+    box(s,0,-.05,-53,16,.1,14,0x14122a); box(s,0,3,-60,16,6,.3,0x0d0b1f); box(s,-8,3,-53,.3,6,14,0x0d0b1f); box(s,8,3,-53,.3,6,14,0x0d0b1f);
+    [-5.5,-2.7,2.7,5.5].forEach((x,i)=>{ box(s,x,.75,-57,2.2,.08,1.1,0x24223a); box(s,x,.35,-57,.1,.7,.1,0x111); const col=[0x7c5cff,0x38d6ff,0xff4fa8,0x7cff5c][i]; box(s,x,1.25,-57.3,1.3,.75,.06,0x08080f); box(s,x,1.25,-57.26,1.18,.63,.02,0,{emissive:col}); box(s,x,.82,-56.8,.8,.04,.28,0,{emissive:col}); });
+    for(let i=0;i<8;i++) box(s,-7.7,.3+i*.7,-53,.04,.08,12,0,{emissive:[0x7c5cff,0x38d6ff,0xff4fa8][i%3]});
+    box(s,0,5.6,-59.8,12,.1,.05,0,{emissive:0x7c5cff}); const sign=textPlane('GAME ON',{w:4,h:.9,bg:'#0d0b1f',fg:'#38d6ff',glow:'#38d6ff'}); sign.position.set(0,4.3,-59.6); s.add(sign);
+    light(s,0x7c5cff,5,-4,2.2,-55,12); light(s,0x38d6ff,5,4,2.2,-55,12); box(s,0,-.1,-45,40,.08,30,0x0a0918,{noShadow:true}); } });
+</script>

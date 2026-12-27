@@ -5,7 +5,7 @@ N = int(sys.argv[1]); S = int(os.environ.get('SERIE', '1')); H = os.path.dirname
 fp = lambda *c: next((p for p in c if os.path.exists(p)), c[0])
 SUB = os.path.abspath(f'{H}/../../piloto/radar_ui/subtitulos.py')
 R = json.load(open(f'{D}/sync_report.json', encoding='utf8')); chunks = R['chunks']; ct = R['chunk_times']
-PR = {1: {2: ('224.999', 50), 3: ('159.999', 41), 4: ('66.999', 61), 5: ('85.929', 50)}, 2: {1: ('73.999', 59), 2: ('82.999', 69), 3: ('49.900', 55), 4: ('75.199', 53), 5: ('80.000', 60)}, 3: {1: ('71.050', 65), 2: ('44.765', 65), 3: ('88.375', 65), 4: ('44.065', 65), 5: ('186.840', 73)}}[S][N]
+PR = {1: {2: ('224.999', 50), 3: ('159.999', 41), 4: ('66.999', 61), 5: ('85.929', 50)}, 2: {1: ('73.999', 59), 2: ('82.999', 69), 3: ('49.900', 55), 4: ('75.199', 53), 5: ('80.000', 60)}, 4: {1: ('47.422', 73), 2: ('48.330', 65), 3: ('47.999', 70), 4: ('53.005', 65), 5: ('189.999', 62)}, 3: {1: ('71.050', 65), 2: ('44.765', 65), 3: ('88.375', 65), 4: ('44.065', 65), 5: ('186.840', 73)}}[S][N]
 groups = []; cur = []
 for i, c in enumerate(chunks):
     cur.append(i)
@@ -21,7 +21,7 @@ for g in groups:
         continue
     elif low.startswith('entro a radar'): txt = 'RADAR DE OFERTAS'
     else:
-        m = re.match(r'^(Campera|Zapatillas|Mochila|Perfume|Fragancia|EDT|EDP)\s+(.*?),\s+en\s+(\w+)\.?$', txt)
+        m = re.match(r'^(Campera|Zapatillas|Mochila|Perfume|Fragancia|EDT|EDP|Auriculares|Teclado|Parlante|Proyector)\s+(.*?),\s+en\s+(\w+)\.?$', txt)
         if m: txt = f'{m.group(1)} {m.group(2)} - {m.group(3)}'.upper()
         elif low.startswith('cheque'): txt = 'CHEQUEÁ EL PRECIO EN RADAR - LINK EN LA BIO'
         else: txt = txt.rstrip('.').upper()

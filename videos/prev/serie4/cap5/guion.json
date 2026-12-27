@@ -1,0 +1,72 @@
+{
+ "titulo": "Serie 4 Cap 5: Todos ven cine en casa... menos yo (living con amigos de noche)",
+ "duracion_s": 40,
+ "estilo": "living con amigos de noche",
+ "producto": {
+  "nombre": "Proyector portátil gamer X2 con Android TV + 2 joysticks",
+  "tienda": "OnCity",
+  "precio_actual": 189999,
+  "precio_lista": 499999,
+  "pct": 62,
+  "fecha": "27/12",
+  "fuente": "data/tecnologia.json de Radar"
+ },
+ "shots": [
+  {
+   "id": 1,
+   "t0": 0,
+   "t1": 3.2,
+   "se_ve": "Hook: protagonista solo, nube gris de lag/sin tecnologia sobre la cabeza",
+   "narracion": "Todos ven cine en casa... menos yo."
+  },
+  {
+   "id": 2,
+   "t0": 3.2,
+   "t1": 9.6,
+   "se_ve": "Desfile: tres personajes con aura posan uno por uno",
+   "narracion": "La doctora, pantalla gigante. El cocinero, también. Y el policía, ni hablar."
+  },
+  {
+   "id": 3,
+   "t0": 9.6,
+   "t1": 12.8,
+   "se_ve": "Gesto del heroe con su problema",
+   "narracion": "Yo veo... la tele rota."
+  },
+  {
+   "id": 4,
+   "t0": 12.8,
+   "t1": 16.8,
+   "se_ve": "El amigo ninja llega con el celu",
+   "narracion": "Hasta que mi amigo me grita desde el sillón: ¡mirá esto!"
+  },
+  {
+   "id": 5,
+   "t0": 16.8,
+   "t1": 27.6,
+   "se_ve": "Pantalla de Radar: busqueda, tarjeta, precio actual, % y tienda",
+   "narracion": "Entro a Radar de Ofertas. Proyector portátil gamer X dos, con Android TV y dos joysticks, en OnCity. Precio actual: ciento ochenta y nueve mil novecientos noventa y nueve pesos. Menos sesenta y dos por ciento."
+  },
+  {
+   "id": 6,
+   "t0": 27.6,
+   "t1": 31.6,
+   "se_ve": "Se pone/usa el producto; flash y aura; todos se dan vuelta",
+   "narracion": "Lo prendo... y el living se vuelve cine."
+  },
+  {
+   "id": 7,
+   "t0": 31.6,
+   "t1": 34.8,
+   "se_ve": "Cartel Radar: verificar precio, link en la bio",
+   "narracion": "Chequeá el precio en Radar, link en la bio."
+  },
+  {
+   "id": 8,
+   "t0": 34.8,
+   "t1": 40,
+   "se_ve": "Gancho final: aparece el misterioso; cartel de PARTE o SERIE",
+   "narracion": "Pero el encapuchado deja una caja en la puerta... Serie cinco: electrodomésticos. Mañana."
+  }
+ ]
+}
