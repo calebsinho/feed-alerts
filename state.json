@@ -2769,6 +2769,26 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "TNF Beanie",
+   "link": "https://t.me/cnfansssfinds/105361",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LV wallet /Goyard wallet / Goyard Travel Bag/Backpack",
+   "link": "https://t.me/cssbuyfinds/514094",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.24,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2810,7 +2830,11 @@
   "item:weidian:7823522346": 1798465492.46324,
   "txt:lacoste bag|price$9": 1798465492.46324,
   "item:weidian:7833197486": 1798465492.46324,
-  "txt:adidas originals handball spezial moral training shoes|price$15": 1798465492.46324
+  "txt:adidas originals handball spezial moral training shoes|price$15": 1798465492.46324,
+  "item:weidian:7549208611": 1798465818.5846238,
+  "txt:tnf beanie|price8$": 1798465818.5846238,
+  "item:weidian:7704478398": 1798465818.5846238,
+  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1798465818.5846238
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -33820,6 +33844,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268541413",
     "268540886",
     "268540071",
     "268538949",
@@ -33842,7 +33867,6 @@
     "268416874",
     "268416515",
     "268416025",
-    "268415304",
     "190833797",
     "183049891",
     "183049563",
@@ -33903,6 +33927,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268415304",
     "268414896",
     "268414640",
     "268414027",
@@ -34100,8 +34125,7 @@
     "267970850",
     "267970616",
     "267970330",
-    "267969791",
-    "267968847"
+    "267969791"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41784,6 +41808,7 @@
     "99136353",
     "152083510",
     "152083505",
+    "268541363",
     "268364900",
     "268172058",
     "268043267",
@@ -41806,7 +41831,6 @@
     "265130410",
     "264991867",
     "264989483",
-    "264980662",
     "101441230",
     "97914589",
     "97914474",
@@ -41853,6 +41877,7 @@
     "98138623",
     "98138568",
     "98138506",
+    "264980662",
     "264701956",
     "264609305",
     "264346602",
@@ -43395,7 +43420,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 74,
+ "yupoo_cursor": 35,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44026,7 +44051,12 @@
     "cnfansssfinds/105357",
     "cnfansssfinds/105358",
     "cnfansssfinds/105359",
-    "cnfansssfinds/105360"
+    "cnfansssfinds/105360",
+    "cnfansssfinds/105361",
+    "cnfansssfinds/105364",
+    "cnfansssfinds/105368",
+    "cnfansssfinds/105372",
+    "cnfansssfinds/105376"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/328151",
@@ -44628,7 +44658,12 @@
     "cssbuyfinds/514070",
     "cssbuyfinds/514071",
     "cssbuyfinds/514072",
-    "cssbuyfinds/514073"
+    "cssbuyfinds/514073",
+    "cssbuyfinds/514088",
+    "cssbuyfinds/514094",
+    "cssbuyfinds/514100",
+    "cssbuyfinds/514106",
+    "cssbuyfinds/514110"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172359",
@@ -45575,7 +45610,8 @@
     "RepCN/295322",
     "RepCN/295328",
     "RepCN/295330",
-    "RepCN/295332"
+    "RepCN/295332",
+    "RepCN/295334"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45593,7 +45629,9 @@
     "oopbuy/317423",
     "oopbuy/317425",
     "oopbuy/317431",
-    "oopbuy/317433"
+    "oopbuy/317433",
+    "oopbuy/317435",
+    "oopbuy/317437"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -45611,7 +45649,9 @@
     "hoobuy/257158",
     "hoobuy/257160",
     "hoobuy/257166",
-    "hoobuy/257168"
+    "hoobuy/257168",
+    "hoobuy/257170",
+    "hoobuy/257172"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45642,7 +45682,8 @@
     "yupoo:repsunofficial:268538754",
     "yupoo:repsunofficial:268538949",
     "yupoo:repsunofficial:268540071",
-    "yupoo:repsunofficial:268540886"
+    "yupoo:repsunofficial:268540886",
+    "yupoo:repsunofficial:268541413"
    ],
    "yupoo:jeffyeezy": [
     "yupoo:jeffyeezy:268535870",
@@ -45687,6 +45728,9 @@
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:268345643"
+   ],
+   "yupoo:yupoolyp": [
+    "yupoo:yupoolyp:268541363"
    ]
   },
   "sent": [
