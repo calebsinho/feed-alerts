@@ -3109,6 +3109,16 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle：AMIRI/Gucci/Hermes/LV Louis Vuitton/ARCTERYX/Levi's/Lacoste/ARMAN/SUP Supreme belt",
+   "link": "https://t.me/daubarfinds/195158",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.65,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3152,7 +3162,9 @@
   "item:weidian:7931158459": 1798471592.5191977,
   "txt:lv louis vuitton hermes dior gucci burberry hermes prada business tie casual tie|price$16": 1798471592.5191977,
   "item:weidian:7406436196": 1798471823.3698916,
-  "txt:jordan t shirt|price13$": 1798471823.3698916
+  "txt:jordan t shirt|price13$": 1798471823.3698916,
+  "item:weidian:7942342388": 1798472436.3595464,
+  "txt:darticle amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt|price8.09€": 1798472436.3595464
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -43752,7 +43764,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 202,
+ "yupoo_cursor": 46,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44916,7 +44928,8 @@
     "hacoouk/221172",
     "hacoouk/221182",
     "hacoouk/221192",
-    "hacoouk/221202"
+    "hacoouk/221202",
+    "hacoouk/221212"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -45533,7 +45546,8 @@
     "daubuyfinds/139933",
     "daubuyfinds/139937",
     "daubuyfinds/139941",
-    "daubuyfinds/139945"
+    "daubuyfinds/139945",
+    "daubuyfinds/139951"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
@@ -45558,7 +45572,8 @@
     "hipobuyfindsesp/113184",
     "hipobuyfindsesp/113188",
     "hipobuyfindsesp/113192",
-    "hipobuyfindsesp/113196"
+    "hipobuyfindsesp/113196",
+    "hipobuyfindsesp/113200"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -46303,7 +46318,8 @@
    ],
    "tg:daubarfinds": [
     "daubarfinds/195139",
-    "daubarfinds/195149"
+    "daubarfinds/195149",
+    "daubarfinds/195158"
    ]
   },
   "sent": [
