@@ -2964,16 +2964,7 @@
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {
-  "txt:gafas de sol miu|gafasdesolmiugafassol,miugafas,gafassincaja,miusol6.56€miusu": 1798413020.2050092,
-  "txt:anillos chic acero inoxidable|anilloschicaceroinoxidableconjunto3p,anillosacero,setnewlove": 1798413020.2050092,
-  "txt:bullfinds|price1.5€": 1798413020.2050092,
-  "txt:bullfinds|price5.83€": 1798413020.2050092,
-  "txt:bullfinds|price8.65€": 1798413020.2050092,
-  "txt:bullfinds|price4.06€": 1798413020.2050092,
-  "txt:deepfinds|price9.90€": 1798413020.2050092,
-  "txt:deepfinds|price6.8€": 1798413020.2050092
- },
+ "recent": {},
  "last_summary": "2026-12-26",
  "yupoo": {
   "775180006": {
@@ -43044,7 +43035,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 183,
+ "yupoo_cursor": 89,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
