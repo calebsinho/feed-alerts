@@ -2509,6 +2509,16 @@
    "usd": 4.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172394",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2540,7 +2550,9 @@
   "item:weidian:7907513095": 1798459819.1256297,
   "txt:repshub  repshub official store product ralph lauren polo shirt short sleeved t shirt bottom shirt tee sweatshirt hoodie offer p|repshubofficialstoreproductralphlaurenpoloshirt,shortsleeved": 1798459819.1256297,
   "item:weidian:7848377014": 1798461031.4842823,
-  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798461031.4842823
+  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798461031.4842823,
+  "item:weidian:7894295508": 1798461249.542691,
+  "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798461249.542691
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -35345,6 +35357,7 @@
     "267099257",
     "267099213",
     "267099143",
+    "267099120",
     "267099037",
     "267099003",
     "267098984",
@@ -43099,7 +43112,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 186,
+ "yupoo_cursor": 147,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -45144,7 +45157,8 @@
     "yupoo:steven-1989:267101297",
     "yupoo:steven-1989:267661487",
     "yupoo:steven-1989:267661197",
-    "yupoo:steven-1989:267661211"
+    "yupoo:steven-1989:267661211",
+    "yupoo:steven-1989:267099120"
    ],
    "tg:hacooi": [
     "hacooi/5062",
@@ -45156,7 +45170,14 @@
     "hacooi/5068",
     "hacooi/5069",
     "hacooi/5070",
-    "hacooi/5071"
+    "hacooi/5071",
+    "hacooi/5072",
+    "hacooi/5073",
+    "hacooi/5074",
+    "hacooi/5075",
+    "hacooi/5076",
+    "hacooi/5077",
+    "hacooi/5078"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/350546",
@@ -45191,27 +45212,32 @@
     "RepCN/295298",
     "RepCN/295300",
     "RepCN/295302",
-    "RepCN/295304"
+    "RepCN/295304",
+    "RepCN/295306"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
     "oopbuy/317401",
     "oopbuy/317403",
     "oopbuy/317405",
-    "oopbuy/317407"
+    "oopbuy/317407",
+    "oopbuy/317409"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
     "hoobuy/257136",
     "hoobuy/257138",
     "hoobuy/257140",
-    "hoobuy/257142"
+    "hoobuy/257142",
+    "hoobuy/257144"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
     "compartiendolinkshacoo/34581",
     "compartiendolinkshacoo/34582",
-    "compartiendolinkshacoo/34583"
+    "compartiendolinkshacoo/34583",
+    "compartiendolinkshacoo/34584",
+    "compartiendolinkshacoo/34585"
    ],
    "tg:hoobuycnfans1": [
     "HoobuyCNFans1/152927",
