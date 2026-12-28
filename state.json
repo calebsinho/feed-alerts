@@ -1619,6 +1619,46 @@
    "usd": 14.21,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/414902",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Camiseta Diesel Cómoda",
+   "link": "https://t.me/DavidTheTester/2386",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.11,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Camiseta Adidas",
+   "link": "https://t.me/DavidTheTester/2388",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.69,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "25Y 盲盒 Blind Box undies 内裤（拍一发三）",
+   "link": "https://yolo66.x.yupoo.com/albums/268514110?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1704,7 +1744,12 @@
   "item:weidian:7920993049": 1798449044.463904,
   "txt:items  items moncler ralph lauren canada goose burberry cp company moose knuckles north vest down jacket 40 styles 18 56 link |itemsmonclerralphlaurencanadagooseburberrycpcompanymooseknuc": 1798449044.463904,
   "item:weidian:7844830866": 1798449619.7817724,
-  "txt:adidas olympique lyonnais home jersey emirates fly better 33 styles|price¥95$14.18": 1798449619.7817724
+  "txt:adidas olympique lyonnais home jersey emirates fly better 33 styles|price¥95$14.18": 1798449619.7817724,
+  "item:weidian:7401604658": 1798450222.2596936,
+  "txt:link  link dior slide price 15 registrate 500 en cupones qc control |price$15": 1798450222.2596936,
+  "txt:camiseta diesel comoda|camisetadieselcomodacamisetadiesel,teediesel,camisetagamer,t": 1798450222.2596936,
+  "txt:chic camiseta adidas|chiccamisetaadidasadidasnino,camisetamangacorta,camisetacasu": 1798450222.2596936,
+  "txt:25y 盲盒 blind box undies 内裤 拍一发三|25yblindboxundiesfactoryspecialofferpromotion": 1798450222.2596936
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -2594,6 +2639,10 @@
     "239067494",
     "239551072",
     "70664935",
+    "268513853",
+    "268513658",
+    "268512467",
+    "268512145",
     "268511659",
     "268511396",
     "268511002",
@@ -6052,7 +6101,7 @@
      "Rol*X 全系列 钢壳 低价批发代发 欢迎日本东南亚贸易公司合作"
     ]
    ],
-   "cats_at": 1798362644.1881087,
+   "cats_at": 1798450238.824321,
    "seen": [
     "89237289",
     "89249004",
@@ -6285,8 +6334,10 @@
      "Anti promo"
     ]
    ],
-   "cats_at": 1798362644.1881087,
+   "cats_at": 1798450238.824321,
    "seen": [
+    "268490675",
+    "268490520",
     "265664787",
     "265664764",
     "263220546",
@@ -6361,11 +6412,9 @@
     "268490801",
     "268490742",
     "268490714",
-    "268490675",
     "268490621",
     "268490594",
     "268490544",
-    "268490520",
     "268490497",
     "268490472",
     "268490456",
@@ -17776,6 +17825,7 @@
     "183842484",
     "183842724",
     "183842727",
+    "268513268",
     "242794581",
     "262081598",
     "262080928",
@@ -18052,8 +18102,7 @@
     "268028606",
     "268028591",
     "268028573",
-    "268028568",
-    "268028565"
+    "268028568"
    ],
    "cats_done": [
     "🔥SALE"
@@ -20966,7 +21015,17 @@
     "147608904",
     "147608727",
     "147608534",
-    "268512573",
+    "268514310",
+    "268514194",
+    "268514138",
+    "268514067",
+    "268513997",
+    "268513924",
+    "268513846",
+    "268513743",
+    "268513659",
+    "268513148",
+    "268513053",
     "268512474",
     "268512415",
     "268512282",
@@ -21076,6 +21135,7 @@
     "268028682",
     "268028609",
     "268028498",
+    "268512573",
     "268028355",
     "268028187",
     "268027599",
@@ -21248,18 +21308,7 @@
     "266879814",
     "266879736",
     "266879647",
-    "266879559",
-    "266879455",
-    "266879216",
-    "266879137",
-    "266879048",
-    "266878951",
-    "266878834",
-    "266878316",
-    "266877862",
-    "266877775",
-    "266877645",
-    "266877524"
+    "266879559"
    ],
    "cats_done": [
     "SALE 特价区"
@@ -25626,10 +25675,6 @@
     "256289718",
     "256289711",
     "264333954",
-    "264056347",
-    "264055676",
-    "264055537",
-    "264055380",
     "264055075",
     "264053682",
     "264052957",
@@ -25648,6 +25693,10 @@
     "264042986",
     "264041957",
     "264041738",
+    "264039602",
+    "264038672",
+    "264038468",
+    "264038012",
     "264058821",
     "264058421",
     "264187109",
@@ -25671,6 +25720,10 @@
     "256795332",
     "254235631",
     "251187978",
+    "264056347",
+    "264055676",
+    "264055537",
+    "264055380",
     "264056702",
     "251185767",
     "251185703",
@@ -39085,6 +39138,29 @@
    ],
    "cats_at": 1798394403.725937,
    "seen": [
+    "268514258",
+    "268514245",
+    "268514228",
+    "268514217",
+    "268514195",
+    "268514193",
+    "268514189",
+    "268514177",
+    "268514159",
+    "268514154",
+    "268514088",
+    "268514076",
+    "268514071",
+    "268514063",
+    "268514039",
+    "268514032",
+    "268514025",
+    "268514015",
+    "268514002",
+    "268514000",
+    "268513999",
+    "268513937",
+    "268513925",
     "217922638",
     "210470929",
     "210286961",
@@ -39501,6 +39577,7 @@
    ],
    "cats_at": 1798395646.238868,
    "seen": [
+    "268514110",
     "268509603",
     "268387532",
     "268383110",
@@ -39562,7 +39639,6 @@
     "267628731",
     "267628691",
     "267628627",
-    "266417100",
     "261413044",
     "261413024",
     "261412997",
@@ -39662,6 +39738,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "266417100",
     "258914295",
     "258914284",
     "258914268",
@@ -41955,7 +42032,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 215,
+ "yupoo_cursor": 176,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -43190,7 +43267,8 @@
     "enlaces_hacoo/39311",
     "enlaces_hacoo/39316",
     "enlaces_hacoo/39321",
-    "enlaces_hacoo/39327"
+    "enlaces_hacoo/39327",
+    "enlaces_hacoo/39332"
    ],
    "tg:hacooeu": [
     "hacooeu/29057",
@@ -43260,7 +43338,11 @@
     "yupoo:kara2018:264043433",
     "yupoo:kara2018:264041738",
     "yupoo:kara2018:264041957",
-    "yupoo:kara2018:264042986"
+    "yupoo:kara2018:264042986",
+    "yupoo:kara2018:264038012",
+    "yupoo:kara2018:264038468",
+    "yupoo:kara2018:264038672",
+    "yupoo:kara2018:264039602"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1314912",
@@ -43400,10 +43482,12 @@
     "usfans/132829"
    ],
    "tg:daubuyfinds": [
-    "daubuyfinds/139840"
+    "daubuyfinds/139840",
+    "daubuyfinds/139841"
    ],
    "tg:hipobuyfindsesp": [
-    "hipobuyfindsesp/113081"
+    "hipobuyfindsesp/113081",
+    "hipobuyfindsesp/113082"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -43411,7 +43495,8 @@
     "yupoo:kapao:268509531"
    ],
    "yupoo:yolo66": [
-    "yupoo:yolo66:268509603"
+    "yupoo:yolo66:268509603",
+    "yupoo:yolo66:268514110"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/263762",
@@ -43466,7 +43551,10 @@
     "yupoo:funny1:268512282",
     "yupoo:funny1:268512415",
     "yupoo:funny1:268512474",
-    "yupoo:funny1:268512573"
+    "yupoo:funny1:268512573",
+    "yupoo:funny1:268513053",
+    "yupoo:funny1:268513148",
+    "yupoo:funny1:268513659"
    ],
    "tg:goatfindss": [
     "goatfindss/414877",
@@ -43476,7 +43564,48 @@
     "goatfindss/414889",
     "goatfindss/414890",
     "goatfindss/414893",
-    "goatfindss/414896"
+    "goatfindss/414896",
+    "goatfindss/414897",
+    "goatfindss/414899",
+    "goatfindss/414902",
+    "goatfindss/414904"
+   ],
+   "tg:pandabuy_buy_finds_italia": [
+    "PandaBuy_buy_finds_italia/1313117",
+    "PandaBuy_buy_finds_italia/1313118",
+    "PandaBuy_buy_finds_italia/1313122",
+    "PandaBuy_buy_finds_italia/1313123"
+   ],
+   "tg:hoobuy_buy_top_finds": [
+    "HOOBUY_BUY_TOP_FINDS/1300175",
+    "HOOBUY_BUY_TOP_FINDS/1300176",
+    "HOOBUY_BUY_TOP_FINDS/1300177"
+   ],
+   "tg:davidthetester": [
+    "DavidTheTester/2385",
+    "DavidTheTester/2386",
+    "DavidTheTester/2387",
+    "DavidTheTester/2388",
+    "DavidTheTester/2389",
+    "DavidTheTester/2390"
+   ],
+   "yupoo:xiongmingbao": [
+    "yupoo:xiongmingbao:268513925",
+    "yupoo:xiongmingbao:268513937",
+    "yupoo:xiongmingbao:268513999",
+    "yupoo:xiongmingbao:268514000",
+    "yupoo:xiongmingbao:268514002",
+    "yupoo:xiongmingbao:268514015",
+    "yupoo:xiongmingbao:268514025",
+    "yupoo:xiongmingbao:268514032",
+    "yupoo:xiongmingbao:268514039",
+    "yupoo:xiongmingbao:268514063",
+    "yupoo:xiongmingbao:268514071",
+    "yupoo:xiongmingbao:268514076",
+    "yupoo:xiongmingbao:268514088",
+    "yupoo:xiongmingbao:268514154",
+    "yupoo:xiongmingbao:268514159",
+    "yupoo:xiongmingbao:268514177"
    ]
   },
   "sent": [
@@ -43520,7 +43649,8 @@
    "yupoo:yolo66",
    "tg:pandaxhoobuy",
    "tg:happycnfansabc",
-   "tg:cnfansfindsforyouu"
+   "tg:cnfansfindsforyouu",
+   "tg:davidthetester"
   ],
   "blocked": [
    "yupoo:martinreps",
@@ -43559,7 +43689,9 @@
    "yupoo:mook-official",
    "tg:agtfind",
    "tg:lovegobuyf",
-   "yupoo:akdingji"
+   "yupoo:akdingji",
+   "yupoo:xiongmingbao",
+   "yupoo:funny1"
   ]
  }
 }
