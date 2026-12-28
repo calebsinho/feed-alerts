@@ -2885,10 +2885,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7841900219": 1798465219.336497,
-  "txt:jordan basketball shorts spray paint print blue 39 styles|price¥66$9.87": 1798465219.336497,
-  "item:weidian:7515294179": 1798465219.336497,
-  "txt:ralph lauren sweatshirt|price$15": 1798465219.336497,
   "item:weidian:7823522346": 1798465492.46324,
   "txt:lacoste bag|price$9": 1798465492.46324,
   "item:weidian:7833197486": 1798465492.46324,
@@ -43506,7 +43502,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 79,
+ "yupoo_cursor": 176,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44279,7 +44275,9 @@
     "repplug1/889401",
     "repplug1/889402",
     "repplug1/889403",
-    "repplug1/889404"
+    "repplug1/889404",
+    "repplug1/889405",
+    "repplug1/889406"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1335245",
@@ -44857,7 +44855,8 @@
     "pandabuysng/5285",
     "pandabuysng/5291",
     "pandabuysng/5295",
-    "pandabuysng/5302"
+    "pandabuysng/5302",
+    "pandabuysng/5306"
    ],
    "tg:hacooesp": [
     "hacooesp/48007",
@@ -45767,7 +45766,8 @@
     "oopbuy/317450",
     "oopbuy/317452",
     "oopbuy/317457",
-    "oopbuy/317459"
+    "oopbuy/317459",
+    "oopbuy/317461"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -46085,7 +46085,9 @@
    "yupoo:jeffyeezy",
    "tg:cnfansssfinds",
    "tg:cssbuyfinds",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "tg:repplug1",
+   "tg:oopbuy"
   ]
  }
 }
