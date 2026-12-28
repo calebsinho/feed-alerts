@@ -929,6 +929,46 @@
    "usd": 9.71,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89273",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89274",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/cnfans_findsss/89275",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hellstar Sweater",
+   "link": "https://t.me/haulvault/1485106",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -953,7 +993,15 @@
   "txt:nike under armour ua reflective sports suit quick drying clothes t shirt tee athletic shorts tracksuit|price8.8$": 1798439876.1818507,
   "txt:lv louis vuitton sweater sweatshirt caftan long sleeve hoodie 34 styles|price9.86$": 1798439876.1818507,
   "txt:supreme hoodie pants tracksuit|price15$": 1798439876.1818507,
-  "txt:moncler lv stone island ralph lauren ysl saint laurent cb cole buxton hoodie sweater|price9.71$": 1798439876.1818507
+  "txt:moncler lv stone island ralph lauren ysl saint laurent cb cole buxton hoodie sweater|price9.71$": 1798439876.1818507,
+  "item:weidian:7925483140": 1798441225.0467858,
+  "txt:  item goyard shoulder bag 40 style price 8 8 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy|price8.8$": 1798441225.0467858,
+  "item:weidian:7932677427": 1798441225.0467858,
+  "txt:  item dior shoes price 12 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price12.5$": 1798441225.0467858,
+  "item:weidian:7923602458": 1798441225.0467858,
+  "txt:  item nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri |price12.5$": 1798441225.0467858,
+  "item:weidian:7266534317": 1798441225.0467858,
+  "txt:hellstar sweater|price13$": 1798441225.0467858
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -17402,6 +17450,7 @@
     "207657656",
     "207657636",
     "207657613",
+    "268492685",
     "221035342",
     "268130827",
     "268127005",
@@ -17424,7 +17473,6 @@
     "266046860",
     "265897525",
     "265897489",
-    "265758796",
     "210642777",
     "207673629",
     "207673610",
@@ -17462,6 +17510,7 @@
     "222613010",
     "222612985",
     "222612965",
+    "265758796",
     "265758733",
     "265369727",
     "267996221",
@@ -20483,7 +20532,7 @@
      "特价区"
     ]
    ],
-   "cats_at": 1798354432.9407418,
+   "cats_at": 1798441242.7634227,
    "seen": [
     "169619502"
    ],
@@ -22734,6 +22783,7 @@
     "264008168",
     "262907849",
     "261317211",
+    "268492683",
     "268351569",
     "268351545",
     "268351370",
@@ -22756,7 +22806,6 @@
     "267747896",
     "267747612",
     "267747280",
-    "267746723",
     "268271425",
     "268271311",
     "268270193",
@@ -22803,6 +22852,7 @@
     "264444571",
     "264010301",
     "263727659",
+    "267746723",
     "267746175",
     "267745984",
     "267745714",
@@ -23167,6 +23217,7 @@
     "244966681",
     "244849453",
     "244836105",
+    "268491390",
     "268488638",
     "268488449",
     "268471490",
@@ -32482,6 +32533,10 @@
     "209238166",
     "207858728",
     "204733055",
+    "259233278",
+    "262082484",
+    "262082478",
+    "262082477",
     "268258353",
     "268264910",
     "268264904",
@@ -32516,10 +32571,6 @@
     "268258343",
     "268258336",
     "268258333",
-    "259233278",
-    "262082484",
-    "262082478",
-    "262082477",
     "177867229",
     "227188063",
     "168220703",
@@ -41118,7 +41169,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 37,
+ "yupoo_cursor": 237,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -41277,7 +41328,8 @@
     "oopbuysheets/356092",
     "oopbuysheets/356096",
     "oopbuysheets/356106",
-    "oopbuysheets/356116"
+    "oopbuysheets/356116",
+    "oopbuysheets/356121"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/480021",
@@ -41746,7 +41798,8 @@
     "kakobuy_officials/328225",
     "kakobuy_officials/328228",
     "kakobuy_officials/328232",
-    "kakobuy_officials/328236"
+    "kakobuy_officials/328236",
+    "kakobuy_officials/328239"
    ],
    "tg:globalfind": [
     "globalfind/618478",
@@ -41785,7 +41838,9 @@
     "pandabuyvip/427410",
     "pandabuyvip/427414",
     "pandabuyvip/427418",
-    "pandabuyvip/427422"
+    "pandabuyvip/427422",
+    "pandabuyvip/427428",
+    "pandabuyvip/427431"
    ],
    "tg:repplug1": [
     "repplug1/889364",
@@ -41900,7 +41955,8 @@
    "yupoo:jerseyyupoo": [
     "yupoo:jerseyyupoo:268471490",
     "yupoo:jerseyyupoo:268488449",
-    "yupoo:jerseyyupoo:268488638"
+    "yupoo:jerseyyupoo:268488638",
+    "yupoo:jerseyyupoo:268491390"
    ],
    "yupoo:cnmade": [
     "yupoo:cnmade:225229758",
@@ -42038,6 +42094,26 @@
     "ModernLuxury1/346511",
     "ModernLuxury1/346512",
     "ModernLuxury1/346513"
+   ],
+   "tg:haulvault": [
+    "haulvault/1485106",
+    "haulvault/1485114",
+    "haulvault/1485117",
+    "haulvault/1485120",
+    "haulvault/1485124"
+   ],
+   "tg:w2cfinds": [
+    "w2cFinds/941152",
+    "w2cFinds/941156",
+    "w2cFinds/941160",
+    "w2cFinds/941164",
+    "w2cFinds/941168"
+   ],
+   "yupoo:deepreps": [
+    "yupoo:deepreps:268492685"
+   ],
+   "yupoo:iyuebaby": [
+    "yupoo:iyuebaby:268492683"
    ]
   },
   "sent": [
