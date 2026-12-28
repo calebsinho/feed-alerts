@@ -2519,15 +2519,52 @@
    "usd": 6.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Calido Gorro Moncler",
+   "link": "https://t.me/hacoolinkfinds/2592",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "corteiz cap",
+   "link": "https://t.me/COSTPRICEBUY/171587",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Adidas Yeezy Slippers",
+   "link": "https://t.me/RepCN/295308",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 16.44,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "25Y 盲盒 Blind Box football kit 足球运动套装",
+   "link": "https://yolo66.x.yupoo.com/albums/268535431?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7929867546": 1798458017.620844,
-  "txt:on clouds socks|price$5": 1798458017.620844,
-  "txt:40y 盲盒 blind box hoodie 连帽衫|40yblindboxhoodiefactoryspecialofferpromotion": 1798458017.620844,
   "item:weidian:7844830866": 1798458620.5985982,
   "txt:adidas olympique lyonnais home jersey emirates fly better 33 styles|price¥95$14.18": 1798458620.5985982,
   "item:weidian:7390789929": 1798458620.5985982,
@@ -2552,7 +2589,13 @@
   "item:weidian:7848377014": 1798461031.4842823,
   "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798461031.4842823,
   "item:weidian:7894295508": 1798461249.542691,
-  "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798461249.542691
+  "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798461249.542691,
+  "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798461620.461547,
+  "item:weidian:7534386859": 1798461620.461547,
+  "txt:corteiz cap|price6.25$": 1798461620.461547,
+  "item:weidian:7825740744": 1798461620.461547,
+  "txt:adidas yeezy slippers|price$16.44": 1798461620.461547,
+  "txt:25y 盲盒 blind box football kit 足球运动套装|25yblindboxfootballkitfactoryspecialofferpromotion": 1798461620.461547
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -35337,6 +35380,7 @@
     "267100027",
     "267100005",
     "267099978",
+    "267099944",
     "267099769",
     "267099749",
     "267099730",
@@ -40652,6 +40696,7 @@
    ],
    "cats_at": 1798395646.238868,
    "seen": [
+    "268535431",
     "268532298",
     "268531595",
     "268529173",
@@ -40771,7 +40816,6 @@
     "259078309",
     "259078252",
     "258914414",
-    "258914399",
     "266972260",
     "266972164",
     "266971995",
@@ -40813,6 +40857,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914399",
     "258914369",
     "258914352",
     "258914339",
@@ -43112,7 +43157,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 147,
+ "yupoo_cursor": 108,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -43857,7 +43902,9 @@
     "repplug1/889382",
     "repplug1/889383",
     "repplug1/889384",
-    "repplug1/889385"
+    "repplug1/889385",
+    "repplug1/889395",
+    "repplug1/889396"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1335245",
@@ -44549,7 +44596,10 @@
     "COSTPRICEBUY/171557",
     "COSTPRICEBUY/171561",
     "COSTPRICEBUY/171565",
-    "COSTPRICEBUY/171569"
+    "COSTPRICEBUY/171569",
+    "COSTPRICEBUY/171583",
+    "COSTPRICEBUY/171587",
+    "COSTPRICEBUY/171591"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:268018197",
@@ -44803,7 +44853,8 @@
     "yupoo:yolo66:268526408",
     "yupoo:yolo66:268529173",
     "yupoo:yolo66:268531595",
-    "yupoo:yolo66:268532298"
+    "yupoo:yolo66:268532298",
+    "yupoo:yolo66:268535431"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/263762",
@@ -45158,7 +45209,8 @@
     "yupoo:steven-1989:267661487",
     "yupoo:steven-1989:267661197",
     "yupoo:steven-1989:267661211",
-    "yupoo:steven-1989:267099120"
+    "yupoo:steven-1989:267099120",
+    "yupoo:steven-1989:267099944"
    ],
    "tg:hacooi": [
     "hacooi/5062",
@@ -45177,7 +45229,16 @@
     "hacooi/5075",
     "hacooi/5076",
     "hacooi/5077",
-    "hacooi/5078"
+    "hacooi/5078",
+    "hacooi/5079",
+    "hacooi/5080",
+    "hacooi/5081",
+    "hacooi/5082",
+    "hacooi/5083",
+    "hacooi/5084",
+    "hacooi/5085",
+    "hacooi/5086",
+    "hacooi/5087"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/350546",
@@ -45213,7 +45274,8 @@
     "RepCN/295300",
     "RepCN/295302",
     "RepCN/295304",
-    "RepCN/295306"
+    "RepCN/295306",
+    "RepCN/295308"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45305,7 +45367,8 @@
    "tg:cnfansfranca",
    "yupoo:jmp81314",
    "tg:costpricebuy",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:repcn"
   ],
   "blocked": [
    "yupoo:martinreps",
@@ -45366,7 +45429,9 @@
    "tg:cnfansofficial",
    "tg:alphafinds",
    "tg:cnfansfranca",
-   "tg:hoobuyfindsw"
+   "tg:hoobuyfindsw",
+   "tg:hacooi",
+   "tg:costpricebuy"
   ]
  }
 }
