@@ -2349,6 +2349,26 @@
    "usd": 4.23,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "on clouds socks",
+   "link": "https://t.me/COSTPRICEBUY/171569",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "40Y 盲盒 Blind Box hoodie 连帽衫",
+   "link": "https://yolo66.x.yupoo.com/albums/268529173?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2396,7 +2416,10 @@
   "txt:burberry gucci fendi louis vuitton belt|precio9.94€": 1798457423.3028264,
   "txt:gucci cap|precio7.1€": 1798457423.3028264,
   "txt:calvin klein dior supreme kenzo lacoste underwear|precio3€": 1798457423.3028264,
-  "txt:airpods pro2 3 4 5 airpods max|precio3.95€": 1798457423.3028264
+  "txt:airpods pro2 3 4 5 airpods max|precio3.95€": 1798457423.3028264,
+  "item:weidian:7929867546": 1798458017.620844,
+  "txt:on clouds socks|price$5": 1798458017.620844,
+  "txt:40y 盲盒 blind box hoodie 连帽衫|40yblindboxhoodiefactoryspecialofferpromotion": 1798458017.620844
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -40442,6 +40465,7 @@
    ],
    "cats_at": 1798395646.238868,
    "seen": [
+    "268529173",
     "268526408",
     "268515307",
     "268514110",
@@ -40561,7 +40585,6 @@
     "258914399",
     "258914369",
     "258914352",
-    "258914339",
     "266972260",
     "266972164",
     "266971995",
@@ -40603,6 +40626,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914339",
     "258914322",
     "258914312",
     "266417100",
@@ -42899,7 +42923,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 168,
  "tandas": {
   "apple airpods": [
    {
@@ -44090,7 +44114,8 @@
     "hacoouk/221102",
     "hacoouk/221112",
     "hacoouk/221122",
-    "hacoouk/221132"
+    "hacoouk/221132",
+    "hacoouk/221142"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -44257,7 +44282,8 @@
     "pandabuysng/5274",
     "pandabuysng/5280",
     "pandabuysng/5285",
-    "pandabuysng/5291"
+    "pandabuysng/5291",
+    "pandabuysng/5295"
    ],
    "tg:hacooesp": [
     "hacooesp/48007",
@@ -44405,7 +44431,12 @@
     "COSTPRICEBUY/171526",
     "COSTPRICEBUY/171528",
     "COSTPRICEBUY/171532",
-    "COSTPRICEBUY/171536"
+    "COSTPRICEBUY/171536",
+    "COSTPRICEBUY/171553",
+    "COSTPRICEBUY/171557",
+    "COSTPRICEBUY/171561",
+    "COSTPRICEBUY/171565",
+    "COSTPRICEBUY/171569"
    ],
    "yupoo:mook-official": [
     "yupoo:mook-official:268018197",
@@ -44652,7 +44683,8 @@
     "yupoo:yolo66:268509603",
     "yupoo:yolo66:268514110",
     "yupoo:yolo66:268515307",
-    "yupoo:yolo66:268526408"
+    "yupoo:yolo66:268526408",
+    "yupoo:yolo66:268529173"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/263762",
@@ -45042,7 +45074,8 @@
    "tg:hacoofam",
    "tg:hipobuyfindsesp",
    "tg:cnfansfranca",
-   "yupoo:jmp81314"
+   "yupoo:jmp81314",
+   "tg:costpricebuy"
   ],
   "blocked": [
    "yupoo:martinreps",
