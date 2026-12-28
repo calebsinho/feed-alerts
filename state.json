@@ -2989,6 +2989,36 @@
    "usd": 7.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/414902",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Camiseta Diesel Cómoda",
+   "link": "https://t.me/DavidTheTester/2386",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.11,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "40Y 盲盒 Blind Box Designer slides 高奢拖鞋",
+   "link": "https://yolo66.x.yupoo.com/albums/268548584?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3027,7 +3057,11 @@
   "item:weidian:7930854612": 1798469437.8082905,
   "txt:travis scott air jordan 1 aj1 nike shoes basketball sneakers shoe|price$16.63": 1798469437.8082905,
   "item:weidian:7927872153": 1798469437.8082905,
-  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798469437.8082905
+  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798469437.8082905,
+  "item:weidian:7401604658": 1798470024.8583198,
+  "txt:link  link dior slide price 15 registrate 500 en cupones qc control |price$15": 1798470024.8583198,
+  "txt:camiseta diesel comoda|camisetadieselcomodacamisetadiesel,teediesel,camisetagamer,t": 1798470024.8583198,
+  "txt:40y 盲盒 blind box designer slides 高奢拖鞋|40yblindboxdesignerslidesfactoryspecialofferpromotion": 1798470024.8583198
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -34048,6 +34082,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268549238",
+    "268548708",
     "268548217",
     "268545717",
     "268544561",
@@ -34069,8 +34105,6 @@
     "268420370",
     "268420138",
     "268419855",
-    "268418815",
-    "268418275",
     "190833797",
     "183049891",
     "183049563",
@@ -34131,6 +34165,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268418815",
+    "268418275",
     "268417748",
     "268417298",
     "268416874",
@@ -34327,9 +34363,7 @@
     "267972836",
     "267972658",
     "267972393",
-    "267972203",
-    "267971967",
-    "267971519"
+    "267972203"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -41159,6 +41193,7 @@
    ],
    "cats_at": 1798395646.238868,
    "seen": [
+    "268548584",
     "268545706",
     "268545318",
     "268538971",
@@ -41278,7 +41313,6 @@
     "259078597",
     "259078551",
     "259078502",
-    "259078452",
     "266972260",
     "266972164",
     "266971995",
@@ -41320,6 +41354,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "259078452",
     "259078402",
     "259078354",
     "259078309",
@@ -43626,7 +43661,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 28,
+ "yupoo_cursor": 228,
  "tandas": {
   "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
    {
@@ -44440,7 +44475,8 @@
     "cnbuyfinds/1335345",
     "cnbuyfinds/1335349",
     "cnbuyfinds/1335354",
-    "cnbuyfinds/1335360"
+    "cnbuyfinds/1335360",
+    "cnbuyfinds/1335364"
    ],
    "tg:kakobuy": [
     "kakobuy/122721",
@@ -45105,7 +45141,8 @@
     "hacooeu/29061",
     "hacooeu/29062",
     "hacooeu/29063",
-    "hacooeu/29064"
+    "hacooeu/29064",
+    "hacooeu/29065"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341"
@@ -45393,7 +45430,14 @@
     "daubuyfinds/139900",
     "daubuyfinds/139901",
     "daubuyfinds/139902",
-    "daubuyfinds/139911"
+    "daubuyfinds/139911",
+    "daubuyfinds/139923",
+    "daubuyfinds/139926",
+    "daubuyfinds/139929",
+    "daubuyfinds/139932",
+    "daubuyfinds/139933",
+    "daubuyfinds/139937",
+    "daubuyfinds/139941"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
@@ -45410,7 +45454,14 @@
     "hipobuyfindsesp/113141",
     "hipobuyfindsesp/113144",
     "hipobuyfindsesp/113150",
-    "hipobuyfindsesp/113156"
+    "hipobuyfindsesp/113156",
+    "hipobuyfindsesp/113174",
+    "hipobuyfindsesp/113177",
+    "hipobuyfindsesp/113180",
+    "hipobuyfindsesp/113183",
+    "hipobuyfindsesp/113184",
+    "hipobuyfindsesp/113188",
+    "hipobuyfindsesp/113192"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -45433,7 +45484,8 @@
     "yupoo:yolo66:268538430",
     "yupoo:yolo66:268538971",
     "yupoo:yolo66:268545318",
-    "yupoo:yolo66:268545706"
+    "yupoo:yolo66:268545706",
+    "yupoo:yolo66:268548584"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/263762",
@@ -46255,7 +46307,8 @@
    "tg:oopbuy",
    "tg:repcn",
    "tg:hoobuy",
-   "tg:globalfind"
+   "tg:globalfind",
+   "tg:cnbuyfinds"
   ]
  }
 }
