@@ -2729,16 +2729,32 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Jordan Basketball Shorts Spray Paint Print Blue [39 styles]",
+   "link": "https://t.me/cnbuyfinds/1335354",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.87,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/haulvault/1485226",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7848377014": 1798461031.4842823,
-  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798461031.4842823,
-  "item:weidian:7894295508": 1798461249.542691,
-  "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798461249.542691,
   "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798461620.461547,
   "item:weidian:7534386859": 1798461620.461547,
   "txt:corteiz cap|price6.25$": 1798461620.461547,
@@ -2772,7 +2788,11 @@
   "item:weidian:7940020355": 1798463419.8954597,
   "txt:  item avengers action figures with lights and sounds hulk iron man spider man venom and doctor doom toys price 6 69 weid|price6.69$": 1798463419.8954597,
   "txt:20y 盲盒 blind box basketball shorts 篮球运动短裤|20yblindboxbasketballshortsfactoryspecialofferpromotion": 1798464620.6043727,
-  "txt:48y 盲盒 blind box skateboard 滑板|48yblindboxskateboardfactoryspecialofferpromotion": 1798464620.6043727
+  "txt:48y 盲盒 blind box skateboard 滑板|48yblindboxskateboardfactoryspecialofferpromotion": 1798464620.6043727,
+  "item:weidian:7841900219": 1798465219.336497,
+  "txt:jordan basketball shorts spray paint print blue 39 styles|price¥66$9.87": 1798465219.336497,
+  "item:weidian:7515294179": 1798465219.336497,
+  "txt:ralph lauren sweatshirt|price$15": 1798465219.336497
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -33782,6 +33802,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268540071",
     "268538949",
     "268538754",
     "268538535",
@@ -33804,7 +33825,6 @@
     "268416025",
     "268415304",
     "268414896",
-    "268414640",
     "190833797",
     "183049891",
     "183049563",
@@ -33865,6 +33885,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268414640",
     "268414027",
     "268413703",
     "268413241",
@@ -34062,8 +34083,7 @@
     "267970330",
     "267969791",
     "267968847",
-    "267968660",
-    "267968482"
+    "267968660"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43357,7 +43377,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 152,
+ "yupoo_cursor": 113,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44139,7 +44159,8 @@
     "cnbuyfinds/1335333",
     "cnbuyfinds/1335339",
     "cnbuyfinds/1335345",
-    "cnbuyfinds/1335349"
+    "cnbuyfinds/1335349",
+    "cnbuyfinds/1335354"
    ],
    "tg:kakobuy": [
     "kakobuy/122721",
@@ -44429,7 +44450,12 @@
     "haulvault/1485165",
     "haulvault/1485176",
     "haulvault/1485181",
-    "haulvault/1485185"
+    "haulvault/1485185",
+    "haulvault/1485207",
+    "haulvault/1485212",
+    "haulvault/1485216",
+    "haulvault/1485222",
+    "haulvault/1485226"
    ],
    "tg:w2cfinds": [
     "w2cFinds/941152",
@@ -44476,7 +44502,8 @@
     "hacoouk/221132",
     "hacoouk/221142",
     "hacoouk/221152",
-    "hacoouk/221162"
+    "hacoouk/221162",
+    "hacoouk/221172"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -44577,7 +44604,10 @@
     "cssbuyfinds/514057",
     "cssbuyfinds/514060",
     "cssbuyfinds/514063",
-    "cssbuyfinds/514066"
+    "cssbuyfinds/514066",
+    "cssbuyfinds/514069",
+    "cssbuyfinds/514070",
+    "cssbuyfinds/514071"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172359",
@@ -45053,7 +45083,8 @@
     "daubuyfinds/139879",
     "daubuyfinds/139889",
     "daubuyfinds/139895",
-    "daubuyfinds/139899"
+    "daubuyfinds/139899",
+    "daubuyfinds/139900"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
@@ -45066,7 +45097,8 @@
     "hipobuyfindsesp/113123",
     "hipobuyfindsesp/113129",
     "hipobuyfindsesp/113133",
-    "hipobuyfindsesp/113137"
+    "hipobuyfindsesp/113137",
+    "hipobuyfindsesp/113141"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -45519,7 +45551,9 @@
     "RepCN/295316",
     "RepCN/295318",
     "RepCN/295320",
-    "RepCN/295322"
+    "RepCN/295322",
+    "RepCN/295328",
+    "RepCN/295330"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45535,7 +45569,9 @@
     "oopbuy/317419",
     "oopbuy/317421",
     "oopbuy/317423",
-    "oopbuy/317425"
+    "oopbuy/317425",
+    "oopbuy/317431",
+    "oopbuy/317433"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -45551,7 +45587,9 @@
     "hoobuy/257154",
     "hoobuy/257156",
     "hoobuy/257158",
-    "hoobuy/257160"
+    "hoobuy/257160",
+    "hoobuy/257166",
+    "hoobuy/257168"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45580,7 +45618,8 @@
     "yupoo:repsunofficial:268538407",
     "yupoo:repsunofficial:268538535",
     "yupoo:repsunofficial:268538754",
-    "yupoo:repsunofficial:268538949"
+    "yupoo:repsunofficial:268538949",
+    "yupoo:repsunofficial:268540071"
    ],
    "yupoo:jeffyeezy": [
     "yupoo:jeffyeezy:268535870",
