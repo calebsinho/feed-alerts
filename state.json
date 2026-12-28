@@ -789,20 +789,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "140￥ Air Jordan FN0344 901 Sunset gradient",
+   "link": "https://cnmade.x.yupoo.com/albums/268481816?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7408664190": 1798431620.0177097,
-  "txt:goyard wallet|price$5.09": 1798431620.0177097,
-  "item:weidian:7844037944": 1798431620.0177097,
-  "txt:lv gloves|price7usd": 1798431620.0177097,
-  "item:weidian:7408579518": 1798431620.0177097,
-  "txt:nike socks top quality|price$1.31": 1798431620.0177097,
-  "item:weidian:7841002229": 1798432222.5052788,
-  "txt:rl socks ralph lauren socks nike socks socks ankle socks crew socks knee high socks|price": 1798432222.5052788,
   "item:weidian:7775290183": 1798432415.080388,
   "txt:nike socks white black gray gift box hbvr|price2usd": 1798432415.080388,
   "item:weidian:7515549873": 1798432415.080388,
@@ -850,7 +852,9 @@
   "item:weidian:7854934788": 1798435216.2254078,
   "txt:groupe de discussion|groupedediscussionmonclersweatshirthoodiezippercardigansweat": 1798435216.2254078,
   "item:weidian:7645470218": 1798435216.2254078,
-  "txt:140 air jordan 626969 030 fear pack|140¥airjordan626969030fearpackspecialofferarea": 1798435216.2254078
+  "txt:140 air jordan 626969 030 fear pack|140¥airjordan626969030fearpackspecialofferarea": 1798435216.2254078,
+  "item:weidian:7643110119": 1798435824.6105871,
+  "txt:140 air jordan fn0344 901 sunset gradient|140¥airjordanfn0344901sunsetgradientspecialofferarea": 1798435824.6105871
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -1740,6 +1744,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "268482454",
     "268477792",
     "268477514",
     "239887413",
@@ -15320,6 +15325,34 @@
    "cats_at": 1798432432.4963388,
    "seen": [
     "223771205",
+    "268482246",
+    "268482245",
+    "268482244",
+    "268482239",
+    "268482238",
+    "268482237",
+    "268482085",
+    "268482084",
+    "268482081",
+    "268482079",
+    "268482080",
+    "268482078",
+    "268482077",
+    "268482075",
+    "268482076",
+    "268482072",
+    "268482074",
+    "268482073",
+    "268481825",
+    "268481824",
+    "268481821",
+    "268481823",
+    "268481822",
+    "268481820",
+    "268481819",
+    "268481818",
+    "268481816",
+    "268481815",
     "268481702",
     "268481701",
     "268481693",
@@ -15411,10 +15444,6 @@
     "225230242",
     "225230183",
     "225230139",
-    "225230066",
-    "225230007",
-    "225229955",
-    "225229758",
     "231028004",
     "180819776",
     "195725015",
@@ -15474,6 +15503,10 @@
     "261650337",
     "261650257",
     "261650256",
+    "225230066",
+    "225230007",
+    "225229955",
+    "225229758",
     "261650254",
     "261650253",
     "255269696",
@@ -40946,7 +40979,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 131,
+ "yupoo_cursor": 92,
  "tandas": {
   "140¥ air jordan 030 fear pack": [
    {
@@ -40981,6 +41014,33 @@
     "first": "8138",
     "lo": 8138,
     "hi": 8138,
+    "src": "cnmade|Special Offer Area❗️❗️❗️🔥🔥💥💥"
+   }
+  ],
+  "140¥ air jordan dh 061 infrared": [
+   {
+    "start": 1798435824.6105871,
+    "first": "6927",
+    "lo": 6927,
+    "hi": 6927,
+    "src": "cnmade|Special Offer Area❗️❗️❗️🔥🔥💥💥"
+   }
+  ],
+  "140¥ air jordan fn 901 sunset gradient": [
+   {
+    "start": 1798435824.6105871,
+    "first": "0344",
+    "lo": 344,
+    "hi": 344,
+    "src": "cnmade|Special Offer Area❗️❗️❗️🔥🔥💥💥"
+   }
+  ],
+  "140¥air jordan ct 115 metal purple": [
+   {
+    "start": 1798435824.6105871,
+    "first": "8527",
+    "lo": 8527,
+    "hi": 8527,
     "src": "cnmade|Special Offer Area❗️❗️❗️🔥🔥💥💥"
    }
   ]
@@ -41132,7 +41192,8 @@
     "oopbuysheets/356034",
     "oopbuysheets/356041",
     "oopbuysheets/356045",
-    "oopbuysheets/356050"
+    "oopbuysheets/356050",
+    "oopbuysheets/356060"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/480021",
@@ -41592,7 +41653,8 @@
     "kakobuy_officials/328187",
     "kakobuy_officials/328191",
     "kakobuy_officials/328195",
-    "kakobuy_officials/328199"
+    "kakobuy_officials/328199",
+    "kakobuy_officials/328203"
    ],
    "tg:globalfind": [
     "globalfind/618478"
@@ -41618,7 +41680,8 @@
     "pandabuyvip/427379",
     "pandabuyvip/427383",
     "pandabuyvip/427387",
-    "pandabuyvip/427391"
+    "pandabuyvip/427391",
+    "pandabuyvip/427395"
    ],
    "tg:repplug1": [
     "repplug1/889364",
@@ -41742,7 +41805,11 @@
     "yupoo:cnmade:268481693",
     "yupoo:cnmade:268481698",
     "yupoo:cnmade:268481701",
-    "yupoo:cnmade:268481702"
+    "yupoo:cnmade:268481702",
+    "yupoo:cnmade:268481815",
+    "yupoo:cnmade:268481816",
+    "yupoo:cnmade:268481818",
+    "yupoo:cnmade:268481819"
    ],
    "tg:hypeallie": [
     "hypeallie/781850"
@@ -41753,7 +41820,8 @@
     "yupoo:summer-original:268478120",
     "yupoo:summer-original:268478450",
     "yupoo:summer-original:268478734",
-    "yupoo:summer-original:268479649"
+    "yupoo:summer-original:268479649",
+    "yupoo:summer-original:268482454"
    ],
    "yupoo:onfind": [
     "yupoo:onfind:268477350"
@@ -41807,7 +41875,8 @@
    "tg:fashionrepfind",
    "tg:cncnfansnet",
    "tg:obraz_gentleman",
-   "tg:cnfanskakobuyfind"
+   "tg:cnfanskakobuyfind",
+   "yupoo:cnmade"
   ]
  }
 }
