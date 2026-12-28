@@ -3419,13 +3419,58 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/279",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chándal CP Company",
+   "link": "https://t.me/hacoolinkfinds/2598",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.4,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Calzón Supreme Tendencia",
+   "link": "https://t.me/hacoolinkfinds/2599",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.1,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Collar de Oro 18K",
+   "link": "https://t.me/hacoolinkfinds/2600",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.19,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:find  find airpods pro3 price 9 litbuy link here reddit |price9$": 1798486434.3661618
+  "txt:find  find airpods pro3 price 9 litbuy link here reddit |price9$": 1798486434.3661618,
+  "item:weidian:7938105097": 1798488023.1180315,
+  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798488023.1180315,
+  "txt:chandal cp company|chandalcpcompanycpcamiseta,cptop,cpropa,cpninos7.85€cpcompan": 1798488023.1180315,
+  "txt:calzon supreme tendencia|calzonsupremetendenciaboxersupreme,supremeboxer,calzonsuprem": 1798488023.1180315,
+  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798488023.1180315
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -34456,6 +34501,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268574639",
+    "268574562",
     "268574466",
     "268574364",
     "268573965",
@@ -34477,8 +34524,6 @@
     "268568748",
     "268568245",
     "268565758",
-    "268565511",
-    "268565272",
     "190833797",
     "183049891",
     "183049563",
@@ -34539,6 +34584,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268565511",
+    "268565272",
     "268564848",
     "268564490",
     "268564118",
@@ -34735,9 +34782,7 @@
     "268189550",
     "268189358",
     "268188871",
-    "268188700",
-    "268188127",
-    "268177026"
+    "268188700"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44035,8 +44080,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 103,
- "tandas": {},
+ "yupoo_cursor": 64,
+ "tandas": {
+  "collar de oro": [
+   {
+    "start": 1798488023.1180315,
+    "first": "18",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -45572,7 +45627,8 @@
     "hacooeu/29077",
     "hacooeu/29078",
     "hacooeu/29079",
-    "hacooeu/29080"
+    "hacooeu/29080",
+    "hacooeu/29081"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341",
@@ -46090,7 +46146,13 @@
     "DavidTheTester/2388",
     "DavidTheTester/2389",
     "DavidTheTester/2390",
-    "DavidTheTester/2391"
+    "DavidTheTester/2391",
+    "DavidTheTester/2393",
+    "DavidTheTester/2394",
+    "DavidTheTester/2395",
+    "DavidTheTester/2396",
+    "DavidTheTester/2397",
+    "DavidTheTester/2398"
    ],
    "yupoo:xiongmingbao": [
     "yupoo:xiongmingbao:268513925",
@@ -46120,7 +46182,14 @@
     "hacoolinkfinds/2592",
     "hacoolinkfinds/2593",
     "hacoolinkfinds/2594",
-    "hacoolinkfinds/2595"
+    "hacoolinkfinds/2595",
+    "hacoolinkfinds/2596",
+    "hacoolinkfinds/2597",
+    "hacoolinkfinds/2598",
+    "hacoolinkfinds/2599",
+    "hacoolinkfinds/2600",
+    "hacoolinkfinds/2601",
+    "hacoolinkfinds/2602"
    ],
    "tg:hipobuyfindsrep": [
     "hipobuyfindsrep/63074"
@@ -46815,6 +46884,9 @@
    "yupoo:hotdog-official": [
     "yupoo:hotdog-official:268571111",
     "yupoo:hotdog-official:268571309"
+   ],
+   "tg:hacoo_findss": [
+    "hacoo_findss/10686"
    ]
   },
   "sent": [
