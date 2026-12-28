@@ -3479,20 +3479,52 @@
    "usd": 8.56,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Calcetines Nike Abrigados",
+   "link": "https://t.me/canfansoopbuy/7543",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.45,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Estampado Carhartt",
+   "link": "https://t.me/hacoofam/3884",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.49,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Botas UGG Tasman Niña",
+   "link": "https://t.me/hacoofam/3889",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.67,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:find  find airpods pro3 price 9 litbuy link here reddit |price9$": 1798486434.3661618,
   "item:weidian:7938105097": 1798488023.1180315,
   "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798488023.1180315,
   "txt:chandal cp company|chandalcpcompanycpcamiseta,cptop,cpropa,cpninos7.85€cpcompan": 1798488023.1180315,
   "txt:calzon supreme tendencia|calzonsupremetendenciaboxersupreme,supremeboxer,calzonsuprem": 1798488023.1180315,
   "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798488023.1180315,
   "txt:stussy 8|stussy8€": 1798488633.2267358,
-  "txt:polo ralph lauren 8|poloralphlauren8€": 1798488633.2267358
+  "txt:polo ralph lauren 8|poloralphlauren8€": 1798488633.2267358,
+  "txt:calcetines nike abrigados|calcetinesnikeabrigadoscalcetinesdeporte,calcetinestoalla,ni": 1798490425.2924774,
+  "txt:estampado carhartt|estampadocarharttcamisetahombre,camisetamujer,streetwearmoda": 1798490425.2924774,
+  "txt:botas ugg tasman nina|botasuggtasmanninabotasugg,uggnina,tasmannina,botasnina16.52": 1798490425.2924774
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -34523,6 +34555,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268574976",
+    "268574901",
     "268574789",
     "268574741",
     "268574691",
@@ -34544,8 +34578,6 @@
     "268571372",
     "268571031",
     "268570571",
-    "268570014",
-    "268569467",
     "190833797",
     "183049891",
     "183049563",
@@ -34606,6 +34638,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268570014",
+    "268569467",
     "268568748",
     "268568245",
     "268565758",
@@ -34802,9 +34836,7 @@
     "268190644",
     "268190402",
     "268190165",
-    "268189942",
-    "268189774",
-    "268189550"
+    "268189942"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44102,18 +44134,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 41,
- "tandas": {
-  "collar de oro": [
-   {
-    "start": 1798488023.1180315,
-    "first": "18",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 2,
+ "tandas": {},
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -46266,7 +46288,14 @@
     "hacoofam/3880",
     "hacoofam/3881",
     "hacoofam/3882",
-    "hacoofam/3883"
+    "hacoofam/3883",
+    "hacoofam/3884",
+    "hacoofam/3885",
+    "hacoofam/3886",
+    "hacoofam/3887",
+    "hacoofam/3888",
+    "hacoofam/3889",
+    "hacoofam/3890"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/738356",
@@ -46335,7 +46364,14 @@
     "canfansoopbuy/7536",
     "canfansoopbuy/7537",
     "canfansoopbuy/7538",
-    "canfansoopbuy/7539"
+    "canfansoopbuy/7539",
+    "canfansoopbuy/7540",
+    "canfansoopbuy/7541",
+    "canfansoopbuy/7542",
+    "canfansoopbuy/7543",
+    "canfansoopbuy/7544",
+    "canfansoopbuy/7545",
+    "canfansoopbuy/7546"
    ],
    "yupoo:jmp81314": [
     "yupoo:jmp81314:268526535",
@@ -46946,7 +46982,8 @@
     "hacoo_findss/10709",
     "hacoo_findss/10710",
     "hacoo_findss/10711",
-    "hacoo_findss/10712"
+    "hacoo_findss/10712",
+    "hacoo_findss/10713"
    ]
   },
   "sent": [
@@ -47010,7 +47047,8 @@
    "tg:hoobuyfinds5",
    "tg:hacooesp",
    "yupoo:thethunder",
-   "tg:hoobuy_links"
+   "tg:hoobuy_links",
+   "tg:canfansoopbuy"
   ],
   "blocked": [
    "yupoo:martinreps",
@@ -47096,7 +47134,8 @@
    "tg:hacoolinkssesp",
    "tg:daubarfinds",
    "tg:cnfans_official_channel",
-   "tg:usfans_oopbuy_litbuy"
+   "tg:usfans_oopbuy_litbuy",
+   "tg:hacoo_findss"
   ]
  }
 }
