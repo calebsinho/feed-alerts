@@ -3509,6 +3509,16 @@
    "usd": 17.67,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175117",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3517,7 +3527,9 @@
  "recent": {
   "txt:calcetines nike abrigados|calcetinesnikeabrigadoscalcetinesdeporte,calcetinestoalla,ni": 1798490425.2924774,
   "txt:estampado carhartt|estampadocarharttcamisetahombre,camisetamujer,streetwearmoda": 1798490425.2924774,
-  "txt:botas ugg tasman nina|botasuggtasmanninabotasugg,uggnina,tasmannina,botasnina16.52": 1798490425.2924774
+  "txt:botas ugg tasman nina|botasuggtasmanninabotasugg,uggnina,tasmannina,botasnina16.52": 1798490425.2924774,
+  "item:weidian:7930128297": 1798493935.5773332,
+  "txt:zalerxfinds|price9€": 1798493935.5773332
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -44129,7 +44141,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 7,
+ "yupoo_cursor": 96,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
