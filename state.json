@@ -2559,6 +2559,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "NIKE NK cotton sport socks (40 styles)",
+   "link": "https://t.me/daubuyfinds/139895",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.6,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "C.P.Company knitted hat",
+   "link": "https://t.me/hipobuyfindsesp/113133",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.33,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "23Y 盲盒 Blind Box football jersey 足球运动短袖",
+   "link": "https://yolo66.x.yupoo.com/albums/268535883?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2595,7 +2625,10 @@
   "txt:corteiz cap|price6.25$": 1798461620.461547,
   "item:weidian:7825740744": 1798461620.461547,
   "txt:adidas yeezy slippers|price$16.44": 1798461620.461547,
-  "txt:25y 盲盒 blind box football kit 足球运动套装|25yblindboxfootballkitfactoryspecialofferpromotion": 1798461620.461547
+  "txt:25y 盲盒 blind box football kit 足球运动套装|25yblindboxfootballkitfactoryspecialofferpromotion": 1798461620.461547,
+  "txt:nike nk cotton sport socks 40 styles|price0.56€": 1798462220.2129533,
+  "txt:c p company knitted hat|price9.66€": 1798462220.2129533,
+  "txt:23y 盲盒 blind box football jersey 足球运动短袖|23yblindboxfootballjerseyfactoryspecialofferpromotion": 1798462220.2129533
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -24588,14 +24621,15 @@
     "157299749",
     "139032301",
     "148504539",
-    "3790369",
+    "126797925",
     "240040896",
     "216206501",
-    "126797925",
+    "3790369",
     "179211749",
     "179211899",
     "179211992",
     "179212277",
+    "268535870",
     "266775757",
     "266774964",
     "266772445",
@@ -24618,7 +24652,6 @@
     "262872361",
     "262872125",
     "262871491",
-    "262871246",
     "257882774",
     "252631140",
     "252628126",
@@ -24665,6 +24698,7 @@
     "181329728",
     "192531468",
     "38883213",
+    "262871246",
     "266769340",
     "263579076"
    ],
@@ -33586,6 +33620,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268535419",
     "268534972",
     "268534296",
     "268533410",
@@ -33608,7 +33643,6 @@
     "268412730",
     "268412357",
     "268411871",
-    "268411400",
     "190833797",
     "183049891",
     "183049563",
@@ -33669,6 +33703,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268411400",
     "268410888",
     "268410560",
     "268410216",
@@ -33866,8 +33901,7 @@
     "267967809",
     "267967605",
     "267967422",
-    "267967229",
-    "267966956"
+    "267967229"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -35377,6 +35411,7 @@
     "267100129",
     "267100108",
     "267100083",
+    "267100060",
     "267100027",
     "267100005",
     "267099978",
@@ -40696,6 +40731,7 @@
    ],
    "cats_at": 1798395646.238868,
    "seen": [
+    "268535883",
     "268535431",
     "268532298",
     "268531595",
@@ -40815,7 +40851,6 @@
     "259078354",
     "259078309",
     "259078252",
-    "258914414",
     "266972260",
     "266972164",
     "266971995",
@@ -40857,6 +40892,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "258914414",
     "258914399",
     "258914369",
     "258914352",
@@ -43157,7 +43193,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 108,
+ "yupoo_cursor": 69,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -43830,7 +43866,14 @@
     "globalfind/618633",
     "globalfind/618636",
     "globalfind/618637",
-    "globalfind/618638"
+    "globalfind/618638",
+    "globalfind/618701",
+    "globalfind/618706",
+    "globalfind/618709",
+    "globalfind/618710",
+    "globalfind/618716",
+    "globalfind/618718",
+    "globalfind/618721"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/534401",
@@ -44439,7 +44482,8 @@
     "pandabuysng/5280",
     "pandabuysng/5285",
     "pandabuysng/5291",
-    "pandabuysng/5295"
+    "pandabuysng/5295",
+    "pandabuysng/5302"
    ],
    "tg:hacooesp": [
     "hacooesp/48007",
@@ -44538,7 +44582,8 @@
     "enlaces_hacoo/39406",
     "enlaces_hacoo/39411",
     "enlaces_hacoo/39419",
-    "enlaces_hacoo/39427"
+    "enlaces_hacoo/39427",
+    "enlaces_hacoo/39436"
    ],
    "tg:hacooeu": [
     "hacooeu/29057",
@@ -44825,7 +44870,8 @@
     "daubuyfinds/139869",
     "daubuyfinds/139878",
     "daubuyfinds/139879",
-    "daubuyfinds/139889"
+    "daubuyfinds/139889",
+    "daubuyfinds/139895"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
@@ -44836,7 +44882,8 @@
     "hipobuyfindsesp/113111",
     "hipobuyfindsesp/113118",
     "hipobuyfindsesp/113123",
-    "hipobuyfindsesp/113129"
+    "hipobuyfindsesp/113129",
+    "hipobuyfindsesp/113133"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -44854,7 +44901,8 @@
     "yupoo:yolo66:268529173",
     "yupoo:yolo66:268531595",
     "yupoo:yolo66:268532298",
-    "yupoo:yolo66:268535431"
+    "yupoo:yolo66:268535431",
+    "yupoo:yolo66:268535883"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/263762",
@@ -45210,7 +45258,8 @@
     "yupoo:steven-1989:267661197",
     "yupoo:steven-1989:267661211",
     "yupoo:steven-1989:267099120",
-    "yupoo:steven-1989:267099944"
+    "yupoo:steven-1989:267099944",
+    "yupoo:steven-1989:267100060"
    ],
    "tg:hacooi": [
     "hacooi/5062",
@@ -45275,7 +45324,8 @@
     "RepCN/295302",
     "RepCN/295304",
     "RepCN/295306",
-    "RepCN/295308"
+    "RepCN/295308",
+    "RepCN/295310"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45283,7 +45333,9 @@
     "oopbuy/317403",
     "oopbuy/317405",
     "oopbuy/317407",
-    "oopbuy/317409"
+    "oopbuy/317409",
+    "oopbuy/317411",
+    "oopbuy/317413"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -45291,7 +45343,9 @@
     "hoobuy/257138",
     "hoobuy/257140",
     "hoobuy/257142",
-    "hoobuy/257144"
+    "hoobuy/257144",
+    "hoobuy/257146",
+    "hoobuy/257148"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45313,7 +45367,11 @@
    "yupoo:repsunofficial": [
     "yupoo:repsunofficial:268533410",
     "yupoo:repsunofficial:268534296",
-    "yupoo:repsunofficial:268534972"
+    "yupoo:repsunofficial:268534972",
+    "yupoo:repsunofficial:268535419"
+   ],
+   "yupoo:jeffyeezy": [
+    "yupoo:jeffyeezy:268535870"
    ]
   },
   "sent": [
