@@ -3525,9 +3525,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:calcetines nike abrigados|calcetinesnikeabrigadoscalcetinesdeporte,calcetinestoalla,ni": 1798490425.2924774,
-  "txt:estampado carhartt|estampadocarharttcamisetahombre,camisetamujer,streetwearmoda": 1798490425.2924774,
-  "txt:botas ugg tasman nina|botasuggtasmanninabotasugg,uggnina,tasmannina,botasnina16.52": 1798490425.2924774,
   "item:weidian:7930128297": 1798493935.5773332,
   "txt:zalerxfinds|price9€": 1798493935.5773332
  },
@@ -8920,6 +8917,8 @@
     "266661887",
     "266661884",
     "267539804",
+    "253706520",
+    "253706507",
     "265841062",
     "265712984",
     "265001634",
@@ -8941,8 +8940,6 @@
     "260637705",
     "260175612",
     "259244520",
-    "258866690",
-    "257415819",
     "267236964",
     "267236960",
     "267236928",
@@ -8962,6 +8959,8 @@
     "267397422",
     "261811474",
     "257200192",
+    "258866690",
+    "257415819",
     "268301502",
     "265713009",
     "265713004",
@@ -9168,9 +9167,7 @@
     "255470539",
     "255470534",
     "255181219",
-    "255181210",
-    "255181207",
-    "255181205"
+    "255181210"
    ],
    "init": true,
    "cats_done": [
@@ -44141,7 +44138,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 96,
+ "yupoo_cursor": 57,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
