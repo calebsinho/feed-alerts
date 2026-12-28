@@ -3519,12 +3519,46 @@
    "usd": 9.63,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chándal CP Company",
+   "link": "https://t.me/hacoolinkfinds/2598",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.4,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Calzón Supreme Tendencia",
+   "link": "https://t.me/hacoolinkfinds/2599",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.1,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Collar de Oro 18K",
+   "link": "https://t.me/hacoolinkfinds/2600",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.19,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:chandal cp company|chandalcpcompanycpcamiseta,cptop,cpropa,cpninos7.85€cpcompan": 1798499450.9415548,
+  "txt:calzon supreme tendencia|calzonsupremetendenciaboxersupreme,supremeboxer,calzonsuprem": 1798499450.9415548,
+  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798499450.9415548
+ },
  "last_summary": "2026-12-27",
  "yupoo": {
   "775180006": {
@@ -44135,8 +44169,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 41,
- "tandas": {},
+ "yupoo_cursor": 2,
+ "tandas": {
+  "collar de oro": [
+   {
+    "start": 1798499450.9415548,
+    "first": "18",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-28",
   "src": {
