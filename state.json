@@ -2119,17 +2119,22 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/263800",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.34,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798452039.7210126,
-  "item:weidian:7826636835": 1798452039.7210126,
-  "txt:pokemon tcg booster pack|price$6.24": 1798452039.7210126,
-  "item:weidian:7643716045": 1798452039.7210126,
-  "txt:rolex submariner 40|price$13": 1798452039.7210126,
   "item:weidian:7816821402": 1798452375.5558112,
   "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price$7.91": 1798452375.5558112,
   "item:weidian:7693548678": 1798452375.5558112,
@@ -2190,7 +2195,9 @@
   "item:weidian:7567877670": 1798455494.2968218,
   "txt:dior sweatshirt|price$17": 1798455494.2968218,
   "item:weidian:7848841309": 1798455494.2968218,
-  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798455494.2968218
+  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798455494.2968218,
+  "item:weidian:7872924559": 1798455669.9721625,
+  "txt:best spread sheet|price5.34$": 1798455669.9721625
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -42629,7 +42636,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 151,
+ "yupoo_cursor": 112,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -43688,7 +43695,12 @@
     "w2cFinds/941381",
     "w2cFinds/941385",
     "w2cFinds/941388",
-    "w2cFinds/941392"
+    "w2cFinds/941392",
+    "w2cFinds/941496",
+    "w2cFinds/941500",
+    "w2cFinds/941504",
+    "w2cFinds/941508",
+    "w2cFinds/941512"
    ],
    "yupoo:deepreps": [
     "yupoo:deepreps:268492685",
@@ -43703,7 +43715,8 @@
     "hacoouk/221092",
     "hacoouk/221102",
     "hacoouk/221112",
-    "hacoouk/221122"
+    "hacoouk/221122",
+    "hacoouk/221132"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -44265,7 +44278,17 @@
     "pandaxhoobuy/263789",
     "pandaxhoobuy/263790",
     "pandaxhoobuy/263791",
-    "pandaxhoobuy/263792"
+    "pandaxhoobuy/263792",
+    "pandaxhoobuy/263793",
+    "pandaxhoobuy/263794",
+    "pandaxhoobuy/263795",
+    "pandaxhoobuy/263796",
+    "pandaxhoobuy/263797",
+    "pandaxhoobuy/263800",
+    "pandaxhoobuy/263801",
+    "pandaxhoobuy/263802",
+    "pandaxhoobuy/263803",
+    "pandaxhoobuy/263804"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1816402",
@@ -44637,7 +44660,9 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:w2cfinds",
+   "tg:pandaxhoobuy"
   ]
  }
 }
