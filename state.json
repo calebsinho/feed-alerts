@@ -2039,13 +2039,32 @@
    "usd": 26.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LACOSTE bag",
+   "link": "https://t.me/hoobuyfindsw/820529",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/hoobuyfindsw/820532",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:15y 盲盒 blind box socks 袜子 拍一发五|15yblindboxsocksfactoryspecialofferpromotion": 1798450820.1295214,
   "item:weidian:7266534317": 1798451417.2349923,
   "txt:hellstar sweater|price13$": 1798451417.2349923,
   "item:weidian:7521438043": 1798451417.2349923,
@@ -2106,7 +2125,11 @@
   "txt:corteiz hoodies pants set|corteizhoodiespantsset40styleshighquality10€lienlovegobuycre": 1798453218.5482602,
   "txt:lv beanie knitted hat louis vuitton scarf set ralph lauren cap ralph lauren scarf 40 styles high quality|lvbeanieknittedhatlouisvuittonscarfsetralphlaurencapralphlau": 1798453218.5482602,
   "txt:philippe model pm temple prsx burberry dolce gabbana portofino alexander mcqueen 40 styles high quality|philippemodelpmtempleprsxburberrydolcegabbanaportofinoalexan": 1798453218.5482602,
-  "txt:moncler alyx montbeliard maya down jacket cardigan puffer with nfc function 40 styles high quality|moncleralyxmontbeliardmayadownjacketcardiganpufferwithnfcfun": 1798453218.5482602
+  "txt:moncler alyx montbeliard maya down jacket cardigan puffer with nfc function 40 styles high quality|moncleralyxmontbeliardmayadownjacketcardiganpufferwithnfcfun": 1798453218.5482602,
+  "item:weidian:7823522346": 1798454421.475591,
+  "txt:lacoste bag|price$9": 1798454421.475591,
+  "item:weidian:7833197486": 1798454421.475591,
+  "txt:adidas originals handball spezial moral training shoes|price$15": 1798454421.475591
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -33741,6 +33764,7 @@
     "209238166",
     "207858728",
     "204733055",
+    "268504888",
     "259233278",
     "262082484",
     "262082478",
@@ -34024,8 +34048,7 @@
     "256799083",
     "256826108",
     "256826306",
-    "266079748",
-    "260616967"
+    "266079748"
    ],
    "cats_done": [
     "🔥SALE"
@@ -39531,29 +39554,29 @@
    ],
    "cats_at": 1798394403.725937,
    "seen": [
-    "268522471",
-    "268522468",
-    "268522459",
-    "268522448",
-    "268522442",
-    "268522433",
-    "268522431",
-    "268522427",
-    "268522416",
-    "268522413",
-    "268522399",
-    "268522395",
-    "268522382",
-    "268522381",
-    "268522379",
-    "268522352",
-    "268522349",
-    "268522339",
-    "268522330",
-    "268522322",
-    "268522318",
-    "268522310",
-    "268522294",
+    "268523643",
+    "268523638",
+    "268523636",
+    "268523626",
+    "268523611",
+    "268523604",
+    "268523601",
+    "268523590",
+    "268523583",
+    "268523580",
+    "268523563",
+    "268523559",
+    "268523546",
+    "268523537",
+    "268523528",
+    "268523515",
+    "268523505",
+    "268523495",
+    "268523488",
+    "268523482",
+    "268523467",
+    "268523450",
+    "268523446",
     "268521768",
     "268521767",
     "268521763",
@@ -39626,6 +39649,29 @@
     "263514416",
     "263514390",
     "263514385",
+    "268522471",
+    "268522468",
+    "268522459",
+    "268522448",
+    "268522442",
+    "268522433",
+    "268522431",
+    "268522427",
+    "268522416",
+    "268522413",
+    "268522399",
+    "268522395",
+    "268522382",
+    "268522381",
+    "268522379",
+    "268522352",
+    "268522349",
+    "268522339",
+    "268522330",
+    "268522322",
+    "268522318",
+    "268522310",
+    "268522294",
     "268521324",
     "268521298",
     "268521286",
@@ -42511,17 +42557,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 29,
+ "yupoo_cursor": 229,
  "tandas": {
-  "new balance 530 9060 740 574 new balance x stone island": [
-   {
-    "start": 1798452375.5558112,
-    "first": "530",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
   "syna world x nike & nike nocta& polo ralph lauren& syna world& essentials set& angel palm &celine &philip plein hoodie &denim tears &hellstar tra": [
    {
     "start": 1798453218.5482602,
@@ -43285,7 +43322,8 @@
     "cnbuyfinds/1335307",
     "cnbuyfinds/1335310",
     "cnbuyfinds/1335314",
-    "cnbuyfinds/1335318"
+    "cnbuyfinds/1335318",
+    "cnbuyfinds/1335323"
    ],
    "tg:kakobuy": [
     "kakobuy/122721",
@@ -43337,7 +43375,8 @@
     "yupoo:deateath:268258724"
    ],
    "yupoo:scorpio-reps": [
-    "yupoo:scorpio-reps:268258353"
+    "yupoo:scorpio-reps:268258353",
+    "yupoo:scorpio-reps:268504888"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44414",
@@ -43600,7 +43639,8 @@
     "hacoouk/221082",
     "hacoouk/221092",
     "hacoouk/221102",
-    "hacoouk/221112"
+    "hacoouk/221112",
+    "hacoouk/221122"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -43756,7 +43796,8 @@
     "pandabuysng/5268",
     "pandabuysng/5274",
     "pandabuysng/5280",
-    "pandabuysng/5285"
+    "pandabuysng/5285",
+    "pandabuysng/5291"
    ],
    "tg:hacooesp": [
     "hacooesp/48007",
@@ -43843,7 +43884,8 @@
     "enlaces_hacoo/39351",
     "enlaces_hacoo/39353",
     "enlaces_hacoo/39361",
-    "enlaces_hacoo/39363"
+    "enlaces_hacoo/39363",
+    "enlaces_hacoo/39369"
    ],
    "tg:hacooeu": [
     "hacooeu/29057",
@@ -44073,13 +44115,15 @@
     "daubuyfinds/139840",
     "daubuyfinds/139841",
     "daubuyfinds/139850",
-    "daubuyfinds/139851"
+    "daubuyfinds/139851",
+    "daubuyfinds/139860"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
     "hipobuyfindsesp/113082",
     "hipobuyfindsesp/113091",
-    "hipobuyfindsesp/113092"
+    "hipobuyfindsesp/113092",
+    "hipobuyfindsesp/113102"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
