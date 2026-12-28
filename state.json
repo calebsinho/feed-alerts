@@ -3459,6 +3459,26 @@
    "usd": 2.19,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "STUSSY —-> 8€",
+   "link": "https://t.me/hacooesp/48039",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.56,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "POLO RALPH LAUREN —-> 8€",
+   "link": "https://t.me/hacooesp/48041",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.56,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3470,7 +3490,9 @@
   "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798488023.1180315,
   "txt:chandal cp company|chandalcpcompanycpcamiseta,cptop,cpropa,cpninos7.85€cpcompan": 1798488023.1180315,
   "txt:calzon supreme tendencia|calzonsupremetendenciaboxersupreme,supremeboxer,calzonsuprem": 1798488023.1180315,
-  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798488023.1180315
+  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798488023.1180315,
+  "txt:stussy 8|stussy8€": 1798488633.2267358,
+  "txt:polo ralph lauren 8|poloralphlauren8€": 1798488633.2267358
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -44080,7 +44102,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 158,
  "tandas": {
   "collar de oro": [
    {
@@ -45038,7 +45060,8 @@
     "hypeallie/781915",
     "hypeallie/781918",
     "hypeallie/781928",
-    "hypeallie/781929"
+    "hypeallie/781929",
+    "hypeallie/781931"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268477514",
@@ -46819,7 +46842,20 @@
     "cnfansuniversal/751974",
     "cnfansuniversal/751978",
     "cnfansuniversal/751982",
-    "cnfansuniversal/751985"
+    "cnfansuniversal/751985",
+    "cnfansuniversal/752116",
+    "cnfansuniversal/752120",
+    "cnfansuniversal/752124",
+    "cnfansuniversal/752128",
+    "cnfansuniversal/752129",
+    "cnfansuniversal/752130",
+    "cnfansuniversal/752131",
+    "cnfansuniversal/752132",
+    "cnfansuniversal/752133",
+    "cnfansuniversal/752134",
+    "cnfansuniversal/752135",
+    "cnfansuniversal/752136",
+    "cnfansuniversal/752137"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54869",
@@ -46886,7 +46922,22 @@
     "yupoo:hotdog-official:268571309"
    ],
    "tg:hacoo_findss": [
-    "hacoo_findss/10686"
+    "hacoo_findss/10686",
+    "hacoo_findss/10687",
+    "hacoo_findss/10688",
+    "hacoo_findss/10689",
+    "hacoo_findss/10690",
+    "hacoo_findss/10691",
+    "hacoo_findss/10692",
+    "hacoo_findss/10693",
+    "hacoo_findss/10694",
+    "hacoo_findss/10695",
+    "hacoo_findss/10696",
+    "hacoo_findss/10697",
+    "hacoo_findss/10698",
+    "hacoo_findss/10699",
+    "hacoo_findss/10700",
+    "hacoo_findss/10701"
    ]
   },
   "sent": [
