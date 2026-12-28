@@ -999,6 +999,16 @@
    "usd": 19.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren Hoodie Sweatpants set suit",
+   "link": "https://t.me/cssbuyfinds/514054",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.17,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1036,7 +1046,9 @@
   "item:weidian:7870115256": 1798441820.828314,
   "txt:hermes louis vuitton gucci amiri diesel|price$8": 1798441820.828314,
   "item:weidian:7758173644": 1798441820.828314,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price19$": 1798441820.828314
+  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price19$": 1798441820.828314,
+  "item:weidian:7838987296": 1798443022.1422272,
+  "txt:ralph lauren hoodie sweatpants set suit|ralphlaurenhoodiesweatpantssetsuitcssbuykakobuy7.64€highvers": 1798443022.1422272
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -1926,6 +1938,11 @@
     "239067494",
     "239551072",
     "70664935",
+    "268496917",
+    "268495804",
+    "268495494",
+    "268495122",
+    "268494889",
     "268489714",
     "268489514",
     "268488979",
@@ -22854,6 +22871,7 @@
     "267747896",
     "267747612",
     "267747280",
+    "268495068",
     "268271425",
     "268271311",
     "268270193",
@@ -22876,7 +22894,6 @@
     "265818981",
     "265818758",
     "265783124",
-    "265781384",
     "268350906",
     "268349183",
     "267400564",
@@ -22900,6 +22917,7 @@
     "264444571",
     "264010301",
     "263727659",
+    "265781384",
     "267746723",
     "267746175",
     "267745984",
@@ -23403,6 +23421,8 @@
     "260623728",
     "260623326",
     "260623101",
+    "268496705",
+    "268496422",
     "268146837",
     "267863540",
     "267863444",
@@ -41217,7 +41237,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
+ "yupoo_cursor": 23,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -42173,7 +42193,8 @@
     "yupoo:deepreps:268492756"
    ],
    "yupoo:iyuebaby": [
-    "yupoo:iyuebaby:268492683"
+    "yupoo:iyuebaby:268492683",
+    "yupoo:iyuebaby:268495068"
    ],
    "tg:hacoouk": [
     "hacoouk/221082"
@@ -42228,6 +42249,36 @@
    ],
    "yupoo:gzbki": [
     "yupoo:gzbki:159348117"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/682789",
+    "FashionRep/682792",
+    "FashionRep/682795",
+    "FashionRep/682799",
+    "FashionRep/682803",
+    "FashionRep/682806"
+   ],
+   "tg:cssbuyfinds": [
+    "cssbuyfinds/514047",
+    "cssbuyfinds/514048",
+    "cssbuyfinds/514049",
+    "cssbuyfinds/514050",
+    "cssbuyfinds/514051",
+    "cssbuyfinds/514052",
+    "cssbuyfinds/514053",
+    "cssbuyfinds/514054",
+    "cssbuyfinds/514055",
+    "cssbuyfinds/514056"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/172359"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/157173"
+   ],
+   "yupoo:jessieyeezy": [
+    "yupoo:jessieyeezy:268496422",
+    "yupoo:jessieyeezy:268496705"
    ]
   },
   "sent": [
@@ -42254,7 +42305,8 @@
    "tg:findslovegobuyy97",
    "yupoo:premium888",
    "tg:goodrepsfinds",
-   "tg:modernluxury1"
+   "tg:modernluxury1",
+   "tg:cssbuyfinds"
   ],
   "blocked": [
    "yupoo:martinreps",
