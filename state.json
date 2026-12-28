@@ -3409,16 +3409,23 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54881",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7930128297": 1798482634.2915375,
-  "txt:zalerxfinds|price9€": 1798482634.2915375,
-  "item:weidian:7883373128": 1798482634.2915375,
-  "txt:repshub  repshub official store product mlb sf sd sox ny la new era 59fifty mlb cap embroidered flat brim sun hat offer price 9 |repshubofficialstoreproductmlbsfsdsoxnylanewera59fiftymlbcap": 1798482634.2915375
+  "txt:find  find airpods pro3 price 9 litbuy link here reddit |price9$": 1798486434.3661618
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -44028,7 +44035,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 220,
+ "yupoo_cursor": 181,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
