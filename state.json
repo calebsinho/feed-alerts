@@ -2959,12 +2959,24 @@
    "usd": 7.28,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Trendy Gorro Ralph Lauren",
+   "link": "https://t.me/hacoofam/3871",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.14,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:trendy gorro ralph lauren|trendygorroralphlaurenrlgorro,rl,gorrolana,gorroinvierno4.80": 1798417218.0955448
+ },
  "last_summary": "2026-12-26",
  "yupoo": {
   "775180006": {
@@ -43035,7 +43047,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 89,
+ "yupoo_cursor": 50,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
