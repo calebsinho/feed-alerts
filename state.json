@@ -1669,6 +1669,66 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Hellstar Sweater",
+   "link": "https://t.me/haulvault/1485106",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "cartier sunglasses",
+   "link": "https://t.me/Cnfansofficial/201902",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.85,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "kenzo underwear",
+   "link": "https://t.me/Cnfansofficial/201905",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.38,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172385",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172394",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna World x Nike & NIKE Nocta& Polo Ralph Lauren& Syna World& Essentials 1977 set& Angel Palm &CELINE &Philip plein Hoodie &DENIM TEARS &Hellstar Tra",
+   "link": "https://t.me/daubuyfinds/139850",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.04,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1755,7 +1815,18 @@
   "txt:camiseta diesel comoda|camisetadieselcomodacamisetadiesel,teediesel,camisetagamer,t": 1798450222.2596936,
   "txt:chic camiseta adidas|chiccamisetaadidasadidasnino,camisetamangacorta,camisetacasu": 1798450222.2596936,
   "txt:25y 盲盒 blind box undies 内裤 拍一发三|25yblindboxundiesfactoryspecialofferpromotion": 1798450222.2596936,
-  "txt:15y 盲盒 blind box socks 袜子 拍一发五|15yblindboxsocksfactoryspecialofferpromotion": 1798450820.1295214
+  "txt:15y 盲盒 blind box socks 袜子 拍一发五|15yblindboxsocksfactoryspecialofferpromotion": 1798450820.1295214,
+  "item:weidian:7266534317": 1798451417.2349923,
+  "txt:hellstar sweater|price13$": 1798451417.2349923,
+  "item:weidian:7521438043": 1798451417.2349923,
+  "txt:cartier sunglasses|price7.85$": 1798451417.2349923,
+  "item:weidian:7539468004": 1798451417.2349923,
+  "txt:kenzo underwear|price2.38$": 1798451417.2349923,
+  "item:weidian:7848377014": 1798451417.2349923,
+  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798451417.2349923,
+  "item:weidian:7894295508": 1798451417.2349923,
+  "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798451417.2349923,
+  "txt:syna world x nike nike nocta polo ralph lauren syna world essentials 1977 set angel palm celine philip plein hoodie denim tears hellstar tra|price10.32€": 1798451417.2349923
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -2645,6 +2716,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "268517131",
     "268515416",
     "268515114",
     "268514029",
@@ -42062,8 +42134,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 137,
- "tandas": {},
+ "yupoo_cursor": 98,
+ "tandas": {
+  "syna world x nike & nike nocta& polo ralph lauren& syna world& essentials set& angel palm &celine &philip plein hoodie &denim tears &hellstar tra": [
+   {
+    "start": 1798451417.2349923,
+    "first": "1977",
+    "lo": 1977,
+    "hi": 1977,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -42917,7 +42999,8 @@
    ],
    "tg:hypeallie": [
     "hypeallie/781850",
-    "hypeallie/781855"
+    "hypeallie/781855",
+    "hypeallie/781859"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268477514",
@@ -43187,14 +43270,24 @@
     "USFANS_OOPBUY_LITBUY/172360",
     "USFANS_OOPBUY_LITBUY/172364",
     "USFANS_OOPBUY_LITBUY/172369",
-    "USFANS_OOPBUY_LITBUY/172370"
+    "USFANS_OOPBUY_LITBUY/172370",
+    "USFANS_OOPBUY_LITBUY/172374",
+    "USFANS_OOPBUY_LITBUY/172380",
+    "USFANS_OOPBUY_LITBUY/172385",
+    "USFANS_OOPBUY_LITBUY/172389",
+    "USFANS_OOPBUY_LITBUY/172394"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157173",
     "CNFans_Official_Channel/157174",
     "CNFans_Official_Channel/157178",
     "CNFans_Official_Channel/157183",
-    "CNFans_Official_Channel/157184"
+    "CNFans_Official_Channel/157184",
+    "CNFans_Official_Channel/157188",
+    "CNFans_Official_Channel/157194",
+    "CNFans_Official_Channel/157199",
+    "CNFans_Official_Channel/157203",
+    "CNFans_Official_Channel/157208"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268496422",
@@ -43221,7 +43314,14 @@
     "Cnfansofficial/201865",
     "Cnfansofficial/201869",
     "Cnfansofficial/201873",
-    "Cnfansofficial/201877"
+    "Cnfansofficial/201877",
+    "Cnfansofficial/201888",
+    "Cnfansofficial/201891",
+    "Cnfansofficial/201895",
+    "Cnfansofficial/201898",
+    "Cnfansofficial/201901",
+    "Cnfansofficial/201902",
+    "Cnfansofficial/201905"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5261",
@@ -43306,7 +43406,8 @@
     "enlaces_hacoo/39316",
     "enlaces_hacoo/39321",
     "enlaces_hacoo/39327",
-    "enlaces_hacoo/39332"
+    "enlaces_hacoo/39332",
+    "enlaces_hacoo/39338"
    ],
    "tg:hacooeu": [
     "hacooeu/29057",
@@ -43531,11 +43632,13 @@
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/139840",
-    "daubuyfinds/139841"
+    "daubuyfinds/139841",
+    "daubuyfinds/139850"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
-    "hipobuyfindsesp/113082"
+    "hipobuyfindsesp/113082",
+    "hipobuyfindsesp/113091"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -43634,7 +43737,12 @@
     "PandaBuy_buy_finds_italia/1313165",
     "PandaBuy_buy_finds_italia/1313166",
     "PandaBuy_buy_finds_italia/1313167",
-    "PandaBuy_buy_finds_italia/1313168"
+    "PandaBuy_buy_finds_italia/1313168",
+    "PandaBuy_buy_finds_italia/1313228",
+    "PandaBuy_buy_finds_italia/1313229",
+    "PandaBuy_buy_finds_italia/1313235",
+    "PandaBuy_buy_finds_italia/1313236",
+    "PandaBuy_buy_finds_italia/1313240"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1300175",
@@ -43649,7 +43757,11 @@
     "HOOBUY_BUY_TOP_FINDS/1300205",
     "HOOBUY_BUY_TOP_FINDS/1300206",
     "HOOBUY_BUY_TOP_FINDS/1300209",
-    "HOOBUY_BUY_TOP_FINDS/1300218"
+    "HOOBUY_BUY_TOP_FINDS/1300218",
+    "HOOBUY_BUY_TOP_FINDS/1300256",
+    "HOOBUY_BUY_TOP_FINDS/1300262",
+    "HOOBUY_BUY_TOP_FINDS/1300268",
+    "HOOBUY_BUY_TOP_FINDS/1300277"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2385",
@@ -43723,7 +43835,8 @@
    "tg:pandaxhoobuy",
    "tg:happycnfansabc",
    "tg:cnfansfindsforyouu",
-   "tg:davidthetester"
+   "tg:davidthetester",
+   "tg:daubuyfinds"
   ],
   "blocked": [
    "yupoo:martinreps",
