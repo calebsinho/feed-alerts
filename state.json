@@ -2805,29 +2805,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7816821402": 1798462828.5416975,
-  "txt:goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price$7.91": 1798462828.5416975,
-  "item:weidian:7693548678": 1798462828.5416975,
-  "txt:ferragamo fendi diesel balenciaga amiri hermes lv belt gucci burberry prada belt wallet gift box|price$2.7": 1798462828.5416975,
-  "item:weidian:7802752580": 1798462828.5416975,
-  "txt:chrome hearts ray ban tom ford sunglasses glasses|price$7.08": 1798462828.5416975,
-  "item:weidian:7930242964": 1798462828.5416975,
-  "txt:ralph lauren t shirt down vest sweater hoodie socks puffer jacket|price$4.49": 1798462828.5416975,
-  "item:weidian:7807552159": 1798462828.5416975,
-  "txt:burberry lv cartier miumiu prada glasses supreme goggles|price$9.9": 1798462828.5416975,
-  "item:weidian:7847117943": 1798462828.5416975,
-  "txt:freds bracelet van cleef lacoste lv louis vuitton chrome hearts beaded bracelet chain bracelet bangle|price$1.45": 1798462828.5416975,
-  "item:weidian:7840296951": 1798462828.5416975,
-  "txt:lv ralph lauren nike bape athletic socks knee high socks ankle socks sock gift box socks|price0.99$": 1798462828.5416975,
-  "item:weidian:7838987296": 1798463419.8954597,
-  "txt:ralph lauren hoodie sweatpants set suit|ralphlaurenhoodiesweatpantssetsuitcssbuykakobuy7.64€highvers": 1798463419.8954597,
-  "item:weidian:7932484276": 1798463419.8954597,
-  "txt:  item lacoste bag price 8 5 weidian link usfans link lovegobuy link hipobuy link kakobuy link lovegobuy hipobuy whatsapp|price8.5$": 1798463419.8954597,
-  "item:weidian:7937543988": 1798463419.8954597,
-  "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798463419.8954597,
-  "txt:chic camiseta algodon|chiccamisetaalgodoncamisetaverano,ropaninos,mangacorta,exter": 1798463419.8954597,
-  "item:weidian:7940020355": 1798463419.8954597,
-  "txt:  item avengers action figures with lights and sounds hulk iron man spider man venom and doctor doom toys price 6 69 weid|price6.69$": 1798463419.8954597,
   "txt:20y 盲盒 blind box basketball shorts 篮球运动短裤|20yblindboxbasketballshortsfactoryspecialofferpromotion": 1798464620.6043727,
   "txt:48y 盲盒 blind box skateboard 滑板|48yblindboxskateboardfactoryspecialofferpromotion": 1798464620.6043727,
   "item:weidian:7841900219": 1798465219.336497,
@@ -33856,6 +33833,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268543784",
     "268542217",
     "268541413",
     "268540886",
@@ -33878,7 +33856,6 @@
     "268417748",
     "268417298",
     "268416874",
-    "268416515",
     "190833797",
     "183049891",
     "183049563",
@@ -33939,6 +33916,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268416515",
     "268416025",
     "268415304",
     "268414896",
@@ -34136,8 +34114,7 @@
     "267971519",
     "267971031",
     "267970850",
-    "267970616",
-    "267970330"
+    "267970616"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43432,7 +43409,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 235,
+ "yupoo_cursor": 196,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44201,7 +44178,10 @@
     "repplug1/889397",
     "repplug1/889398",
     "repplug1/889399",
-    "repplug1/889400"
+    "repplug1/889400",
+    "repplug1/889401",
+    "repplug1/889402",
+    "repplug1/889403"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1335245",
@@ -45639,7 +45619,9 @@
     "RepCN/295330",
     "RepCN/295332",
     "RepCN/295334",
-    "RepCN/295339"
+    "RepCN/295339",
+    "RepCN/295343",
+    "RepCN/295345"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45660,7 +45642,9 @@
     "oopbuy/317433",
     "oopbuy/317435",
     "oopbuy/317437",
-    "oopbuy/317442"
+    "oopbuy/317442",
+    "oopbuy/317446",
+    "oopbuy/317448"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -45681,7 +45665,9 @@
     "hoobuy/257168",
     "hoobuy/257170",
     "hoobuy/257172",
-    "hoobuy/257177"
+    "hoobuy/257177",
+    "hoobuy/257181",
+    "hoobuy/257183"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45714,7 +45700,8 @@
     "yupoo:repsunofficial:268540071",
     "yupoo:repsunofficial:268540886",
     "yupoo:repsunofficial:268541413",
-    "yupoo:repsunofficial:268542217"
+    "yupoo:repsunofficial:268542217",
+    "yupoo:repsunofficial:268543784"
    ],
    "yupoo:jeffyeezy": [
     "yupoo:jeffyeezy:268535870",
@@ -45779,7 +45766,41 @@
     "repreviews0/108883",
     "repreviews0/108884",
     "repreviews0/108885",
-    "repreviews0/108886"
+    "repreviews0/108886",
+    "repreviews0/108887",
+    "repreviews0/108888",
+    "repreviews0/108889",
+    "repreviews0/108890"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12878",
+    "lienrojii/12884",
+    "lienrojii/12890",
+    "lienrojii/12896"
+   ],
+   "tg:linksabra": [
+    "linksabra/36618",
+    "linksabra/36619",
+    "linksabra/36620",
+    "linksabra/36621",
+    "linksabra/36622",
+    "linksabra/36623",
+    "linksabra/36624",
+    "linksabra/36625",
+    "linksabra/36626",
+    "linksabra/36627"
+   ],
+   "tg:thecnfindz": [
+    "thecnfindz/1186",
+    "thecnfindz/1187",
+    "thecnfindz/1188",
+    "thecnfindz/1189",
+    "thecnfindz/1190",
+    "thecnfindz/1191",
+    "thecnfindz/1192",
+    "thecnfindz/1193",
+    "thecnfindz/1194",
+    "thecnfindz/1195"
    ]
   },
   "sent": [
