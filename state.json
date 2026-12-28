@@ -3239,6 +3239,116 @@
    "usd": 8.56,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Fendi Hoodie",
+   "link": "https://t.me/BestUSFansFIND/14691",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Force 1/TL shoes & Jordan 4(aj4) shoes",
+   "link": "https://t.me/BestUSFansFIND/14695",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Hermes & Louis Vuitton & BURBERRY belt",
+   "link": "https://t.me/BestUSFansFIND/14697",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Under Armour Sports Short-Sleeve Set",
+   "link": "https://t.me/BestUSFansFIND/14698",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Acne Studios 1996 cardigan Hoodie sweatshirt long sleeves t-shirt scarf (40 style )",
+   "link": "https://t.me/BestUSFansFIND/14701",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.36,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Sweater",
+   "link": "https://t.me/BestUSFansFIND/14703",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Numeris shoes & Chanel shoes & alo shoes & Dior B25 shoes & Hermès shoes",
+   "link": "https://t.me/BestUSFansFIND/14704",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Sweatshirt / Hoodie",
+   "link": "https://t.me/BestUSFansFIND/14706",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "GUCCI/Burberry/Canada Goose/LOEWE MIUMIU Cold-weather gloves",
+   "link": "https://t.me/BestUSFansFIND/14707",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.86,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Travis Scott Air Jordan 1 AJ1 Nike Shoes Basketball Sneakers shoe",
+   "link": "https://t.me/BestUSFansFIND/14708",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike  Under Armour Reflective Running Apparel Collections Athletic Shorts and Pants",
+   "link": "https://t.me/BestUSFansFIND/14709",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.86,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3255,7 +3365,29 @@
   "item:weidian:7931054283": 1798477819.8548625,
   "txt:darticle canada goose moncler ralph lauren burberry prada the north face down jacket vest|price13.81€": 1798477819.8548625,
   "txt:stussy 8|stussy8€": 1798477819.8548625,
-  "txt:polo ralph lauren 8|poloralphlauren8€": 1798477819.8548625
+  "txt:polo ralph lauren 8|poloralphlauren8€": 1798477819.8548625,
+  "item:weidian:7930848082": 1798479618.8034801,
+  "txt:fendi hoodie|price$9.63": 1798479618.8034801,
+  "item:weidian:7930901802": 1798479618.8034801,
+  "txt:nike air force 1 tl shoes jordan 4 aj4 shoes|price$8.63": 1798479618.8034801,
+  "item:weidian:7927879605": 1798479618.8034801,
+  "txt:hermes louis vuitton burberry belt|price$9.32": 1798479618.8034801,
+  "item:weidian:7930834190": 1798479618.8034801,
+  "txt:under armour sports short sleeve set|price$8.21": 1798479618.8034801,
+  "item:weidian:7930862518": 1798479618.8034801,
+  "txt:acne studios 1996 cardigan hoodie sweatshirt long sleeves t shirt scarf 40 style|price$9.36": 1798479618.8034801,
+  "item:weidian:7927848349": 1798479618.8034801,
+  "txt:ralph lauren sweater|price$9.88": 1798479618.8034801,
+  "item:weidian:7927894023": 1798479618.8034801,
+  "txt:numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes|price$16.28": 1798479618.8034801,
+  "item:weidian:7927913875": 1798479618.8034801,
+  "txt:balenciaga sweatshirt hoodie|price$13.29": 1798479618.8034801,
+  "item:weidian:7927921845": 1798479618.8034801,
+  "txt:gucci burberry canada goose loewe miumiu cold weather gloves|price$9.86": 1798479618.8034801,
+  "item:weidian:7930854612": 1798479618.8034801,
+  "txt:travis scott air jordan 1 aj1 nike shoes basketball sneakers shoe|price$16.63": 1798479618.8034801,
+  "item:weidian:7927872153": 1798479618.8034801,
+  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798479618.8034801
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -3345,6 +3477,7 @@
     "112918436",
     "134052359",
     "130023680",
+    "268566419",
     "268088204",
     "267564326",
     "248847400",
@@ -3367,7 +3500,6 @@
     "258896879",
     "258600269",
     "258153008",
-    "258071881",
     "266155172",
     "265866675",
     "265035566",
@@ -3422,7 +3554,6 @@
     "264514806",
     "263430296",
     "261836320",
-    "261103310",
     "260787757",
     "258023816",
     "257308759",
@@ -3438,6 +3569,8 @@
     "240302538",
     "236334933",
     "235011449",
+    "258071881",
+    "261103310",
     "254732787",
     "233995759",
     "232668886",
@@ -25368,7 +25501,7 @@
      "🔥Mystery Box (LIMITED OFFER)🔥"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "251564341",
     "256249738",
@@ -25466,7 +25599,7 @@
      "Other offer"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "73010213",
     "68923644",
@@ -25901,7 +26034,7 @@
      "Christmas Sale"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "264469849",
     "264483362",
@@ -25964,7 +26097,7 @@
      "断码，不补款混搭"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "130250114",
     "130250053",
@@ -26297,7 +26430,7 @@
      "促銷款🌟VERSACE範思哲"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "268527843",
     "268527813",
@@ -26607,7 +26740,7 @@
      "Joy Deals AAAA Jerseys WhatsApp:+86 16602027525"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "154334231",
     "154333884",
@@ -26778,7 +26911,7 @@
      "★★Special Sale★★"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "155681216",
     "155681167",
@@ -26986,7 +27119,7 @@
      "Anti-Promo"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "221894478",
     "221894438",
@@ -27107,7 +27240,7 @@
      "【Special Sale!!!】"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "209171942",
     "184190186",
@@ -27500,7 +27633,7 @@
      "清仓捡漏款"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "261084270",
     "261042133",
@@ -27613,7 +27746,7 @@
      "【On Sales】"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "254623583",
     "231363464",
@@ -27712,7 +27845,7 @@
      "OTHER OFFER"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "231337985",
     "150325566",
@@ -27776,7 +27909,7 @@
      "Other offer"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "192841776",
     "118766366",
@@ -27906,7 +28039,7 @@
      "2026 summer sales"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "239983602",
     "165177612"
@@ -28484,7 +28617,7 @@
      "Exclusive sale"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "180777436",
     "180777396",
@@ -28763,7 +28896,7 @@
      "📢 Hot Sale"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "182706758",
     "114141699",
@@ -28832,7 +28965,7 @@
      "Special Sale!!!"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "264907425",
     "264906853",
@@ -28950,7 +29083,7 @@
      "🔥🔥BIG SALE🔥🔥Overstock Sneakers Clearance"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "249424020",
     "249421223",
@@ -29064,7 +29197,7 @@
      "秋冬特价服饰"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "189917044",
     "120038190",
@@ -30842,7 +30975,7 @@
      "Hot sale"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "8308006",
     "112059071",
@@ -30960,7 +31093,7 @@
      "Nicejerseyshop Deals via WhatsApp:+86 18207761993"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "172852947",
     "172852938",
@@ -31061,7 +31194,7 @@
      "特價印花款"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "233191957",
     "233191947",
@@ -31277,7 +31410,7 @@
      "1‌:1 Anti-Promo‌"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "265144067",
     "265143919",
@@ -31551,7 +31684,7 @@
      "Hot sale Electronic Products"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "253044301",
     "251459317",
@@ -31677,7 +31810,7 @@
      "🔥 Clearance Sale: $9/PCS, Minimum Order 5PCS 🔥"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "250890086",
     "250890083",
@@ -31915,7 +32048,7 @@
      "💥Special Clearance"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "171563059",
     "171562995",
@@ -32295,7 +32428,7 @@
      "厂家直销，高质量羽绒服大量现货，价格优惠，承接订单，来图加工."
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "218392561",
     "218392473",
@@ -32433,7 +32566,7 @@
      "Discount（continuous restocking）"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "247814019",
     "264197933",
@@ -32655,7 +32788,7 @@
      "Cheap Jewelry"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "265485856",
     "264469846",
@@ -32883,7 +33016,7 @@
      "低价清仓区"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "96239081",
     "82479901",
@@ -32990,7 +33123,7 @@
      "🔥Special Offer"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "259850085",
     "259850073",
@@ -33306,7 +33439,7 @@
      "【Week Deal】"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "219753776",
     "219753560",
@@ -33451,7 +33584,7 @@
      "特价区"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "261742143",
     "261742078",
@@ -33481,7 +33614,7 @@
      "【🔥Hot sale】爆款"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "266355372",
     "264828072",
@@ -33666,7 +33799,7 @@
      "纯原鬼冢虎系列特价"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "244683028",
     "234563001",
@@ -33733,7 +33866,7 @@
      "SEASONAL DISCOUNT"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "219672617",
     "217856891",
@@ -33985,7 +34118,7 @@
      "Best Cheap Soccer Jerseys Whatsapp: +8618898873197"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "215663004",
     "215663132",
@@ -34031,7 +34164,7 @@
      "🎁｜Community Deals"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "267911498",
     "265794738",
@@ -34256,7 +34389,7 @@
      "🔥Special offer🔥"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "261052829",
     "261050547",
@@ -34276,6 +34409,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268565758",
     "268565511",
     "268565272",
     "268564848",
@@ -34298,7 +34432,6 @@
     "268557554",
     "268557166",
     "268556870",
-    "268556409",
     "190833797",
     "183049891",
     "183049563",
@@ -34359,6 +34492,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268556409",
     "268556035",
     "268555519",
     "268555035",
@@ -34556,8 +34690,7 @@
     "268085993",
     "268085696",
     "268085462",
-    "268175893",
-    "268085259"
+    "268175893"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -34663,7 +34796,7 @@
      "1‌:1 Anti-Promo‌"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798479639.2024136,
    "seen": [
     "261471265",
     "261471195",
@@ -43855,8 +43988,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 126,
- "tandas": {},
+ "yupoo_cursor": 87,
+ "tandas": {
+  "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
+   {
+    "start": 1798479618.8034801,
+    "first": "1996",
+    "lo": 1996,
+    "hi": 1996,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -46469,7 +46612,8 @@
     "daubarfinds/195241",
     "daubarfinds/195251",
     "daubarfinds/195259",
-    "daubarfinds/195260"
+    "daubarfinds/195260",
+    "daubarfinds/195261"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57488",
@@ -46561,6 +46705,9 @@
     "hoobuy_links/175108",
     "hoobuy_links/175112",
     "hoobuy_links/175113"
+   ],
+   "yupoo:775180006": [
+    "yupoo:775180006:268566419"
    ]
   },
   "sent": [
