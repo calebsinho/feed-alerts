@@ -3019,14 +3019,62 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Camiseta Adidas",
+   "link": "https://t.me/DavidTheTester/2388",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.69,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172403",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Fear Of God Essentials T-shirt Shorts suits Tee",
+   "link": "https://t.me/smilingggg_Face/323734",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.8,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LV Louis Vuitton& Van Cleef Arpels bracelets necklaces jewelry",
+   "link": "https://t.me/smilingggg_Face/323736",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Swarovski necklace (39+models）",
+   "link": "https://t.me/smilingggg_Face/323738",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7536024298": 1798466427.9259648,
-  "txt:ralph lauren sweater|price16$": 1798466427.9259648,
   "item:weidian:7938105097": 1798467617.5630164,
   "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798467617.5630164,
   "txt:lacoste bracelets|precio9.31€": 1798468220.8702016,
@@ -3061,7 +3109,13 @@
   "item:weidian:7401604658": 1798470024.8583198,
   "txt:link  link dior slide price 15 registrate 500 en cupones qc control |price$15": 1798470024.8583198,
   "txt:camiseta diesel comoda|camisetadieselcomodacamisetadiesel,teediesel,camisetagamer,t": 1798470024.8583198,
-  "txt:40y 盲盒 blind box designer slides 高奢拖鞋|40yblindboxdesignerslidesfactoryspecialofferpromotion": 1798470024.8583198
+  "txt:40y 盲盒 blind box designer slides 高奢拖鞋|40yblindboxdesignerslidesfactoryspecialofferpromotion": 1798470024.8583198,
+  "txt:chic camiseta adidas|chiccamisetaadidasadidasnino,camisetamangacorta,camisetacasu": 1798470622.569368,
+  "item:weidian:7907513095": 1798470622.569368,
+  "txt:repshub  repshub official store product ralph lauren polo shirt short sleeved t shirt bottom shirt tee sweatshirt hoodie offer p|repshubofficialstoreproductralphlaurenpoloshirt,shortsleeved": 1798470622.569368,
+  "txt:fear of god essentials t shirt shorts suits tee|price$9.80": 1798470622.569368,
+  "txt:lv louis vuitton van cleef arpels bracelets necklaces jewelry|price$8.80": 1798470622.569368,
+  "txt:swarovski necklace 39 models|price$2.00": 1798470622.569368
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -43661,7 +43715,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 228,
+ "yupoo_cursor": 189,
  "tandas": {
   "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
    {
@@ -44611,7 +44665,8 @@
     "hypeallie/781870",
     "hypeallie/781879",
     "hypeallie/781884",
-    "hypeallie/781892"
+    "hypeallie/781892",
+    "hypeallie/781898"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268477514",
@@ -44772,7 +44827,12 @@
     "haulvault/1485212",
     "haulvault/1485216",
     "haulvault/1485222",
-    "haulvault/1485226"
+    "haulvault/1485226",
+    "haulvault/1485230",
+    "haulvault/1485234",
+    "haulvault/1485238",
+    "haulvault/1485243",
+    "haulvault/1485248"
    ],
    "tg:w2cfinds": [
     "w2cFinds/941152",
@@ -44822,7 +44882,8 @@
     "hacoouk/221162",
     "hacoouk/221172",
     "hacoouk/221182",
-    "hacoouk/221192"
+    "hacoouk/221192",
+    "hacoouk/221202"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -46174,6 +46235,22 @@
     "BestUSFansFIND/14708",
     "BestUSFansFIND/14709",
     "BestUSFansFIND/14710"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/323729",
+    "smilingggg_Face/323730",
+    "smilingggg_Face/323731",
+    "smilingggg_Face/323732",
+    "smilingggg_Face/323733",
+    "smilingggg_Face/323734",
+    "smilingggg_Face/323735",
+    "smilingggg_Face/323736",
+    "smilingggg_Face/323737",
+    "smilingggg_Face/323738",
+    "smilingggg_Face/323739"
+   ],
+   "tg:daubarfinds": [
+    "daubarfinds/195139"
    ]
   },
   "sent": [
@@ -46232,7 +46309,8 @@
    "tg:cnfansssfinds",
    "tg:globalfind",
    "tg:kakobuyfindd",
-   "tg:bestusfansfind"
+   "tg:bestusfansfind",
+   "tg:smilingggg_face"
   ],
   "blocked": [
    "yupoo:martinreps",
