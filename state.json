@@ -2749,18 +2749,32 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LACOSTE bag",
+   "link": "https://t.me/cnfansssfinds/105351",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/cnfansssfinds/105354",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798461620.461547,
-  "item:weidian:7534386859": 1798461620.461547,
-  "txt:corteiz cap|price6.25$": 1798461620.461547,
-  "item:weidian:7825740744": 1798461620.461547,
-  "txt:adidas yeezy slippers|price$16.44": 1798461620.461547,
-  "txt:25y 盲盒 blind box football kit 足球运动套装|25yblindboxfootballkitfactoryspecialofferpromotion": 1798461620.461547,
   "txt:nike nk cotton sport socks 40 styles|price0.56€": 1798462220.2129533,
   "txt:c p company knitted hat|price9.66€": 1798462220.2129533,
   "txt:23y 盲盒 blind box football jersey 足球运动短袖|23yblindboxfootballjerseyfactoryspecialofferpromotion": 1798462220.2129533,
@@ -2792,7 +2806,11 @@
   "item:weidian:7841900219": 1798465219.336497,
   "txt:jordan basketball shorts spray paint print blue 39 styles|price¥66$9.87": 1798465219.336497,
   "item:weidian:7515294179": 1798465219.336497,
-  "txt:ralph lauren sweatshirt|price$15": 1798465219.336497
+  "txt:ralph lauren sweatshirt|price$15": 1798465219.336497,
+  "item:weidian:7823522346": 1798465492.46324,
+  "txt:lacoste bag|price$9": 1798465492.46324,
+  "item:weidian:7833197486": 1798465492.46324,
+  "txt:adidas originals handball spezial moral training shoes|price$15": 1798465492.46324
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -33802,6 +33820,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268540886",
     "268540071",
     "268538949",
     "268538754",
@@ -33824,7 +33843,6 @@
     "268416515",
     "268416025",
     "268415304",
-    "268414896",
     "190833797",
     "183049891",
     "183049563",
@@ -33885,6 +33903,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268414896",
     "268414640",
     "268414027",
     "268413703",
@@ -34082,8 +34101,7 @@
     "267970616",
     "267970330",
     "267969791",
-    "267968847",
-    "267968660"
+    "267968847"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43377,7 +43395,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 113,
+ "yupoo_cursor": 74,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44134,7 +44152,8 @@
     "repplug1/889396",
     "repplug1/889397",
     "repplug1/889398",
-    "repplug1/889399"
+    "repplug1/889399",
+    "repplug1/889400"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1335245",
@@ -44607,7 +44626,9 @@
     "cssbuyfinds/514066",
     "cssbuyfinds/514069",
     "cssbuyfinds/514070",
-    "cssbuyfinds/514071"
+    "cssbuyfinds/514071",
+    "cssbuyfinds/514072",
+    "cssbuyfinds/514073"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172359",
@@ -45553,7 +45574,8 @@
     "RepCN/295320",
     "RepCN/295322",
     "RepCN/295328",
-    "RepCN/295330"
+    "RepCN/295330",
+    "RepCN/295332"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45619,7 +45641,8 @@
     "yupoo:repsunofficial:268538535",
     "yupoo:repsunofficial:268538754",
     "yupoo:repsunofficial:268538949",
-    "yupoo:repsunofficial:268540071"
+    "yupoo:repsunofficial:268540071",
+    "yupoo:repsunofficial:268540886"
    ],
    "yupoo:jeffyeezy": [
     "yupoo:jeffyeezy:268535870",
@@ -45718,7 +45741,8 @@
    "yupoo:jmp81314",
    "tg:costpricebuy",
    "tg:usfansfindofficial",
-   "tg:repcn"
+   "tg:repcn",
+   "tg:cnfansssfinds"
   ],
   "blocked": [
    "yupoo:martinreps",
