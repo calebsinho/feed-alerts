@@ -2459,14 +2459,52 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/414902",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Camiseta Diesel Cómoda",
+   "link": "https://t.me/DavidTheTester/2386",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.11,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Camiseta Adidas",
+   "link": "https://t.me/DavidTheTester/2388",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.69,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172403",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7872924559": 1798455669.9721625,
-  "txt:best spread sheet|price5.34$": 1798455669.9721625,
   "item:weidian:7290064110": 1798456221.0219307,
   "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1798456221.0219307,
   "txt:chrome hearts supreme acne studios amiri maison margiela hellstar t shirt tee short sleeved summer specials hoodies|price9.9$": 1798456221.0219307,
@@ -2508,7 +2546,13 @@
   "item:weidian:7928540203": 1798459225.8710916,
   "txt:ralph lauren socks|price$4.34": 1798459225.8710916,
   "txt:30y 盲盒 blind box shorts 短裤|30yblindboxshortsfactoryspecialofferpromotion": 1798459225.8710916,
-  "txt:27y 盲盒 blind box t shirt 短袖|27yblindboxtshirtfactoryspecialofferpromotion": 1798459225.8710916
+  "txt:27y 盲盒 blind box t shirt 短袖|27yblindboxtshirtfactoryspecialofferpromotion": 1798459225.8710916,
+  "item:weidian:7401604658": 1798459819.1256297,
+  "txt:link  link dior slide price 15 registrate 500 en cupones qc control |price$15": 1798459819.1256297,
+  "txt:camiseta diesel comoda|camisetadieselcomodacamisetadiesel,teediesel,camisetagamer,t": 1798459819.1256297,
+  "txt:chic camiseta adidas|chiccamisetaadidasadidasnino,camisetamangacorta,camisetacasu": 1798459819.1256297,
+  "item:weidian:7907513095": 1798459819.1256297,
+  "txt:repshub  repshub official store product ralph lauren polo shirt short sleeved t shirt bottom shirt tee sweatshirt hoodie offer p|repshubofficialstoreproductralphlaurenpoloshirt,shortsleeved": 1798459819.1256297
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -27298,7 +27342,6 @@
     "190717539",
     "190717079",
     "254274278",
-    "268532063",
     "268352587",
     "268161575",
     "266755599",
@@ -27353,6 +27396,7 @@
     "226477721",
     "226478161",
     "235049404",
+    "268532063",
     "261164608",
     "267489388",
     "267489226",
@@ -30534,6 +30578,7 @@
     "234128341",
     "224796251",
     "224796217",
+    "268533032",
     "268477350",
     "267540395",
     "267540291",
@@ -35235,6 +35280,7 @@
     "267661476",
     "267661455",
     "267661401",
+    "267661211",
     "267661197",
     "267661185",
     "267661159",
@@ -40000,29 +40046,29 @@
    ],
    "cats_at": 1798394403.725937,
    "seen": [
-    "268532432",
-    "268532428",
-    "268532427",
-    "268532407",
-    "268532405",
-    "268532403",
-    "268532400",
-    "268532383",
-    "268532377",
-    "268532375",
-    "268532360",
-    "268532357",
-    "268532354",
-    "268532339",
-    "268532336",
-    "268532328",
-    "268532295",
-    "268532279",
-    "268532276",
-    "268532260",
-    "268532257",
-    "268532245",
-    "268532235",
+    "268533417",
+    "268533408",
+    "268533405",
+    "268533397",
+    "268533382",
+    "268533381",
+    "268533345",
+    "268533344",
+    "268533292",
+    "268533263",
+    "268533261",
+    "268533254",
+    "268533243",
+    "268533238",
+    "268533232",
+    "268533217",
+    "268533216",
+    "268533210",
+    "268533199",
+    "268533197",
+    "268533193",
+    "268533183",
+    "268533178",
     "217922638",
     "210470929",
     "210286961",
@@ -40095,6 +40141,29 @@
     "268514195",
     "268514193",
     "268514189",
+    "268532432",
+    "268532428",
+    "268532427",
+    "268532407",
+    "268532405",
+    "268532403",
+    "268532400",
+    "268532383",
+    "268532377",
+    "268532375",
+    "268532360",
+    "268532357",
+    "268532354",
+    "268532339",
+    "268532336",
+    "268532328",
+    "268532295",
+    "268532279",
+    "268532276",
+    "268532260",
+    "268532257",
+    "268532245",
+    "268532235",
     "264727554",
     "263514163",
     "263514158",
@@ -43041,7 +43110,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 51,
+ "yupoo_cursor": 12,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -43801,7 +43870,8 @@
     "cnbuyfinds/1335318",
     "cnbuyfinds/1335323",
     "cnbuyfinds/1335329",
-    "cnbuyfinds/1335333"
+    "cnbuyfinds/1335333",
+    "cnbuyfinds/1335339"
    ],
    "tg:kakobuy": [
     "kakobuy/122721",
@@ -43953,7 +44023,8 @@
     "yupoo:summer-original:268485649"
    ],
    "yupoo:onfind": [
-    "yupoo:onfind:268477350"
+    "yupoo:onfind:268477350",
+    "yupoo:onfind:268533032"
    ],
    "yupoo:stos": [
     "yupoo:stos:268479241"
@@ -44132,7 +44203,8 @@
     "hacoouk/221112",
     "hacoouk/221122",
     "hacoouk/221132",
-    "hacoouk/221142"
+    "hacoouk/221142",
+    "hacoouk/221152"
    ],
    "tg:agtfind": [
     "agtfind/1005687",
@@ -44239,7 +44311,11 @@
     "USFANS_OOPBUY_LITBUY/172380",
     "USFANS_OOPBUY_LITBUY/172385",
     "USFANS_OOPBUY_LITBUY/172389",
-    "USFANS_OOPBUY_LITBUY/172394"
+    "USFANS_OOPBUY_LITBUY/172394",
+    "USFANS_OOPBUY_LITBUY/172395",
+    "USFANS_OOPBUY_LITBUY/172396",
+    "USFANS_OOPBUY_LITBUY/172400",
+    "USFANS_OOPBUY_LITBUY/172403"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157173",
@@ -44251,7 +44327,12 @@
     "CNFans_Official_Channel/157194",
     "CNFans_Official_Channel/157199",
     "CNFans_Official_Channel/157203",
-    "CNFans_Official_Channel/157208"
+    "CNFans_Official_Channel/157208",
+    "CNFans_Official_Channel/157209",
+    "CNFans_Official_Channel/157210",
+    "CNFans_Official_Channel/157214",
+    "CNFans_Official_Channel/157217",
+    "CNFans_Official_Channel/157218"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268496422",
@@ -45061,7 +45142,8 @@
     "yupoo:steven-1989:267661476",
     "yupoo:steven-1989:267101297",
     "yupoo:steven-1989:267661487",
-    "yupoo:steven-1989:267661197"
+    "yupoo:steven-1989:267661197",
+    "yupoo:steven-1989:267661211"
    ],
    "tg:hacooi": [
     "hacooi/5062",
@@ -45083,10 +45165,32 @@
     "usfansfindofficial/350558",
     "usfansfindofficial/350561",
     "usfansfindofficial/350562",
-    "usfansfindofficial/350565"
+    "usfansfindofficial/350565",
+    "usfansfindofficial/350755",
+    "usfansfindofficial/350758",
+    "usfansfindofficial/350761",
+    "usfansfindofficial/350764",
+    "usfansfindofficial/350767",
+    "usfansfindofficial/350770",
+    "usfansfindofficial/350773"
    ],
    "yupoo:lady-mia": [
     "yupoo:lady-mia:268532063"
+   ],
+   "tg:repcn": [
+    "RepCN/295296",
+    "RepCN/295298"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/317399",
+    "oopbuy/317401"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/257134",
+    "hoobuy/257136"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34580"
    ]
   },
   "sent": [
