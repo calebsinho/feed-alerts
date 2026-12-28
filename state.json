@@ -2709,6 +2709,26 @@
    "usd": 6.69,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "20Y 盲盒 Blind Box Basketball Shorts 篮球运动短裤",
+   "link": "https://yolo66.x.yupoo.com/albums/268538430?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "48Y 盲盒 Blind Box Skateboard 滑板",
+   "link": "https://yolo66.x.yupoo.com/albums/268538971?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2750,7 +2770,9 @@
   "txt:  item adidas originals handball spezial shoes price 16 5 weidian link usfans link lovegobuy link hipobuy link kakobuy li|price16.5$": 1798463419.8954597,
   "txt:chic camiseta algodon|chiccamisetaalgodoncamisetaverano,ropaninos,mangacorta,exter": 1798463419.8954597,
   "item:weidian:7940020355": 1798463419.8954597,
-  "txt:  item avengers action figures with lights and sounds hulk iron man spider man venom and doctor doom toys price 6 69 weid|price6.69$": 1798463419.8954597
+  "txt:  item avengers action figures with lights and sounds hulk iron man spider man venom and doctor doom toys price 6 69 weid|price6.69$": 1798463419.8954597,
+  "txt:20y 盲盒 blind box basketball shorts 篮球运动短裤|20yblindboxbasketballshortsfactoryspecialofferpromotion": 1798464620.6043727,
+  "txt:48y 盲盒 blind box skateboard 滑板|48yblindboxskateboardfactoryspecialofferpromotion": 1798464620.6043727
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -24752,6 +24774,8 @@
     "179211899",
     "179211992",
     "179212277",
+    "268539666",
+    "268539232",
     "268538542",
     "268538439",
     "185838212",
@@ -24773,8 +24797,6 @@
     "258768823",
     "257882140",
     "257751998",
-    "255150773",
-    "252624589",
     "257882774",
     "252631140",
     "252628126",
@@ -24821,6 +24843,8 @@
     "181329728",
     "192531468",
     "38883213",
+    "255150773",
+    "252624589",
     "252617965",
     "252478709",
     "248174410",
@@ -40265,29 +40289,6 @@
    ],
    "cats_at": 1798394403.725937,
    "seen": [
-    "268533417",
-    "268533408",
-    "268533405",
-    "268533397",
-    "268533382",
-    "268533381",
-    "268533345",
-    "268533344",
-    "268533292",
-    "268533263",
-    "268533261",
-    "268533254",
-    "268533243",
-    "268533238",
-    "268533232",
-    "268533217",
-    "268533216",
-    "268533210",
-    "268533199",
-    "268533197",
-    "268533193",
-    "268533183",
-    "268533178",
     "217922638",
     "210470929",
     "210286961",
@@ -40360,29 +40361,6 @@
     "268514195",
     "268514193",
     "268514189",
-    "268532432",
-    "268532428",
-    "268532427",
-    "268532407",
-    "268532405",
-    "268532403",
-    "268532400",
-    "268532383",
-    "268532377",
-    "268532375",
-    "268532360",
-    "268532357",
-    "268532354",
-    "268532339",
-    "268532336",
-    "268532328",
-    "268532295",
-    "268532279",
-    "268532276",
-    "268532260",
-    "268532257",
-    "268532245",
-    "268532235",
     "264727554",
     "263514163",
     "263514158",
@@ -40406,6 +40384,52 @@
     "263513965",
     "263513943",
     "263513938",
+    "268533417",
+    "268533408",
+    "268533405",
+    "268533397",
+    "268533382",
+    "268533381",
+    "268533345",
+    "268533344",
+    "268533292",
+    "268533263",
+    "268533261",
+    "268533254",
+    "268533243",
+    "268533238",
+    "268533232",
+    "268533217",
+    "268533216",
+    "268533210",
+    "268533199",
+    "268533197",
+    "268533193",
+    "268533183",
+    "268533178",
+    "268532432",
+    "268532428",
+    "268532427",
+    "268532407",
+    "268532405",
+    "268532403",
+    "268532400",
+    "268532383",
+    "268532377",
+    "268532375",
+    "268532360",
+    "268532357",
+    "268532354",
+    "268532339",
+    "268532336",
+    "268532328",
+    "268532295",
+    "268532279",
+    "268532276",
+    "268532260",
+    "268532257",
+    "268532245",
+    "268532235",
     "268523745",
     "268523744",
     "268523723",
@@ -40869,6 +40893,8 @@
    ],
    "cats_at": 1798395646.238868,
    "seen": [
+    "268538971",
+    "268538430",
     "268535883",
     "268535431",
     "268532298",
@@ -40987,8 +41013,6 @@
     "259078452",
     "259078402",
     "259078354",
-    "259078309",
-    "259078252",
     "266972260",
     "266972164",
     "266971995",
@@ -41030,6 +41054,8 @@
     "185101939",
     "185101879",
     "185043085",
+    "259078309",
+    "259078252",
     "258914414",
     "258914399",
     "258914369",
@@ -43331,7 +43357,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 191,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44085,7 +44111,10 @@
     "repplug1/889384",
     "repplug1/889385",
     "repplug1/889395",
-    "repplug1/889396"
+    "repplug1/889396",
+    "repplug1/889397",
+    "repplug1/889398",
+    "repplug1/889399"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1335245",
@@ -44108,7 +44137,9 @@
     "cnbuyfinds/1335323",
     "cnbuyfinds/1335329",
     "cnbuyfinds/1335333",
-    "cnbuyfinds/1335339"
+    "cnbuyfinds/1335339",
+    "cnbuyfinds/1335345",
+    "cnbuyfinds/1335349"
    ],
    "tg:kakobuy": [
     "kakobuy/122721",
@@ -44241,7 +44272,8 @@
     "hypeallie/781861",
     "hypeallie/781862",
     "hypeallie/781870",
-    "hypeallie/781879"
+    "hypeallie/781879",
+    "hypeallie/781884"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268477514",
@@ -44736,7 +44768,8 @@
    "tg:hacooeu": [
     "hacooeu/29057",
     "hacooeu/29058",
-    "hacooeu/29059"
+    "hacooeu/29059",
+    "hacooeu/29060"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341"
@@ -45052,7 +45085,9 @@
     "yupoo:yolo66:268531595",
     "yupoo:yolo66:268532298",
     "yupoo:yolo66:268535431",
-    "yupoo:yolo66:268535883"
+    "yupoo:yolo66:268535883",
+    "yupoo:yolo66:268538430",
+    "yupoo:yolo66:268538971"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/263762",
@@ -45483,7 +45518,8 @@
     "RepCN/295314",
     "RepCN/295316",
     "RepCN/295318",
-    "RepCN/295320"
+    "RepCN/295320",
+    "RepCN/295322"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45498,7 +45534,8 @@
     "oopbuy/317417",
     "oopbuy/317419",
     "oopbuy/317421",
-    "oopbuy/317423"
+    "oopbuy/317423",
+    "oopbuy/317425"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -45513,7 +45550,8 @@
     "hoobuy/257152",
     "hoobuy/257154",
     "hoobuy/257156",
-    "hoobuy/257158"
+    "hoobuy/257158",
+    "hoobuy/257160"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45573,7 +45611,17 @@
     "hacoolinks/80656",
     "hacoolinks/80657",
     "hacoolinks/80658",
-    "hacoolinks/80659"
+    "hacoolinks/80659",
+    "hacoolinks/80660",
+    "hacoolinks/80661",
+    "hacoolinks/80662",
+    "hacoolinks/80663",
+    "hacoolinks/80664",
+    "hacoolinks/80665",
+    "hacoolinks/80666",
+    "hacoolinks/80667",
+    "hacoolinks/80668",
+    "hacoolinks/80669"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:268345643"
