@@ -2879,20 +2879,122 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Fendi Hoodie",
+   "link": "https://t.me/BestUSFansFIND/14691",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Force 1/TL shoes & Jordan 4(aj4) shoes",
+   "link": "https://t.me/BestUSFansFIND/14695",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Hermes & Louis Vuitton & BURBERRY belt",
+   "link": "https://t.me/BestUSFansFIND/14697",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Under Armour Sports Short-Sleeve Set",
+   "link": "https://t.me/BestUSFansFIND/14698",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.21,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Acne Studios 1996 cardigan Hoodie sweatshirt long sleeves t-shirt scarf (40 style )",
+   "link": "https://t.me/BestUSFansFIND/14701",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.36,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Sweater",
+   "link": "https://t.me/BestUSFansFIND/14703",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Numeris shoes & Chanel shoes & alo shoes & Dior B25 shoes & Hermès shoes",
+   "link": "https://t.me/BestUSFansFIND/14704",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Sweatshirt / Hoodie",
+   "link": "https://t.me/BestUSFansFIND/14706",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "GUCCI/Burberry/Canada Goose/LOEWE MIUMIU Cold-weather gloves",
+   "link": "https://t.me/BestUSFansFIND/14707",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.86,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Travis Scott Air Jordan 1 AJ1 Nike Shoes Basketball Sneakers shoe",
+   "link": "https://t.me/BestUSFansFIND/14708",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike  Under Armour Reflective Running Apparel Collections Athletic Shorts and Pants",
+   "link": "https://t.me/BestUSFansFIND/14709",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.86,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7823522346": 1798465492.46324,
-  "txt:lacoste bag|price$9": 1798465492.46324,
-  "item:weidian:7833197486": 1798465492.46324,
-  "txt:adidas originals handball spezial moral training shoes|price$15": 1798465492.46324,
-  "item:weidian:7549208611": 1798465818.5846238,
-  "txt:tnf beanie|price8$": 1798465818.5846238,
-  "item:weidian:7704478398": 1798465818.5846238,
-  "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1798465818.5846238,
   "item:weidian:7536024298": 1798466427.9259648,
   "txt:ralph lauren sweater|price16$": 1798466427.9259648,
   "item:weidian:7938105097": 1798467617.5630164,
@@ -2903,7 +3005,29 @@
   "txt:calvin klein dior supreme kenzo lacoste underwear|precio3€": 1798468220.8702016,
   "txt:airpods pro2 3 4 5 airpods max|precio3.95€": 1798468220.8702016,
   "txt:40y 盲盒 blind box sweatpants 卫裤|40yblindboxsweatpantsfactoryspecialofferpromotion": 1798468220.8702016,
-  "txt:40y 盲盒 blind box jeans 牛仔裤|40yblindboxjeansfactoryspecialofferpromotion": 1798468220.8702016
+  "txt:40y 盲盒 blind box jeans 牛仔裤|40yblindboxjeansfactoryspecialofferpromotion": 1798468220.8702016,
+  "item:weidian:7930848082": 1798469437.8082905,
+  "txt:fendi hoodie|price$9.63": 1798469437.8082905,
+  "item:weidian:7930901802": 1798469437.8082905,
+  "txt:nike air force 1 tl shoes jordan 4 aj4 shoes|price$8.63": 1798469437.8082905,
+  "item:weidian:7927879605": 1798469437.8082905,
+  "txt:hermes louis vuitton burberry belt|price$9.32": 1798469437.8082905,
+  "item:weidian:7930834190": 1798469437.8082905,
+  "txt:under armour sports short sleeve set|price$8.21": 1798469437.8082905,
+  "item:weidian:7930862518": 1798469437.8082905,
+  "txt:acne studios 1996 cardigan hoodie sweatshirt long sleeves t shirt scarf 40 style|price$9.36": 1798469437.8082905,
+  "item:weidian:7927848349": 1798469437.8082905,
+  "txt:ralph lauren sweater|price$9.88": 1798469437.8082905,
+  "item:weidian:7927894023": 1798469437.8082905,
+  "txt:numeris shoes chanel shoes alo shoes dior b25 shoes hermes shoes|price$16.28": 1798469437.8082905,
+  "item:weidian:7927913875": 1798469437.8082905,
+  "txt:balenciaga sweatshirt hoodie|price$13.29": 1798469437.8082905,
+  "item:weidian:7927921845": 1798469437.8082905,
+  "txt:gucci burberry canada goose loewe miumiu cold weather gloves|price$9.86": 1798469437.8082905,
+  "item:weidian:7930854612": 1798469437.8082905,
+  "txt:travis scott air jordan 1 aj1 nike shoes basketball sneakers shoe|price$16.63": 1798469437.8082905,
+  "item:weidian:7927872153": 1798469437.8082905,
+  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798469437.8082905
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -33924,6 +34048,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268548217",
     "268545717",
     "268544561",
     "268543784",
@@ -33946,7 +34071,6 @@
     "268419855",
     "268418815",
     "268418275",
-    "268417748",
     "190833797",
     "183049891",
     "183049563",
@@ -34007,6 +34131,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268417748",
     "268417298",
     "268416874",
     "268416515",
@@ -34204,8 +34329,7 @@
     "267972393",
     "267972203",
     "267971967",
-    "267971519",
-    "267971031"
+    "267971519"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43502,8 +43626,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 176,
- "tandas": {},
+ "yupoo_cursor": 28,
+ "tandas": {
+  "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
+   {
+    "start": 1798469437.8082905,
+    "first": "1996",
+    "lo": 1996,
+    "hi": 1996,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -44193,7 +44327,9 @@
     "globalfind/618749",
     "globalfind/618753",
     "globalfind/618758",
-    "globalfind/618762"
+    "globalfind/618762",
+    "globalfind/618794",
+    "globalfind/618799"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/534401",
@@ -44303,7 +44439,8 @@
     "cnbuyfinds/1335339",
     "cnbuyfinds/1335345",
     "cnbuyfinds/1335349",
-    "cnbuyfinds/1335354"
+    "cnbuyfinds/1335354",
+    "cnbuyfinds/1335360"
    ],
    "tg:kakobuy": [
     "kakobuy/122721",
@@ -44967,7 +45104,8 @@
     "hacooeu/29060",
     "hacooeu/29061",
     "hacooeu/29062",
-    "hacooeu/29063"
+    "hacooeu/29063",
+    "hacooeu/29064"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341"
@@ -45254,7 +45392,8 @@
     "daubuyfinds/139899",
     "daubuyfinds/139900",
     "daubuyfinds/139901",
-    "daubuyfinds/139902"
+    "daubuyfinds/139902",
+    "daubuyfinds/139911"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
@@ -45270,7 +45409,8 @@
     "hipobuyfindsesp/113137",
     "hipobuyfindsesp/113141",
     "hipobuyfindsesp/113144",
-    "hipobuyfindsesp/113150"
+    "hipobuyfindsesp/113150",
+    "hipobuyfindsesp/113156"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -45739,7 +45879,8 @@
     "RepCN/295347",
     "RepCN/295349",
     "RepCN/295354",
-    "RepCN/295356"
+    "RepCN/295356",
+    "RepCN/295358"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45794,7 +45935,8 @@
     "hoobuy/257185",
     "hoobuy/257187",
     "hoobuy/257192",
-    "hoobuy/257194"
+    "hoobuy/257194",
+    "hoobuy/257196"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45958,6 +46100,28 @@
     "kakobuysfindss/277",
     "kakobuysfindss/278",
     "kakobuysfindss/279"
+   ],
+   "tg:bestusfansfind": [
+    "BestUSFansFIND/14691",
+    "BestUSFansFIND/14692",
+    "BestUSFansFIND/14693",
+    "BestUSFansFIND/14694",
+    "BestUSFansFIND/14695",
+    "BestUSFansFIND/14696",
+    "BestUSFansFIND/14697",
+    "BestUSFansFIND/14698",
+    "BestUSFansFIND/14699",
+    "BestUSFansFIND/14700",
+    "BestUSFansFIND/14701",
+    "BestUSFansFIND/14702",
+    "BestUSFansFIND/14703",
+    "BestUSFansFIND/14704",
+    "BestUSFansFIND/14705",
+    "BestUSFansFIND/14706",
+    "BestUSFansFIND/14707",
+    "BestUSFansFIND/14708",
+    "BestUSFansFIND/14709",
+    "BestUSFansFIND/14710"
    ]
   },
   "sent": [
@@ -46015,7 +46179,8 @@
    "tg:repcn",
    "tg:cnfansssfinds",
    "tg:globalfind",
-   "tg:kakobuyfindd"
+   "tg:kakobuyfindd",
+   "tg:bestusfansfind"
   ],
   "blocked": [
    "yupoo:martinreps",
@@ -46087,7 +46252,10 @@
    "tg:cssbuyfinds",
    "yupoo:repsunofficial",
    "tg:repplug1",
-   "tg:oopbuy"
+   "tg:oopbuy",
+   "tg:repcn",
+   "tg:hoobuy",
+   "tg:globalfind"
   ]
  }
 }
