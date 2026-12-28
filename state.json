@@ -529,6 +529,66 @@
    "usd": null,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike socks White, black, gray gift box HBVR",
+   "link": "https://t.me/zhenskiy_vybor_stil/330592",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "GX   JORDAN4",
+   "link": "https://t.me/cnbuyvip/716360",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.01,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "¥108 BR双面夹克",
+   "link": "https://cnmade.x.yupoo.com/albums/225229758?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "¥108 巴黎满钻帽衫",
+   "link": "https://cnmade.x.yupoo.com/albums/225229955?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "¥78 巴黎胶条黑色毛衣",
+   "link": "https://cnmade.x.yupoo.com/albums/225230007?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.67,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "¥108 双引号白色衬衫",
+   "link": "https://cnmade.x.yupoo.com/albums/225230066?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.15,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -590,7 +650,15 @@
   "item:weidian:7408579518": 1798431620.0177097,
   "txt:nike socks top quality|price$1.31": 1798431620.0177097,
   "item:weidian:7841002229": 1798432222.5052788,
-  "txt:rl socks ralph lauren socks nike socks socks ankle socks crew socks knee high socks|price": 1798432222.5052788
+  "txt:rl socks ralph lauren socks nike socks socks ankle socks crew socks knee high socks|price": 1798432222.5052788,
+  "item:weidian:7775290183": 1798432415.080388,
+  "txt:nike socks white black gray gift box hbvr|price2usd": 1798432415.080388,
+  "item:weidian:7515549873": 1798432415.080388,
+  "txt:gx jordan4|price$0.01": 1798432415.080388,
+  "txt:108 br双面夹克|¥108brspecialofferarea": 1798432415.080388,
+  "txt:108 巴黎满钻帽衫|¥108specialofferarea": 1798432415.080388,
+  "txt:78 巴黎胶条黑色毛衣|¥78specialofferarea": 1798432415.080388,
+  "txt:108 双引号白色衬衫|¥108specialofferarea": 1798432415.080388
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -15051,41 +15119,9 @@
      "99￥ Balenciaga Clearance Sale"
     ]
    ],
-   "cats_at": 1798135840.1786857,
+   "cats_at": 1798432432.4963388,
    "seen": [
     "223771205",
-    "258832342",
-    "258832339",
-    "258832340",
-    "258832040",
-    "258832041",
-    "258832038",
-    "258832039",
-    "258832037",
-    "258832035",
-    "258832036",
-    "258832034",
-    "258832031",
-    "258832032",
-    "258832033",
-    "258832030",
-    "258831365",
-    "258831362",
-    "258831364",
-    "258831363",
-    "258831359",
-    "258831361",
-    "258831360",
-    "258831356",
-    "258831358",
-    "258831354",
-    "258831355",
-    "258831357",
-    "258830990",
-    "258830988",
-    "258830984",
-    "258830987",
-    "258830985",
     "232401190",
     "232401170",
     "232401155",
@@ -15173,6 +15209,10 @@
     "225230242",
     "225230183",
     "225230139",
+    "225230066",
+    "225230007",
+    "225229955",
+    "225229758",
     "231028004",
     "180819776",
     "195725015",
@@ -15231,7 +15271,39 @@
     "261650254",
     "261650253",
     "255269696",
-    "255269678"
+    "255269678",
+    "258832342",
+    "258832339",
+    "258832340",
+    "258832040",
+    "258832041",
+    "258832038",
+    "258832039",
+    "258832037",
+    "258832035",
+    "258832036",
+    "258832034",
+    "258832031",
+    "258832032",
+    "258832033",
+    "258832030",
+    "258831365",
+    "258831362",
+    "258831364",
+    "258831363",
+    "258831359",
+    "258831361",
+    "258831360",
+    "258831356",
+    "258831358",
+    "258831354",
+    "258831355",
+    "258831357",
+    "258830990",
+    "258830988",
+    "258830984",
+    "258830987",
+    "258830985"
    ],
    "cats_done": [
     "R1 Batch 特价清仓",
@@ -40232,7 +40304,7 @@
      "💥 Crazy Clearance 💥"
     ]
    ],
-   "cats_at": 1798345237.6723368,
+   "cats_at": 1798432432.4963388,
    "seen": [
     "265673037",
     "265673027",
@@ -40666,18 +40738,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 199,
- "tandas": {
-  "air jordan": [
-   {
-    "start": 1798430424.738112,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 160,
+ "tandas": {},
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -40745,7 +40807,8 @@
     "zhenskiy_vybor_stil/330588",
     "zhenskiy_vybor_stil/330589",
     "zhenskiy_vybor_stil/330590",
-    "zhenskiy_vybor_stil/330591"
+    "zhenskiy_vybor_stil/330591",
+    "zhenskiy_vybor_stil/330592"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/892893",
@@ -40770,7 +40833,8 @@
     "yupoochinabuy/892967",
     "yupoochinabuy/892971",
     "yupoochinabuy/892975",
-    "yupoochinabuy/892979"
+    "yupoochinabuy/892979",
+    "yupoochinabuy/892983"
    ],
    "tg:cnfansvi": [
     "cnfansvi/463177",
@@ -40790,7 +40854,8 @@
     "cnfansvi/463233",
     "cnfansvi/463237",
     "cnfansvi/463242",
-    "cnfansvi/463246"
+    "cnfansvi/463246",
+    "cnfansvi/463250"
    ],
    "tg:oopbuysheets": [
     "oopbuysheets/355975",
@@ -40801,7 +40866,8 @@
     "oopbuysheets/356008",
     "oopbuysheets/356013",
     "oopbuysheets/356018",
-    "oopbuysheets/356024"
+    "oopbuysheets/356024",
+    "oopbuysheets/356029"
    ],
    "tg:cnfansbuyfinds": [
     "cnfansbuyfinds/480021",
@@ -40821,7 +40887,8 @@
     "cnfansbuyfinds/480072",
     "cnfansbuyfinds/480075",
     "cnfansbuyfinds/480079",
-    "cnfansbuyfinds/480081"
+    "cnfansbuyfinds/480081",
+    "cnfansbuyfinds/480085"
    ],
    "tg:oopbuy_official": [
     "oopbuy_official/383426",
@@ -40841,7 +40908,8 @@
     "oopbuy_official/383482",
     "oopbuy_official/383486",
     "oopbuy_official/383489",
-    "oopbuy_official/383493"
+    "oopbuy_official/383493",
+    "oopbuy_official/383497"
    ],
    "tg:sgtopluxury": [
     "SGtopluxury/836078",
@@ -40861,7 +40929,8 @@
     "SGtopluxury/836131",
     "SGtopluxury/836135",
     "SGtopluxury/836138",
-    "SGtopluxury/836142"
+    "SGtopluxury/836142",
+    "SGtopluxury/836148"
    ],
    "tg:joyagoobuy": [
     "joyagoobuy/509917",
@@ -40881,7 +40950,8 @@
     "joyagoobuy/509970",
     "joyagoobuy/509974",
     "joyagoobuy/509977",
-    "joyagoobuy/509981"
+    "joyagoobuy/509981",
+    "joyagoobuy/509987"
    ],
    "tg:cnfans_hoobuy_find": [
     "CNfans_Hoobuy_Find/737312",
@@ -40901,7 +40971,8 @@
     "CNfans_Hoobuy_Find/737366",
     "CNfans_Hoobuy_Find/737371",
     "CNfans_Hoobuy_Find/737377",
-    "CNfans_Hoobuy_Find/737383"
+    "CNfans_Hoobuy_Find/737383",
+    "CNfans_Hoobuy_Find/737389"
    ],
    "tg:cnbuysheets": [
     "cnbuysheets/839289",
@@ -40925,7 +40996,8 @@
     "cnbuysheets/839360",
     "cnbuysheets/839363",
     "cnbuysheets/839366",
-    "cnbuysheets/839369"
+    "cnbuysheets/839369",
+    "cnbuysheets/839372"
    ],
    "tg:cnfansbuyvip": [
     "cnfansbuyvip/617501",
@@ -40945,7 +41017,8 @@
     "cnfansbuyvip/617550",
     "cnfansbuyvip/617553",
     "cnfansbuyvip/617556",
-    "cnfansbuyvip/617559"
+    "cnfansbuyvip/617559",
+    "cnfansbuyvip/617563"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/716289",
@@ -40968,7 +41041,8 @@
     "cnbuyvip/716347",
     "cnbuyvip/716350",
     "cnbuyvip/716354",
-    "cnbuyvip/716357"
+    "cnbuyvip/716357",
+    "cnbuyvip/716360"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/656422",
@@ -40988,7 +41062,8 @@
     "Dr_Stone_480pp1/656484",
     "Dr_Stone_480pp1/656488",
     "Dr_Stone_480pp1/656489",
-    "Dr_Stone_480pp1/656490"
+    "Dr_Stone_480pp1/656490",
+    "Dr_Stone_480pp1/656491"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/606687",
@@ -41127,7 +41202,8 @@
     "CNfanskakobuyFind/444478",
     "CNfanskakobuyFind/444482",
     "CNfanskakobuyFind/444486",
-    "CNfanskakobuyFind/444490"
+    "CNfanskakobuyFind/444490",
+    "CNfanskakobuyFind/444494"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/105341",
@@ -41262,6 +41338,12 @@
    ],
    "yupoo:jerseyyupoo": [
     "yupoo:jerseyyupoo:268471490"
+   ],
+   "yupoo:cnmade": [
+    "yupoo:cnmade:225229758",
+    "yupoo:cnmade:225229955",
+    "yupoo:cnmade:225230007",
+    "yupoo:cnmade:225230066"
    ]
   },
   "sent": [
@@ -41280,7 +41362,9 @@
    "tg:cnbuysheets",
    "tg:haulvault",
    "tg:cnfansbuyfinds",
-   "tg:dr_stone_480pp1"
+   "tg:dr_stone_480pp1",
+   "tg:zhenskiy_vybor_stil",
+   "yupoo:cnmade"
   ],
   "blocked": [
    "yupoo:martinreps",
