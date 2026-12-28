@@ -17,7 +17,7 @@ const W = +opt("--w", 1080), H = +opt("--h", 1920), FPS = +opt("--fps", 24), DES
 const DUR = { 2: 42, 3: 42, 4: 40, 5: 40 };
 const durOf = async (page) => (await page.evaluate("window.DURATION")) || DUR[caps[0]];
 const here = path.dirname(fileURLToPath(import.meta.url));
-const root = path.resolve(here, "../../../..");                      // .../videos
+const root = path.resolve(here, "../../..");                      // .../videos
 const fonts = path.join(root, "prev/piloto/montaje").replace(/\\/g, "/").replace(/^([A-Za-z]):/, "$1\\:");
 const MIME = { ".html": "text/html", ".js": "text/javascript", ".mjs": "text/javascript", ".json": "application/json", ".jpg": "image/jpeg", ".png": "image/png", ".glb": "model/gltf-binary", ".gltf": "model/gltf+json", ".bin": "application/octet-stream" };
 const server = http.createServer((req, res) => {
