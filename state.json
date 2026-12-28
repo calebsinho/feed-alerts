@@ -3079,6 +3079,26 @@
    "usd": 0.6,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Calido Gorro Moncler",
+   "link": "https://t.me/hacoolinkfinds/2592",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV Louis Vuitton Hermes Dior Gucci Burberry Hermès prada Business Tie Casual tie",
+   "link": "https://t.me/smilingggg_Face/323750",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3124,7 +3144,10 @@
   "txt:fear of god essentials t shirt shorts suits tee|price$9.80": 1798470622.569368,
   "txt:lv louis vuitton van cleef arpels bracelets necklaces jewelry|price$8.80": 1798470622.569368,
   "txt:swarovski necklace 39 models|price$2.00": 1798470622.569368,
-  "txt:nike nk cotton sport socks 40 styles|price0.56€": 1798471232.2030098
+  "txt:nike nk cotton sport socks 40 styles|price0.56€": 1798471232.2030098,
+  "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798471592.5191977,
+  "item:weidian:7931158459": 1798471592.5191977,
+  "txt:lv louis vuitton hermes dior gucci burberry hermes prada business tie casual tie|price$16": 1798471592.5191977
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -37184,6 +37207,18 @@
     "198638174",
     "166848328",
     "134623626",
+    "268521682",
+    "268521666",
+    "268521649",
+    "268521640",
+    "268521613",
+    "268521588",
+    "268521528",
+    "268521521",
+    "268521505",
+    "268521459",
+    "268521450",
+    "268521441",
     "268358131",
     "268281292",
     "268281277",
@@ -37195,18 +37230,6 @@
     "268281231",
     "268281217",
     "268281207",
-    "268281202",
-    "268281189",
-    "268281181",
-    "268281173",
-    "268281166",
-    "268281158",
-    "268281150",
-    "268281129",
-    "268276899",
-    "268276879",
-    "268276871",
-    "268276866",
     "268457601",
     "268360140",
     "268359546",
@@ -37230,18 +37253,18 @@
     "266599261",
     "266597400",
     "266502619",
-    "268521682",
-    "268521666",
-    "268521649",
-    "268521640",
-    "268521613",
-    "268521588",
-    "268521528",
-    "268521521",
-    "268521505",
-    "268521459",
-    "268521450",
-    "268521441",
+    "268281202",
+    "268281189",
+    "268281181",
+    "268281173",
+    "268281166",
+    "268281158",
+    "268281150",
+    "268281129",
+    "268276899",
+    "268276879",
+    "268276871",
+    "268276866",
     "266366501",
     "266366473",
     "266069676",
@@ -43724,18 +43747,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 41,
- "tandas": {
-  "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
-   {
-    "start": 1798469437.8082905,
-    "first": "1996",
-    "lo": 1996,
-    "hi": 1996,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 2,
+ "tandas": {},
  "flood": {
   "day": "2026-12-28",
   "src": {
@@ -46269,10 +46282,16 @@
     "smilingggg_Face/323746",
     "smilingggg_Face/323747",
     "smilingggg_Face/323748",
-    "smilingggg_Face/323749"
+    "smilingggg_Face/323749",
+    "smilingggg_Face/323750",
+    "smilingggg_Face/323751",
+    "smilingggg_Face/323752",
+    "smilingggg_Face/323753",
+    "smilingggg_Face/323754"
    ],
    "tg:daubarfinds": [
-    "daubarfinds/195139"
+    "daubarfinds/195139",
+    "daubarfinds/195149"
    ]
   },
   "sent": [
@@ -46408,7 +46427,8 @@
    "tg:repcn",
    "tg:hoobuy",
    "tg:globalfind",
-   "tg:cnbuyfinds"
+   "tg:cnbuyfinds",
+   "tg:smilingggg_face"
   ]
  }
 }
