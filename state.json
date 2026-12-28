@@ -3389,6 +3389,26 @@
    "usd": 16.15,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175117",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.63,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172431",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3424,7 +3444,11 @@
   "item:weidian:7941490853": 1798480753.437574,
   "txt:1v handmade raffia woven logo price 88cny|1vhandmaderaffiawovenlogoprice88cnydiscountedproductsnorefun": 1798480753.437574,
   "item:weidian:7940449905": 1798480753.437574,
-  "txt:1 v price 108cny|1vprice108cnydiscountedproductsnorefundnoexchange": 1798480753.437574
+  "txt:1 v price 108cny|1vprice108cnydiscountedproductsnorefundnoexchange": 1798480753.437574,
+  "item:weidian:7930128297": 1798482634.2915375,
+  "txt:zalerxfinds|price9€": 1798482634.2915375,
+  "item:weidian:7883373128": 1798482634.2915375,
+  "txt:repshub  repshub official store product mlb sf sd sox ny la new era 59fifty mlb cap embroidered flat brim sun hat offer price 9 |repshubofficialstoreproductmlbsfsdsoxnylanewera59fiftymlbcap": 1798482634.2915375
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -10389,7 +10413,7 @@
      "💥 Clearance (Only one, Size shown in QC photos)"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "241450373",
     "258257009",
@@ -10479,7 +10503,7 @@
      "折扣品"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "227926077"
    ],
@@ -10496,7 +10520,7 @@
      "特价区（处理结束随时更新下架）"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "179821308",
     "206377374",
@@ -10805,7 +10829,7 @@
      "🔥 Clearance Sale: $9/PCS, Minimum Order 5PCS 🔥"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "250577228",
     "250577216",
@@ -11121,7 +11145,7 @@
      "Inventory clearance"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "256296542",
     "264455014",
@@ -11238,7 +11262,7 @@
      "Sale Items for low stock"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "145888357",
     "118342100",
@@ -12634,7 +12658,7 @@
      "莞产纯原 特价系列"
     ]
    ],
-   "cats_at": 1798395646.238868,
+   "cats_at": 1798482658.855252,
    "seen": [
     "160710252",
     "160710249",
@@ -44032,7 +44056,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 21,
+ "yupoo_cursor": 118,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -45347,7 +45371,8 @@
     "USFANS_OOPBUY_LITBUY/172421",
     "USFANS_OOPBUY_LITBUY/172424",
     "USFANS_OOPBUY_LITBUY/172425",
-    "USFANS_OOPBUY_LITBUY/172428"
+    "USFANS_OOPBUY_LITBUY/172428",
+    "USFANS_OOPBUY_LITBUY/172431"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157173",
@@ -45374,7 +45399,8 @@
     "CNFans_Official_Channel/157242",
     "CNFans_Official_Channel/157245",
     "CNFans_Official_Channel/157246",
-    "CNFans_Official_Channel/157249"
+    "CNFans_Official_Channel/157249",
+    "CNFans_Official_Channel/157252"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268496422",
@@ -45558,7 +45584,8 @@
     "hacooeu/29071",
     "hacooeu/29072",
     "hacooeu/29073",
-    "hacooeu/29074"
+    "hacooeu/29074",
+    "hacooeu/29075"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341",
@@ -46759,7 +46786,10 @@
     "hoobuy_links/175107",
     "hoobuy_links/175108",
     "hoobuy_links/175112",
-    "hoobuy_links/175113"
+    "hoobuy_links/175113",
+    "hoobuy_links/175117",
+    "hoobuy_links/175118",
+    "hoobuy_links/175119"
    ],
    "yupoo:775180006": [
     "yupoo:775180006:268566419"
@@ -46853,7 +46883,8 @@
    "tg:smilingggg_face",
    "tg:hoobuyfinds5",
    "tg:hacooesp",
-   "yupoo:thethunder"
+   "yupoo:thethunder",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "yupoo:martinreps",
@@ -46937,7 +46968,8 @@
    "tg:hipobuyfindsesp",
    "tg:designer_outlet_uk_stock",
    "tg:hacoolinkssesp",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:cnfans_official_channel"
   ]
  }
 }
