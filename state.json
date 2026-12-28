@@ -3175,9 +3175,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798471592.5191977,
-  "item:weidian:7931158459": 1798471592.5191977,
-  "txt:lv louis vuitton hermes dior gucci burberry hermes prada business tie casual tie|price$16": 1798471592.5191977,
   "item:weidian:7406436196": 1798471823.3698916,
   "txt:jordan t shirt|price13$": 1798471823.3698916,
   "item:weidian:7942342388": 1798472436.3595464,
@@ -34210,6 +34207,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268558942",
     "268558375",
     "268557554",
     "268557166",
@@ -34232,7 +34230,6 @@
     "268540071",
     "268538949",
     "268538754",
-    "268538535",
     "190833797",
     "183049891",
     "183049563",
@@ -34293,6 +34290,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268538535",
     "268538407",
     "268538330",
     "268536554",
@@ -34490,8 +34488,7 @@
     "268080401",
     "268078489",
     "268078166",
-    "268074820",
-    "268074535"
+    "268074820"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43789,7 +43786,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 71,
+ "yupoo_cursor": 32,
  "tandas": {
   "syna world x nike & nike nocta& polo ralph lauren& syna world& essentials set& angel palm &celine &philip plein hoodie &denim tears &hellstar tra": [
    {
@@ -45291,7 +45288,8 @@
     "hacooeu/29065",
     "hacooeu/29066",
     "hacooeu/29067",
-    "hacooeu/29068"
+    "hacooeu/29068",
+    "hacooeu/29069"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341"
@@ -45589,7 +45587,8 @@
     "daubuyfinds/139941",
     "daubuyfinds/139945",
     "daubuyfinds/139951",
-    "daubuyfinds/139955"
+    "daubuyfinds/139955",
+    "daubuyfinds/139961"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113081",
@@ -45616,7 +45615,8 @@
     "hipobuyfindsesp/113192",
     "hipobuyfindsesp/113196",
     "hipobuyfindsesp/113200",
-    "hipobuyfindsesp/113201"
+    "hipobuyfindsesp/113201",
+    "hipobuyfindsesp/113202"
    ],
    "yupoo:kapao": [
     "yupoo:kapao:268508868",
@@ -46369,7 +46369,8 @@
     "daubarfinds/195172",
     "daubarfinds/195175",
     "daubarfinds/195184",
-    "daubarfinds/195190"
+    "daubarfinds/195190",
+    "daubarfinds/195200"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57488",
@@ -46429,6 +46430,14 @@
     "yupoo:minkang:268555355",
     "yupoo:minkang:268555370",
     "yupoo:minkang:268555389"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/751966",
+    "cnfansuniversal/751970",
+    "cnfansuniversal/751974",
+    "cnfansuniversal/751978",
+    "cnfansuniversal/751982",
+    "cnfansuniversal/751985"
    ]
   },
   "sent": [
@@ -46567,7 +46576,9 @@
    "tg:cnbuyfinds",
    "tg:smilingggg_face",
    "tg:haulvault",
-   "yupoo:minkang"
+   "yupoo:minkang",
+   "tg:daubuyfinds",
+   "tg:hipobuyfindsesp"
   ]
  }
 }
