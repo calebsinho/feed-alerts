@@ -2799,6 +2799,16 @@
    "usd": 16.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/kakobuyfindd/279",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2820,7 +2830,9 @@
   "item:weidian:7704478398": 1798465818.5846238,
   "txt:lv wallet goyard wallet goyard travel bag backpack|lvwalletgoyardwalletgoyardtravelbagbackpackcssbuykakobuy7.7€": 1798465818.5846238,
   "item:weidian:7536024298": 1798466427.9259648,
-  "txt:ralph lauren sweater|price16$": 1798466427.9259648
+  "txt:ralph lauren sweater|price16$": 1798466427.9259648,
+  "item:weidian:7938105097": 1798467617.5630164,
+  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798467617.5630164
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -13132,6 +13144,7 @@
     "265181313",
     "265181306",
     "265179096",
+    "268345647",
     "268345643",
     "264590909",
     "264468441",
@@ -43409,7 +43422,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 196,
+ "yupoo_cursor": 157,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -45621,7 +45634,8 @@
     "RepCN/295334",
     "RepCN/295339",
     "RepCN/295343",
-    "RepCN/295345"
+    "RepCN/295345",
+    "RepCN/295347"
    ],
    "tg:oopbuy": [
     "oopbuy/317399",
@@ -45644,7 +45658,8 @@
     "oopbuy/317437",
     "oopbuy/317442",
     "oopbuy/317446",
-    "oopbuy/317448"
+    "oopbuy/317448",
+    "oopbuy/317450"
    ],
    "tg:hoobuy": [
     "hoobuy/257134",
@@ -45667,7 +45682,8 @@
     "hoobuy/257172",
     "hoobuy/257177",
     "hoobuy/257181",
-    "hoobuy/257183"
+    "hoobuy/257183",
+    "hoobuy/257185"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34580",
@@ -45745,7 +45761,8 @@
     "hacoolinks/80669"
    ],
    "yupoo:alaskareps": [
-    "yupoo:alaskareps:268345643"
+    "yupoo:alaskareps:268345643",
+    "yupoo:alaskareps:268345647"
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:268541363"
@@ -45801,6 +45818,27 @@
     "thecnfindz/1193",
     "thecnfindz/1194",
     "thecnfindz/1195"
+   ],
+   "tg:kakobuyfindd": [
+    "kakobuyfindd/279",
+    "kakobuyfindd/280",
+    "kakobuyfindd/281",
+    "kakobuyfindd/282",
+    "kakobuyfindd/283"
+   ],
+   "tg:usfansitems": [
+    "usfansitems/273",
+    "usfansitems/274",
+    "usfansitems/275",
+    "usfansitems/276",
+    "usfansitems/277"
+   ],
+   "tg:kakobuysfindss": [
+    "kakobuysfindss/275",
+    "kakobuysfindss/276",
+    "kakobuysfindss/277",
+    "kakobuysfindss/278",
+    "kakobuysfindss/279"
    ]
   },
   "sent": [
@@ -45857,7 +45895,8 @@
    "tg:usfansfindofficial",
    "tg:repcn",
    "tg:cnfansssfinds",
-   "tg:globalfind"
+   "tg:globalfind",
+   "tg:kakobuyfindd"
   ],
   "blocked": [
    "yupoo:martinreps",
