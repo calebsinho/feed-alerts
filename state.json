@@ -1,10 +1,20 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "Supreme Wallet",
+   "link": "https://t.me/usfanseu/203387",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.99,
+   "wish": false,
+   "real": false
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:trendy gorro ralph lauren|trendygorroralphlaurenrlgorro,rl,gorrolana,gorroinvierno4.80": 1798417218.0955448,
   "txt:calido gorro the north face|calidogorrothenorthfacegorroinvierno,tnfgorro,gorrolana,gorr": 1798417824.1540537,
   "item:weidian:7940751338": 1798419627.5686831,
   "txt:link  link gymshark vestt shirt setgymshark shorts price 8 registrate 500 en cupones qc control |price8$": 1798419627.5686831,
@@ -19,7 +29,9 @@
   "item:weidian:7853442829": 1798419627.5686831,
   "txt:link  link ralph lauren lacoste nike essentials corteiz pants jeans trousers slacks bottoms denim sweatpants price 5 registra|price5$": 1798419627.5686831,
   "item:weidian:7941306126": 1798419627.5686831,
-  "txt:link  link ralph lauren t shir polo shirt shorts correct washing label price 8 registrate 500 en cupones qc control |price8$": 1798419627.5686831
+  "txt:link  link ralph lauren t shir polo shirt shorts correct washing label price 8 registrate 500 en cupones qc control |price8$": 1798419627.5686831,
+  "item:weidian:7700308538": 1798420818.8990476,
+  "txt:supreme wallet|price7.99$": 1798420818.8990476
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -2444,6 +2456,21 @@
     "224887008",
     "224886945",
     "224886942",
+    "268455329",
+    "268455302",
+    "268455294",
+    "268455287",
+    "268455276",
+    "268455259",
+    "268455248",
+    "268454381",
+    "268454361",
+    "268454344",
+    "268454327",
+    "268454208",
+    "268454199",
+    "268454189",
+    "268454174",
     "267597900",
     "267597832",
     "267597801",
@@ -2659,22 +2686,7 @@
     "266600203",
     "266600192",
     "266600165",
-    "266600141",
-    "266600107",
-    "266600057",
-    "266600034",
-    "266600009",
-    "266599997",
-    "266599966",
-    "266599941",
-    "266599915",
-    "266599881",
-    "266599862",
-    "266599852",
-    "266599819",
-    "266599800",
-    "266599774",
-    "266599759"
+    "266600141"
    ],
    "init": true,
    "cats_done": [
@@ -40092,7 +40104,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 1,
+ "yupoo_cursor": 158,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
@@ -41240,7 +41252,10 @@
     "usfanseu/203362",
     "usfanseu/203366",
     "usfanseu/203370",
-    "usfanseu/203374"
+    "usfanseu/203374",
+    "usfanseu/203378",
+    "usfanseu/203387",
+    "usfanseu/203391"
    ],
    "yupoo:kickssneakers": [
     "yupoo:kickssneakers:268352293",
@@ -42894,6 +42909,23 @@
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:268453588"
+   ],
+   "yupoo:martinreps": [
+    "yupoo:martinreps:268454174",
+    "yupoo:martinreps:268454189",
+    "yupoo:martinreps:268454199",
+    "yupoo:martinreps:268454208",
+    "yupoo:martinreps:268454327",
+    "yupoo:martinreps:268454344",
+    "yupoo:martinreps:268454361",
+    "yupoo:martinreps:268454381",
+    "yupoo:martinreps:268455248",
+    "yupoo:martinreps:268455259",
+    "yupoo:martinreps:268455276",
+    "yupoo:martinreps:268455287",
+    "yupoo:martinreps:268455294",
+    "yupoo:martinreps:268455302",
+    "yupoo:martinreps:268455329"
    ]
   },
   "sent": [
@@ -42957,7 +42989,8 @@
    "yupoo:3madman",
    "tg:bullfinds",
    "tg:cnfansfinds9",
-   "tg:goatfindss"
+   "tg:goatfindss",
+   "tg:usfanseu"
   ],
   "blocked": [
    "tg:dress_and_more",
