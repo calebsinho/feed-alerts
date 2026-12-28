@@ -2369,6 +2369,26 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Adidas Olympique Lyonnais Home Jersey Emirates Fly Better [33 styles]",
+   "link": "https://t.me/cnbuyfinds/1335310",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry Cap（15+ Styles）",
+   "link": "https://t.me/haulvault/1485169",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2415,7 +2435,11 @@
   "txt:airpods pro2 3 4 5 airpods max|precio3.95€": 1798457423.3028264,
   "item:weidian:7929867546": 1798458017.620844,
   "txt:on clouds socks|price$5": 1798458017.620844,
-  "txt:40y 盲盒 blind box hoodie 连帽衫|40yblindboxhoodiefactoryspecialofferpromotion": 1798458017.620844
+  "txt:40y 盲盒 blind box hoodie 连帽衫|40yblindboxhoodiefactoryspecialofferpromotion": 1798458017.620844,
+  "item:weidian:7844830866": 1798458620.5985982,
+  "txt:adidas olympique lyonnais home jersey emirates fly better 33 styles|price¥95$14.18": 1798458620.5985982,
+  "item:weidian:7390789929": 1798458620.5985982,
+  "txt:burberry cap 15 styles|price9$": 1798458620.5985982
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -42921,7 +42945,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 129,
+ "yupoo_cursor": 90,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -43960,7 +43984,12 @@
     "haulvault/1485114",
     "haulvault/1485117",
     "haulvault/1485120",
-    "haulvault/1485124"
+    "haulvault/1485124",
+    "haulvault/1485169",
+    "haulvault/1485165",
+    "haulvault/1485176",
+    "haulvault/1485181",
+    "haulvault/1485185"
    ],
    "tg:w2cfinds": [
     "w2cFinds/941152",
@@ -44164,7 +44193,8 @@
     "Cnfansofficial/201916",
     "Cnfansofficial/201917",
     "Cnfansofficial/201920",
-    "Cnfansofficial/201923"
+    "Cnfansofficial/201923",
+    "Cnfansofficial/201927"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5261",
@@ -44792,7 +44822,13 @@
     "AlphaFinds/446539",
     "AlphaFinds/446540",
     "AlphaFinds/446541",
-    "AlphaFinds/446542"
+    "AlphaFinds/446542",
+    "AlphaFinds/446546",
+    "AlphaFinds/446552",
+    "AlphaFinds/446553",
+    "AlphaFinds/446554",
+    "AlphaFinds/446555",
+    "AlphaFinds/446556"
    ],
    "tg:cnfans_findsss": [
     "cnfans_findsss/89290",
@@ -45025,7 +45061,9 @@
    "tg:pandaxhoobuy",
    "tg:usfans",
    "yupoo:jmp81314",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:cnfansofficial",
+   "tg:alphafinds"
   ]
  }
 }
