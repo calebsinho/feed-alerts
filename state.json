@@ -1119,6 +1119,26 @@
    "usd": 5.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LACOSTE bag",
+   "link": "https://t.me/hoobuyfindsw/820529",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/hoobuyfindsw/820532",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1152,7 +1172,11 @@
   "txt:graphic tee corteiz rules the world black 40 styles|price¥99$14.81": 1798443622.2532604,
   "item:weidian:7920993049": 1798444825.3931,
   "txt:nike ua under armour running division jogging hybrid nike trail aeroswift zabuza berlin tokyo dri fit storm fit adv veste tech sweatshirt suits set|nikeuaunderarmourrunningdivisionjogginghybridniketrailaerosw": 1798444825.3931,
-  "txt:chrome hearts ring|price5$": 1798444825.3931
+  "txt:chrome hearts ring|price5$": 1798444825.3931,
+  "item:weidian:7823522346": 1798445415.4073539,
+  "txt:lacoste bag|price$9": 1798445415.4073539,
+  "item:weidian:7833197486": 1798445415.4073539,
+  "txt:adidas originals handball spezial moral training shoes|price$15": 1798445415.4073539
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -2042,7 +2066,6 @@
     "239067494",
     "239551072",
     "70664935",
-    "268502011",
     "268501215",
     "268498814",
     "268498588",
@@ -2103,6 +2126,7 @@
     "265895389",
     "265892267",
     "265891952",
+    "268502011",
     "265891807",
     "265891599",
     "265891445",
@@ -36576,6 +36600,10 @@
    ],
    "cats_at": 1798393241.812822,
    "seen": [
+    "268502650",
+    "268502564",
+    "268502310",
+    "268502242",
     "119327",
     "268369570",
     "268369516",
@@ -41347,7 +41375,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 106,
+ "yupoo_cursor": 57,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -41828,7 +41856,17 @@
     "hoobuyfindsw/820525",
     "hoobuyfindsw/820526",
     "hoobuyfindsw/820527",
-    "hoobuyfindsw/820528"
+    "hoobuyfindsw/820528",
+    "hoobuyfindsw/820529",
+    "hoobuyfindsw/820530",
+    "hoobuyfindsw/820531",
+    "hoobuyfindsw/820532",
+    "hoobuyfindsw/820533",
+    "hoobuyfindsw/820534",
+    "hoobuyfindsw/820535",
+    "hoobuyfindsw/820536",
+    "hoobuyfindsw/820537",
+    "hoobuyfindsw/820538"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/421919",
@@ -41952,7 +41990,17 @@
     "cnfansssfinds/105347",
     "cnfansssfinds/105348",
     "cnfansssfinds/105349",
-    "cnfansssfinds/105350"
+    "cnfansssfinds/105350",
+    "cnfansssfinds/105351",
+    "cnfansssfinds/105352",
+    "cnfansssfinds/105353",
+    "cnfansssfinds/105354",
+    "cnfansssfinds/105355",
+    "cnfansssfinds/105356",
+    "cnfansssfinds/105357",
+    "cnfansssfinds/105358",
+    "cnfansssfinds/105359",
+    "cnfansssfinds/105360"
    ],
    "tg:kakobuy_officials": [
     "kakobuy_officials/328151",
@@ -42484,6 +42532,12 @@
     "premium_replica/27670",
     "premium_replica/27671",
     "premium_replica/27672"
+   ],
+   "yupoo:vipno1": [
+    "yupoo:vipno1:268502242",
+    "yupoo:vipno1:268502310",
+    "yupoo:vipno1:268502564",
+    "yupoo:vipno1:268502650"
    ]
   },
   "sent": [
