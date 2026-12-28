@@ -3099,19 +3099,22 @@
    "usd": 16.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Jordan T-shirt",
+   "link": "https://t.me/haulvault/1485290",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:lacoste bracelets|precio9.31€": 1798468220.8702016,
-  "txt:burberry gucci fendi louis vuitton belt|precio9.94€": 1798468220.8702016,
-  "txt:gucci cap|precio7.1€": 1798468220.8702016,
-  "txt:calvin klein dior supreme kenzo lacoste underwear|precio3€": 1798468220.8702016,
-  "txt:airpods pro2 3 4 5 airpods max|precio3.95€": 1798468220.8702016,
-  "txt:40y 盲盒 blind box sweatpants 卫裤|40yblindboxsweatpantsfactoryspecialofferpromotion": 1798468220.8702016,
-  "txt:40y 盲盒 blind box jeans 牛仔裤|40yblindboxjeansfactoryspecialofferpromotion": 1798468220.8702016,
   "item:weidian:7930848082": 1798469437.8082905,
   "txt:fendi hoodie|price$9.63": 1798469437.8082905,
   "item:weidian:7930901802": 1798469437.8082905,
@@ -3147,7 +3150,9 @@
   "txt:nike nk cotton sport socks 40 styles|price0.56€": 1798471232.2030098,
   "txt:calido gorro moncler|calidogorromonclergorromoncler,monclertricotin,gorroinvierno": 1798471592.5191977,
   "item:weidian:7931158459": 1798471592.5191977,
-  "txt:lv louis vuitton hermes dior gucci burberry hermes prada business tie casual tie|price$16": 1798471592.5191977
+  "txt:lv louis vuitton hermes dior gucci burberry hermes prada business tie casual tie|price$16": 1798471592.5191977,
+  "item:weidian:7406436196": 1798471823.3698916,
+  "txt:jordan t shirt|price13$": 1798471823.3698916
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -43747,7 +43752,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 2,
+ "yupoo_cursor": 202,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -44854,7 +44859,13 @@
     "haulvault/1485234",
     "haulvault/1485238",
     "haulvault/1485243",
-    "haulvault/1485248"
+    "haulvault/1485248",
+    "haulvault/1485272",
+    "haulvault/1485277",
+    "haulvault/1485280",
+    "haulvault/1485285",
+    "haulvault/1485290",
+    "haulvault/1485292"
    ],
    "tg:w2cfinds": [
     "w2cFinds/941152",
@@ -45225,7 +45236,8 @@
     "hacooeu/29062",
     "hacooeu/29063",
     "hacooeu/29064",
-    "hacooeu/29065"
+    "hacooeu/29065",
+    "hacooeu/29066"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:268503341"
@@ -46428,7 +46440,8 @@
    "tg:hoobuy",
    "tg:globalfind",
    "tg:cnbuyfinds",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:haulvault"
   ]
  }
 }
