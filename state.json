@@ -9,12 +9,24 @@
    "usd": 7.99,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike Elite Crew Socks",
+   "link": "https://t.me/kakobuyfinds/6883",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 4.47,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "txt:nike elite crew socks|nikeelitecrewsocks$4.47": 1798424970.318853
+ },
  "last_summary": "2026-12-27",
  "yupoo": {
   "775180006": {
@@ -40081,7 +40093,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 52,
+ "yupoo_cursor": 124,
  "tandas": {},
  "flood": {
   "day": "2026-12-27",
