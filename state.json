@@ -3349,6 +3349,46 @@
    "usd": 7.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/195263",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.03,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "G/C price：108CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/129392414?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "1V Handmade raffia woven LOGO Price：88CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/200120158?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.16,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "1/V price：108CNY",
+   "link": "https://thethunder.x.yupoo.com/albums/200860327?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 16.15,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3382,7 +3422,15 @@
   "item:weidian:7930854612": 1798479618.8034801,
   "txt:travis scott air jordan 1 aj1 nike shoes basketball sneakers shoe|price$16.63": 1798479618.8034801,
   "item:weidian:7927872153": 1798479618.8034801,
-  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798479618.8034801
+  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798479618.8034801,
+  "item:weidian:7889737603": 1798480753.437574,
+  "txt:darticle|price€1.90": 1798480753.437574,
+  "item:weidian:7940548079": 1798480753.437574,
+  "txt:g c price 108cny|gcprice108cnydiscountedproductsnorefundnoexchange": 1798480753.437574,
+  "item:weidian:7941490853": 1798480753.437574,
+  "txt:1v handmade raffia woven logo price 88cny|1vhandmaderaffiawovenlogoprice88cnydiscountedproductsnorefun": 1798480753.437574,
+  "item:weidian:7940449905": 1798480753.437574,
+  "txt:1 v price 108cny|1vprice108cnydiscountedproductsnorefundnoexchange": 1798480753.437574
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -10173,6 +10221,10 @@
    ],
    "cats_at": 1798449637.2886534,
    "seen": [
+    "200120158",
+    "200637986",
+    "129392414",
+    "200860327",
     "183362835",
     "190769375",
     "229408794",
@@ -12716,7 +12768,6 @@
     "179775268",
     "187552905",
     "268093392",
-    "268093024",
     "268092542",
     "268092325",
     "268092186",
@@ -12738,6 +12789,7 @@
     "266582532",
     "266581600",
     "266173521",
+    "266173086",
     "228926831",
     "228731456",
     "227355851",
@@ -12786,6 +12838,7 @@
     "267902664",
     "267902652",
     "267902646",
+    "268093024",
     "268092750",
     "267974294",
     "267974144",
@@ -12823,7 +12876,6 @@
     "243252137",
     "243251872",
     "243251850",
-    "266173086",
     "266031777",
     "198089946",
     "205388949",
@@ -14847,7 +14899,7 @@
      "Cheap Replica Jerseys China"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "255496891",
     "242806999",
@@ -15018,7 +15070,7 @@
      "👉下架断码不补货（可接订单）🔥💎😍👍💓🎉☘️💮💝🎀💯💋💥✨👏"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "221719531",
     "179251211",
@@ -15252,7 +15304,7 @@
      "Special Sale!!!"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "209910696",
     "209907025",
@@ -15467,7 +15519,7 @@
      "BEST SALES"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "267927012",
     "267926973",
@@ -15553,7 +15605,7 @@
      "on sale bag"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "123161039",
     "123161034",
@@ -15839,7 +15891,7 @@
      "Promotion"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "255322935",
     "255201571",
@@ -15929,7 +15981,7 @@
      "🉐-丨限时特价"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "220521984",
     "220521981",
@@ -16235,7 +16287,7 @@
      "低價 特價 男女款 拖鞋"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "247850907",
     "240608075",
@@ -34289,7 +34341,7 @@
      "RM-Sale Project"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "267724235",
     "267723223",
@@ -34700,7 +34752,7 @@
      "🔥 Sale"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "196964312",
     "196963455",
@@ -35046,7 +35098,7 @@
      "SBP Team Exclusive Promotion"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "234651216",
     "234651195",
@@ -35094,7 +35146,7 @@
      "🔥SALE"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "177867724",
     "261153935",
@@ -35525,7 +35577,7 @@
      "特价清仓货品 清仓也绝对是好货 我不卖烂货！买到就是赚到！只换码数 换完为止！"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [],
    "cats_done": [],
    "init": true,
@@ -35538,7 +35590,7 @@
      "On Sale"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "161753515",
     "160255011",
@@ -35647,7 +35699,7 @@
      "Sino Deals AAAA Jerseys WhatsApp:+86 15013353515"
     ]
    ],
-   "cats_at": 1798392695.6783817,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "203234264",
     "203233935",
@@ -35830,7 +35882,7 @@
      "CHRISTMAS SALE PROMOTION FROM SNEAKERNEWS"
     ]
    ],
-   "cats_at": 1798393838.1345866,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "7187867",
     "7191363",
@@ -35968,7 +36020,7 @@
      "----特价表----------------------特价表 -----------------"
     ]
    ],
-   "cats_at": 1798393838.1345866,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "239532253",
     "239532340",
@@ -36124,7 +36176,7 @@
      "ON SALE"
     ]
    ],
-   "cats_at": 1798393838.1345866,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "210635984",
     "189318003",
@@ -36390,7 +36442,7 @@
      "【黑五特价专区】"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "187472668",
     "187472654",
@@ -36733,7 +36785,7 @@
      "ON SALE"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "264439069",
     "199491625",
@@ -36992,7 +37044,7 @@
      "Code break discount products"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "234769647",
     "260707731",
@@ -37187,7 +37239,7 @@
      "Yeezy 350 特价版"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "78039210",
     "254200480",
@@ -37290,19 +37342,19 @@
   "tianjin-no1": {
    "cats": [
     [
-     "929716",
-     "【SALE Batch】Stcok"
+     "992050",
+     "Clothes SALE"
     ],
     [
      "4653922",
      "SALE"
     ],
     [
-     "992050",
-     "Clothes SALE"
+     "929716",
+     "【SALE Batch】Stcok"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "268029251",
     "267501691",
@@ -37424,7 +37476,6 @@
     "220290155",
     "219583976",
     "219505975",
-    "245016625",
     "247152266",
     "216211527",
     "211278005",
@@ -37489,6 +37540,7 @@
     "266599261",
     "266597400",
     "266502619",
+    "245016625",
     "268281202",
     "268281189",
     "268281181",
@@ -37859,7 +37911,7 @@
      "Promoção (9.1-9.30)"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "252513667",
     "148157450",
@@ -37906,7 +37958,7 @@
      "【VG】BLCG 特价系列"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "257515880",
     "257515829",
@@ -37947,7 +37999,7 @@
      "Topgoosey Discount"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "192758450",
     "253708991",
@@ -37988,7 +38040,7 @@
      "Sale"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "186277069",
     "186277051",
@@ -38130,7 +38182,7 @@
      "Hot Sale Popular Sneakers"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "77594549",
     "77391307",
@@ -38449,7 +38501,7 @@
      "BP卫衣裤棉服可处理"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "258410017",
     "258409921",
@@ -38669,7 +38721,7 @@
      "🔥🔥🔥SALE"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "266196343",
     "266196337",
@@ -38985,7 +39037,7 @@
      "【特价清仓】数量有限，不退不换"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "119327",
     "268504897",
@@ -39218,7 +39270,7 @@
      "VIVA DISCOUNT"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "125170887",
     "134927706",
@@ -39739,7 +39791,7 @@
      "Sample not for sale"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "211292230",
     "211292220",
@@ -39924,7 +39976,7 @@
      "Flash Deals秒杀专区"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "201899925",
     "203061117",
@@ -40046,7 +40098,7 @@
      "🔥Special Sale"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "226154713",
     "264346215",
@@ -40272,7 +40324,7 @@
      "⏳BIG SALE 🏷️ / 大折扣"
     ]
    ],
-   "cats_at": 1798393241.812822,
+   "cats_at": 1798480774.2442667,
    "seen": [
     "181577610",
     "244498293",
@@ -43983,7 +44035,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 177,
+ "yupoo_cursor": 138,
  "tandas": {
   "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
    {
@@ -45219,7 +45271,11 @@
     "yupoo:rainbowreps:263169017"
    ],
    "yupoo:thethunder": [
-    "yupoo:thethunder:268368494"
+    "yupoo:thethunder:268368494",
+    "yupoo:thethunder:129392414",
+    "yupoo:thethunder:200120158",
+    "yupoo:thethunder:200637986",
+    "yupoo:thethunder:200860327"
    ],
    "yupoo:gzbki": [
     "yupoo:gzbki:159348117"
@@ -46610,7 +46666,8 @@
     "daubarfinds/195259",
     "daubarfinds/195260",
     "daubarfinds/195261",
-    "daubarfinds/195262"
+    "daubarfinds/195262",
+    "daubarfinds/195263"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57488",
@@ -46652,7 +46709,15 @@
     "Designer_Outlet_UK_Stock/179610",
     "Designer_Outlet_UK_Stock/179620",
     "Designer_Outlet_UK_Stock/179621",
-    "Designer_Outlet_UK_Stock/179622"
+    "Designer_Outlet_UK_Stock/179622",
+    "Designer_Outlet_UK_Stock/180065",
+    "Designer_Outlet_UK_Stock/180068",
+    "Designer_Outlet_UK_Stock/180071",
+    "Designer_Outlet_UK_Stock/180074",
+    "Designer_Outlet_UK_Stock/180077",
+    "Designer_Outlet_UK_Stock/180080",
+    "Designer_Outlet_UK_Stock/180083",
+    "Designer_Outlet_UK_Stock/180087"
    ],
    "yupoo:minkang": [
     "yupoo:minkang:268555088",
@@ -46705,6 +46770,10 @@
    ],
    "yupoo:775180006": [
     "yupoo:775180006:268566419"
+   ],
+   "tg:hacoolinkssesp": [
+    "hacoolinkssesp/8116",
+    "hacoolinkssesp/8117"
    ]
   },
   "sent": [
@@ -46766,7 +46835,8 @@
    "tg:bestusfansfind",
    "tg:smilingggg_face",
    "tg:hoobuyfinds5",
-   "tg:hacooesp"
+   "tg:hacooesp",
+   "yupoo:thethunder"
   ],
   "blocked": [
    "yupoo:martinreps",
@@ -46847,7 +46917,8 @@
    "tg:haulvault",
    "yupoo:minkang",
    "tg:daubuyfinds",
-   "tg:hipobuyfindsesp"
+   "tg:hipobuyfindsesp",
+   "tg:designer_outlet_uk_stock"
   ]
  }
 }
