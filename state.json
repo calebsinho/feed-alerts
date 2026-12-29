@@ -179,6 +179,116 @@
    "usd": 9.02,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren clothes sweater",
+   "link": "https://t.me/dress_and_more/488660",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Lacoste hat",
+   "link": "https://t.me/RepCN/295648",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 6.16,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Moncler Knit Hat",
+   "link": "https://t.me/cnbuysheets/840592",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.42,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike socks White, black, gray gift box HBVR",
+   "link": "https://t.me/zhenskiy_vybor_stil/331524",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": ":Ferragamo/Fendi/ Diesel/Balenciaga/ AMIRI/ Hermes",
+   "link": "https://t.me/Dr_Stone_480pp1/657209",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Perfect Quality down jacket Code: CCC1182",
+   "link": "https://copyaaa.x.yupoo.com/albums/268602331?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Code: CCC1183",
+   "link": "https://copyaaa.x.yupoo.com/albums/268602346?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Burberry Fashion down jacket Code: CCC1185",
+   "link": "https://copyaaa.x.yupoo.com/albums/268602383?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Burberry down jacket Code: CCC1187",
+   "link": "https://copyaaa.x.yupoo.com/albums/268602407?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-Best Site For Shopper down jacket Code: CCC1188",
+   "link": "https://copyaaa.x.yupoo.com/albums/268602423?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YUPOO-High Quality Perfect down jacket Code: CCC1189",
+   "link": "https://copyaaa.x.yupoo.com/albums/268602432?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -202,7 +312,23 @@
   "txt:yupoo best site for shopper down jacket code ccc1183|yupoobestsiteforshopperdownjacketcodeccc1183downjacketsale": 1798513199.0453124,
   "txt:code ccc1184|codeccc1184downjacketsale": 1798513199.0453124,
   "txt:yupoo burberry down jacket code ccc1185|yupooburberrydownjacketcodeccc1185downjacketsale": 1798513199.0453124,
-  "txt:burberry hoodies sweatshirts sweaters down jacket|price8.45€": 1798513330.98115
+  "txt:burberry hoodies sweatshirts sweaters down jacket|price8.45€": 1798513330.98115,
+  "item:weidian:7643071757": 1798513821.855315,
+  "txt:ralph lauren clothes sweater|price13usd": 1798513821.855315,
+  "item:weidian:7823167259": 1798513821.855315,
+  "txt:lacoste hat|price$6.16": 1798513821.855315,
+  "item:weidian:7401003057": 1798513821.855315,
+  "txt:moncler knit hat|price$7.42": 1798513821.855315,
+  "item:weidian:7775290183": 1798513821.855315,
+  "txt:nike socks white black gray gift box hbvr|price2usd": 1798513821.855315,
+  "item:weidian:7844698328": 1798513821.855315,
+  "txt:ferragamo fendi diesel balenciaga amiri hermes|price5usd": 1798513821.855315,
+  "txt:yupoo perfect quality down jacket code ccc1182|yupooperfectqualitydownjacketcodeccc1182downjacketsale": 1798513821.855315,
+  "txt:code ccc1183|codeccc1183downjacketsale": 1798513821.855315,
+  "txt:yupoo burberry fashion down jacket code ccc1185|yupooburberryfashiondownjacketcodeccc1185downjacketsale": 1798513821.855315,
+  "txt:yupoo burberry down jacket code ccc1187|yupooburberrydownjacketcodeccc1187downjacketsale": 1798513821.855315,
+  "txt:yupoo best site for shopper down jacket code ccc1188|yupoobestsiteforshopperdownjacketcodeccc1188downjacketsale": 1798513821.855315,
+  "txt:yupoo high quality perfect down jacket code ccc1189|yupoohighqualityperfectdownjacketcodeccc1189downjacketsale": 1798513821.855315
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -15744,6 +15870,14 @@
     "262614030",
     "262614023",
     "262614011",
+    "268602432",
+    "268602423",
+    "268602407",
+    "268602395",
+    "268602383",
+    "268602374",
+    "268602346",
+    "268602331",
     "268229246",
     "268229218",
     "268229208",
@@ -15840,14 +15974,6 @@
     "266377338",
     "266195920",
     "266195902",
-    "266195890",
-    "266195873",
-    "266195853",
-    "266195845",
-    "266195826",
-    "266195813",
-    "266048201",
-    "266048107",
     "108141570",
     "108141566",
     "108141563",
@@ -15923,6 +16049,14 @@
     "108315682",
     "142881095",
     "108315878",
+    "266195890",
+    "266195873",
+    "266195853",
+    "266195845",
+    "266195826",
+    "266195813",
+    "266048201",
+    "266048107",
     "266048053",
     "266048036",
     "266048017",
@@ -15964,15 +16098,7 @@
     "245188581",
     "245188573",
     "245188556",
-    "245188549",
-    "245188541",
-    "245188492",
-    "245188481",
-    "245188467",
-    "267322222",
-    "245188462",
-    "245188449",
-    "245188440"
+    "245188549"
    ],
    "cats_done": [
     "》》Black Friday SALE",
@@ -40109,6 +40235,9 @@
     "68279577",
     "68279621",
     "68279634",
+    "268489273",
+    "268488001",
+    "268274206",
     "268273141",
     "268272198",
     "268271764",
@@ -40129,9 +40258,6 @@
     "267898000",
     "267898805",
     "267899447",
-    "267897023",
-    "267894579",
-    "267893771",
     "264860139",
     "264852826",
     "264852087",
@@ -40187,6 +40313,9 @@
     "228877691",
     "228877265",
     "228876809",
+    "267897023",
+    "267894579",
+    "267893771",
     "267893522",
     "267892977",
     "267891592",
@@ -40940,7 +41069,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 202,
+ "yupoo_cursor": 163,
  "tandas": {
   "yupoo-from china high quality down jacket code:": [
    {
@@ -40958,6 +41087,13 @@
     "lo": null,
     "hi": null,
     "src": "copy-brand|》》Down Jacket SALE"
+   },
+   {
+    "start": 1798513821.855315,
+    "first": "1188",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
    }
   ],
   "code:": [
@@ -40967,6 +41103,13 @@
     "lo": null,
     "hi": null,
     "src": "copy-brand|》》Down Jacket SALE"
+   },
+   {
+    "start": 1798513821.855315,
+    "first": "1184",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
    }
   ],
   "yupoo-burberry down jacket code:": [
@@ -40976,6 +41119,40 @@
     "lo": null,
     "hi": null,
     "src": "copy-brand|》》Down Jacket SALE"
+   },
+   {
+    "start": 1798513821.855315,
+    "first": "1187",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-perfect quality down jacket code:": [
+   {
+    "start": 1798513821.855315,
+    "first": "1186",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-burberry fashion down jacket code:": [
+   {
+    "start": 1798513821.855315,
+    "first": "1185",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
+   }
+  ],
+  "yupoo-high quality perfect down jacket code:": [
+   {
+    "start": 1798513821.855315,
+    "first": "1189",
+    "lo": null,
+    "hi": null,
+    "src": "copyaaa|》》Down Jacket SALE"
    }
   ]
  },
@@ -40983,35 +41160,51 @@
   "day": "2026-12-29",
   "src": {
    "tg:cnfanskakobuyfind": [
-    "CNfanskakobuyFind/445196"
+    "CNfanskakobuyFind/445196",
+    "CNfanskakobuyFind/445197",
+    "CNfanskakobuyFind/445198"
    ],
    "tg:oopbuysheets": [
-    "oopbuysheets/356770"
+    "oopbuysheets/356770",
+    "oopbuysheets/356773"
    ],
    "tg:cnbuysheets": [
-    "cnbuysheets/840588"
+    "cnbuysheets/840588",
+    "cnbuysheets/840592",
+    "cnbuysheets/840596"
    ],
    "tg:obraz_gentleman": [
-    "obraz_gentleman/723768"
+    "obraz_gentleman/723768",
+    "obraz_gentleman/723772"
    ],
    "tg:cnw2c": [
     "cnw2c/2325741",
-    "cnw2c/2325750"
+    "cnw2c/2325750",
+    "cnw2c/2325777",
+    "cnw2c/2325786",
+    "cnw2c/2325795"
    ],
    "tg:zhenskiy_vybor_stil": [
-    "zhenskiy_vybor_stil/331523"
+    "zhenskiy_vybor_stil/331523",
+    "zhenskiy_vybor_stil/331524"
    ],
    "tg:yupoochinabuy": [
-    "yupoochinabuy/894280"
+    "yupoochinabuy/894280",
+    "yupoochinabuy/894284",
+    "yupoochinabuy/894288"
    ],
    "tg:cnfansbuyfinds": [
-    "cnfansbuyfinds/481032"
+    "cnfansbuyfinds/481032",
+    "cnfansbuyfinds/481036"
    ],
    "tg:cnfansbuyvip": [
-    "cnfansbuyvip/618545"
+    "cnfansbuyvip/618545",
+    "cnfansbuyvip/618548"
    ],
    "tg:cnbuyvip": [
-    "cnbuyvip/717531"
+    "cnbuyvip/717531",
+    "cnbuyvip/717535",
+    "cnbuyvip/717539"
    ],
    "yupoo:scorpio-reps": [
     "yupoo:scorpio-reps:268509909",
@@ -41026,10 +41219,88 @@
     "yupoo:scorpio-reps:268514037",
     "yupoo:scorpio-reps:268514045",
     "yupoo:scorpio-reps:268514049"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/738091",
+    "CNfans_Hoobuy_Find/738094"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/488660",
+    "dress_and_more/488664",
+    "dress_and_more/488668",
+    "dress_and_more/488671"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/607728",
+    "fashionrepfind/607731"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/328673"
+   ],
+   "tg:dr_stone_480pp1": [
+    "Dr_Stone_480pp1/657205",
+    "Dr_Stone_480pp1/657209"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/643633",
+    "Fashionrepsfind/643636"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/837237",
+    "SGtopluxury/837241"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/511076",
+    "joyagoobuy/511080"
+   ],
+   "tg:repcn": [
+    "RepCN/295648"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/422957",
+    "Cncnfansnet/422961"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/384469",
+    "oopbuy_official/384472"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/317751"
+   ],
+   "tg:cnfansvi": [
+    "cnfansvi/464213",
+    "cnfansvi/464217"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/257486"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/427841"
+   ],
+   "yupoo:zoestreet": [
+    "yupoo:zoestreet:268274206",
+    "yupoo:zoestreet:268488001",
+    "yupoo:zoestreet:268489273"
+   ],
+   "yupoo:copyaaa": [
+    "yupoo:copyaaa:268602331",
+    "yupoo:copyaaa:268602346",
+    "yupoo:copyaaa:268602374",
+    "yupoo:copyaaa:268602383",
+    "yupoo:copyaaa:268602395",
+    "yupoo:copyaaa:268602407",
+    "yupoo:copyaaa:268602423",
+    "yupoo:copyaaa:268602432"
    ]
   },
   "sent": [
-   "tg:daubuyfinds"
+   "tg:daubuyfinds",
+   "tg:dress_and_more",
+   "tg:repcn",
+   "tg:cnbuysheets",
+   "tg:zhenskiy_vybor_stil",
+   "tg:dr_stone_480pp1",
+   "yupoo:copyaaa"
   ]
  }
 }
