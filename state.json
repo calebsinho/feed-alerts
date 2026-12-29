@@ -989,24 +989,22 @@
    "usd": 7.95,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike bag",
+   "link": "https://t.me/RepCN/295711",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 7.95,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7402688450": 1798518625.4252567,
-  "txt:nike sports set 10|price$8.59": 1798518625.4252567,
-  "item:weidian:7775201499": 1798518625.4252567,
-  "txt:ck calvin klein burberry briefs underwear three pack|price7usd": 1798518625.4252567,
-  "item:weidian:7402654876": 1798518625.4252567,
-  "txt:nike short t shirt tee set|price$8.59": 1798518625.4252567,
-  "item:weidian:7586243940": 1798519230.4712129,
-  "txt:syna world set suit|price$11.59": 1798519230.4712129,
-  "item:weidian:7826235008": 1798519230.4712129,
-  "txt:goyard card holder 26 style|price$4.93": 1798519230.4712129,
-  "item:weidian:7775257215": 1798519816.3042626,
-  "txt:fendi gucci louis vuitton lv dior designer bikini set|price15usd": 1798519816.3042626,
   "item:weidian:7823268849": 1798520353.734538,
   "txt:gucci fashion bag 39 styles|price$10.55": 1798520353.734538,
   "item:weidian:7826168776": 1798521018.9842532,
@@ -1036,7 +1034,9 @@
   "item:weidian:7826199160": 1798522225.2297063,
   "txt:lv louis vuitton wallet own factory can wholesale|price$7.53": 1798522225.2297063,
   "item:weidian:7823238979": 1798522225.2297063,
-  "txt:louis vuitton lv gucci card case|price$7.95": 1798522225.2297063
+  "txt:louis vuitton lv gucci card case|price$7.95": 1798522225.2297063,
+  "item:weidian:7826195226": 1798523418.6558347,
+  "txt:nike bag|price$7.95": 1798523418.6558347
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -25911,7 +25911,6 @@
     "190717539",
     "190717079",
     "254274278",
-    "268618200",
     "268352587",
     "268161575",
     "266755599",
@@ -25966,6 +25965,7 @@
     "226477721",
     "226478161",
     "235049404",
+    "268618200",
     "266928327",
     "266928322",
     "266928321",
@@ -41793,18 +41793,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 56,
- "tandas": {
-  "acne , chrome hearts, moncler, stone island, burberry london, kenzo, maison margiela, corteiz allstarz, and essentials fog (sweatshirts or long-sl": [
-   {
-    "start": 1798521018.9842532,
-    "first": "1996",
-    "lo": 1996,
-    "hi": 1996,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 223,
+ "tandas": {},
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -41853,7 +41843,8 @@
     "oopbuysheets/356833",
     "oopbuysheets/356838",
     "oopbuysheets/356842",
-    "oopbuysheets/356852"
+    "oopbuysheets/356852",
+    "oopbuysheets/356857"
    ],
    "tg:cnbuysheets": [
     "cnbuysheets/840588",
@@ -42196,7 +42187,9 @@
     "kakobuy_officials/328708",
     "kakobuy_officials/328712",
     "kakobuy_officials/328715",
-    "kakobuy_officials/328718"
+    "kakobuy_officials/328718",
+    "kakobuy_officials/328722",
+    "kakobuy_officials/328725"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/657205",
@@ -42332,7 +42325,10 @@
     "RepCN/295697",
     "RepCN/295699",
     "RepCN/295704",
-    "RepCN/295709"
+    "RepCN/295709",
+    "RepCN/295711",
+    "RepCN/295717",
+    "RepCN/295719"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/422957",
@@ -42412,7 +42408,10 @@
     "oopbuy/317800",
     "oopbuy/317802",
     "oopbuy/317807",
-    "oopbuy/317812"
+    "oopbuy/317812",
+    "oopbuy/317814",
+    "oopbuy/317820",
+    "oopbuy/317822"
    ],
    "tg:cnfansvi": [
     "cnfansvi/464213",
@@ -42464,7 +42463,10 @@
     "hoobuy/257535",
     "hoobuy/257537",
     "hoobuy/257542",
-    "hoobuy/257547"
+    "hoobuy/257547",
+    "hoobuy/257549",
+    "hoobuy/257555",
+    "hoobuy/257557"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/427841",
@@ -42481,7 +42483,9 @@
     "pandabuyvip/427877",
     "pandabuyvip/427881",
     "pandabuyvip/427885",
-    "pandabuyvip/427889"
+    "pandabuyvip/427889",
+    "pandabuyvip/427893",
+    "pandabuyvip/427896"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268274206",
@@ -42582,7 +42586,10 @@
     "repplug1/889624",
     "repplug1/889625",
     "repplug1/889626",
-    "repplug1/889627"
+    "repplug1/889627",
+    "repplug1/889628",
+    "repplug1/889629",
+    "repplug1/889630"
    ],
    "tg:goatfindss": [
     "goatfindss/414936",
@@ -42628,7 +42635,12 @@
     "cnbuyfinds/1335569",
     "cnbuyfinds/1335573",
     "cnbuyfinds/1335577",
-    "cnbuyfinds/1335582"
+    "cnbuyfinds/1335582",
+    "cnbuyfinds/1335587",
+    "cnbuyfinds/1335593",
+    "cnbuyfinds/1335597",
+    "cnbuyfinds/1335602",
+    "cnbuyfinds/1335605"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268597972",
@@ -42667,7 +42679,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/221242",
-    "hacoouk/221252"
+    "hacoouk/221252",
+    "hacoouk/221262"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1817027",
