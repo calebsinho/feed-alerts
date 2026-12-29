@@ -1279,13 +1279,32 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Acne Studios hoodie jacket",
+   "link": "https://t.me/hoobuyfindsw/820702",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/hoobuyfindsw/820704",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:code tjb2321|codetjb232111.11carnivalsale": 1798526911.421571,
   "item:weidian:7847248737": 1798527069.4789433,
   "txt:groupe de discussion|groupedediscussioncanadagoosemonclerstussymaisonmargielammwi": 1798527069.4789433,
   "txt:ralph lauren sweater 33 styles|pricecny¥9913$": 1798527624.3531168,
@@ -1324,7 +1343,11 @@
   "item:taobao:1111104922597": 1798530017.933537,
   "txt:205 s p e e hoodie 6122905 im 170cm 60kg i wear size m in the photo|¥205speehoodie6122905im170cm60kgiwearsizeminthephotohotsales": 1798530017.933537,
   "item:taobao:1110133679100": 1798530017.933537,
-  "txt:248 s p e e sweater 6122907 im 170cm 60kg i wear size m in the photo|¥248speesweater6122907im170cm60kgiwearsizeminthephotohotsale": 1798530017.933537
+  "txt:248 s p e e sweater 6122907 im 170cm 60kg i wear size m in the photo|¥248speesweater6122907im170cm60kgiwearsizeminthephotohotsale": 1798530017.933537,
+  "item:weidian:7467900509": 1798530529.9912338,
+  "txt:acne studios hoodie jacket|price$9": 1798530529.9912338,
+  "item:weidian:7822175575": 1798530529.9912338,
+  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798530529.9912338
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -7049,6 +7072,7 @@
     "261303321",
     "261302948",
     "261302619",
+    "268635601",
     "268628922",
     "268627590",
     "268627021",
@@ -7071,7 +7095,6 @@
     "267483978",
     "267483445",
     "267482562",
-    "267482289",
     "225751209",
     "250885710",
     "220548263",
@@ -7131,6 +7154,7 @@
     "261048167",
     "261047869",
     "261047540",
+    "267482289",
     "267346724",
     "267345785",
     "267342509",
@@ -23202,6 +23226,10 @@
     "267747896",
     "267747612",
     "267747280",
+    "268635683",
+    "268635467",
+    "268635317",
+    "268635126",
     "268634804",
     "268633233",
     "268631632",
@@ -23221,10 +23249,6 @@
     "267656072",
     "267655523",
     "267655367",
-    "267623556",
-    "266730791",
-    "266730643",
-    "266728336",
     "268350906",
     "268349183",
     "267400564",
@@ -23248,6 +23272,10 @@
     "264444571",
     "264010301",
     "263727659",
+    "267623556",
+    "266730791",
+    "266730643",
+    "266728336",
     "266648186",
     "266647028",
     "268270193",
@@ -42056,7 +42084,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 172,
+ "yupoo_cursor": 133,
  "tandas": {
   "🔥¥~205 s⭐️p⭐️e⭐️e hoodie (im 170cm 60kg i wear size m in the photo)": [
    {
@@ -42849,7 +42877,17 @@
     "hoobuyfindsw/820697",
     "hoobuyfindsw/820698",
     "hoobuyfindsw/820699",
-    "hoobuyfindsw/820700"
+    "hoobuyfindsw/820700",
+    "hoobuyfindsw/820701",
+    "hoobuyfindsw/820702",
+    "hoobuyfindsw/820703",
+    "hoobuyfindsw/820704",
+    "hoobuyfindsw/820705",
+    "hoobuyfindsw/820706",
+    "hoobuyfindsw/820707",
+    "hoobuyfindsw/820708",
+    "hoobuyfindsw/820709",
+    "hoobuyfindsw/820710"
    ],
    "yupoo:deateath": [
     "yupoo:deateath:268504983",
@@ -42884,7 +42922,17 @@
     "cnfansssfinds/105405",
     "cnfansssfinds/105406",
     "cnfansssfinds/105407",
-    "cnfansssfinds/105408"
+    "cnfansssfinds/105408",
+    "cnfansssfinds/105409",
+    "cnfansssfinds/105410",
+    "cnfansssfinds/105411",
+    "cnfansssfinds/105412",
+    "cnfansssfinds/105413",
+    "cnfansssfinds/105414",
+    "cnfansssfinds/105415",
+    "cnfansssfinds/105416",
+    "cnfansssfinds/105417",
+    "cnfansssfinds/105418"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/534570",
@@ -43111,7 +43159,8 @@
     "yupoo:lol2021:268626572",
     "yupoo:lol2021:268627021",
     "yupoo:lol2021:268627590",
-    "yupoo:lol2021:268628922"
+    "yupoo:lol2021:268628922",
+    "yupoo:lol2021:268635601"
    ],
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:268625646",
@@ -43253,7 +43302,11 @@
     "yupoo:iyuebaby:268631360",
     "yupoo:iyuebaby:268631632",
     "yupoo:iyuebaby:268633233",
-    "yupoo:iyuebaby:268634804"
+    "yupoo:iyuebaby:268634804",
+    "yupoo:iyuebaby:268635126",
+    "yupoo:iyuebaby:268635317",
+    "yupoo:iyuebaby:268635467",
+    "yupoo:iyuebaby:268635683"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7547"
