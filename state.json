@@ -1939,18 +1939,32 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/403607",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/403611",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.71,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7237383905": 1798533609.7554162,
-  "txt:stone island bag|price9.32$": 1798533609.7554162,
-  "item:weidian:7891393005": 1798533609.7554162,
-  "txt:repshub  repshub official store product chanel cc runner sneakers gucci shoes hermes bouncing rick owens shoes offer price 16 us|repshubofficialstoreproductchanelccrunnersneakersguccishoesh": 1798533609.7554162,
-  "item:weidian:7942658769": 1798533609.7554162,
-  "txt:80y ss batch vans old skool 灰色珍珠|80yssbatchvansoldskoolspecialoffer": 1798533609.7554162,
   "item:weidian:7564762576": 1798533761.9579349,
   "txt:articolo|price$8.68": 1798533761.9579349,
   "item:weidian:7945716902": 1798534217.9897807,
@@ -1991,7 +2005,11 @@
   "item:weidian:7929374253": 1798536622.2745116,
   "txt:nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri ma 1 crystal prada america s cup low|nikeairforce1af1hotstep2airterralvtrainerskatediorb30b25b22b": 1798536622.2745116,
   "txt:nike brazil outdoor jacket training gear running sports jersey 40 styles high quality|nikebraziloutdoorjackettraininggearrunningsportsjersey40styl": 1798536622.2745116,
-  "txt:13 20y 盲盒 blind box specss 眼镜|1320yblindboxspecssfactoryspecialofferpromotion": 1798536622.2745116
+  "txt:13 20y 盲盒 blind box specss 眼镜|1320yblindboxspecssfactoryspecialofferpromotion": 1798536622.2745116,
+  "item:weidian:7941069174": 1798537219.012151,
+  "txt:article  article supreme hoodie pants tracksuit price 15 litbuy link acbuy link kakoduy link usfans link hipobuy link lovegobuy |price15$": 1798537219.012151,
+  "item:weidian:7941096950": 1798537219.012151,
+  "txt:article  article moncler lv stone island ralph lauren ysl saint laurent cb cole buxton hoodie sweater price 9 71 litbuy link acb|price9.71$": 1798537219.012151
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -6413,7 +6431,7 @@
      "Rol*X 全系列 钢壳 低价批发代发 欢迎日本东南亚贸易公司合作"
     ]
    ],
-   "cats_at": 1798450238.824321,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "89237289",
     "89249004",
@@ -6962,7 +6980,7 @@
      "🔥Hot Sale"
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "264958539",
     "204487963",
@@ -7368,7 +7386,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "251256470",
     "251256461",
@@ -7389,7 +7407,7 @@
      "Special factory discount."
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "267972322",
     "267972319",
@@ -7718,7 +7736,7 @@
      "【特价服饰专区】"
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "261311259",
     "261310648",
@@ -7896,7 +7914,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "211869054",
     "211869027",
@@ -8726,7 +8744,7 @@
      "Clearance Sale"
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "233566421",
     "190026339",
@@ -8837,7 +8855,7 @@
      "Discounted products no refund / no exchange"
     ]
    ],
-   "cats_at": 1798449637.2886534,
+   "cats_at": 1798537236.7390456,
    "seen": [
     "200120158",
     "200637986",
@@ -16797,6 +16815,11 @@
     "264169279",
     "264169272",
     "264169271",
+    "255269696",
+    "255269678",
+    "255269667",
+    "255269651",
+    "255269636",
     "261650339",
     "261650338",
     "261650337",
@@ -16808,8 +16831,6 @@
     "225229758",
     "261650254",
     "261650253",
-    "255269696",
-    "255269678",
     "258832342",
     "258832339",
     "258832340",
@@ -19195,6 +19216,7 @@
     "249246657",
     "249243364",
     "249244464",
+    "268655754",
     "268294857",
     "268292981",
     "264804806",
@@ -19217,7 +19239,6 @@
     "256670640",
     "251112952",
     "263211608",
-    "258018751",
     "249106922",
     "249106503",
     "249106634",
@@ -19238,6 +19259,7 @@
     "251815120",
     "251813749",
     "251362920",
+    "258018751",
     "249225122",
     "249510735",
     "253839363",
@@ -19544,6 +19566,8 @@
     "257882687",
     "257882560",
     "257882556",
+    "268640672",
+    "268640360",
     "268625594",
     "268625727",
     "268624237",
@@ -34877,6 +34901,7 @@
     "267100619",
     "267100592",
     "267100573",
+    "267100541",
     "267100514",
     "267100484",
     "267100469",
@@ -42790,18 +42815,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 14,
- "tandas": {
-  "下架 jm9131 男款羽绒服 s-xxl": [
-   {
-    "start": 1798535416.908234,
-    "first": "380",
-    "lo": null,
-    "hi": null,
-    "src": "adidas666888|下架断码不补货（可以接订单）"
-   }
-  ]
- },
+ "yupoo_cursor": 214,
+ "tandas": {},
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -43900,7 +43915,8 @@
     "yupoo:steven-1989:267100218",
     "yupoo:steven-1989:267100280",
     "yupoo:steven-1989:267100312",
-    "yupoo:steven-1989:267100514"
+    "yupoo:steven-1989:267100514",
+    "yupoo:steven-1989:267100541"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268623865",
@@ -44347,7 +44363,9 @@
     "yupoo:elderlydogs:268625594",
     "yupoo:elderlydogs:268625727",
     "yupoo:elderlydogs:268626758",
-    "yupoo:elderlydogs:268640146"
+    "yupoo:elderlydogs:268640146",
+    "yupoo:elderlydogs:268640360",
+    "yupoo:elderlydogs:268640672"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/77641",
@@ -44589,6 +44607,17 @@
    "yupoo:suplook": [
     "yupoo:suplook:268656754",
     "yupoo:suplook:268656863"
+   ],
+   "tg:iammmchannel": [
+    "iammmchannel/16165"
+   ],
+   "yupoo:cnmade": [
+    "yupoo:cnmade:255269636",
+    "yupoo:cnmade:255269651",
+    "yupoo:cnmade:255269667"
+   ],
+   "yupoo:eaglerep": [
+    "yupoo:eaglerep:268655754"
    ]
   },
   "sent": [
