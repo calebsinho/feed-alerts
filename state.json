@@ -1659,16 +1659,42 @@
    "usd": 8.68,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/403619",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/403620",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/goodrepsfinds/403622",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.3,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7467900509": 1798530529.9912338,
-  "txt:acne studios hoodie jacket|price$9": 1798530529.9912338,
-  "item:weidian:7822175575": 1798530529.9912338,
-  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798530529.9912338,
   "item:weidian:7850262878": 1798531229.9351637,
   "txt:groupe de discussion|groupedediscussionoffwhiteoutofofficesportsshoessneakersalex": 1798531229.9351637,
   "item:weidian:7802191252": 1798531229.9351637,
@@ -1739,7 +1765,13 @@
   "item:weidian:7942658769": 1798533609.7554162,
   "txt:80y ss batch vans old skool 灰色珍珠|80yssbatchvansoldskoolspecialoffer": 1798533609.7554162,
   "item:weidian:7564762576": 1798533761.9579349,
-  "txt:articolo|price$8.68": 1798533761.9579349
+  "txt:articolo|price$8.68": 1798533761.9579349,
+  "item:weidian:7945716902": 1798534217.9897807,
+  "txt:article  article polo ralph lauren polo bear the iconic flag jumper crew neck knit pullover sweater price 11 35 litbuy link acbu|price11.35$": 1798534217.9897807,
+  "item:weidian:7945746730": 1798534217.9897807,
+  "txt:article  article gucci peaked cap sun hat high quality price 7 38 litbuy link acbuy link kakoduy link usfans link hipobuy link l|price7.38$": 1798534217.9897807,
+  "item:weidian:7945748904": 1798534217.9897807,
+  "txt:article  article balenciaga furry pool slides hermes chypre chanel cc louis vuitton lv dior dway patterned plush shearling slipp|price12.3$": 1798534217.9897807
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -13924,6 +13956,7 @@
     "241493383",
     "234983257",
     "231025589",
+    "268648733",
     "268644618",
     "268640479",
     "262033318",
@@ -21049,6 +21082,15 @@
     "147608904",
     "147608727",
     "147608534",
+    "268649233",
+    "268649108",
+    "268649013",
+    "268648854",
+    "268648713",
+    "268648590",
+    "268648478",
+    "268648379",
+    "268648251",
     "268515435",
     "268515360",
     "268515301",
@@ -21333,16 +21375,7 @@
     "267047250",
     "267047142",
     "267047052",
-    "267046980",
-    "267046900",
-    "267046737",
-    "267046674",
-    "267046588",
-    "266881026",
-    "266880942",
-    "266880843",
-    "266880769",
-    "266880689"
+    "267046980"
    ],
    "cats_done": [
     "SALE 特价区"
@@ -23610,6 +23643,7 @@
     "264008168",
     "262907849",
     "261317211",
+    "268643361",
     "268492683",
     "268351569",
     "268351545",
@@ -23632,7 +23666,6 @@
     "267748480",
     "267747896",
     "267747612",
-    "267747280",
     "268638187",
     "268635683",
     "268635467",
@@ -23679,7 +23712,7 @@
     "264444571",
     "264010301",
     "263727659",
-    "268643361",
+    "267747280",
     "267655367",
     "267623556",
     "266730791",
@@ -42508,7 +42541,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 9,
+ "yupoo_cursor": 209,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -43670,7 +43703,17 @@
     "goodrepsfinds/403609",
     "goodrepsfinds/403610",
     "goodrepsfinds/403611",
-    "goodrepsfinds/403612"
+    "goodrepsfinds/403612",
+    "goodrepsfinds/403613",
+    "goodrepsfinds/403614",
+    "goodrepsfinds/403615",
+    "goodrepsfinds/403616",
+    "goodrepsfinds/403617",
+    "goodrepsfinds/403618",
+    "goodrepsfinds/403619",
+    "goodrepsfinds/403620",
+    "goodrepsfinds/403621",
+    "goodrepsfinds/403622"
    ],
    "tg:globalfind": [
     "globalfind/619247",
@@ -43972,7 +44015,8 @@
    ],
    "yupoo:baymaxcloth": [
     "yupoo:baymaxcloth:268640479",
-    "yupoo:baymaxcloth:268644618"
+    "yupoo:baymaxcloth:268644618",
+    "yupoo:baymaxcloth:268648733"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:258235841"
@@ -44000,6 +44044,36 @@
     "tiagoxfinds/77652",
     "tiagoxfinds/77656",
     "tiagoxfinds/77659"
+   ],
+   "tg:pandabuy_buy_finds_italia": [
+    "PandaBuy_buy_finds_italia/1314051",
+    "PandaBuy_buy_finds_italia/1314052",
+    "PandaBuy_buy_finds_italia/1314053",
+    "PandaBuy_buy_finds_italia/1314054",
+    "PandaBuy_buy_finds_italia/1314055",
+    "PandaBuy_buy_finds_italia/1314056",
+    "PandaBuy_buy_finds_italia/1314057",
+    "PandaBuy_buy_finds_italia/1314058"
+   ],
+   "tg:hoobuy_buy_top_finds": [
+    "HOOBUY_BUY_TOP_FINDS/1301109",
+    "HOOBUY_BUY_TOP_FINDS/1301110",
+    "HOOBUY_BUY_TOP_FINDS/1301111",
+    "HOOBUY_BUY_TOP_FINDS/1301112",
+    "HOOBUY_BUY_TOP_FINDS/1301113",
+    "HOOBUY_BUY_TOP_FINDS/1301114",
+    "HOOBUY_BUY_TOP_FINDS/1301115"
+   ],
+   "yupoo:funny1": [
+    "yupoo:funny1:268648251",
+    "yupoo:funny1:268648379",
+    "yupoo:funny1:268648478",
+    "yupoo:funny1:268648590",
+    "yupoo:funny1:268648713",
+    "yupoo:funny1:268648854",
+    "yupoo:funny1:268649013",
+    "yupoo:funny1:268649108",
+    "yupoo:funny1:268649233"
    ]
   },
   "sent": [
