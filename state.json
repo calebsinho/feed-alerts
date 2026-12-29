@@ -3179,6 +3179,16 @@
    "usd": 12.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chaqueta Lana Invierno Ralph Lauren",
+   "link": "https://t.me/hacoofam/3899",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.36,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3193,7 +3203,8 @@
   "item:weidian:7933402754": 1798572017.1069164,
   "txt:zalerxfinds|price14€": 1798572017.1069164,
   "item:weidian:7933510158": 1798572017.1069164,
-  "txt:zalerxfinds|price12€": 1798572017.1069164
+  "txt:zalerxfinds|price12€": 1798572017.1069164,
+  "txt:chaqueta lana invierno ralph lauren|chaquetalanainviernoralphlaurenrlgorroinvierno,gorrolanamuje": 1798573220.4428055
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -34550,6 +34561,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "268719447",
+    "268719322",
+    "268719159",
     "268719005",
     "268718798",
     "268718533",
@@ -34570,9 +34584,6 @@
     "268711539",
     "268711298",
     "268711165",
-    "268711004",
-    "268710772",
-    "268710559",
     "190833797",
     "183049891",
     "183049563",
@@ -34633,6 +34644,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "268711004",
+    "268710772",
+    "268710559",
     "268710352",
     "268710195",
     "268710044",
@@ -34828,10 +34842,7 @@
     "268313392",
     "268312534",
     "268312303",
-    "268311897",
-    "268311731",
-    "268311520",
-    "268311369"
+    "268311897"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44293,7 +44304,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 131,
+ "yupoo_cursor": 92,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -46457,7 +46468,10 @@
     "hacooesp/48094",
     "hacooesp/48095",
     "hacooesp/48096",
-    "hacooesp/48097"
+    "hacooesp/48097",
+    "hacooesp/48100",
+    "hacooesp/48101",
+    "hacooesp/48102"
    ],
    "yupoo:suplook": [
     "yupoo:suplook:268656754",
@@ -46574,7 +46588,14 @@
     "hacoofam/3894",
     "hacoofam/3895",
     "hacoofam/3896",
-    "hacoofam/3897"
+    "hacoofam/3897",
+    "hacoofam/3898",
+    "hacoofam/3899",
+    "hacoofam/3900",
+    "hacoofam/3901",
+    "hacoofam/3902",
+    "hacoofam/3903",
+    "hacoofam/3904"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34620",
@@ -47241,7 +47262,8 @@
    "tg:cnfanssfind",
    "tg:hoobuy_links",
    "tg:hoobuyfinds5",
-   "tg:hacoo_findss"
+   "tg:hacoo_findss",
+   "tg:hacoofam"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -47328,7 +47350,8 @@
    "tg:cnfans_official_channel",
    "tg:hacoouk",
    "yupoo:100rep",
-   "tg:cnfanssfind"
+   "tg:cnfanssfind",
+   "tg:hacooesp"
   ]
  }
 }
