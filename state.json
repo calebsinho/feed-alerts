@@ -2049,6 +2049,86 @@
    "usd": 10.35,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/pandabuyfind/1315453",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Article",
+   "link": "https://t.me/pandabuyfind/1315458",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.6,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "CP Company&",
+   "link": "https://t.me/pandabuyfind/1315459",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Hoodie / Zip Hoodie / Pants / Sweater / V-neck Sweater / Zip Sweater / Full-Zip Sweater Set",
+   "link": "https://t.me/Universalfind/831767",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.19,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci/LV/Dior/Hermes/Wallets & Belts",
+   "link": "https://t.me/Universalfind/831768",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Victoria's Victorias VSCO VS Secret silk robe Lace Trim Cami Top T-shirt Tee shorts Long women satin 4 piece pajama pants set",
+   "link": "https://t.me/Universalfind/831770",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.99,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren/Stone Island/Corteiz/AMI /Stussy/Louis Vuitton/Burberry/Dior/CB  Sweater (40 Styles)",
+   "link": "https://t.me/Universalfind/831774",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.33,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RL Ralph Lauren/Burberry/Dior/Fendi/Prada/Corteiz/ESS ESSENTIALS/DT Denim Tears/UA Under Armour/Lacoste/Moncler/Stone Island shorts",
+   "link": "https://t.me/cssbuyfinds/514144",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.14,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2087,7 +2167,23 @@
   "item:weidian:7872924559": 1798539020.4751377,
   "txt:best spread sheet|price5$": 1798539020.4751377,
   "item:weidian:7688623395": 1798539020.4751377,
-  "txt:denim tears t shirt suits|price$10.35": 1798539020.4751377
+  "txt:denim tears t shirt suits|price$10.35": 1798539020.4751377,
+  "item:weidian:7831037405": 1798540148.825921,
+  "txt:article  article moncler sweat shirt hoodie zipper cardigan sweats shirts weat pants puffer down jackets knitted sweaterdown ves|price13$": 1798540148.825921,
+  "item:weidian:7488588417": 1798540148.825921,
+  "txt:article  article nike x nocta hot step 2 sneakers nike air force 1 bape shoes off white x nike air force 1 price 12 6 weidian li|price12.6$": 1798540148.825921,
+  "item:weidian:7719252659": 1798540148.825921,
+  "txt:cp company|price9.9$": 1798540148.825921,
+  "item:weidian:7899849466": 1798540148.825921,
+  "txt:ralph lauren hoodie zip hoodie pants sweater v neck sweater zip sweater full zip sweater set|price12.19$": 1798540148.825921,
+  "item:weidian:7916331338": 1798540148.825921,
+  "txt:gucci lv dior hermes wallets belts|price7.15$": 1798540148.825921,
+  "item:weidian:7933205153": 1798540148.825921,
+  "txt:victoria s victorias vsco vs secret silk robe lace trim cami top t shirt tee shorts long women satin 4 piece pajama pants set|price9.99$": 1798540148.825921,
+  "item:weidian:7936429307": 1798540148.825921,
+  "txt:ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater 40 styles|price12.33$": 1798540148.825921,
+  "item:weidian:7739507462": 1798540148.825921,
+  "txt:rl ralph lauren burberry dior fendi prada corteiz ess essentials dt denim tears ua under armour lacoste moncler stone island shorts|rlralphlaurenburberrydiorfendipradacorteizessessentialsdtden": 1798540148.825921
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -42973,7 +43069,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 201,
+ "yupoo_cursor": 162,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44956,7 +45052,13 @@
     "hacooi/5218",
     "hacooi/5219",
     "hacooi/5220",
-    "hacooi/5221"
+    "hacooi/5221",
+    "hacooi/5222",
+    "hacooi/5223",
+    "hacooi/5224",
+    "hacooi/5225",
+    "hacooi/5226",
+    "hacooi/5227"
    ]
   },
   "sent": [
@@ -45061,7 +45163,8 @@
    "yupoo:cnmade",
    "yupoo:steven-1989",
    "yupoo:summer-original",
-   "tg:iammmchannel"
+   "tg:iammmchannel",
+   "tg:hacooi"
   ]
  }
 }
