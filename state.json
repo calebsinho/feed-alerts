@@ -2379,6 +2379,36 @@
    "usd": 8.66,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple AirPods Pro3",
+   "link": "https://t.me/cssbuyfinds/514157",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler&",
+   "link": "https://t.me/usfans/133512",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.34,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV dior Gucci genuine leather bag",
+   "link": "https://t.me/usfans/133513",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2444,7 +2474,11 @@
   "item:weidian:7880394781": 1798542620.8226585,
   "txt:2026 27 2025 26 real madrid bayern munchen barcelona liverpool manchester united afcarsenal tottenham hotspur chelsea psg paris saint germain manchest|price6.66$": 1798542620.8226585,
   "item:weidian:7883454250": 1798542620.8226585,
-  "txt:maison margiela sweater zip hoodie sweatshirt t shirt tee|price8.66$": 1798542620.8226585
+  "txt:maison margiela sweater zip hoodie sweatshirt t shirt tee|price8.66$": 1798542620.8226585,
+  "item:weidian:7290064110": 1798543221.733952,
+  "txt:apple airpods pro3|appleairpodspro3cssbuykakobuy9$highversiontopversion": 1798543221.733952,
+  "txt:moncler  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |price15.34$": 1798543221.733952,
+  "txt:lv dior gucci genuine leather bag|price14$": 1798543221.733952
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -43330,7 +43364,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 206,
+ "yupoo_cursor": 167,
  "tandas": {
   "2026-27 -26 real madrid/bayern munchen/barcelona/liverpool/manchester united/afcarsenal/tottenham hotspur/chelsea/psg paris saint-germain/manchest": [
    {
@@ -43338,6 +43372,15 @@
     "first": "2025",
     "lo": 2025,
     "hi": 2025,
+    "src": null
+   }
+  ],
+  "apple airpods": [
+   {
+    "start": 1798543221.733952,
+    "first": "3",
+    "lo": null,
+    "hi": null,
     "src": null
    }
   ]
@@ -44882,7 +44925,13 @@
     "hoobuy_find/384547",
     "hoobuy_find/384548",
     "hoobuy_find/384549",
-    "hoobuy_find/384550"
+    "hoobuy_find/384550",
+    "hoobuy_find/384583",
+    "hoobuy_find/384584",
+    "hoobuy_find/384585",
+    "hoobuy_find/384586",
+    "hoobuy_find/384587",
+    "hoobuy_find/384588"
    ],
    "tg:generalfind": [
     "generalfind/234392",
@@ -44932,7 +44981,13 @@
     "allchinabuyfinds/260574",
     "allchinabuyfinds/260575",
     "allchinabuyfinds/260576",
-    "allchinabuyfinds/260577"
+    "allchinabuyfinds/260577",
+    "allchinabuyfinds/260603",
+    "allchinabuyfinds/260608",
+    "allchinabuyfinds/260609",
+    "allchinabuyfinds/260610",
+    "allchinabuyfinds/260611",
+    "allchinabuyfinds/260612"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39522",
@@ -44943,7 +44998,8 @@
     "enlaces_hacoo/39556",
     "enlaces_hacoo/39564",
     "enlaces_hacoo/39572",
-    "enlaces_hacoo/39576"
+    "enlaces_hacoo/39576",
+    "enlaces_hacoo/39578"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
@@ -45111,7 +45167,13 @@
     "usfans/133447",
     "usfans/133448",
     "usfans/133449",
-    "usfans/133450"
+    "usfans/133450",
+    "usfans/133512",
+    "usfans/133513",
+    "usfans/133514",
+    "usfans/133515",
+    "usfans/133516",
+    "usfans/133517"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/86969",
@@ -45433,6 +45495,18 @@
     "yupoo:jinlaifu888:268670243",
     "yupoo:jinlaifu888:268670250",
     "yupoo:jinlaifu888:268670256"
+   ],
+   "tg:repfound": [
+    "repfound/68438",
+    "repfound/68439",
+    "repfound/68440",
+    "repfound/68441",
+    "repfound/68442",
+    "repfound/68443",
+    "repfound/68444",
+    "repfound/68445",
+    "repfound/68446",
+    "repfound/68447"
    ]
   },
   "sent": [
@@ -45547,7 +45621,10 @@
    "tg:pandabuyfind",
    "tg:goodrepsfinds",
    "tg:universalfind",
-   "yupoo:jinlaifu888"
+   "yupoo:jinlaifu888",
+   "tg:hoobuy_find",
+   "tg:allchinabuyfinds",
+   "tg:usfans"
   ]
  }
 }
