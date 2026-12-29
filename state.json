@@ -2709,16 +2709,32 @@
    "usd": 3.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77641",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172492",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:taobao:1112087593703": 1798549226.22441,
-  "txt:dior homme cassette player t shirt|diorhommecassetteplayertshirtfocus88¥": 1798549226.22441,
-  "item:weidian:7392791456": 1798549226.22441,
-  "txt:new era hats|price7$": 1798549226.22441,
   "item:weidian:7467900509": 1798549880.0269132,
   "txt:acne studios hoodie jacket|price$9": 1798549880.0269132,
   "item:weidian:7822175575": 1798549880.0269132,
@@ -2748,7 +2764,11 @@
   "item:weidian:7870318740": 1798552825.5590546,
   "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1798552825.5590546,
   "item:weidian:7812170212": 1798552825.5590546,
-  "txt:rimowa phone case goyard coach stone island phone case|rimowaphonecasegoyardcoachstoneislandphonecasecssbuykakobuy3": 1798552825.5590546
+  "txt:rimowa phone case goyard coach stone island phone case|rimowaphonecasegoyardcoachstoneislandphonecasecssbuykakobuy3": 1798552825.5590546,
+  "item:weidian:7564762576": 1798553187.427029,
+  "txt:articolo|price$8.68": 1798553187.427029,
+  "item:weidian:7891428977": 1798553187.427029,
+  "txt:repshub  repshub official store product ralph lauren sweater hoodie offer price 15 usfans link kakobuy link oopbuy link any trou|repshubofficialstoreproductralphlaurensweaterhoodieofferpric": 1798553187.427029
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -12158,6 +12178,9 @@
     "179775289",
     "179775268",
     "187552905",
+    "268692793",
+    "268692157",
+    "268691531",
     "268691004",
     "268690649",
     "268689266",
@@ -12178,9 +12201,6 @@
     "267701409",
     "267701258",
     "267552895",
-    "267544034",
-    "267281807",
-    "267281372",
     "228926831",
     "228731456",
     "227355851",
@@ -12229,6 +12249,9 @@
     "267902664",
     "267902652",
     "267902646",
+    "267544034",
+    "267281807",
+    "267281372",
     "267118823",
     "266812506",
     "266812428",
@@ -43688,7 +43711,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 36,
+ "yupoo_cursor": 236,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44716,7 +44739,8 @@
     "hacoouk/221372",
     "hacoouk/221382",
     "hacoouk/221392",
-    "hacoouk/221402"
+    "hacoouk/221402",
+    "hacoouk/221412"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1817027",
@@ -45206,7 +45230,11 @@
     "haulvault/1485631",
     "haulvault/1485634",
     "haulvault/1485638",
-    "haulvault/1485642"
+    "haulvault/1485642",
+    "haulvault/1485646",
+    "haulvault/1485650",
+    "haulvault/1485655",
+    "haulvault/1485659"
    ],
    "tg:pelefinds": [
     "pelefinds/4987",
@@ -45378,7 +45406,8 @@
     "enlaces_hacoo/39599",
     "enlaces_hacoo/39601",
     "enlaces_hacoo/39603",
-    "enlaces_hacoo/39604"
+    "enlaces_hacoo/39604",
+    "enlaces_hacoo/39605"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
@@ -45807,7 +45836,8 @@
     "hypeallie/781936",
     "hypeallie/781940",
     "hypeallie/781942",
-    "hypeallie/781944"
+    "hypeallie/781944",
+    "hypeallie/781947"
    ],
    "tg:repreviews0": [
     "repreviews0/108891",
@@ -45827,7 +45857,10 @@
     "repreviews0/108907",
     "repreviews0/108908",
     "repreviews0/108909",
-    "repreviews0/108910"
+    "repreviews0/108910",
+    "repreviews0/108911",
+    "repreviews0/108912",
+    "repreviews0/108913"
    ],
    "yupoo:cn--made": [
     "yupoo:cn--made:268659092",
@@ -45865,7 +45898,11 @@
     "compartiendolinkshacoo/34625",
     "compartiendolinkshacoo/34626",
     "compartiendolinkshacoo/34627",
-    "compartiendolinkshacoo/34628"
+    "compartiendolinkshacoo/34628",
+    "compartiendolinkshacoo/34629",
+    "compartiendolinkshacoo/34630",
+    "compartiendolinkshacoo/34631",
+    "compartiendolinkshacoo/34632"
    ],
    "tg:hacooi": [
     "hacooi/5202",
@@ -46019,7 +46056,10 @@
     "yupoo:abcmart:268688319",
     "yupoo:abcmart:268689266",
     "yupoo:abcmart:268690649",
-    "yupoo:abcmart:268691004"
+    "yupoo:abcmart:268691004",
+    "yupoo:abcmart:268691531",
+    "yupoo:abcmart:268692157",
+    "yupoo:abcmart:268692793"
    ],
    "tg:allreplica": [
     "allreplica/12527",
