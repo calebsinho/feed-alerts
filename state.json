@@ -1199,6 +1199,36 @@
    "usd": 3.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Goyard",
+   "link": "https://t.me/ItaliaUniversal/534574",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Stone Island Prada Moncler Acne Corteiz Forget Raven C.P. Company Nike Hellstar Dior Chrome Hearts BAPE Burberry Ralph Lauren Hoodie",
+   "link": "https://t.me/lovegobuyf/557899",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.42,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "TJ429 650",
+   "link": "https://premium888.x.yupoo.com/albums/268632882?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1229,7 +1259,12 @@
   "item:weidian:7870115256": 1798528822.4675093,
   "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798528822.4675093,
   "item:weidian:7811905576": 1798528822.4675093,
-  "txt:rimowa phone case goyard coach stone island phone case|price$3": 1798528822.4675093
+  "txt:rimowa phone case goyard coach stone island phone case|price$3": 1798528822.4675093,
+  "item:weidian:7831921944": 1798529441.0206532,
+  "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1798529441.0206532,
+  "item:weidian:7920993049": 1798529441.0206532,
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798529441.0206532,
+  "txt:tj429 650|tj429650specialoffer": 1798529441.0206532
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -23112,12 +23147,14 @@
     "267747896",
     "267747612",
     "267747280",
+    "268631632",
+    "268631360",
+    "268631124",
     "268629776",
     "268629479",
     "268495068",
     "268271425",
     "268271311",
-    "268270193",
     "268269722",
     "268269107",
     "268141652",
@@ -23133,8 +23170,6 @@
     "266728336",
     "266648186",
     "266647028",
-    "265819212",
-    "265818981",
     "268350906",
     "268349183",
     "267400564",
@@ -23158,6 +23193,9 @@
     "264444571",
     "264010301",
     "263727659",
+    "268270193",
+    "265819212",
+    "265818981",
     "265818758",
     "265783124",
     "265781384",
@@ -31000,6 +31038,7 @@
    ],
    "cats_at": 1798479639.2024136,
    "seen": [
+    "268632882",
     "259850085",
     "259850073",
     "259850061",
@@ -31119,7 +31158,6 @@
     "249685518",
     "247133433",
     "247133784",
-    "265223967",
     "264694843",
     "181348623",
     "181140056",
@@ -31195,6 +31233,7 @@
     "263818768",
     "263008678",
     "263008639",
+    "265223967",
     "264324072",
     "262912036",
     "262913183",
@@ -31298,8 +31337,7 @@
     "267910462",
     "267910431",
     "267910407",
-    "267910372",
-    "267910354"
+    "267910372"
    ],
    "cats_done": [
     "🔥Special Offer"
@@ -41961,7 +41999,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 118,
+ "yupoo_cursor": 211,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -42957,7 +42995,13 @@
     "lovegobuyf/557854",
     "lovegobuyf/557855",
     "lovegobuyf/557856",
-    "lovegobuyf/557857"
+    "lovegobuyf/557857",
+    "lovegobuyf/557895",
+    "lovegobuyf/557896",
+    "lovegobuyf/557897",
+    "lovegobuyf/557898",
+    "lovegobuyf/557899",
+    "lovegobuyf/557900"
    ],
    "yupoo:017017": [
     "yupoo:017017:268618979"
@@ -43027,7 +43071,14 @@
     "ModernLuxury1/346900",
     "ModernLuxury1/346901",
     "ModernLuxury1/346902",
-    "ModernLuxury1/346906"
+    "ModernLuxury1/346906",
+    "ModernLuxury1/346910",
+    "ModernLuxury1/346911",
+    "ModernLuxury1/346912",
+    "ModernLuxury1/346913",
+    "ModernLuxury1/346914",
+    "ModernLuxury1/346915",
+    "ModernLuxury1/346916"
    ],
    "tg:goodrepsfinds": [
     "goodrepsfinds/403598",
@@ -43114,10 +43165,23 @@
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:268629479",
-    "yupoo:iyuebaby:268629776"
+    "yupoo:iyuebaby:268629776",
+    "yupoo:iyuebaby:268631124",
+    "yupoo:iyuebaby:268631360",
+    "yupoo:iyuebaby:268631632"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7547"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/683590",
+    "FashionRep/683594",
+    "FashionRep/683598",
+    "FashionRep/683602",
+    "FashionRep/683606"
+   ],
+   "yupoo:premium888": [
+    "yupoo:premium888:268632882"
    ]
   },
   "sent": [
@@ -43148,7 +43212,8 @@
    "yupoo:yupoo-app",
    "tg:modernluxury1",
    "tg:goodrepsfinds",
-   "yupoo:edgywalker"
+   "yupoo:edgywalker",
+   "yupoo:premium888"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -43182,7 +43247,8 @@
    "tg:oopbuysheets",
    "yupoo:yupoo-app",
    "tg:kakobuy_officials",
-   "tg:pandabuyvip"
+   "tg:pandabuyvip",
+   "tg:lovegobuyf"
   ]
  }
 }
