@@ -2279,14 +2279,52 @@
    "usd": 9.56,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172486",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Camiseta Stussy Estampada",
+   "link": "https://t.me/DavidTheTester/2399",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.02,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172487",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172492",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:taobao:1112087593703": 1798538424.412457,
-  "txt:dior homme cassette player t shirt|diorhommecassetteplayertshirtfocus88¥": 1798538424.412457,
   "item:weidian:7467900509": 1798539020.4751377,
   "txt:acne studios hoodie jacket|price$9": 1798539020.4751377,
   "item:weidian:7822175575": 1798539020.4751377,
@@ -2336,7 +2374,14 @@
   "item:weidian:7254714715": 1798541469.1284838,
   "txt:canada goose hat|price9.88$": 1798541469.1284838,
   "item:weidian:7540426895": 1798541469.1284838,
-  "txt:denim tears suit|price9.56$": 1798541469.1284838
+  "txt:denim tears suit|price9.56$": 1798541469.1284838,
+  "item:weidian:7854718898": 1798542028.4449346,
+  "txt:repshub  repshub official store product lv goyard gucci ysl wallets card holders handbags travel bags 11 top quality offer price|repshubofficialstoreproductlvgoyardgucciyslwalletscardholder": 1798542028.4449346,
+  "txt:camiseta stussy estampada|camisetastussyestampadastussytee,camisetastussy,stussy,camis": 1798542028.4449346,
+  "item:weidian:7894453038": 1798542028.4449346,
+  "txt:repshub  repshub official store product moncler ralph lauren burberry canada goose down jacket vest cotton jacket coat offer pri|repshubofficialstoreproductmonclerralphlaurenburberrycanadag": 1798542028.4449346,
+  "item:weidian:7891428977": 1798542028.4449346,
+  "txt:repshub  repshub official store product ralph lauren sweater hoodie offer price 15 usfans link kakobuy link oopbuy link any trou|repshubofficialstoreproductralphlaurensweaterhoodieofferpric": 1798542028.4449346
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -43222,7 +43267,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 45,
+ "yupoo_cursor": 6,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44321,7 +44366,12 @@
     "USFANS_OOPBUY_LITBUY/172469",
     "USFANS_OOPBUY_LITBUY/172472",
     "USFANS_OOPBUY_LITBUY/172478",
-    "USFANS_OOPBUY_LITBUY/172482"
+    "USFANS_OOPBUY_LITBUY/172482",
+    "USFANS_OOPBUY_LITBUY/172486",
+    "USFANS_OOPBUY_LITBUY/172487",
+    "USFANS_OOPBUY_LITBUY/172488",
+    "USFANS_OOPBUY_LITBUY/172491",
+    "USFANS_OOPBUY_LITBUY/172492"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157273",
@@ -44333,7 +44383,12 @@
     "CNFans_Official_Channel/157290",
     "CNFans_Official_Channel/157293",
     "CNFans_Official_Channel/157299",
-    "CNFans_Official_Channel/157303"
+    "CNFans_Official_Channel/157303",
+    "CNFans_Official_Channel/157307",
+    "CNFans_Official_Channel/157308",
+    "CNFans_Official_Channel/157309",
+    "CNFans_Official_Channel/157312",
+    "CNFans_Official_Channel/157313"
    ],
    "yupoo:steven-1989": [
     "yupoo:steven-1989:267098961",
@@ -45244,6 +45299,15 @@
     "hacoolinkfinds/2606",
     "hacoolinkfinds/2607",
     "hacoolinkfinds/2608"
+   ],
+   "tg:davidthetester": [
+    "DavidTheTester/2399",
+    "DavidTheTester/2400",
+    "DavidTheTester/2401",
+    "DavidTheTester/2402",
+    "DavidTheTester/2403",
+    "DavidTheTester/2404",
+    "DavidTheTester/2405"
    ]
   },
   "sent": [
@@ -45298,7 +45362,8 @@
    "yupoo:yolo66",
    "tg:fashionrep",
    "tg:canfansoopbuy",
-   "tg:hacoolinkfinds"
+   "tg:hacoolinkfinds",
+   "tg:davidthetester"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
