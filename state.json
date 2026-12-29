@@ -2729,6 +2729,26 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple AirPods Pro3",
+   "link": "https://t.me/cssbuyfinds/514157",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/haulvault/1485669",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2768,7 +2788,11 @@
   "item:weidian:7564762576": 1798553187.427029,
   "txt:articolo|price$8.68": 1798553187.427029,
   "item:weidian:7891428977": 1798553187.427029,
-  "txt:repshub  repshub official store product ralph lauren sweater hoodie offer price 15 usfans link kakobuy link oopbuy link any trou|repshubofficialstoreproductralphlaurensweaterhoodieofferpric": 1798553187.427029
+  "txt:repshub  repshub official store product ralph lauren sweater hoodie offer price 15 usfans link kakobuy link oopbuy link any trou|repshubofficialstoreproductralphlaurensweaterhoodieofferpric": 1798553187.427029,
+  "item:weidian:7290064110": 1798553421.8590457,
+  "txt:apple airpods pro3|appleairpodspro3cssbuykakobuy9$highversiontopversion": 1798553421.8590457,
+  "item:weidian:7515294179": 1798553421.8590457,
+  "txt:ralph lauren sweatshirt|price$15": 1798553421.8590457
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -12178,6 +12202,7 @@
     "179775289",
     "179775268",
     "187552905",
+    "268693555",
     "268692793",
     "268692157",
     "268691531",
@@ -12200,7 +12225,6 @@
     "267951059",
     "267701409",
     "267701258",
-    "267552895",
     "228926831",
     "228731456",
     "227355851",
@@ -12249,6 +12273,7 @@
     "267902664",
     "267902652",
     "267902646",
+    "267552895",
     "267544034",
     "267281807",
     "267281372",
@@ -43711,8 +43736,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 236,
- "tandas": {},
+ "yupoo_cursor": 197,
+ "tandas": {
+  "apple airpods": [
+   {
+    "start": 1798553421.8590457,
+    "first": "3",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -45234,7 +45269,10 @@
     "haulvault/1485646",
     "haulvault/1485650",
     "haulvault/1485655",
-    "haulvault/1485659"
+    "haulvault/1485659",
+    "haulvault/1485665",
+    "haulvault/1485669",
+    "haulvault/1485674"
    ],
    "tg:pelefinds": [
     "pelefinds/4987",
@@ -45902,7 +45940,12 @@
     "compartiendolinkshacoo/34629",
     "compartiendolinkshacoo/34630",
     "compartiendolinkshacoo/34631",
-    "compartiendolinkshacoo/34632"
+    "compartiendolinkshacoo/34632",
+    "compartiendolinkshacoo/34633",
+    "compartiendolinkshacoo/34634",
+    "compartiendolinkshacoo/34635",
+    "compartiendolinkshacoo/34636",
+    "compartiendolinkshacoo/34637"
    ],
    "tg:hacooi": [
     "hacooi/5202",
@@ -46059,7 +46102,8 @@
     "yupoo:abcmart:268691004",
     "yupoo:abcmart:268691531",
     "yupoo:abcmart:268692157",
-    "yupoo:abcmart:268692793"
+    "yupoo:abcmart:268692793",
+    "yupoo:abcmart:268693555"
    ],
    "tg:allreplica": [
     "allreplica/12527",
@@ -46254,7 +46298,8 @@
    "tg:italiauniversal",
    "tg:globalfind",
    "yupoo:elderlydogs",
-   "yupoo:spjy"
+   "yupoo:spjy",
+   "tg:haulvault"
   ]
  }
 }
