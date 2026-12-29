@@ -2579,6 +2579,16 @@
    "usd": 14.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172503",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2597,7 +2607,9 @@
   "item:weidian:7688623395": 1798549880.0269132,
   "txt:denim tears t shirt suits|price$10.35": 1798549880.0269132,
   "item:weidian:7844527277": 1798549880.0269132,
-  "txt:repshub  repshub official store product new balance nb 1906r shoes top quality offer price 14 usfans link kakobuy link oopbuy li|repshubofficialstoreproductnewbalancenb1906rshoestopqualityo": 1798549880.0269132
+  "txt:repshub  repshub official store product new balance nb 1906r shoes top quality offer price 14 usfans link kakobuy link oopbuy li|repshubofficialstoreproductnewbalancenb1906rshoestopqualityo": 1798549880.0269132,
+  "item:weidian:7891406997": 1798550420.1729355,
+  "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1798550420.1729355
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -4963,8 +4975,6 @@
     "212685082",
     "212594120",
     "218484121",
-    "207770350",
-    "260558985",
     "223266346",
     "223627530",
     "218239672",
@@ -4974,6 +4984,8 @@
     "230060100",
     "217129713",
     "249836443",
+    "207770350",
+    "260558985",
     "240162504",
     "229908159",
     "224469941",
@@ -9125,11 +9137,6 @@
     "213803512",
     "209019205",
     "189470809",
-    "268588444",
-    "268588437",
-    "268588435",
-    "268588419",
-    "268588414",
     "263211252",
     "263211237",
     "263211225",
@@ -9143,6 +9150,11 @@
     "212624869",
     "191779779",
     "193738362",
+    "268588414",
+    "268588419",
+    "268588444",
+    "268588435",
+    "268588437",
     "188664610",
     "233302857",
     "229721205",
@@ -11997,6 +12009,8 @@
     "179775289",
     "179775268",
     "187552905",
+    "268685665",
+    "268684831",
     "268682971",
     "268681998",
     "268575942",
@@ -12018,8 +12032,6 @@
     "266812428",
     "266812327",
     "266812226",
-    "266812163",
-    "266675162",
     "228926831",
     "228731456",
     "227355851",
@@ -12068,6 +12080,8 @@
     "267902664",
     "267902652",
     "267902646",
+    "266812163",
+    "266675162",
     "266582532",
     "266581600",
     "266173521",
@@ -43491,7 +43505,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 115,
+ "yupoo_cursor": 76,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44605,7 +44619,11 @@
     "USFANS_OOPBUY_LITBUY/172488",
     "USFANS_OOPBUY_LITBUY/172491",
     "USFANS_OOPBUY_LITBUY/172492",
-    "USFANS_OOPBUY_LITBUY/172493"
+    "USFANS_OOPBUY_LITBUY/172493",
+    "USFANS_OOPBUY_LITBUY/172494",
+    "USFANS_OOPBUY_LITBUY/172495",
+    "USFANS_OOPBUY_LITBUY/172499",
+    "USFANS_OOPBUY_LITBUY/172503"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157273",
@@ -44623,7 +44641,11 @@
     "CNFans_Official_Channel/157309",
     "CNFans_Official_Channel/157312",
     "CNFans_Official_Channel/157313",
-    "CNFans_Official_Channel/157314"
+    "CNFans_Official_Channel/157314",
+    "CNFans_Official_Channel/157315",
+    "CNFans_Official_Channel/157316",
+    "CNFans_Official_Channel/157320",
+    "CNFans_Official_Channel/157324"
    ],
    "yupoo:steven-1989": [
     "yupoo:steven-1989:267098961",
@@ -45747,7 +45769,13 @@
    ],
    "yupoo:abcmart": [
     "yupoo:abcmart:268681998",
-    "yupoo:abcmart:268682971"
+    "yupoo:abcmart:268682971",
+    "yupoo:abcmart:268684831",
+    "yupoo:abcmart:268685665"
+   ],
+   "tg:allreplica": [
+    "allreplica/12527",
+    "allreplica/12528"
    ]
   },
   "sent": [
