@@ -3549,6 +3549,76 @@
    "usd": 2.19,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton LV Gucci Prada Goyard Designer Card Holder Lanyard ID Badge Holder Neck Strap Wallet（Up to 20% OFF）",
+   "link": "https://t.me/hoobuyofficial/249246",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.1,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250798",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.36,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250800",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.54,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250807",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.69,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250809",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.29,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250811",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.43,
+   "wish": true,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250813",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.71,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3557,7 +3627,15 @@
  "recent": {
   "txt:chandal cp company|chandalcpcompanycpcamiseta,cptop,cpropa,cpninos7.85€cpcompan": 1798499450.9415548,
   "txt:calzon supreme tendencia|calzonsupremetendenciaboxersupreme,supremeboxer,calzonsuprem": 1798499450.9415548,
-  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798499450.9415548
+  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798499450.9415548,
+  "item:weidian:7931014065": 1798503019.9439304,
+  "txt:louis vuitton lv gucci prada goyard designer card holder lanyard id badge holder neck strap wallet up to 20 off|price$5.10": 1798503019.9439304,
+  "txt:deepfinds|price20.00€": 1798503019.9439304,
+  "txt:deepfinds|price8.00€": 1798503019.9439304,
+  "txt:deepfinds|price4.39€": 1798503019.9439304,
+  "txt:deepfinds|price8.70€": 1798503019.9439304,
+  "txt:deepfinds|price6.96€": 1798503019.9439304,
+  "txt:deepfinds|price15.65€": 1798503019.9439304
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -44179,7 +44257,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 7,
+ "yupoo_cursor": 207,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
@@ -47086,6 +47164,47 @@
     "yupoo:sinoshirt:268584087",
     "yupoo:sinoshirt:268584107",
     "yupoo:sinoshirt:268584128"
+   ],
+   "tg:hoobuyofficial": [
+    "hoobuyofficial/249227",
+    "hoobuyofficial/249231",
+    "hoobuyofficial/249234",
+    "hoobuyofficial/249235",
+    "hoobuyofficial/249236",
+    "hoobuyofficial/249239",
+    "hoobuyofficial/249240",
+    "hoobuyofficial/249241",
+    "hoobuyofficial/249242",
+    "hoobuyofficial/249246"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/477559",
+    "bullfinds/477563",
+    "bullfinds/477567",
+    "bullfinds/477571",
+    "bullfinds/477575"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250796",
+    "cnfansfinds9/250797",
+    "cnfansfinds9/250798",
+    "cnfansfinds9/250799",
+    "cnfansfinds9/250800",
+    "cnfansfinds9/250801",
+    "cnfansfinds9/250802",
+    "cnfansfinds9/250803",
+    "cnfansfinds9/250804",
+    "cnfansfinds9/250805",
+    "cnfansfinds9/250806",
+    "cnfansfinds9/250807",
+    "cnfansfinds9/250808",
+    "cnfansfinds9/250809",
+    "cnfansfinds9/250810",
+    "cnfansfinds9/250811",
+    "cnfansfinds9/250812",
+    "cnfansfinds9/250813",
+    "cnfansfinds9/250814",
+    "cnfansfinds9/250815"
    ]
   },
   "sent": [
@@ -47150,7 +47269,8 @@
    "tg:hacooesp",
    "yupoo:thethunder",
    "tg:hoobuy_links",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:hoobuyofficial"
   ],
   "blocked": [
    "yupoo:martinreps",
