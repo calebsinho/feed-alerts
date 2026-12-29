@@ -3619,15 +3619,42 @@
    "usd": 16.71,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Calcetines Nike Abrigados",
+   "link": "https://t.me/canfansoopbuy/7543",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.43,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Estampado Carhartt",
+   "link": "https://t.me/hacoofam/3884",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.48,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Botas UGG Tasman Niña",
+   "link": "https://t.me/hacoofam/3889",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.64,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chandal cp company|chandalcpcompanycpcamiseta,cptop,cpropa,cpninos7.85€cpcompan": 1798499450.9415548,
-  "txt:calzon supreme tendencia|calzonsupremetendenciaboxersupreme,supremeboxer,calzonsuprem": 1798499450.9415548,
-  "txt:collar de oro 18k|collardeoro18kcollaracero,joyeriamujer,collarregalo,joyeriaa": 1798499450.9415548,
   "item:weidian:7931014065": 1798503019.9439304,
   "txt:louis vuitton lv gucci prada goyard designer card holder lanyard id badge holder neck strap wallet up to 20 off|price$5.10": 1798503019.9439304,
   "txt:deepfinds|price20.00€": 1798503019.9439304,
@@ -3635,7 +3662,10 @@
   "txt:deepfinds|price4.39€": 1798503019.9439304,
   "txt:deepfinds|price8.70€": 1798503019.9439304,
   "txt:deepfinds|price6.96€": 1798503019.9439304,
-  "txt:deepfinds|price15.65€": 1798503019.9439304
+  "txt:deepfinds|price15.65€": 1798503019.9439304,
+  "txt:calcetines nike abrigados|calcetinesnikeabrigadoscalcetinesdeporte,calcetinestoalla,ni": 1798503635.14121,
+  "txt:estampado carhartt|estampadocarharttcamisetahombre,camisetamujer,streetwearmoda": 1798503635.14121,
+  "txt:botas ugg tasman nina|botasuggtasmanninabotasugg,uggnina,tasmannina,botasnina16.52": 1798503635.14121
  },
  "last_summary": "2026-12-27",
  "yupoo": {
@@ -44257,7 +44287,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 168,
  "tandas": {},
  "flood": {
   "day": "2026-12-28",
