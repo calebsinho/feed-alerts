@@ -2219,16 +2219,52 @@
    "usd": 7.31,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/allchinabuyfinds/260575",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 25.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis",
+   "link": "https://t.me/allchinabuyfinds/260577",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cómodos Shorts Deportivos",
+   "link": "https://t.me/hacoolinkfinds/2604",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.66,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets",
+   "link": "https://t.me/daubuyfinds/140046",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.36,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7941069174": 1798537219.012151,
-  "txt:article  article supreme hoodie pants tracksuit price 15 litbuy link acbuy link kakoduy link usfans link hipobuy link lovegobuy |price15$": 1798537219.012151,
-  "item:weidian:7941096950": 1798537219.012151,
-  "txt:article  article moncler lv stone island ralph lauren ysl saint laurent cb cole buxton hoodie sweater price 9 71 litbuy link acb|price9.71$": 1798537219.012151,
   "item:weidian:7813975310": 1798537817.3535066,
   "txt:air jordan 5|price23$": 1798537817.3535066,
   "item:weidian:7822313827": 1798537817.3535066,
@@ -2277,7 +2313,13 @@
   "item:weidian:7932897212": 1798540280.4274244,
   "txt:cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie ralph lauren jackets|price9.9$": 1798540280.4274244,
   "txt:billetera corta stussy|billeteracortastussystussybilletera,billeteracorta,stussy,bi": 1798540280.4274244,
-  "txt:trendy camiseta a bathing ape|trendycamisetaabathingapecamisetabasica,camisetaestampada,ab": 1798540280.4274244
+  "txt:trendy camiseta a bathing ape|trendycamisetaabathingapecamisetabasica,camisetaestampada,ab": 1798540280.4274244,
+  "item:weidian:7873987896": 1798540893.0479941,
+  "txt:balenciaga track retro led shoes balenciaga speed|price25$": 1798540893.0479941,
+  "item:weidian:7941929241": 1798540893.0479941,
+  "txt:louis  article louis vuitton bags lv bags top version shoulder bag backpack crossbody bag 40 price 19 weidian link usfans link|price19$": 1798540893.0479941,
+  "txt:comodos shorts deportivos|comodosshortsdeportivosshortsverano,shortsninos,canadagoose,": 1798540893.0479941,
+  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798540893.0479941
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -43163,7 +43205,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 123,
+ "yupoo_cursor": 84,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44046,7 +44088,9 @@
     "repplug1/889647",
     "repplug1/889648",
     "repplug1/889649",
-    "repplug1/889650"
+    "repplug1/889650",
+    "repplug1/889651",
+    "repplug1/889661"
    ],
    "tg:goatfindss": [
     "goatfindss/414936",
@@ -44908,13 +44952,15 @@
     "daubuyfinds/140037",
     "daubuyfinds/140038",
     "daubuyfinds/140039",
-    "daubuyfinds/140040"
+    "daubuyfinds/140040",
+    "daubuyfinds/140046"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113288",
     "hipobuyfindsesp/113289",
     "hipobuyfindsesp/113290",
-    "hipobuyfindsesp/113296"
+    "hipobuyfindsesp/113296",
+    "hipobuyfindsesp/113305"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/264240",
@@ -45161,6 +45207,14 @@
     "hacooi/5225",
     "hacooi/5226",
     "hacooi/5227"
+   ],
+   "tg:hacoolinkfinds": [
+    "hacoolinkfinds/2603",
+    "hacoolinkfinds/2604",
+    "hacoolinkfinds/2605",
+    "hacoolinkfinds/2606",
+    "hacoolinkfinds/2607",
+    "hacoolinkfinds/2608"
    ]
   },
   "sent": [
@@ -45214,7 +45268,8 @@
    "tg:alphafinds",
    "yupoo:yolo66",
    "tg:fashionrep",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:hacoolinkfinds"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -45267,7 +45322,8 @@
    "yupoo:steven-1989",
    "yupoo:summer-original",
    "tg:iammmchannel",
-   "tg:hacooi"
+   "tg:hacooi",
+   "tg:repplug1"
   ]
  }
 }
