@@ -23795,6 +23795,8 @@
     "235967950",
     "235967880",
     "235967817",
+    "268711085",
+    "268710835",
     "268710658",
     "268710460",
     "268710253",
@@ -34344,6 +34346,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268712142",
+    "268711810",
     "268711539",
     "268711298",
     "268711165",
@@ -34365,8 +34369,6 @@
     "268705861",
     "268705570",
     "268705218",
-    "268704700",
-    "268704183",
     "190833797",
     "183049891",
     "183049563",
@@ -34427,6 +34429,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268704700",
+    "268704183",
     "268703681",
     "268698916",
     "268695999",
@@ -34623,9 +34627,7 @@
     "268203895",
     "268203657",
     "268203404",
-    "268203039",
-    "268202610",
-    "268200879"
+    "268203039"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44086,7 +44088,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 237,
+ "yupoo_cursor": 198,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -45221,7 +45223,8 @@
     "USFANS_OOPBUY_LITBUY/172508",
     "USFANS_OOPBUY_LITBUY/172509",
     "USFANS_OOPBUY_LITBUY/172514",
-    "USFANS_OOPBUY_LITBUY/172515"
+    "USFANS_OOPBUY_LITBUY/172515",
+    "USFANS_OOPBUY_LITBUY/172516"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157273",
@@ -45248,7 +45251,8 @@
     "CNFans_Official_Channel/157329",
     "CNFans_Official_Channel/157330",
     "CNFans_Official_Channel/157335",
-    "CNFans_Official_Channel/157336"
+    "CNFans_Official_Channel/157336",
+    "CNFans_Official_Channel/157337"
    ],
    "yupoo:steven-1989": [
     "yupoo:steven-1989:267098961",
@@ -46774,7 +46778,8 @@
     "cnfanssfind/402193",
     "cnfanssfind/402194",
     "cnfanssfind/402195",
-    "cnfanssfind/402196"
+    "cnfanssfind/402196",
+    "cnfanssfind/402197"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57538",
@@ -46826,7 +46831,9 @@
     "yupoo:hanfei001-011:268709716",
     "yupoo:hanfei001-011:268710253",
     "yupoo:hanfei001-011:268710460",
-    "yupoo:hanfei001-011:268710658"
+    "yupoo:hanfei001-011:268710658",
+    "yupoo:hanfei001-011:268710835",
+    "yupoo:hanfei001-011:268711085"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54884",
@@ -46870,6 +46877,10 @@
     "cnfansuniversal/752243",
     "cnfansuniversal/752244",
     "cnfansuniversal/752245"
+   ],
+   "tg:brand_copies_replicas_repliki": [
+    "brand_copies_replicas_repliki/8342",
+    "brand_copies_replicas_repliki/8343"
    ]
   },
   "sent": [
@@ -47015,7 +47026,9 @@
    "tg:hipobuyfindsesp",
    "tg:daubuyfinds",
    "tg:hacoolinkssesp",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfans_official_channel"
   ]
  }
 }
