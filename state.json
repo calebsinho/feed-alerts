@@ -3219,6 +3219,16 @@
    "usd": 8.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175188",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.97,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3230,7 +3240,9 @@
   "item:weidian:7924889137": 1798575637.1398284,
   "txt:ralph lauren chrome hearts stone island cp company burberry sp5der essentials celine hoodie zippered cardigan zippered sweatshirt zip up hoodies|price$9.22": 1798575637.1398284,
   "item:weidian:7927083917": 1798575637.1398284,
-  "txt:moncler beanie 39 styles|price$8.63": 1798575637.1398284
+  "txt:moncler beanie 39 styles|price$8.63": 1798575637.1398284,
+  "item:weidian:7889203229": 1798578622.8847299,
+  "txt:zalerxfinds|price9.34€": 1798578622.8847299
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -44343,7 +44355,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 74,
+ "yupoo_cursor": 35,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
