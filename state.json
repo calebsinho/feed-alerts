@@ -2982,6 +2982,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "268661400",
     "268659458",
     "268658368",
     "239887413",
@@ -6105,7 +6106,7 @@
      "特价"
     ]
    ],
-   "cats_at": 1798452396.624436,
+   "cats_at": 1798539636.1478918,
    "seen": [
     "268590620",
     "268590397",
@@ -6544,7 +6545,7 @@
      "🔥🔥 ON SALES"
     ]
    ],
-   "cats_at": 1798453235.7810233,
+   "cats_at": 1798539636.1478918,
    "seen": [
     "264288792",
     "248193189",
@@ -16897,6 +16898,12 @@
     "221120343",
     "221120308",
     "220643836",
+    "268662144",
+    "268662142",
+    "268662140",
+    "268662067",
+    "268662066",
+    "268662062",
     "268659893",
     "268659891",
     "268659890",
@@ -42966,18 +42973,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 1,
- "tandas": {
-  "air jordan": [
-   {
-    "start": 1798537817.3535066,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 201,
+ "tandas": {},
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -44712,12 +44709,14 @@
    "tg:daubuyfinds": [
     "daubuyfinds/140037",
     "daubuyfinds/140038",
-    "daubuyfinds/140039"
+    "daubuyfinds/140039",
+    "daubuyfinds/140040"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113288",
     "hipobuyfindsesp/113289",
-    "hipobuyfindsesp/113290"
+    "hipobuyfindsesp/113290",
+    "hipobuyfindsesp/113296"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/264240",
@@ -44865,7 +44864,15 @@
     "iammmchannel/16194",
     "iammmchannel/16196",
     "iammmchannel/16198",
-    "iammmchannel/16200"
+    "iammmchannel/16200",
+    "iammmchannel/16202",
+    "iammmchannel/16204",
+    "iammmchannel/16206",
+    "iammmchannel/16208",
+    "iammmchannel/16210",
+    "iammmchannel/16212",
+    "iammmchannel/16214",
+    "iammmchannel/16216"
    ],
    "yupoo:cnmade": [
     "yupoo:cnmade:255269636",
@@ -44920,6 +44927,36 @@
     "hacoofam/3895",
     "hacoofam/3896",
     "hacoofam/3897"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34620",
+    "compartiendolinkshacoo/34621",
+    "compartiendolinkshacoo/34622",
+    "compartiendolinkshacoo/34623",
+    "compartiendolinkshacoo/34624",
+    "compartiendolinkshacoo/34625"
+   ],
+   "tg:hacooi": [
+    "hacooi/5202",
+    "hacooi/5203",
+    "hacooi/5204",
+    "hacooi/5205",
+    "hacooi/5206",
+    "hacooi/5207",
+    "hacooi/5208",
+    "hacooi/5209",
+    "hacooi/5210",
+    "hacooi/5211",
+    "hacooi/5212",
+    "hacooi/5213",
+    "hacooi/5214",
+    "hacooi/5215",
+    "hacooi/5216",
+    "hacooi/5217",
+    "hacooi/5218",
+    "hacooi/5219",
+    "hacooi/5220",
+    "hacooi/5221"
    ]
   },
   "sent": [
@@ -45023,7 +45060,8 @@
    "yupoo:cn--made",
    "yupoo:cnmade",
    "yupoo:steven-1989",
-   "yupoo:summer-original"
+   "yupoo:summer-original",
+   "tg:iammmchannel"
   ]
  }
 }
