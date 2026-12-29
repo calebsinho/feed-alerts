@@ -3229,6 +3229,26 @@
    "usd": 9.97,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54902",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "FIND",
+   "link": "https://t.me/hoobuyfinds5/54908",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 30.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3236,7 +3256,9 @@
  "paused": false,
  "recent": {
   "item:weidian:7889203229": 1798578622.8847299,
-  "txt:zalerxfinds|price9.34€": 1798578622.8847299
+  "txt:zalerxfinds|price9.34€": 1798578622.8847299,
+  "txt:find  find lv hat scarf price 5 litbuy link here reddit |price5$": 1798581951.0781558,
+  "txt:find  find moncler maya with nfc price 30 litbuy link here reddit |price30$": 1798581951.0781558
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -44373,7 +44395,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 40,
+ "yupoo_cursor": 1,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -47209,7 +47231,9 @@
     "hoobuy_links/175189"
    ],
    "tg:kakobuyfinds": [
-    "kakobuyfinds/6905"
+    "kakobuyfinds/6905",
+    "kakobuyfinds/6906",
+    "kakobuyfinds/6909"
    ],
    "tg:cnfansuniversal": [
     "cnfansuniversal/752226",
