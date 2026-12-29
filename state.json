@@ -2629,6 +2629,36 @@
    "usd": 9.14,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Billetera Corta Stussy",
+   "link": "https://t.me/canfansoopbuy/7548",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.45,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Trendy Camiseta A Bathing Ape",
+   "link": "https://t.me/canfansoopbuy/7550",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.31,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Cómodos Shorts Deportivos",
+   "link": "https://t.me/hacoolinkfinds/2604",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.66,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2656,7 +2686,10 @@
   "item:weidian:7480152933": 1798551027.9937053,
   "txt:apple watch|price$14.96": 1798551027.9937053,
   "item:weidian:7739507462": 1798551636.5288682,
-  "txt:rl ralph lauren burberry dior fendi prada corteiz ess essentials dt denim tears ua under armour lacoste moncler stone island shorts|rlralphlaurenburberrydiorfendipradacorteizessessentialsdtden": 1798551636.5288682
+  "txt:rl ralph lauren burberry dior fendi prada corteiz ess essentials dt denim tears ua under armour lacoste moncler stone island shorts|rlralphlaurenburberrydiorfendipradacorteizessessentialsdtden": 1798551636.5288682,
+  "txt:billetera corta stussy|billeteracortastussystussybilletera,billeteracorta,stussy,bi": 1798552220.1276433,
+  "txt:trendy camiseta a bathing ape|trendycamisetaabathingapecamisetabasica,camisetaestampada,ab": 1798552220.1276433,
+  "txt:comodos shorts deportivos|comodosshortsdeportivosshortsverano,shortsninos,canadagoose,": 1798552220.1276433
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -5097,8 +5130,14 @@
     "265175787",
     "265175645",
     "220926763",
+    "268680684",
+    "268679148",
     "268679139",
+    "268677808",
+    "268677798",
     "268677632",
+    "268672637",
+    "268665351",
     "223330969",
     "247842924",
     "254612174",
@@ -12058,6 +12097,8 @@
     "179775289",
     "179775268",
     "187552905",
+    "268691004",
+    "268690649",
     "268689266",
     "268688319",
     "268686814",
@@ -12079,8 +12120,6 @@
     "267544034",
     "267281807",
     "267281372",
-    "267118823",
-    "266812506",
     "228926831",
     "228731456",
     "227355851",
@@ -12129,6 +12168,8 @@
     "267902664",
     "267902652",
     "267902646",
+    "267118823",
+    "266812506",
     "266812428",
     "266812327",
     "266812226",
@@ -27641,6 +27682,8 @@
     "263098741",
     "266753314",
     "224812012",
+    "268691246",
+    "268691244",
     "268542223",
     "268542221",
     "268542218",
@@ -27662,8 +27705,6 @@
     "267401437",
     "267244144",
     "267244140",
-    "267244136",
-    "267244132",
     "250165591",
     "250165563",
     "250165533",
@@ -27687,6 +27728,8 @@
     "226477721",
     "226478161",
     "235049404",
+    "267244136",
+    "267244132",
     "268618200",
     "266928327",
     "266928322",
@@ -35428,6 +35471,15 @@
     "239532340",
     "239532326",
     "239532277",
+    "268691286",
+    "268691261",
+    "268691236",
+    "268691208",
+    "268691185",
+    "268691159",
+    "268691134",
+    "268691111",
+    "268690953",
     "268375226",
     "268375212",
     "268375197",
@@ -35442,15 +35494,6 @@
     "268374744",
     "268374686",
     "268374554",
-    "268337165",
-    "268337153",
-    "268337142",
-    "268337130",
-    "268337120",
-    "268337109",
-    "268337099",
-    "268337083",
-    "268337070",
     "256441442",
     "256441429",
     "256441414",
@@ -35497,6 +35540,15 @@
     "258305154",
     "258305140",
     "257642856",
+    "268337165",
+    "268337153",
+    "268337142",
+    "268337130",
+    "268337120",
+    "268337109",
+    "268337099",
+    "268337083",
+    "268337070",
     "268337056",
     "268337037",
     "268337002",
@@ -43558,7 +43610,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 124,
+ "yupoo_cursor": 75,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44621,7 +44673,9 @@
     "yupoo:tianjin-no1:268677893"
    ],
    "yupoo:lady-mia": [
-    "yupoo:lady-mia:268618200"
+    "yupoo:lady-mia:268618200",
+    "yupoo:lady-mia:268691244",
+    "yupoo:lady-mia:268691246"
    ],
    "yupoo:madebykungfu": [
     "yupoo:madebykungfu:191695801"
@@ -45240,7 +45294,8 @@
     "enlaces_hacoo/39597",
     "enlaces_hacoo/39599",
     "enlaces_hacoo/39601",
-    "enlaces_hacoo/39603"
+    "enlaces_hacoo/39603",
+    "enlaces_hacoo/39604"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
@@ -45852,7 +45907,9 @@
     "yupoo:abcmart:268685665",
     "yupoo:abcmart:268686814",
     "yupoo:abcmart:268688319",
-    "yupoo:abcmart:268689266"
+    "yupoo:abcmart:268689266",
+    "yupoo:abcmart:268690649",
+    "yupoo:abcmart:268691004"
    ],
    "tg:allreplica": [
     "allreplica/12527",
@@ -45863,7 +45920,13 @@
    ],
    "yupoo:huskyreps": [
     "yupoo:huskyreps:268677632",
-    "yupoo:huskyreps:268679139"
+    "yupoo:huskyreps:268679139",
+    "yupoo:huskyreps:268665351",
+    "yupoo:huskyreps:268672637",
+    "yupoo:huskyreps:268677798",
+    "yupoo:huskyreps:268677808",
+    "yupoo:huskyreps:268679148",
+    "yupoo:huskyreps:268680684"
    ],
    "tg:linksabra": [
     "linksabra/36628",
@@ -45891,6 +45954,17 @@
    ],
    "yupoo:andymade": [
     "yupoo:andymade:268689358"
+   ],
+   "yupoo:spjy": [
+    "yupoo:spjy:268690953",
+    "yupoo:spjy:268691111",
+    "yupoo:spjy:268691134",
+    "yupoo:spjy:268691159",
+    "yupoo:spjy:268691185",
+    "yupoo:spjy:268691208",
+    "yupoo:spjy:268691236",
+    "yupoo:spjy:268691261",
+    "yupoo:spjy:268691286"
    ]
   },
   "sent": [
