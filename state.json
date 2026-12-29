@@ -999,14 +999,22 @@
    "usd": 7.95,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Bonnet Louis Vuitton LV hat（40 styles ）",
+   "link": "https://t.me/lovegobuyf/557839",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.46,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7823268849": 1798520353.734538,
-  "txt:gucci fashion bag 39 styles|price$10.55": 1798520353.734538,
   "item:weidian:7826168776": 1798521018.9842532,
   "txt:gucci louis vuitton lv bag 39 cp|price$10.96": 1798521018.9842532,
   "item:weidian:7847323627": 1798521018.9842532,
@@ -1036,7 +1044,9 @@
   "item:weidian:7823238979": 1798522225.2297063,
   "txt:louis vuitton lv gucci card case|price$7.95": 1798522225.2297063,
   "item:weidian:7826195226": 1798523418.6558347,
-  "txt:nike bag|price$7.95": 1798523418.6558347
+  "txt:nike bag|price$7.95": 1798523418.6558347,
+  "item:weidian:7920993049": 1798524256.7861226,
+  "txt:bonnet louis vuitton lv hat 40 styles|bonnetlouisvuittonlvhat40styles5.11€linklovegobuyinscription": 1798524256.7861226
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -3857,7 +3867,6 @@
     "144938938",
     "268494195",
     "268488526",
-    "268484403",
     "268470664",
     "268467398",
     "268456628",
@@ -3976,6 +3985,7 @@
     "268017151",
     "268017100",
     "268017051",
+    "268484403",
     "268016999",
     "268013984",
     "268013911",
@@ -8159,7 +8169,6 @@
     "148698140",
     "189192193",
     "173750727",
-    "158180852",
     "185658056",
     "173346902",
     "175076881",
@@ -8206,6 +8215,7 @@
     "162165458",
     "88703514",
     "134048486",
+    "268618979",
     "268483878",
     "268252098",
     "268133997",
@@ -8221,15 +8231,9 @@
     "266518296",
     "266204259",
     "266063548",
-    "265786936",
-    "265467029",
-    "265377867",
-    "268200313",
-    "268201067",
-    "268201734",
-    "268206866",
     "265077333",
     "265076305",
+    "268200313",
     "265076155",
     "264775380",
     "264566458",
@@ -8244,6 +8248,9 @@
     "261174771",
     "261174582",
     "260865288",
+    "260864428",
+    "260423716",
+    "260423352",
     "268199832",
     "268200757",
     "268201531",
@@ -8284,9 +8291,13 @@
     "210024060",
     "241095977",
     "234725554",
-    "260864428",
-    "260423716",
-    "260423352",
+    "158180852",
+    "265786936",
+    "265467029",
+    "265377867",
+    "268201067",
+    "268201734",
+    "268206866",
     "210471485",
     "234542948",
     "233253795",
@@ -41793,7 +41804,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 223,
+ "yupoo_cursor": 184,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -41844,7 +41855,10 @@
     "oopbuysheets/356838",
     "oopbuysheets/356842",
     "oopbuysheets/356852",
-    "oopbuysheets/356857"
+    "oopbuysheets/356857",
+    "oopbuysheets/356862",
+    "oopbuysheets/356872",
+    "oopbuysheets/356882"
    ],
    "tg:cnbuysheets": [
     "cnbuysheets/840588",
@@ -42189,7 +42203,9 @@
     "kakobuy_officials/328715",
     "kakobuy_officials/328718",
     "kakobuy_officials/328722",
-    "kakobuy_officials/328725"
+    "kakobuy_officials/328725",
+    "kakobuy_officials/328728",
+    "kakobuy_officials/328731"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/657205",
@@ -42328,7 +42344,8 @@
     "RepCN/295709",
     "RepCN/295711",
     "RepCN/295717",
-    "RepCN/295719"
+    "RepCN/295719",
+    "RepCN/295721"
    ],
    "tg:cncnfansnet": [
     "Cncnfansnet/422957",
@@ -42411,7 +42428,8 @@
     "oopbuy/317812",
     "oopbuy/317814",
     "oopbuy/317820",
-    "oopbuy/317822"
+    "oopbuy/317822",
+    "oopbuy/317824"
    ],
    "tg:cnfansvi": [
     "cnfansvi/464213",
@@ -42466,7 +42484,8 @@
     "hoobuy/257547",
     "hoobuy/257549",
     "hoobuy/257555",
-    "hoobuy/257557"
+    "hoobuy/257557",
+    "hoobuy/257559"
    ],
    "tg:pandabuyvip": [
     "pandabuyvip/427841",
@@ -42485,7 +42504,8 @@
     "pandabuyvip/427885",
     "pandabuyvip/427889",
     "pandabuyvip/427893",
-    "pandabuyvip/427896"
+    "pandabuyvip/427896",
+    "pandabuyvip/427900"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268274206",
@@ -42640,7 +42660,9 @@
     "cnbuyfinds/1335593",
     "cnbuyfinds/1335597",
     "cnbuyfinds/1335602",
-    "cnbuyfinds/1335605"
+    "cnbuyfinds/1335605",
+    "cnbuyfinds/1335610",
+    "cnbuyfinds/1335614"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268597972",
@@ -42718,6 +42740,31 @@
    ],
    "yupoo:madebykungfu": [
     "yupoo:madebykungfu:191695801"
+   ],
+   "tg:lovegobuyf": [
+    "lovegobuyf/557838",
+    "lovegobuyf/557839",
+    "lovegobuyf/557840",
+    "lovegobuyf/557841",
+    "lovegobuyf/557842",
+    "lovegobuyf/557843",
+    "lovegobuyf/557844",
+    "lovegobuyf/557845",
+    "lovegobuyf/557846",
+    "lovegobuyf/557847",
+    "lovegobuyf/557848",
+    "lovegobuyf/557849",
+    "lovegobuyf/557850",
+    "lovegobuyf/557851",
+    "lovegobuyf/557852",
+    "lovegobuyf/557853",
+    "lovegobuyf/557854",
+    "lovegobuyf/557855",
+    "lovegobuyf/557856",
+    "lovegobuyf/557857"
+   ],
+   "yupoo:017017": [
+    "yupoo:017017:268618979"
    ]
   },
   "sent": [
@@ -42743,7 +42790,8 @@
    "tg:cnbuyfinds",
    "tg:findslovegobuyy97",
    "yupoo:windvane168",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:lovegobuyf"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -42769,7 +42817,10 @@
    "tg:joyagoobuy",
    "tg:oopbuy_official",
    "tg:happycnfansabc",
-   "tg:cnfansvi"
+   "tg:cnfansvi",
+   "tg:repcn",
+   "tg:oopbuy",
+   "tg:hoobuy"
   ]
  }
 }
