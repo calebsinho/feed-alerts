@@ -2949,6 +2949,26 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren/Nike/Stone Island/CP/Lacoste/Burberry/Sp5der/CDG Play/Essentials /acne studios/Acne/Celine hoodie",
+   "link": "https://t.me/hipobuyfindsesp/113392",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.14,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ray Ban GLASSES",
+   "link": "https://t.me/FashionRep/683910",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.4,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2970,7 +2990,10 @@
   "item:weidian:7892291961": 1798558221.8145497,
   "txt:repshub  repshub official store product stone island si ralph lauren polo hoodie half zip sweatshirt offer price 10 usfans link |repshubofficialstoreproductstoneislandsiralphlaurenpolohoodi": 1798558221.8145497,
   "item:weidian:7891406997": 1798559435.8896852,
-  "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1798559435.8896852
+  "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1798559435.8896852,
+  "txt:ralph lauren nike stone island cp lacoste burberry sp5der cdg play essentials acne studios acne celine hoodie|price9.5€": 1798560023.6056566,
+  "item:weidian:7482365570": 1798560023.6056566,
+  "txt:ray ban glasses|price$8.40": 1798560023.6056566
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -34197,6 +34220,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268705218",
     "268704700",
     "268704183",
     "268703681",
@@ -34219,7 +34243,6 @@
     "268573188",
     "268572658",
     "268572250",
-    "268571905",
     "190833797",
     "183049891",
     "183049563",
@@ -34280,6 +34303,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268571905",
     "268571712",
     "268571529",
     "268571372",
@@ -34477,8 +34501,7 @@
     "268193702",
     "268193296",
     "268192764",
-    "268192374",
-    "268191908"
+    "268192374"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43931,7 +43954,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 121,
+ "yupoo_cursor": 82,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -45354,7 +45377,9 @@
     "FashionRep/683876",
     "FashionRep/683879",
     "FashionRep/683882",
-    "FashionRep/683885"
+    "FashionRep/683885",
+    "FashionRep/683910",
+    "FashionRep/683913"
    ],
    "yupoo:premium888": [
     "yupoo:premium888:268632882",
@@ -45886,7 +45911,8 @@
     "daubuyfinds/140125",
     "daubuyfinds/140126",
     "daubuyfinds/140127",
-    "daubuyfinds/140128"
+    "daubuyfinds/140128",
+    "daubuyfinds/140133"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113288",
@@ -45912,7 +45938,8 @@
     "hipobuyfindsesp/113382",
     "hipobuyfindsesp/113383",
     "hipobuyfindsesp/113384",
-    "hipobuyfindsesp/113385"
+    "hipobuyfindsesp/113385",
+    "hipobuyfindsesp/113392"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/264240",
@@ -46382,7 +46409,8 @@
     "allreplica/12534",
     "allreplica/12535",
     "allreplica/12536",
-    "allreplica/12537"
+    "allreplica/12537",
+    "allreplica/12538"
    ],
    "yupoo:huskyreps": [
     "yupoo:huskyreps:268677632",
@@ -46495,7 +46523,8 @@
     "yupoo:repsunofficial:268698916",
     "yupoo:repsunofficial:268703681",
     "yupoo:repsunofficial:268704183",
-    "yupoo:repsunofficial:268704700"
+    "yupoo:repsunofficial:268704700",
+    "yupoo:repsunofficial:268705218"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/180088",
@@ -46566,6 +46595,13 @@
     "onlyreeps/57555",
     "onlyreeps/57556",
     "onlyreeps/57557"
+   ],
+   "tg:hacoolinks": [
+    "hacoolinks/80670",
+    "hacoolinks/80671",
+    "hacoolinks/80672",
+    "hacoolinks/80673",
+    "hacoolinks/80674"
    ]
   },
   "sent": [
@@ -46704,7 +46740,8 @@
    "tg:enlaces_hacoo",
    "tg:cssbuyfinds",
    "tg:smilingggg_face",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "tg:fashionrep"
   ]
  }
 }
