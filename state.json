@@ -1649,22 +1649,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77641",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.68,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7933701902": 1798530017.933537,
-  "txt:link  link asics nike aj4 lv dior b30 mc queen shoes price 16 74 registrate y obten cupones qc control |price16.74€": 1798530017.933537,
-  "item:weidian:7937230403": 1798530017.933537,
-  "txt:link  link nike unisex nk varsity elite backpack 11 top quality price 8 registrate 500 en cupones qc control |price8$": 1798530017.933537,
-  "item:taobao:1112087593703": 1798530017.933537,
-  "txt:dior homme cassette player t shirt|diorhommecassetteplayertshirtfocus88¥": 1798530017.933537,
-  "item:taobao:1111104922597": 1798530017.933537,
-  "txt:205 s p e e hoodie 6122905 im 170cm 60kg i wear size m in the photo|¥205speehoodie6122905im170cm60kgiwearsizeminthephotohotsales": 1798530017.933537,
-  "item:taobao:1110133679100": 1798530017.933537,
-  "txt:248 s p e e sweater 6122907 im 170cm 60kg i wear size m in the photo|¥248speesweater6122907im170cm60kgiwearsizeminthephotohotsale": 1798530017.933537,
   "item:weidian:7467900509": 1798530529.9912338,
   "txt:acne studios hoodie jacket|price$9": 1798530529.9912338,
   "item:weidian:7822175575": 1798530529.9912338,
@@ -1737,7 +1737,9 @@
   "item:weidian:7891393005": 1798533609.7554162,
   "txt:repshub  repshub official store product chanel cc runner sneakers gucci shoes hermes bouncing rick owens shoes offer price 16 us|repshubofficialstoreproductchanelccrunnersneakersguccishoesh": 1798533609.7554162,
   "item:weidian:7942658769": 1798533609.7554162,
-  "txt:80y ss batch vans old skool 灰色珍珠|80yssbatchvansoldskoolspecialoffer": 1798533609.7554162
+  "txt:80y ss batch vans old skool 灰色珍珠|80yssbatchvansoldskoolspecialoffer": 1798533609.7554162,
+  "item:weidian:7564762576": 1798533761.9579349,
+  "txt:articolo|price$8.68": 1798533761.9579349
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -2315,6 +2317,9 @@
    ],
    "cats_at": 1798447838.915077,
    "seen": [
+    "268647873",
+    "268647740",
+    "268647731",
     "268646527",
     "268646519",
     "268646476",
@@ -2611,10 +2616,7 @@
     "266745696",
     "266745691",
     "266745690",
-    "266745683",
-    "266728309",
-    "266728305",
-    "266728303"
+    "266745683"
    ],
    "init": true,
    "cats_done": [],
@@ -2632,6 +2634,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "268648108",
+    "268647503",
     "268646717",
     "268646152",
     "268641111",
@@ -18912,7 +18916,6 @@
     "249230448",
     "249230851",
     "249231063",
-    "249225122",
     "249226721",
     "249509744",
     "249510281",
@@ -18954,7 +18957,6 @@
     "251112952",
     "263211608",
     "258018751",
-    "249510735",
     "249106922",
     "249106503",
     "249106634",
@@ -18975,6 +18977,8 @@
     "251815120",
     "251813749",
     "251362920",
+    "249225122",
+    "249510735",
     "253839363",
     "249226966",
     "266134710",
@@ -19279,6 +19283,7 @@
     "257882687",
     "257882560",
     "257882556",
+    "268623529",
     "268312960",
     "268305409",
     "268305400",
@@ -23605,7 +23610,6 @@
     "264008168",
     "262907849",
     "261317211",
-    "268643361",
     "268492683",
     "268351569",
     "268351545",
@@ -23628,6 +23632,7 @@
     "267748480",
     "267747896",
     "267747612",
+    "267747280",
     "268638187",
     "268635683",
     "268635467",
@@ -23674,7 +23679,7 @@
     "264444571",
     "264010301",
     "263727659",
-    "267747280",
+    "268643361",
     "267655367",
     "267623556",
     "266730791",
@@ -31683,6 +31688,15 @@
     "202867018",
     "201263357",
     "201262713",
+    "268647670",
+    "268647600",
+    "268647548",
+    "268647496",
+    "268647455",
+    "268647400",
+    "268647336",
+    "268647282",
+    "268647235",
     "268647186",
     "268647111",
     "268647051",
@@ -31697,15 +31711,6 @@
     "268646468",
     "268157842",
     "268157781",
-    "268157747",
-    "268157708",
-    "268157672",
-    "268157636",
-    "268157609",
-    "268157578",
-    "268157557",
-    "268157534",
-    "268157508",
     "267913256",
     "267913278",
     "267196513",
@@ -31729,6 +31734,15 @@
     "263818768",
     "263008678",
     "263008639",
+    "268157747",
+    "268157708",
+    "268157672",
+    "268157636",
+    "268157609",
+    "268157578",
+    "268157557",
+    "268157534",
+    "268157508",
     "268157491",
     "268157476",
     "268157417",
@@ -31818,16 +31832,7 @@
     "267911876",
     "267911840",
     "267911812",
-    "267911786",
-    "267911758",
-    "267911741",
-    "267911721",
-    "267911697",
-    "267911678",
-    "267911646",
-    "267911629",
-    "267911597",
-    "267911564"
+    "267911786"
    ],
    "cats_done": [
     "🔥Special Offer"
@@ -42503,18 +42508,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 48,
- "tandas": {
-  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
-   {
-    "start": 1798531818.3535771,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 9,
+ "tandas": {},
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -43453,7 +43448,10 @@
     "yupoo:loganhere:268646463",
     "yupoo:loganhere:268646476",
     "yupoo:loganhere:268646519",
-    "yupoo:loganhere:268646527"
+    "yupoo:loganhere:268646527",
+    "yupoo:loganhere:268647731",
+    "yupoo:loganhere:268647740",
+    "yupoo:loganhere:268647873"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44766",
@@ -43784,7 +43782,10 @@
     "yupoo:premium888:268646948",
     "yupoo:premium888:268647051",
     "yupoo:premium888:268647111",
-    "yupoo:premium888:268647186"
+    "yupoo:premium888:268647186",
+    "yupoo:premium888:268647235",
+    "yupoo:premium888:268647282",
+    "yupoo:premium888:268647336"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5313",
@@ -43801,7 +43802,8 @@
     "Cnfansofficial/202006",
     "Cnfansofficial/202010",
     "Cnfansofficial/202014",
-    "Cnfansofficial/202018"
+    "Cnfansofficial/202018",
+    "Cnfansofficial/202022"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/249277",
@@ -43956,14 +43958,17 @@
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39522",
-    "enlaces_hacoo/39528"
+    "enlaces_hacoo/39528",
+    "enlaces_hacoo/39534"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
     "yupoo:summer-original:268640394",
     "yupoo:summer-original:268641111",
     "yupoo:summer-original:268646152",
-    "yupoo:summer-original:268646717"
+    "yupoo:summer-original:268646717",
+    "yupoo:summer-original:268647503",
+    "yupoo:summer-original:268648108"
    ],
    "yupoo:baymaxcloth": [
     "yupoo:baymaxcloth:268640479",
@@ -43978,13 +43983,23 @@
     "COSTPRICEBUY/171627",
     "COSTPRICEBUY/171631",
     "COSTPRICEBUY/171634",
-    "COSTPRICEBUY/171638"
+    "COSTPRICEBUY/171638",
+    "COSTPRICEBUY/171642"
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:268643373",
     "yupoo:elderlydogs:268643401",
     "yupoo:elderlydogs:268643405",
-    "yupoo:elderlydogs:268643643"
+    "yupoo:elderlydogs:268643643",
+    "yupoo:elderlydogs:268623529"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/77641",
+    "tiagoxfinds/77644",
+    "tiagoxfinds/77648",
+    "tiagoxfinds/77652",
+    "tiagoxfinds/77656",
+    "tiagoxfinds/77659"
    ]
   },
   "sent": [
@@ -44027,7 +44042,8 @@
    "tg:allchinabuyfinds",
    "tg:costpricebuy",
    "tg:usfans_oopbuy_litbuy",
-   "yupoo:elderlydogs"
+   "yupoo:elderlydogs",
+   "tg:tiagoxfinds"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
@@ -44066,7 +44082,8 @@
    "yupoo:zoestreet",
    "tg:generalfind",
    "tg:modernluxury1",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "yupoo:premium888"
   ]
  }
 }
