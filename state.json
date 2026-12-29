@@ -2589,13 +2589,42 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Louis Vuitton/Gucci Wallet",
+   "link": "https://t.me/FashionRep/683873",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.8,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ferragamo Belt",
+   "link": "https://t.me/FashionRep/683879",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Apple Watch",
+   "link": "https://t.me/FashionRep/683885",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.96,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:90y dy slm xt quest sale|90ydyslmxtquestsalesale": 1798547421.5529885,
   "item:taobao:1112087593703": 1798549226.22441,
   "txt:dior homme cassette player t shirt|diorhommecassetteplayertshirtfocus88¥": 1798549226.22441,
   "item:weidian:7392791456": 1798549226.22441,
@@ -2609,7 +2638,13 @@
   "item:weidian:7844527277": 1798549880.0269132,
   "txt:repshub  repshub official store product new balance nb 1906r shoes top quality offer price 14 usfans link kakobuy link oopbuy li|repshubofficialstoreproductnewbalancenb1906rshoestopqualityo": 1798549880.0269132,
   "item:weidian:7891406997": 1798550420.1729355,
-  "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1798550420.1729355
+  "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1798550420.1729355,
+  "item:weidian:7480570055": 1798551027.9937053,
+  "txt:louis vuitton gucci wallet|price$5.80": 1798551027.9937053,
+  "item:weidian:7480564181": 1798551027.9937053,
+  "txt:ferragamo belt|price$5.95": 1798551027.9937053,
+  "item:weidian:7480152933": 1798551027.9937053,
+  "txt:apple watch|price$14.96": 1798551027.9937053
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -5007,8 +5042,8 @@
     "265183917",
     "265178680",
     "265178602",
-    "265172680",
     "265178534",
+    "265172680",
     "265178487",
     "265178450",
     "265178207",
@@ -5025,9 +5060,9 @@
     "265177266",
     "265177340",
     "265177113",
-    "265177194",
     "265172537",
     "265177149",
+    "265177194",
     "265177080",
     "265177038",
     "265176944",
@@ -5050,6 +5085,8 @@
     "265175787",
     "265175645",
     "220926763",
+    "268679139",
+    "268677632",
     "223330969",
     "247842924",
     "254612174",
@@ -43505,7 +43542,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 76,
+ "yupoo_cursor": 37,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44891,7 +44928,14 @@
     "FashionRep/683758",
     "FashionRep/683761",
     "FashionRep/683764",
-    "FashionRep/683767"
+    "FashionRep/683767",
+    "FashionRep/683867",
+    "FashionRep/683870",
+    "FashionRep/683873",
+    "FashionRep/683876",
+    "FashionRep/683879",
+    "FashionRep/683882",
+    "FashionRep/683885"
    ],
    "yupoo:premium888": [
     "yupoo:premium888:268632882",
@@ -45165,7 +45209,8 @@
     "enlaces_hacoo/39588",
     "enlaces_hacoo/39597",
     "enlaces_hacoo/39599",
-    "enlaces_hacoo/39601"
+    "enlaces_hacoo/39601",
+    "enlaces_hacoo/39603"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
@@ -45775,7 +45820,13 @@
    ],
    "tg:allreplica": [
     "allreplica/12527",
-    "allreplica/12528"
+    "allreplica/12528",
+    "allreplica/12529",
+    "allreplica/12530"
+   ],
+   "yupoo:huskyreps": [
+    "yupoo:huskyreps:268677632",
+    "yupoo:huskyreps:268679139"
    ]
   },
   "sent": [
