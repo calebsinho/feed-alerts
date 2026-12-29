@@ -3019,6 +3019,26 @@
    "usd": 8.02,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175182",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175184",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.81,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3034,7 +3054,11 @@
   "txt:trendy camiseta a bathing ape|trendycamisetaabathingapecamisetabasica,camisetaestampada,ab": 1798561232.171088,
   "txt:comodos shorts deportivos|comodosshortsdeportivosshortsverano,shortsninos,canadagoose,": 1798561232.171088,
   "txt:universal top find|price14.42$": 1798561232.171088,
-  "txt:camiseta stussy estampada|camisetastussyestampadastussytee,camisetastussy,stussy,camis": 1798561982.0124178
+  "txt:camiseta stussy estampada|camisetastussyestampadastussytee,camisetastussy,stussy,camis": 1798561982.0124178,
+  "item:weidian:7933402754": 1798562417.320658,
+  "txt:zalerxfinds|price14€": 1798562417.320658,
+  "item:weidian:7933510158": 1798562417.320658,
+  "txt:zalerxfinds|price12€": 1798562417.320658
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -23725,6 +23749,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "268707900",
     "268707254",
     "268706811",
     "268706452",
@@ -44004,7 +44029,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 180,
+ "yupoo_cursor": 141,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -46441,7 +46466,12 @@
     "hacoolinkssesp/8147",
     "hacoolinkssesp/8148",
     "hacoolinkssesp/8149",
-    "hacoolinkssesp/8150"
+    "hacoolinkssesp/8150",
+    "hacoolinkssesp/8151",
+    "hacoolinkssesp/8152",
+    "hacoolinkssesp/8153",
+    "hacoolinkssesp/8154",
+    "hacoolinkssesp/8155"
    ],
    "yupoo:jeffyeezy": [
     "yupoo:jeffyeezy:236478013",
@@ -46696,13 +46726,32 @@
     "yupoo:hanfei001-011:268705994",
     "yupoo:hanfei001-011:268706452",
     "yupoo:hanfei001-011:268706811",
-    "yupoo:hanfei001-011:268707254"
+    "yupoo:hanfei001-011:268707254",
+    "yupoo:hanfei001-011:268707900"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54884",
     "hoobuyfinds5/54887",
     "hoobuyfinds5/54890",
     "hoobuyfinds5/54893"
+   ],
+   "tg:hoobuy_links": [
+    "hoobuy_links/175167",
+    "hoobuy_links/175168",
+    "hoobuy_links/175169",
+    "hoobuy_links/175174",
+    "hoobuy_links/175175",
+    "hoobuy_links/175176",
+    "hoobuy_links/175177",
+    "hoobuy_links/175178",
+    "hoobuy_links/175179",
+    "hoobuy_links/175180",
+    "hoobuy_links/175181",
+    "hoobuy_links/175182",
+    "hoobuy_links/175183",
+    "hoobuy_links/175184",
+    "hoobuy_links/175185",
+    "hoobuy_links/175186"
    ]
   },
   "sent": [
@@ -46765,7 +46814,8 @@
    "tg:bestusfansfind",
    "tg:smilingggg_face",
    "yupoo:thethunder",
-   "tg:cnfanssfind"
+   "tg:cnfanssfind",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
