@@ -3009,6 +3009,16 @@
    "usd": 14.42,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Camiseta Stussy Estampada",
+   "link": "https://t.me/DavidTheTester/2399",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.02,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3023,7 +3033,8 @@
   "txt:billetera corta stussy|billeteracortastussystussybilletera,billeteracorta,stussy,bi": 1798561232.171088,
   "txt:trendy camiseta a bathing ape|trendycamisetaabathingapecamisetabasica,camisetaestampada,ab": 1798561232.171088,
   "txt:comodos shorts deportivos|comodosshortsdeportivosshortsverano,shortsninos,canadagoose,": 1798561232.171088,
-  "txt:universal top find|price14.42$": 1798561232.171088
+  "txt:universal top find|price14.42$": 1798561232.171088,
+  "txt:camiseta stussy estampada|camisetastussyestampadastussytee,camisetastussy,stussy,camis": 1798561982.0124178
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -5465,9 +5476,13 @@
     "265175645",
     "220926763",
     "268672718",
+    "268680891",
+    "268680863",
+    "268680839",
     "268680818",
     "268680803",
     "268680751",
+    "268680715",
     "268680684",
     "268680661",
     "268679411",
@@ -43989,7 +44004,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 219,
+ "yupoo_cursor": 180,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -45023,7 +45038,8 @@
     "hacoouk/221418",
     "hacoouk/221428",
     "hacoouk/221438",
-    "hacoouk/221448"
+    "hacoouk/221448",
+    "hacoouk/221458"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1817027",
@@ -46187,7 +46203,8 @@
     "hypeallie/781947",
     "hypeallie/781949",
     "hypeallie/781951",
-    "hypeallie/781954"
+    "hypeallie/781954",
+    "hypeallie/781955"
    ],
    "tg:repreviews0": [
     "repreviews0/108891",
@@ -46680,6 +46697,12 @@
     "yupoo:hanfei001-011:268706452",
     "yupoo:hanfei001-011:268706811",
     "yupoo:hanfei001-011:268707254"
+   ],
+   "tg:hoobuyfinds5": [
+    "hoobuyfinds5/54884",
+    "hoobuyfinds5/54887",
+    "hoobuyfinds5/54890",
+    "hoobuyfinds5/54893"
    ]
   },
   "sent": [
