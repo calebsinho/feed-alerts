@@ -1169,6 +1169,36 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "YSL Saint Laurent/CB Cole Buxton/Dior/AMI/Studios sweater hoodie",
+   "link": "https://t.me/hoobuyfindsw/820697",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIRI",
+   "link": "https://t.me/hoobuyfindsw/820699",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Rimowa Phone Case\\Goyard\\Coach\\Stone Island Phone Case",
+   "link": "https://t.me/hoobuyfindsw/820700",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1193,7 +1223,13 @@
   "txt:groupe de discussion|groupedediscussionnikeairjordan5retroaj5lowtopsneakersshoesg": 1798528220.4671292,
   "txt:74 74 100 new and no defect just for promotion |74100newandnodefect,justforpromotion": 1798528220.4671292,
   "txt:75 75 100 new and no defect just for promotion |75100newandnodefect,justforpromotion": 1798528220.4671292,
-  "txt:76 76 100 new and no defect just for promotion |76100newandnodefect,justforpromotion": 1798528220.4671292
+  "txt:76 76 100 new and no defect just for promotion |76100newandnodefect,justforpromotion": 1798528220.4671292,
+  "item:weidian:7659546794": 1798528822.4675093,
+  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1798528822.4675093,
+  "item:weidian:7870115256": 1798528822.4675093,
+  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798528822.4675093,
+  "item:weidian:7811905576": 1798528822.4675093,
+  "txt:rimowa phone case goyard coach stone island phone case|price$3": 1798528822.4675093
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -3700,7 +3736,6 @@
     "265377021",
     "265376885",
     "265376870",
-    "265376613",
     "265376481",
     "265376474",
     "265376268",
@@ -3843,6 +3878,7 @@
     "268454344",
     "268454327",
     "268454208",
+    "265376613",
     "268454199",
     "268454189",
     "268454174",
@@ -7703,6 +7739,7 @@
     "268588437",
     "268588425",
     "268588419",
+    "268588415",
     "263211252",
     "263211237",
     "263211225",
@@ -7858,8 +7895,7 @@
     "264927532",
     "264927552",
     "264927526",
-    "264927525",
-    "264927564"
+    "264927525"
    ],
    "init": true,
    "cats_done": [
@@ -31036,17 +31072,14 @@
     "264324185",
     "264324112",
     "264324141",
-    "264324072",
     "264324253",
     "264324392",
     "264324307",
-    "262912036",
     "262911543",
     "266403358",
     "262911132",
     "262913421",
     "262912446",
-    "262913183",
     "262912095",
     "262913092",
     "262913006",
@@ -31062,13 +31095,10 @@
     "262644668",
     "262644780",
     "262644444",
-    "261787233",
     "261788583",
     "261787031",
     "261786962",
     "261786841",
-    "252452202",
-    "254989948",
     "254991247",
     "252453496",
     "252453568",
@@ -31080,10 +31110,16 @@
     "252452743",
     "241612268",
     "254990047",
-    "254990458",
     "254990531",
     "254990361",
     "254989456",
+    "254989551",
+    "262502280",
+    "252452903",
+    "249685518",
+    "247133433",
+    "247133784",
+    "265223967",
     "264694843",
     "181348623",
     "181140056",
@@ -31159,12 +31195,13 @@
     "263818768",
     "263008678",
     "263008639",
-    "254989551",
-    "262502280",
-    "252452903",
-    "247133433",
-    "247133784",
-    "265223967",
+    "264324072",
+    "262912036",
+    "262913183",
+    "261787233",
+    "252452202",
+    "254989948",
+    "254990458",
     "261787384",
     "262644097",
     "200490700",
@@ -31191,7 +31228,6 @@
     "268032755",
     "268032699",
     "268032634",
-    "249685518",
     "262634625",
     "262634588",
     "268032587",
@@ -33996,6 +34032,8 @@
     "267661476",
     "267661455",
     "267661401",
+    "267661289",
+    "267661269",
     "267661241",
     "267661211",
     "267661197",
@@ -41923,18 +41961,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 157,
- "tandas": {
-  "code:": [
-   {
-    "start": 1798526911.421571,
-    "first": "2335",
-    "lo": null,
-    "hi": null,
-    "src": "yupoo-app|》11.11 Carnival SALE"
-   }
-  ]
- },
+ "yupoo_cursor": 118,
+ "tandas": {},
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -42345,7 +42373,8 @@
     "kakobuy_officials/328740",
     "kakobuy_officials/328743",
     "kakobuy_officials/328746",
-    "kakobuy_officials/328749"
+    "kakobuy_officials/328749",
+    "kakobuy_officials/328752"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/657205",
@@ -42652,7 +42681,8 @@
     "pandabuyvip/427916",
     "pandabuyvip/427920",
     "pandabuyvip/427923",
-    "pandabuyvip/427927"
+    "pandabuyvip/427927",
+    "pandabuyvip/427931"
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268274206",
@@ -42950,7 +42980,9 @@
     "yupoo:steven-1989:267098961",
     "yupoo:steven-1989:267098648",
     "yupoo:steven-1989:267098941",
-    "yupoo:steven-1989:267661241"
+    "yupoo:steven-1989:267661241",
+    "yupoo:steven-1989:267661269",
+    "yupoo:steven-1989:267661289"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268623865",
@@ -43069,7 +43101,8 @@
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:268588419",
     "yupoo:rainbowreps:268588425",
-    "yupoo:rainbowreps:268588437"
+    "yupoo:rainbowreps:268588437",
+    "yupoo:rainbowreps:268588415"
    ],
    "yupoo:alaskareps": [
     "yupoo:alaskareps:268628351"
@@ -43082,6 +43115,9 @@
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:268629479",
     "yupoo:iyuebaby:268629776"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7547"
    ]
   },
   "sent": [
@@ -43144,7 +43180,9 @@
    "tg:hoobuy",
    "tg:cnbuyfinds",
    "tg:oopbuysheets",
-   "yupoo:yupoo-app"
+   "yupoo:yupoo-app",
+   "tg:kakobuy_officials",
+   "tg:pandabuyvip"
   ]
  }
 }
