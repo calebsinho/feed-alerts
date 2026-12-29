@@ -36560,6 +36560,10 @@
     "268619949",
     "268619947",
     "268619939",
+    "268619937",
+    "268619933",
+    "268619930",
+    "268619919",
     "268606610",
     "268606472",
     "268606454",
@@ -36725,11 +36729,7 @@
     "268461419",
     "268461390",
     "268461362",
-    "268461340",
-    "268461569",
-    "268461245",
-    "268461523",
-    "268465644"
+    "268461340"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -41820,7 +41820,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 106,
+ "yupoo_cursor": 67,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -41875,7 +41875,8 @@
     "oopbuysheets/356862",
     "oopbuysheets/356872",
     "oopbuysheets/356882",
-    "oopbuysheets/356887"
+    "oopbuysheets/356887",
+    "oopbuysheets/356891"
    ],
    "tg:cnbuysheets": [
     "cnbuysheets/840588",
@@ -42223,7 +42224,8 @@
     "kakobuy_officials/328725",
     "kakobuy_officials/328728",
     "kakobuy_officials/328731",
-    "kakobuy_officials/328734"
+    "kakobuy_officials/328734",
+    "kakobuy_officials/328737"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/657205",
@@ -42685,7 +42687,8 @@
     "cnbuyfinds/1335614",
     "cnbuyfinds/1335619",
     "cnbuyfinds/1335624",
-    "cnbuyfinds/1335629"
+    "cnbuyfinds/1335629",
+    "cnbuyfinds/1335633"
    ],
    "yupoo:victoria-reps": [
     "yupoo:victoria-reps:268597972",
@@ -42797,10 +42800,17 @@
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172452",
-    "USFANS_OOPBUY_LITBUY/172456"
+    "USFANS_OOPBUY_LITBUY/172456",
+    "USFANS_OOPBUY_LITBUY/172460",
+    "USFANS_OOPBUY_LITBUY/172464",
+    "USFANS_OOPBUY_LITBUY/172467"
    ],
    "tg:cnfans_official_channel": [
-    "CNFans_Official_Channel/157273"
+    "CNFans_Official_Channel/157273",
+    "CNFans_Official_Channel/157277",
+    "CNFans_Official_Channel/157281",
+    "CNFans_Official_Channel/157285",
+    "CNFans_Official_Channel/157288"
    ]
   },
   "sent": [
@@ -42856,7 +42866,8 @@
    "tg:cnfansvi",
    "tg:repcn",
    "tg:oopbuy",
-   "tg:hoobuy"
+   "tg:hoobuy",
+   "tg:cnbuyfinds"
   ]
  }
 }
