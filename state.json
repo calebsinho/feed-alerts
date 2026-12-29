@@ -2659,6 +2659,56 @@
    "usd": 9.66,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Camiseta Stussy Estampada",
+   "link": "https://t.me/DavidTheTester/2399",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.02,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172487",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "YSL Saint Laurent/CB Cole Buxton/Dior/AMI/Studios sweater hoodie",
+   "link": "https://t.me/cssbuyfinds/514166",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "AMIRI",
+   "link": "https://t.me/cssbuyfinds/514168",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Rimowa Phone Case\\Goyard\\Coach\\Stone Island Phone Case",
+   "link": "https://t.me/cssbuyfinds/514169",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2689,7 +2739,16 @@
   "txt:rl ralph lauren burberry dior fendi prada corteiz ess essentials dt denim tears ua under armour lacoste moncler stone island shorts|rlralphlaurenburberrydiorfendipradacorteizessessentialsdtden": 1798551636.5288682,
   "txt:billetera corta stussy|billeteracortastussystussybilletera,billeteracorta,stussy,bi": 1798552220.1276433,
   "txt:trendy camiseta a bathing ape|trendycamisetaabathingapecamisetabasica,camisetaestampada,ab": 1798552220.1276433,
-  "txt:comodos shorts deportivos|comodosshortsdeportivosshortsverano,shortsninos,canadagoose,": 1798552220.1276433
+  "txt:comodos shorts deportivos|comodosshortsdeportivosshortsverano,shortsninos,canadagoose,": 1798552220.1276433,
+  "txt:camiseta stussy estampada|camisetastussyestampadastussytee,camisetastussy,stussy,camis": 1798552825.5590546,
+  "item:weidian:7894453038": 1798552825.5590546,
+  "txt:repshub  repshub official store product moncler ralph lauren burberry canada goose down jacket vest cotton jacket coat offer pri|repshubofficialstoreproductmonclerralphlaurenburberrycanadag": 1798552825.5590546,
+  "item:weidian:7657856527": 1798552825.5590546,
+  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|yslsaintlaurentcbcolebuxtondioramistudiossweaterhoodiecssbuy": 1798552825.5590546,
+  "item:weidian:7870318740": 1798552825.5590546,
+  "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1798552825.5590546,
+  "item:weidian:7812170212": 1798552825.5590546,
+  "txt:rimowa phone case goyard coach stone island phone case|rimowaphonecasegoyardcoachstoneislandphonecasecssbuykakobuy3": 1798552825.5590546
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -5136,6 +5195,8 @@
     "268677808",
     "268677798",
     "268677632",
+    "268676655",
+    "268675124",
     "268672637",
     "268665351",
     "223330969",
@@ -20342,6 +20403,8 @@
     "257882687",
     "257882560",
     "257882556",
+    "268626624",
+    "268626063",
     "268640672",
     "268640360",
     "268625594",
@@ -35471,6 +35534,21 @@
     "239532340",
     "239532326",
     "239532277",
+    "268692031",
+    "268692008",
+    "268691867",
+    "268691849",
+    "268691830",
+    "268691728",
+    "268691626",
+    "268691526",
+    "268691506",
+    "268691481",
+    "268691451",
+    "268691416",
+    "268691398",
+    "268691354",
+    "268691319",
     "268691286",
     "268691261",
     "268691236",
@@ -35479,21 +35557,6 @@
     "268691159",
     "268691134",
     "268691111",
-    "268690953",
-    "268375226",
-    "268375212",
-    "268375197",
-    "268375156",
-    "268375130",
-    "268375091",
-    "268375067",
-    "268374961",
-    "268374908",
-    "268374863",
-    "268374830",
-    "268374744",
-    "268374686",
-    "268374554",
     "256441442",
     "256441429",
     "256441414",
@@ -35540,6 +35603,21 @@
     "258305154",
     "258305140",
     "257642856",
+    "268690953",
+    "268375226",
+    "268375212",
+    "268375197",
+    "268375156",
+    "268375130",
+    "268375091",
+    "268375067",
+    "268374961",
+    "268374908",
+    "268374863",
+    "268374830",
+    "268374744",
+    "268374686",
+    "268374554",
     "268337165",
     "268337153",
     "268337142",
@@ -43610,7 +43688,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 75,
+ "yupoo_cursor": 36,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -45102,7 +45180,12 @@
     "cssbuyfinds/514161",
     "cssbuyfinds/514162",
     "cssbuyfinds/514163",
-    "cssbuyfinds/514164"
+    "cssbuyfinds/514164",
+    "cssbuyfinds/514165",
+    "cssbuyfinds/514166",
+    "cssbuyfinds/514167",
+    "cssbuyfinds/514168",
+    "cssbuyfinds/514169"
    ],
    "tg:haulvault": [
     "haulvault/1485531",
@@ -45366,7 +45449,9 @@
     "yupoo:elderlydogs:268626758",
     "yupoo:elderlydogs:268640146",
     "yupoo:elderlydogs:268640360",
-    "yupoo:elderlydogs:268640672"
+    "yupoo:elderlydogs:268640672",
+    "yupoo:elderlydogs:268626063",
+    "yupoo:elderlydogs:268626624"
    ],
    "tg:tiagoxfinds": [
     "tiagoxfinds/77641",
@@ -45502,7 +45587,8 @@
     "daubuyfinds/140072",
     "daubuyfinds/140073",
     "daubuyfinds/140074",
-    "daubuyfinds/140075"
+    "daubuyfinds/140075",
+    "daubuyfinds/140076"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113288",
@@ -45516,7 +45602,8 @@
     "hipobuyfindsesp/113318",
     "hipobuyfindsesp/113319",
     "hipobuyfindsesp/113320",
-    "hipobuyfindsesp/113327"
+    "hipobuyfindsesp/113327",
+    "hipobuyfindsesp/113334"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/264240",
@@ -45723,7 +45810,24 @@
     "hypeallie/781944"
    ],
    "tg:repreviews0": [
-    "repreviews0/108891"
+    "repreviews0/108891",
+    "repreviews0/108894",
+    "repreviews0/108895",
+    "repreviews0/108896",
+    "repreviews0/108897",
+    "repreviews0/108898",
+    "repreviews0/108899",
+    "repreviews0/108900",
+    "repreviews0/108901",
+    "repreviews0/108902",
+    "repreviews0/108903",
+    "repreviews0/108904",
+    "repreviews0/108905",
+    "repreviews0/108906",
+    "repreviews0/108907",
+    "repreviews0/108908",
+    "repreviews0/108909",
+    "repreviews0/108910"
    ],
    "yupoo:cn--made": [
     "yupoo:cn--made:268659092",
@@ -45758,7 +45862,10 @@
     "compartiendolinkshacoo/34622",
     "compartiendolinkshacoo/34623",
     "compartiendolinkshacoo/34624",
-    "compartiendolinkshacoo/34625"
+    "compartiendolinkshacoo/34625",
+    "compartiendolinkshacoo/34626",
+    "compartiendolinkshacoo/34627",
+    "compartiendolinkshacoo/34628"
    ],
    "tg:hacooi": [
     "hacooi/5202",
@@ -45842,7 +45949,10 @@
    "tg:daubarfinds": [
     "daubarfinds/195409",
     "daubarfinds/195410",
-    "daubarfinds/195411"
+    "daubarfinds/195411",
+    "daubarfinds/195412",
+    "daubarfinds/195415",
+    "daubarfinds/195417"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/284",
@@ -45916,7 +46026,9 @@
     "allreplica/12528",
     "allreplica/12529",
     "allreplica/12530",
-    "allreplica/12531"
+    "allreplica/12531",
+    "allreplica/12532",
+    "allreplica/12533"
    ],
    "yupoo:huskyreps": [
     "yupoo:huskyreps:268677632",
@@ -45926,7 +46038,9 @@
     "yupoo:huskyreps:268677798",
     "yupoo:huskyreps:268677808",
     "yupoo:huskyreps:268679148",
-    "yupoo:huskyreps:268680684"
+    "yupoo:huskyreps:268680684",
+    "yupoo:huskyreps:268675124",
+    "yupoo:huskyreps:268676655"
    ],
    "tg:linksabra": [
     "linksabra/36628",
@@ -45964,7 +46078,14 @@
     "yupoo:spjy:268691208",
     "yupoo:spjy:268691236",
     "yupoo:spjy:268691261",
-    "yupoo:spjy:268691286"
+    "yupoo:spjy:268691286",
+    "yupoo:spjy:268691319",
+    "yupoo:spjy:268691354",
+    "yupoo:spjy:268691398",
+    "yupoo:spjy:268691416",
+    "yupoo:spjy:268691451",
+    "yupoo:spjy:268691481",
+    "yupoo:spjy:268691506"
    ]
   },
   "sent": [
@@ -46091,7 +46212,9 @@
    "tg:cnfansofficial",
    "tg:costpricebuy",
    "tg:italiauniversal",
-   "tg:globalfind"
+   "tg:globalfind",
+   "yupoo:elderlydogs",
+   "yupoo:spjy"
   ]
  }
 }
