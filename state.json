@@ -1619,17 +1619,42 @@
    "usd": 18.96,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "stone island bag",
+   "link": "https://t.me/COSTPRICEBUY/171638",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172468",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "80Y【SS BATCH】Vans Old Skool 灰色珍珠",
+   "link": "https://elderlydogs.x.yupoo.com/albums/268643373?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7831921944": 1798529441.0206532,
-  "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1798529441.0206532,
-  "item:weidian:7920993049": 1798529441.0206532,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798529441.0206532,
-  "txt:tj429 650|tj429650specialoffer": 1798529441.0206532,
   "item:weidian:7933701902": 1798530017.933537,
   "txt:link  link asics nike aj4 lv dior b30 mc queen shoes price 16 74 registrate y obten cupones qc control |price16.74€": 1798530017.933537,
   "item:weidian:7937230403": 1798530017.933537,
@@ -1706,7 +1731,13 @@
   "txt:cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie ralph lauren jackets|price9.9$": 1798531818.3535771,
   "item:weidian:7849870208": 1798531818.3535771,
   "txt:groupe de discussion|groupedediscussionpurplebrandamiridsquared2d2ksubijeansdenim": 1798531818.3535771,
-  "txt:air jordan 4 aj4 j4 air jordan 1 athletic running shoes 40 style|pricecny¥16818.96$": 1798532419.3834066
+  "txt:air jordan 4 aj4 j4 air jordan 1 athletic running shoes 40 style|pricecny¥16818.96$": 1798532419.3834066,
+  "item:weidian:7237383905": 1798533609.7554162,
+  "txt:stone island bag|price9.32$": 1798533609.7554162,
+  "item:weidian:7891393005": 1798533609.7554162,
+  "txt:repshub  repshub official store product chanel cc runner sneakers gucci shoes hermes bouncing rick owens shoes offer price 16 us|repshubofficialstoreproductchanelccrunnersneakersguccishoesh": 1798533609.7554162,
+  "item:weidian:7942658769": 1798533609.7554162,
+  "txt:80y ss batch vans old skool 灰色珍珠|80yssbatchvansoldskoolspecialoffer": 1798533609.7554162
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -2284,6 +2315,15 @@
    ],
    "cats_at": 1798447838.915077,
    "seen": [
+    "268646527",
+    "268646519",
+    "268646476",
+    "268646463",
+    "268646455",
+    "268646441",
+    "268646316",
+    "268646311",
+    "268646308",
     "268609248",
     "268609241",
     "268609172",
@@ -2574,16 +2614,7 @@
     "266745683",
     "266728309",
     "266728305",
-    "266728303",
-    "266728301",
-    "266728251",
-    "266728225",
-    "266728164",
-    "266641128",
-    "266641079",
-    "266641034",
-    "266641028",
-    "266641022"
+    "266728303"
    ],
    "init": true,
    "cats_done": [],
@@ -2601,6 +2632,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "268646717",
+    "268646152",
     "268641111",
     "268640394",
     "268639659",
@@ -4628,9 +4661,6 @@
     "268020464",
     "268020319",
     "268020219",
-    "268020075",
-    "268019863",
-    "268019595",
     "268018838",
     "268018764",
     "268018561",
@@ -4640,21 +4670,24 @@
     "268018197",
     "268018133",
     "268017980",
-    "268017922",
     "268017830",
-    "268017715",
-    "268017643",
     "268017406",
     "268017151",
     "268017100",
     "268017051",
-    "268484403",
     "268016999",
     "268013984",
     "268013911",
     "268013857",
     "268013779",
     "268013731",
+    "268020075",
+    "268019863",
+    "268019595",
+    "268017922",
+    "268017715",
+    "268017643",
+    "268484403",
     "268013643",
     "268013588",
     "268013552",
@@ -18873,18 +18906,17 @@
    ],
    "cats_at": 1798482048.5977743,
    "seen": [
-    "255453845",
     "254249527",
+    "254247342",
     "251113011",
     "249230448",
     "249230851",
     "249231063",
     "249225122",
     "249226721",
-    "249510735",
-    "254247342",
     "249509744",
     "249510281",
+    "255453845",
     "249463820",
     "249464619",
     "249465502",
@@ -18922,6 +18954,7 @@
     "251112952",
     "263211608",
     "258018751",
+    "249510735",
     "249106922",
     "249106503",
     "249106634",
@@ -19130,6 +19163,10 @@
    ],
    "cats_at": 1798484463.0646758,
    "seen": [
+    "268643643",
+    "268643405",
+    "268643401",
+    "268643373",
     "267242224",
     "267242217",
     "267242183",
@@ -23568,6 +23605,7 @@
     "264008168",
     "262907849",
     "261317211",
+    "268643361",
     "268492683",
     "268351569",
     "268351545",
@@ -23590,7 +23628,6 @@
     "267748480",
     "267747896",
     "267747612",
-    "267747280",
     "268638187",
     "268635683",
     "268635467",
@@ -23637,6 +23674,7 @@
     "264444571",
     "264010301",
     "263727659",
+    "267747280",
     "267655367",
     "267623556",
     "266730791",
@@ -31645,6 +31683,18 @@
     "202867018",
     "201263357",
     "201262713",
+    "268647186",
+    "268647111",
+    "268647051",
+    "268646948",
+    "268646889",
+    "268646836",
+    "268646788",
+    "268646738",
+    "268646678",
+    "268646618",
+    "268646552",
+    "268646468",
     "268157842",
     "268157781",
     "268157747",
@@ -31656,12 +31706,6 @@
     "268157557",
     "268157534",
     "268157508",
-    "268157491",
-    "268157476",
-    "268157417",
-    "268157389",
-    "268157359",
-    "268157333",
     "267913256",
     "267913278",
     "267196513",
@@ -31685,6 +31729,12 @@
     "263818768",
     "263008678",
     "263008639",
+    "268157491",
+    "268157476",
+    "268157417",
+    "268157389",
+    "268157359",
+    "268157333",
     "265223967",
     "264324072",
     "262912036",
@@ -31777,19 +31827,7 @@
     "267911646",
     "267911629",
     "267911597",
-    "267911564",
-    "267910686",
-    "267910648",
-    "267910616",
-    "267910585",
-    "267910557",
-    "267910540",
-    "267910513",
-    "267910481",
-    "267910462",
-    "267910431",
-    "267910407",
-    "267910372"
+    "267911564"
    ],
    "cats_done": [
     "🔥Special Offer"
@@ -34586,6 +34624,7 @@
     "267099769",
     "267099749",
     "267099730",
+    "267099710",
     "267099619",
     "267099594",
     "267099564",
@@ -41610,6 +41649,7 @@
     "68279577",
     "68279621",
     "68279634",
+    "268496053",
     "268504190",
     "268544308",
     "268543817",
@@ -41632,7 +41672,6 @@
     "268021064",
     "268020301",
     "268019706",
-    "268015995",
     "264860139",
     "264848950",
     "264692738",
@@ -41688,6 +41727,7 @@
     "228877691",
     "228877265",
     "228876809",
+    "268015995",
     "268489824",
     "264852826",
     "264852087",
@@ -42463,17 +42503,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 87,
+ "yupoo_cursor": 48,
  "tandas": {
-  "stussy football jersey": [
-   {
-    "start": 1798531229.9351637,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ],
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
     "start": 1798531818.3535771,
@@ -43413,7 +43444,16 @@
    "yupoo:loganhere": [
     "yupoo:loganhere:268609172",
     "yupoo:loganhere:268609241",
-    "yupoo:loganhere:268609248"
+    "yupoo:loganhere:268609248",
+    "yupoo:loganhere:268646308",
+    "yupoo:loganhere:268646311",
+    "yupoo:loganhere:268646316",
+    "yupoo:loganhere:268646441",
+    "yupoo:loganhere:268646455",
+    "yupoo:loganhere:268646463",
+    "yupoo:loganhere:268646476",
+    "yupoo:loganhere:268646519",
+    "yupoo:loganhere:268646527"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/44766",
@@ -43526,14 +43566,24 @@
     "USFANS_OOPBUY_LITBUY/172456",
     "USFANS_OOPBUY_LITBUY/172460",
     "USFANS_OOPBUY_LITBUY/172464",
-    "USFANS_OOPBUY_LITBUY/172467"
+    "USFANS_OOPBUY_LITBUY/172467",
+    "USFANS_OOPBUY_LITBUY/172468",
+    "USFANS_OOPBUY_LITBUY/172469",
+    "USFANS_OOPBUY_LITBUY/172472",
+    "USFANS_OOPBUY_LITBUY/172478",
+    "USFANS_OOPBUY_LITBUY/172482"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157273",
     "CNFans_Official_Channel/157277",
     "CNFans_Official_Channel/157281",
     "CNFans_Official_Channel/157285",
-    "CNFans_Official_Channel/157288"
+    "CNFans_Official_Channel/157288",
+    "CNFans_Official_Channel/157289",
+    "CNFans_Official_Channel/157290",
+    "CNFans_Official_Channel/157293",
+    "CNFans_Official_Channel/157299",
+    "CNFans_Official_Channel/157303"
    ],
    "yupoo:steven-1989": [
     "yupoo:steven-1989:267098961",
@@ -43543,7 +43593,8 @@
     "yupoo:steven-1989:267661269",
     "yupoo:steven-1989:267661289",
     "yupoo:steven-1989:264357147",
-    "yupoo:steven-1989:267099093"
+    "yupoo:steven-1989:267099093",
+    "yupoo:steven-1989:267099710"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268623865",
@@ -43707,7 +43758,8 @@
     "yupoo:iyuebaby:268635317",
     "yupoo:iyuebaby:268635467",
     "yupoo:iyuebaby:268635683",
-    "yupoo:iyuebaby:268638187"
+    "yupoo:iyuebaby:268638187",
+    "yupoo:iyuebaby:268643361"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7547"
@@ -43720,7 +43772,19 @@
     "FashionRep/683606"
    ],
    "yupoo:premium888": [
-    "yupoo:premium888:268632882"
+    "yupoo:premium888:268632882",
+    "yupoo:premium888:268646468",
+    "yupoo:premium888:268646552",
+    "yupoo:premium888:268646618",
+    "yupoo:premium888:268646678",
+    "yupoo:premium888:268646738",
+    "yupoo:premium888:268646788",
+    "yupoo:premium888:268646836",
+    "yupoo:premium888:268646889",
+    "yupoo:premium888:268646948",
+    "yupoo:premium888:268647051",
+    "yupoo:premium888:268647111",
+    "yupoo:premium888:268647186"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5313",
@@ -43732,7 +43796,12 @@
     "Cnfansofficial/201974",
     "Cnfansofficial/201978",
     "Cnfansofficial/201982",
-    "Cnfansofficial/201986"
+    "Cnfansofficial/201986",
+    "Cnfansofficial/202002",
+    "Cnfansofficial/202006",
+    "Cnfansofficial/202010",
+    "Cnfansofficial/202014",
+    "Cnfansofficial/202018"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/249277",
@@ -43892,7 +43961,9 @@
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
     "yupoo:summer-original:268640394",
-    "yupoo:summer-original:268641111"
+    "yupoo:summer-original:268641111",
+    "yupoo:summer-original:268646152",
+    "yupoo:summer-original:268646717"
    ],
    "yupoo:baymaxcloth": [
     "yupoo:baymaxcloth:268640479",
@@ -43900,6 +43971,20 @@
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:258235841"
+   ],
+   "tg:costpricebuy": [
+    "COSTPRICEBUY/171620",
+    "COSTPRICEBUY/171623",
+    "COSTPRICEBUY/171627",
+    "COSTPRICEBUY/171631",
+    "COSTPRICEBUY/171634",
+    "COSTPRICEBUY/171638"
+   ],
+   "yupoo:elderlydogs": [
+    "yupoo:elderlydogs:268643373",
+    "yupoo:elderlydogs:268643401",
+    "yupoo:elderlydogs:268643405",
+    "yupoo:elderlydogs:268643643"
    ]
   },
   "sent": [
@@ -43939,7 +44024,10 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:costpricebuy",
+   "tg:usfans_oopbuy_litbuy",
+   "yupoo:elderlydogs"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
