@@ -2939,6 +2939,16 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172503",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2958,7 +2968,9 @@
   "item:weidian:7938540676": 1798558221.8145497,
   "txt:darticle articulo stone island si ralph lauren polo hoodie half zip sweatshirt|price10.01€": 1798558221.8145497,
   "item:weidian:7892291961": 1798558221.8145497,
-  "txt:repshub  repshub official store product stone island si ralph lauren polo hoodie half zip sweatshirt offer price 10 usfans link |repshubofficialstoreproductstoneislandsiralphlaurenpolohoodi": 1798558221.8145497
+  "txt:repshub  repshub official store product stone island si ralph lauren polo hoodie half zip sweatshirt offer price 10 usfans link |repshubofficialstoreproductstoneislandsiralphlaurenpolohoodi": 1798558221.8145497,
+  "item:weidian:7891406997": 1798559435.8896852,
+  "txt:repshub  repshub official store product ralph lauren tracksuit offer price 15 usfans link kakobuy link oopbuy link any trouble f|repshubofficialstoreproductralphlaurentracksuitofferprice15$": 1798559435.8896852
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -5401,6 +5413,8 @@
     "220926763",
     "268672718",
     "268680818",
+    "268680803",
+    "268680751",
     "268680684",
     "268680661",
     "268679411",
@@ -34183,6 +34197,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268704700",
+    "268704183",
     "268703681",
     "268698916",
     "268695999",
@@ -34204,8 +34220,6 @@
     "268572658",
     "268572250",
     "268571905",
-    "268571712",
-    "268571529",
     "190833797",
     "183049891",
     "183049563",
@@ -34266,6 +34280,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268571712",
+    "268571529",
     "268571372",
     "268571031",
     "268570571",
@@ -34462,9 +34478,7 @@
     "268193296",
     "268192764",
     "268192374",
-    "268191908",
-    "268191077",
-    "268190644"
+    "268191908"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43917,7 +43931,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 160,
+ "yupoo_cursor": 121,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -46265,7 +46279,24 @@
     "daubarfinds/195417",
     "daubarfinds/195422",
     "daubarfinds/195423",
-    "daubarfinds/195424"
+    "daubarfinds/195424",
+    "daubarfinds/195444",
+    "daubarfinds/195445",
+    "daubarfinds/195446",
+    "daubarfinds/195447",
+    "daubarfinds/195448",
+    "daubarfinds/195449",
+    "daubarfinds/195453",
+    "daubarfinds/195454",
+    "daubarfinds/195455",
+    "daubarfinds/195456",
+    "daubarfinds/195457",
+    "daubarfinds/195458",
+    "daubarfinds/195459",
+    "daubarfinds/195460",
+    "daubarfinds/195461",
+    "daubarfinds/195462",
+    "daubarfinds/195463"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/284",
@@ -46350,7 +46381,8 @@
     "allreplica/12533",
     "allreplica/12534",
     "allreplica/12535",
-    "allreplica/12536"
+    "allreplica/12536",
+    "allreplica/12537"
    ],
    "yupoo:huskyreps": [
     "yupoo:huskyreps:268677632",
@@ -46461,7 +46493,9 @@
    "yupoo:repsunofficial": [
     "yupoo:repsunofficial:268695999",
     "yupoo:repsunofficial:268698916",
-    "yupoo:repsunofficial:268703681"
+    "yupoo:repsunofficial:268703681",
+    "yupoo:repsunofficial:268704183",
+    "yupoo:repsunofficial:268704700"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/180088",
@@ -46669,7 +46703,8 @@
    "yupoo:huskyreps",
    "tg:enlaces_hacoo",
    "tg:cssbuyfinds",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:daubarfinds"
   ]
  }
 }
