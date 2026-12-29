@@ -2515,13 +2515,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7854718898": 1798542028.4449346,
-  "txt:repshub  repshub official store product lv goyard gucci ysl wallets card holders handbags travel bags 11 top quality offer price|repshubofficialstoreproductlvgoyardgucciyslwalletscardholder": 1798542028.4449346,
-  "txt:camiseta stussy estampada|camisetastussyestampadastussytee,camisetastussy,stussy,camis": 1798542028.4449346,
-  "item:weidian:7894453038": 1798542028.4449346,
-  "txt:repshub  repshub official store product moncler ralph lauren burberry canada goose down jacket vest cotton jacket coat offer pri|repshubofficialstoreproductmonclerralphlaurenburberrycanadag": 1798542028.4449346,
-  "item:weidian:7891428977": 1798542028.4449346,
-  "txt:repshub  repshub official store product ralph lauren sweater hoodie offer price 15 usfans link kakobuy link oopbuy link any trou|repshubofficialstoreproductralphlaurensweaterhoodieofferpric": 1798542028.4449346,
   "item:weidian:7564762576": 1798542620.8226585,
   "txt:articolo|price$8.68": 1798542620.8226585,
   "item:weidian:7872924559": 1798542620.8226585,
@@ -43440,7 +43433,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 188,
+ "yupoo_cursor": 38,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -44300,7 +44293,8 @@
     "ItaliaUniversal/534619",
     "ItaliaUniversal/534620",
     "ItaliaUniversal/534621",
-    "ItaliaUniversal/534622"
+    "ItaliaUniversal/534622",
+    "ItaliaUniversal/534623"
    ],
    "tg:repplug1": [
     "repplug1/889622",
@@ -44463,7 +44457,8 @@
     "hacoouk/221332",
     "hacoouk/221342",
     "hacoouk/221352",
-    "hacoouk/221362"
+    "hacoouk/221362",
+    "hacoouk/221372"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1817027",
@@ -44902,7 +44897,8 @@
     "haulvault/1485594",
     "haulvault/1485596",
     "haulvault/1485601",
-    "haulvault/1485604"
+    "haulvault/1485604",
+    "haulvault/1485609"
    ],
    "tg:pelefinds": [
     "pelefinds/4987",
@@ -45066,7 +45062,8 @@
     "enlaces_hacoo/39576",
     "enlaces_hacoo/39578",
     "enlaces_hacoo/39580",
-    "enlaces_hacoo/39582"
+    "enlaces_hacoo/39582",
+    "enlaces_hacoo/39584"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268639659",
@@ -45632,7 +45629,14 @@
     "usfansfindofficial/350817",
     "usfansfindofficial/350820",
     "usfansfindofficial/350823",
-    "usfansfindofficial/350826"
+    "usfansfindofficial/350826",
+    "usfansfindofficial/351056",
+    "usfansfindofficial/351059",
+    "usfansfindofficial/351062",
+    "usfansfindofficial/351065",
+    "usfansfindofficial/351068",
+    "usfansfindofficial/351071",
+    "usfansfindofficial/351074"
    ]
   },
   "sent": [
@@ -45756,7 +45760,8 @@
    "tg:cnfansfranca",
    "tg:alphafinds",
    "tg:cnfansofficial",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:italiauniversal"
   ]
  }
 }
