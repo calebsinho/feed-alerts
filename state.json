@@ -2549,6 +2549,16 @@
    "usd": 9.59,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyfindsw/820729",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2572,7 +2582,9 @@
   "txt:essentials 9|essentials9€16colores": 1798633821.440162,
   "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798634434.115702,
   "txt:estampado the north face|estampadothenorthfacetnfcamiseta,camisetatnf,camisetaestampa": 1798635016.2942727,
-  "txt:post sin texto|$9.59": 1798635639.8646438
+  "txt:post sin texto|$9.59": 1798635639.8646438,
+  "item:weidian:7811920815": 1798636217.6297345,
+  "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798636217.6297345
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -14234,10 +14246,6 @@
     "257143824",
     "257147137",
     "257144330",
-    "268814831",
-    "268814596",
-    "268814181",
-    "268813865",
     "268812956",
     "268812731",
     "268812464",
@@ -14257,6 +14265,10 @@
     "268799930",
     "268799554",
     "268799293",
+    "268798930",
+    "268798468",
+    "268798076",
+    "268797659",
     "262791865",
     "262691815",
     "262299678",
@@ -14299,10 +14311,10 @@
     "166250033",
     "166249897",
     "166249834",
-    "268798930",
-    "268798468",
-    "268798076",
-    "268797659",
+    "268814831",
+    "268814596",
+    "268814181",
+    "268813865",
     "268797461",
     "268797235",
     "268797038",
@@ -40364,6 +40376,7 @@
     "238561471",
     "182058538",
     "181580932",
+    "268503882",
     "267627997",
     "268503877",
     "268503891",
@@ -40383,7 +40396,6 @@
     "256353425",
     "256353947",
     "181457220",
-    "256298434",
     "268503905",
     "268503912",
     "268503923",
@@ -40399,6 +40411,7 @@
     "268504292",
     "268504269",
     "268504236",
+    "256298434",
     "256298596",
     "268505505",
     "268505497",
@@ -40463,7 +40476,6 @@
     "268504040",
     "268504029",
     "268504019",
-    "268503882",
     "268230032",
     "268230028",
     "268230023",
@@ -43989,7 +44001,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 58,
+ "yupoo_cursor": 19,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -44891,7 +44903,8 @@
     "hacoouk/221610",
     "hacoouk/221620",
     "hacoouk/221630",
-    "hacoouk/221640"
+    "hacoouk/221640",
+    "hacoouk/221650"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -45409,7 +45422,8 @@
     "pandabuysng/5343",
     "pandabuysng/5350",
     "pandabuysng/5355",
-    "pandabuysng/5360"
+    "pandabuysng/5360",
+    "pandabuysng/5364"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/738926",
@@ -45772,7 +45786,8 @@
     "enlaces_hacoo/39832",
     "enlaces_hacoo/39833",
     "enlaces_hacoo/39842",
-    "enlaces_hacoo/39843"
+    "enlaces_hacoo/39843",
+    "enlaces_hacoo/39850"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45806,7 +45821,8 @@
     "COSTPRICEBUY/171859",
     "COSTPRICEBUY/171862",
     "COSTPRICEBUY/171863",
-    "COSTPRICEBUY/171866"
+    "COSTPRICEBUY/171866",
+    "COSTPRICEBUY/171869"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267627997"
@@ -45949,7 +45965,8 @@
     "daubuyfinds/140206",
     "daubuyfinds/140215",
     "daubuyfinds/140222",
-    "daubuyfinds/140223"
+    "daubuyfinds/140223",
+    "daubuyfinds/140224"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -45961,7 +45978,8 @@
     "hipobuyfindsesp/113488",
     "hipobuyfindsesp/113489",
     "hipobuyfindsesp/113494",
-    "hipobuyfindsesp/113495"
+    "hipobuyfindsesp/113495",
+    "hipobuyfindsesp/113496"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46301,7 +46319,10 @@
     "usfansfindofficial/351377",
     "usfansfindofficial/351380",
     "usfansfindofficial/351383",
-    "usfansfindofficial/351386"
+    "usfansfindofficial/351386",
+    "usfansfindofficial/351389",
+    "usfansfindofficial/351392",
+    "usfansfindofficial/351395"
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:268809097"
@@ -46446,7 +46467,9 @@
    "tg:allchinabuyfinds",
    "tg:usfans",
    "tg:hacoo_findss",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:costpricebuy",
+   "tg:enlaces_hacoo"
   ]
  }
 }
