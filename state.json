@@ -3459,6 +3459,26 @@
    "usd": 7.46,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/402337",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.82,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/752481",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.6,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3466,7 +3486,9 @@
  "paused": false,
  "recent": {
   "txt:universal top find|price12.70$": 1798662623.058731,
-  "txt:gymshark camiseta manga corta|gymsharkcamisetamangacortadesde7€9opcioneshastatalla2xl": 1798662623.058731
+  "txt:gymshark camiseta manga corta|gymsharkcamisetamangacortadesde7€9opcioneshastatalla2xl": 1798662623.058731,
+  "txt:universal top find|price8.82$": 1798665617.228821,
+  "txt:universal top find|price15.60$": 1798665617.228821
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -9019,10 +9041,6 @@
     "268791694",
     "268791672",
     "268791653",
-    "268791636",
-    "268791626",
-    "268791618",
-    "268791614",
     "268791605",
     "268791603",
     "268791566",
@@ -9031,6 +9049,10 @@
     "268791539",
     "268791532",
     "268791518",
+    "268791496",
+    "268791475",
+    "268791467",
+    "268791460",
     "268791387",
     "268791382",
     "268791376",
@@ -9077,6 +9099,10 @@
     "265509531",
     "265509528",
     "265509525",
+    "268791636",
+    "268791626",
+    "268791618",
+    "268791614",
     "262686027",
     "262686015",
     "262685730",
@@ -9190,10 +9216,6 @@
     "260637705",
     "260175612",
     "259244520",
-    "268791496",
-    "268791475",
-    "268791467",
-    "268791460",
     "268791439",
     "268791433",
     "268791411",
@@ -44942,7 +44964,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 70,
+ "yupoo_cursor": 31,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
