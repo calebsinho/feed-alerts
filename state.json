@@ -2219,16 +2219,52 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ami / DENIM TEARS / Dior / Stone Island / Suvene / Essentials / Acne Studios / Lacoste / Sp5der / Supreme / Burberry / Ralph Lauren Hoodie Collection ",
+   "link": "https://t.me/hoobuy_find/385138",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci/LV/Dior/Hermes/Wallets & Belts",
+   "link": "https://t.me/hoobuy_find/385141",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ASICS",
+   "link": "https://t.me/generalfind/234850",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.5,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "NIKE Nocta& Syna World x Nike& Polo Ralph Lauren& Essentials 1977& Angel Palm& CELINE Philip plein Hoodie& DENIM TEARS& Hellstar Tracksuits& Corteiz  ",
+   "link": "https://t.me/allchinabuyfinds/261003",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.5,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7530292236": 1798624829.6579375,
-  "txt:35 290cny nigo collaboration hoodie blue print item id 1000223|€35290cnynigocollaborationhoodieblueprintitemid1000223discou": 1798624829.6579375,
-  "txt:250cny double sided fleece polo item id 111267|250cnydoublesidedfleecepoloitemid111267discountedstock": 1798624829.6579375,
-  "txt:250cny double sided fleece polo item id 111268|250cnydoublesidedfleecepoloitemid111268discountedstock": 1798624829.6579375,
   "item:weidian:7811919820": 1798625418.0377226,
   "txt:ess essentials corteiz ua under armour nike moncler prada synaword miami cb cole buxton chrome hearts t shirt tee shorts suit 40 styles|essessentialscorteizuaunderarmournikemonclerpradasynawordmia": 1798625418.0377226,
   "item:weidian:7838987296": 1798625418.0377226,
@@ -2290,7 +2326,15 @@
   "item:weidian:7528316311": 1798627819.528252,
   "txt:dior sweater|price16.91$": 1798627819.528252,
   "item:weidian:7933590734": 1798627819.528252,
-  "txt:louis vuitton dior gucci burberry wallet|price$12": 1798627819.528252
+  "txt:louis vuitton dior gucci burberry wallet|price$12": 1798627819.528252,
+  "item:weidian:7869442501": 1798629015.9283864,
+  "txt:ami denim tears dior stone island suvene essentials acne studios lacoste sp5der supreme burberry ralph lauren hoodie collection|price16.88$": 1798629015.9283864,
+  "item:weidian:7913289653": 1798629015.9283864,
+  "txt:gucci lv dior hermes wallets belts|price7.15$": 1798629015.9283864,
+  "item:weidian:7841472364": 1798629015.9283864,
+  "txt:asics  article asics gel nyc dior b22 b30 b25 prada shoes off white be right back nike x nocta hot stepshoes price 13 5 weidia|price13.5$": 1798629015.9283864,
+  "item:weidian:7899490085": 1798629015.9283864,
+  "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz|price12.5$": 1798629015.9283864
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -3190,6 +3234,11 @@
     "239067494",
     "239551072",
     "70664935",
+    "268805646",
+    "268805262",
+    "268804901",
+    "268804539",
+    "268804003",
     "268803868",
     "268803690",
     "268803064",
@@ -3481,12 +3530,7 @@
     "260781218",
     "268364970",
     "268364376",
-    "260781036",
-    "260780895",
-    "260780762",
-    "260780598",
-    "260780468",
-    "263650453"
+    "260781036"
    ],
    "init": true,
    "cats_done": [
@@ -22956,6 +23000,7 @@
     "264508760",
     "265497255",
     "265497275",
+    "268803405",
     "268694689",
     "268174017",
     "265615762",
@@ -43677,8 +43722,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 216,
- "tandas": {},
+ "yupoo_cursor": 177,
+ "tandas": {
+  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
+   {
+    "start": 1798629015.9283864,
+    "first": "1977",
+    "lo": 1977,
+    "hi": 1977,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -44570,7 +44625,8 @@
     "hacoouk/221570",
     "hacoouk/221580",
     "hacoouk/221590",
-    "hacoouk/221600"
+    "hacoouk/221600",
+    "hacoouk/221610"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -45058,7 +45114,8 @@
    "tg:pandabuysng": [
     "pandabuysng/5337",
     "pandabuysng/5343",
-    "pandabuysng/5350"
+    "pandabuysng/5350",
+    "pandabuysng/5355"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/738926",
@@ -45222,7 +45279,13 @@
     "Universalfind/832305",
     "Universalfind/832306",
     "Universalfind/832310",
-    "Universalfind/832314"
+    "Universalfind/832314",
+    "Universalfind/832409",
+    "Universalfind/832413",
+    "Universalfind/832416",
+    "Universalfind/832420",
+    "Universalfind/832423",
+    "Universalfind/832426"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/385081",
@@ -45244,7 +45307,13 @@
     "hoobuy_find/385097",
     "hoobuy_find/385098",
     "hoobuy_find/385099",
-    "hoobuy_find/385100"
+    "hoobuy_find/385100",
+    "hoobuy_find/385138",
+    "hoobuy_find/385139",
+    "hoobuy_find/385140",
+    "hoobuy_find/385141",
+    "hoobuy_find/385142",
+    "hoobuy_find/385143"
    ],
    "tg:generalfind": [
     "generalfind/234825",
@@ -45266,7 +45335,13 @@
     "generalfind/234841",
     "generalfind/234842",
     "generalfind/234843",
-    "generalfind/234844"
+    "generalfind/234844",
+    "generalfind/234850",
+    "generalfind/234851",
+    "generalfind/234852",
+    "generalfind/234853",
+    "generalfind/234854",
+    "generalfind/234855"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/260966",
@@ -45288,7 +45363,13 @@
     "allchinabuyfinds/260982",
     "allchinabuyfinds/260983",
     "allchinabuyfinds/260984",
-    "allchinabuyfinds/260985"
+    "allchinabuyfinds/260985",
+    "allchinabuyfinds/261001",
+    "allchinabuyfinds/261002",
+    "allchinabuyfinds/261003",
+    "allchinabuyfinds/261004",
+    "allchinabuyfinds/261005",
+    "allchinabuyfinds/261006"
    ],
    "yupoo:akdingji": [
     "yupoo:akdingji:268463589",
@@ -45519,14 +45600,16 @@
     "daubuyfinds/140192",
     "daubuyfinds/140193",
     "daubuyfinds/140199",
-    "daubuyfinds/140200"
+    "daubuyfinds/140200",
+    "daubuyfinds/140205"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
     "hipobuyfindsesp/113460",
     "hipobuyfindsesp/113469",
     "hipobuyfindsesp/113470",
-    "hipobuyfindsesp/113474"
+    "hipobuyfindsesp/113474",
+    "hipobuyfindsesp/113482"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -45583,7 +45666,14 @@
     "pandaxhoobuy/264662",
     "pandaxhoobuy/264663",
     "pandaxhoobuy/264664",
-    "pandaxhoobuy/264665"
+    "pandaxhoobuy/264665",
+    "pandaxhoobuy/264666",
+    "pandaxhoobuy/264667",
+    "pandaxhoobuy/264668",
+    "pandaxhoobuy/264669",
+    "pandaxhoobuy/264670",
+    "pandaxhoobuy/264671",
+    "pandaxhoobuy/264672"
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/8173"
@@ -45788,6 +45878,9 @@
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:268802981"
+   ],
+   "yupoo:gxmade": [
+    "yupoo:gxmade:268803405"
    ]
   },
   "sent": [
@@ -45903,7 +45996,11 @@
    "yupoo:tianjin-no1",
    "tg:cnfansofficial",
    "yupoo:eliterep",
-   "tg:hacooi"
+   "tg:hacooi",
+   "tg:pandaxhoobuy",
+   "tg:hoobuy_find",
+   "tg:generalfind",
+   "tg:allchinabuyfinds"
   ]
  }
 }
