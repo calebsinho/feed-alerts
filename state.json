@@ -2739,6 +2739,86 @@
    "usd": 9.71,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Estampado Stussy Verano",
+   "link": "https://t.me/hacoofam/3906",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.02,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Pulsera Titanio Acero",
+   "link": "https://t.me/hacoofam/3910",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.86,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Louis Vuitton",
+   "link": "https://t.me/CnFansFindsForYouu/86988",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.91,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Tracksuit Hoodie Pants",
+   "link": "https://t.me/CnFansFindsForYouu/86996",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.85,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Beanie",
+   "link": "https://t.me/CnFansFindsForYouu/86997",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.56,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry/Gucci/Fendi/Louis Vuitton Belt",
+   "link": "https://t.me/CnFansFindsForYouu/87002",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RIMOWA CH Chrome Hearts Dior ST Stone Island iphone 13 14 15 16 17 pro max promax Phone Case mobile phone shell",
+   "link": "https://t.me/smilingggg_Face/324252",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "17-20Y 盲盒 Blind Box Earbuds 耳机",
+   "link": "https://yolo66.x.yupoo.com/albums/268823254?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2757,7 +2837,15 @@
   "item:weidian:7731228250": 1798641043.664074,
   "txt:articolo|price$8.04": 1798641043.664074,
   "item:weidian:7282139739": 1798641043.664074,
-  "txt:articolo|price$9.71": 1798641043.664074
+  "txt:articolo|price$9.71": 1798641043.664074,
+  "txt:estampado stussy verano|estampadostussyveranocamisetastussy,stussytshirt,stussyveran": 1798642823.4941063,
+  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,pulseraoro,corteizjoya": 1798642823.4941063,
+  "txt:louis vuitton|precio9.3€": 1798642823.4941063,
+  "txt:ralph lauren tracksuit hoodie pants|precio9.25€": 1798642823.4941063,
+  "txt:ralph lauren beanie|precio6.16€": 1798642823.4941063,
+  "txt:burberry gucci fendi louis vuitton belt|precio9.94€": 1798642823.4941063,
+  "txt:rimowa ch chrome hearts dior st stone island iphone 13 14 15 16 17 pro max promax phone case mobile phone shell|price$0.88": 1798642823.4941063,
+  "txt:17 20y 盲盒 blind box earbuds 耳机|1720yblindboxearbudsfactoryspecialofferpromotion": 1798642823.4941063
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -5411,6 +5499,7 @@
     "224887008",
     "224886945",
     "224886942",
+    "268748330",
     "268589131",
     "268589112",
     "268589091",
@@ -5529,7 +5618,6 @@
     "268454344",
     "268454327",
     "268454208",
-    "268748330",
     "265376613",
     "268454199",
     "268454189",
@@ -6882,6 +6970,12 @@
    ],
    "cats_at": 1798626647.0778618,
    "seen": [
+    "268730908",
+    "268730885",
+    "268730862",
+    "268730844",
+    "268730104",
+    "268730079",
     "268590620",
     "268590397",
     "268589609",
@@ -7002,12 +7096,6 @@
     "266709322",
     "266709274",
     "266709245",
-    "268730908",
-    "268730885",
-    "268730862",
-    "268730844",
-    "268730104",
-    "268730079",
     "267075308",
     "267075204",
     "266709200",
@@ -11836,6 +11924,7 @@
    ],
    "cats_at": 1798568031.371472,
    "seen": [
+    "268783400",
     "267888886",
     "267769963",
     "267723432",
@@ -11968,7 +12057,6 @@
     "241201147",
     "241211775",
     "253104856",
-    "268783400",
     "267766283",
     "265091075",
     "267746881",
@@ -31447,11 +31535,6 @@
     "234128341",
     "224796251",
     "224796217",
-    "268822400",
-    "268822189",
-    "268822050",
-    "268821880",
-    "268821437",
     "268533032",
     "268477350",
     "267540395",
@@ -31572,6 +31655,11 @@
     "267049516",
     "266875298",
     "266755589",
+    "268822400",
+    "268822189",
+    "268822050",
+    "268821880",
+    "268821437",
     "266752318",
     "266748404",
     "267501474",
@@ -34329,6 +34417,8 @@
     "255100254",
     "250626912",
     "247758200",
+    "262229109",
+    "268364500",
     "267935264",
     "267652018",
     "266717496",
@@ -34350,8 +34440,6 @@
     "259154812",
     "225218441",
     "224070899",
-    "223653102",
-    "217350393",
     "247581878",
     "245484135",
     "231552250",
@@ -34360,6 +34448,8 @@
     "185893796",
     "185893659",
     "185891955",
+    "268767068",
+    "268754948",
     "262012859",
     "259852175",
     "256280534",
@@ -34381,8 +34471,6 @@
     "220044038",
     "219331755",
     "217621196",
-    "217229990",
-    "216795453",
     "225657873",
     "222198664",
     "222197611",
@@ -34395,10 +34483,10 @@
     "214936134",
     "214936024",
     "214935058",
-    "262229109",
-    "268364500",
-    "268767068",
-    "268754948",
+    "223653102",
+    "217350393",
+    "217229990",
+    "216795453",
     "211640977",
     "201725874",
     "214937356"
@@ -34436,6 +34524,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268823556",
     "268822915",
     "268822483",
     "268822337",
@@ -34458,7 +34547,6 @@
     "268717904",
     "268716820",
     "268716708",
-    "268716601",
     "190833797",
     "183049891",
     "183049563",
@@ -34519,6 +34607,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268716601",
     "268716561",
     "268713618",
     "268713183",
@@ -34716,8 +34805,7 @@
     "268318932",
     "268318506",
     "268318197",
-    "268317830",
-    "268315398"
+    "268317830"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -37407,8 +37495,6 @@
    ],
    "cats_at": 1798567258.848282,
    "seen": [
-    "268821697",
-    "268820483",
     "268819797",
     "268677893",
     "268029251",
@@ -37527,6 +37613,8 @@
     "220893328",
     "220635198",
     "220434950",
+    "220394929",
+    "220290155",
     "245016625",
     "247152266",
     "216211527",
@@ -37546,6 +37634,8 @@
     "198638174",
     "166848328",
     "134623626",
+    "268821697",
+    "268820483",
     "268800847",
     "268800842",
     "268800834",
@@ -37592,8 +37682,6 @@
     "266599261",
     "266597400",
     "266502619",
-    "220394929",
-    "220290155",
     "219583976",
     "268358131",
     "268281292",
@@ -41690,6 +41778,7 @@
    ],
    "cats_at": 1798569042.0886333,
    "seen": [
+    "268823254",
     "268788468",
     "268788163",
     "268782905",
@@ -41809,7 +41898,6 @@
     "259078837",
     "259078781",
     "259078746",
-    "259078670",
     "266972260",
     "266972164",
     "266971995",
@@ -41851,6 +41939,7 @@
     "185101939",
     "185101879",
     "185043085",
+    "259078670",
     "259078597",
     "259078551",
     "259078502",
@@ -44201,7 +44290,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 130,
+ "yupoo_cursor": 68,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -45243,7 +45332,8 @@
     "hypeallie/781966",
     "hypeallie/781974",
     "hypeallie/781976",
-    "hypeallie/781980"
+    "hypeallie/781980",
+    "hypeallie/781985"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347298",
@@ -45353,7 +45443,15 @@
     "globalfind/620027",
     "globalfind/620033",
     "globalfind/620036",
-    "globalfind/620037"
+    "globalfind/620037",
+    "globalfind/620091",
+    "globalfind/620099",
+    "globalfind/620100",
+    "globalfind/620102",
+    "globalfind/620105",
+    "globalfind/620106",
+    "globalfind/620109",
+    "globalfind/620113"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268767288"
@@ -46096,7 +46194,8 @@
    "yupoo:yolo66": [
     "yupoo:yolo66:268782905",
     "yupoo:yolo66:268788163",
-    "yupoo:yolo66:268788468"
+    "yupoo:yolo66:268788468",
+    "yupoo:yolo66:268823254"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:268783921",
@@ -46700,7 +46799,8 @@
     "yupoo:repsunofficial:268822096",
     "yupoo:repsunofficial:268822337",
     "yupoo:repsunofficial:268822483",
-    "yupoo:repsunofficial:268822915"
+    "yupoo:repsunofficial:268822915",
+    "yupoo:repsunofficial:268823556"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34648",
@@ -46713,6 +46813,26 @@
     "yupoo:elderlydogs:268792869",
     "yupoo:elderlydogs:268792919",
     "yupoo:elderlydogs:268797349"
+   ],
+   "tg:repreviews0": [
+    "repreviews0/108914",
+    "repreviews0/108915",
+    "repreviews0/108916",
+    "repreviews0/108917",
+    "repreviews0/108918",
+    "repreviews0/108919",
+    "repreviews0/108920",
+    "repreviews0/108921",
+    "repreviews0/108922",
+    "repreviews0/108923",
+    "repreviews0/108924",
+    "repreviews0/108925",
+    "repreviews0/108926",
+    "repreviews0/108927",
+    "repreviews0/108928"
+   ],
+   "tg:smilingggg_face": [
+    "smilingggg_Face/324252"
    ]
   },
   "sent": [
@@ -46774,7 +46894,8 @@
    "tg:usfansfindofficial",
    "tg:cnfans_official_channel",
    "tg:hoobuy_links",
-   "yupoo:hcxb"
+   "yupoo:hcxb",
+   "tg:smilingggg_face"
   ],
   "blocked": [
    "yupoo:copy-brand",
@@ -46848,7 +46969,8 @@
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
    "tg:haulvault",
-   "tg:universalfind"
+   "tg:universalfind",
+   "tg:globalfind"
   ]
  }
 }
