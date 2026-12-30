@@ -69,6 +69,56 @@
    "usd": 3.69,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Amiri T-shirt",
+   "link": "https://t.me/cnbuyvip/718991",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.67,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Emporio Armani EA7 Hoodie and Joggers Set Gold Logo White [35 styles]",
+   "link": "https://t.me/cnbuyfinds/1336908",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.92,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "𝐐𝐂𝐃𝐀𝐓𝐀𝐁𝐀𝐒𝐄",
+   "link": "https://t.me/kakobuy/123101",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.2,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "𝐐𝐂𝐃𝐀𝐓𝐀𝐁𝐀𝐒𝐄",
+   "link": "https://t.me/kakobuy/123108",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Dior Curb Chain Necklace CD Logo [40 styles]",
+   "link": "https://t.me/cnbuyfinds/1336912",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.93,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -84,7 +134,15 @@
   "item:weidian:7473261422": 1798599626.6187847,
   "txt:stone island zip hoodie|price¥99$13.75": 1798599626.6187847,
   "item:weidian:7821748627": 1798599626.6187847,
-  "txt:spider man keychains|price$3.69": 1798599626.6187847
+  "txt:spider man keychains|price$3.69": 1798599626.6187847,
+  "item:weidian:7472707898": 1798600220.5756257,
+  "txt:amiri t shirt|price¥98$13.61": 1798600220.5756257,
+  "item:weidian:7629772639": 1798600220.5756257,
+  "txt:emporio armani ea7 hoodie and joggers set gold logo white 35 styles|price¥93$13.92": 1798600220.5756257,
+  "txt:  product phone case price 3 2 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price3.2$": 1798600220.5756257,
+  "txt:  product airpods 2 price 9 25 usfans link opular oopbuy link hipobuy link kakobuy link litbuy link |price9.25$": 1798600220.5756257,
+  "item:weidian:7711091811": 1798600220.5756257,
+  "txt:dior curb chain necklace cd logo 40 styles|price¥6.20$0.93": 1798600220.5756257
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -31512,29 +31570,29 @@
     "166143191",
     "166142727",
     "166237495",
-    "268574976",
-    "268574901",
-    "268574789",
-    "268574741",
-    "268574691",
-    "268574639",
-    "268574562",
-    "268574466",
-    "268574364",
-    "268573965",
-    "268573883",
-    "268573815",
-    "268573733",
-    "268573530",
-    "268573188",
-    "268572658",
-    "268572250",
-    "268571905",
-    "268571712",
-    "268571529",
-    "268571372",
-    "268571031",
-    "268570571",
+    "268720685",
+    "268720485",
+    "268720199",
+    "268720017",
+    "268719851",
+    "268719736",
+    "268719597",
+    "268719447",
+    "268719322",
+    "268719159",
+    "268719005",
+    "268718798",
+    "268718533",
+    "268718378",
+    "268718185",
+    "268717904",
+    "268716820",
+    "268716708",
+    "268716601",
+    "268716561",
+    "268713618",
+    "268713183",
+    "268712655",
     "190833797",
     "183049891",
     "183049563",
@@ -31595,29 +31653,29 @@
     "267484918",
     "267484904",
     "267484902",
-    "268720685",
-    "268720485",
-    "268720199",
-    "268720017",
-    "268719851",
-    "268719736",
-    "268719597",
-    "268719447",
-    "268719322",
-    "268719159",
-    "268719005",
-    "268718798",
-    "268718533",
-    "268718378",
-    "268718185",
-    "268717904",
-    "268716820",
-    "268716708",
-    "268716601",
-    "268716561",
-    "268713618",
-    "268713183",
-    "268712655",
+    "268574976",
+    "268574901",
+    "268574789",
+    "268574741",
+    "268574691",
+    "268574639",
+    "268574562",
+    "268574466",
+    "268574364",
+    "268573965",
+    "268573883",
+    "268573815",
+    "268573733",
+    "268573530",
+    "268573188",
+    "268572658",
+    "268572250",
+    "268571905",
+    "268571712",
+    "268571529",
+    "268571372",
+    "268571031",
+    "268570571",
     "268712526",
     "268712324",
     "268712142",
@@ -41256,36 +41314,131 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 94,
+ "yupoo_cursor": 55,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
   "src": {
    "tg:sgtopluxury": [
-    "SGtopluxury/838396"
+    "SGtopluxury/838396",
+    "SGtopluxury/838399"
    ],
    "tg:repcn": [
-    "RepCN/296218"
+    "RepCN/296218",
+    "RepCN/296220"
    ],
    "tg:joyagoobuy": [
-    "joyagoobuy/512235"
+    "joyagoobuy/512235",
+    "joyagoobuy/512238"
    ],
    "tg:cnfans_hoobuy_find": [
-    "CNfans_Hoobuy_Find/739033"
+    "CNfans_Hoobuy_Find/739033",
+    "CNfans_Hoobuy_Find/739037"
    ],
    "tg:dr_stone_480pp1": [
-    "Dr_Stone_480pp1/658132"
+    "Dr_Stone_480pp1/658132",
+    "Dr_Stone_480pp1/658136"
    ],
    "tg:cnfansvi": [
-    "cnfansvi/465263"
+    "cnfansvi/465263",
+    "cnfansvi/465267",
+    "cnfansvi/465270"
    ],
    "tg:cnfansbuyvip": [
-    "cnfansbuyvip/619615"
+    "cnfansbuyvip/619615",
+    "cnfansbuyvip/619621"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/423978",
+    "Cncnfansnet/423981"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1336901",
+    "cnbuyfinds/1336903",
+    "cnbuyfinds/1336908",
+    "cnbuyfinds/1336912"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/318321",
+    "oopbuy/318323"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/718987",
+    "cnbuyvip/718991",
+    "cnbuyvip/718995"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/482076",
+    "cnfansbuyfinds/482080"
+   ],
+   "tg:oopbuysheets": [
+    "oopbuysheets/357571"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/895688",
+    "yupoochinabuy/895692",
+    "yupoochinabuy/895696"
+   ],
+   "tg:cnbuysheets": [
+    "cnbuysheets/841937",
+    "cnbuysheets/841941",
+    "cnbuysheets/841945"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/724930",
+    "obraz_gentleman/724934"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/258056",
+    "hoobuy/258058"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/490649",
+    "dress_and_more/490651"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/385482",
+    "oopbuy_official/385486"
+   ],
+   "tg:zhenskiy_vybor_stil": [
+    "zhenskiy_vybor_stil/332504",
+    "zhenskiy_vybor_stil/332505"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/608792",
+    "fashionrepfind/608796"
+   ],
+   "tg:pandabuyvip": [
+    "pandabuyvip/428370"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/644653",
+    "Fashionrepsfind/644657"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/446206",
+    "CNfanskakobuyFind/446209"
+   ],
+   "tg:cnw2c": [
+    "cnw2c/2332293",
+    "cnw2c/2332302",
+    "cnw2c/2332311"
+   ],
+   "tg:kakobuy": [
+    "kakobuy/123101",
+    "kakobuy/123105",
+    "kakobuy/123108",
+    "kakobuy/123112"
+   ],
+   "tg:kakobuy_officials": [
+    "kakobuy_officials/329159"
    ]
   },
   "sent": [
    "tg:cnbuyvip",
-   "tg:yupoochinabuy"
+   "tg:yupoochinabuy",
+   "tg:cnbuyfinds",
+   "tg:kakobuy"
   ]
  }
 }
