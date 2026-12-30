@@ -3619,6 +3619,16 @@
    "usd": 8.34,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Pulsera Van Cleef",
+   "link": "https://t.me/hacoofam/3914",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.57,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3638,7 +3648,8 @@
   "txt:bullfinds|price6€": 1798669821.0373013,
   "txt:deepfinds|price10.00€": 1798669821.0373013,
   "txt:deepfinds|price20.00€": 1798669821.0373013,
-  "txt:deepfinds|price7.83€": 1798669821.0373013
+  "txt:deepfinds|price7.83€": 1798669821.0373013,
+  "txt:chic pulsera van cleef|chicpulseravancleefpulseravancleef,vancleefjoyas,pulseradiam": 1798671621.6294188
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -45114,7 +45125,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 119,
+ "yupoo_cursor": 80,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
