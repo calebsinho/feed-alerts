@@ -2539,30 +2539,22 @@
    "usd": 10.14,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "(post sin texto)",
+   "link": "https://t.me/kakobuyfinds/6911",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:lego flores muchas diferentes|legofloresmuchasdiferentes3€enlacedirectoregistratedesdeeste": 1798631421.0867937,
-  "txt:cinturon lv|cinturonlv7€enlacedirectoregistratedesdeesteenlaceyobten500€": 1798631421.0867937,
-  "txt:estampado stussy verano|estampadostussyveranocamisetastussy,stussytshirt,stussyveran": 1798632027.8797116,
-  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,pulseraoro,corteizjoya": 1798632027.8797116,
-  "txt:louis vuitton|precio9.3€": 1798632027.8797116,
-  "txt:ralph lauren tracksuit hoodie pants|precio9.25€": 1798632027.8797116,
-  "txt:ralph lauren beanie|precio6.16€": 1798632027.8797116,
-  "txt:burberry gucci fendi louis vuitton belt|precio9.94€": 1798632027.8797116,
-  "item:weidian:7545969070": 1798632027.8797116,
-  "txt:balenciaga belt 50 off|price5.88$": 1798632027.8797116,
-  "item:weidian:7460849860": 1798632027.8797116,
-  "txt:pandora necklace|price5.38$": 1798632027.8797116,
-  "item:weidian:7554807467": 1798632027.8797116,
-  "txt:louis vuitton bag|price$14.79": 1798632027.8797116,
-  "item:weidian:7949847124": 1798632027.8797116,
-  "txt:169cny letter embossed crewneck sweater item id 113974|169cnyletterembossedcrewnecksweateritemid113974discountedsto": 1798632027.8797116,
-  "item:weidian:7949756792": 1798632027.8797116,
-  "txt:229cny xiaohua padded jacket black item id 113973|229cnyxiaohuapaddedjacketblackitemid113973discountedstock": 1798632027.8797116,
   "item:weidian:7807679618": 1798632618.830923,
   "txt:repshub  repshub official store product goyard lv wallet goyard travel bag offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproductgoyardlvwalletgoyardtravelbagoffe": 1798632618.830923,
   "item:weidian:7549208611": 1798632618.830923,
@@ -2579,7 +2571,8 @@
   "txt:zalerxfinds|price11.94€": 1798633219.1764588,
   "txt:essentials 9|essentials9€16colores": 1798633821.440162,
   "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798634434.115702,
-  "txt:estampado the north face|estampadothenorthfacetnfcamiseta,camisetatnf,camisetaestampa": 1798635016.2942727
+  "txt:estampado the north face|estampadothenorthfacetnfcamiseta,camisetatnf,camisetaestampa": 1798635016.2942727,
+  "txt:post sin texto|$9.59": 1798635639.8646438
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -43996,7 +43989,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 161,
+ "yupoo_cursor": 58,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -45185,7 +45178,8 @@
    ],
    "tg:brand_copies_replicas_repliki": [
     "brand_copies_replicas_repliki/8352",
-    "brand_copies_replicas_repliki/8355"
+    "brand_copies_replicas_repliki/8355",
+    "brand_copies_replicas_repliki/8356"
    ],
    "tg:w2cfinds": [
     "w2cFinds/943231",
@@ -45777,7 +45771,8 @@
     "enlaces_hacoo/39826",
     "enlaces_hacoo/39832",
     "enlaces_hacoo/39833",
-    "enlaces_hacoo/39842"
+    "enlaces_hacoo/39842",
+    "enlaces_hacoo/39843"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -46320,6 +46315,10 @@
     "hoobuy_links/175190",
     "hoobuy_links/175191",
     "hoobuy_links/175192"
+   ],
+   "tg:kakobuyfinds": [
+    "kakobuyfinds/6911",
+    "kakobuyfinds/6915"
    ]
   },
   "sent": [
