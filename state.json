@@ -1689,6 +1689,36 @@
    "usd": null,
    "wish": true,
    "real": true
+  },
+  {
+   "title": "Moncler Maglione Tricot, cárdigan de plumón con capucha, chaleco Barant, chaleco Ghany, C.P. Company, Parajumpers (PJS), abrigo Dior Oblique, chaqueta",
+   "link": "https://t.me/AlphaFinds/447125",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.2,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna World x Nike / Nike NOCTA / Polo Ralph Lauren / Syna World / Essentials 1977 / Angel Palm / CELINE / Philipp Plein / DENIM TEARS / Hellstar / Cor",
+   "link": "https://t.me/AlphaFinds/447127",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.43,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chaqueta cortavientos con capucha Gore-Tex de la selección brasileña de Nike",
+   "link": "https://t.me/AlphaFinds/447129",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.13,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1746,7 +1776,13 @@
   "txt:moncler louis vuitton st stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami|price$8.63": 1798622418.5766716,
   "item:weidian:7937348406": 1798622418.5766716,
   "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798622418.5766716,
-  "txt:27 28 psg third away kit s 4xl cheap football jersey wholesale yupoo|2728psgthirdawaykits4xlcheapfootballjerseywholesaleyupoo": 1798622418.5766716
+  "txt:27 28 psg third away kit s 4xl cheap football jersey wholesale yupoo|2728psgthirdawaykits4xlcheapfootballjerseywholesaleyupoo": 1798622418.5766716,
+  "item:weidian:7937666113": 1798622933.3310802,
+  "txt:moncler maglione tricot cardigan de plumon con capucha chaleco barant chaleco ghany c p company parajumpers pjs abrigo dior oblique chaqueta|price$21.2": 1798622933.3310802,
+  "item:weidian:7937707951": 1798622933.3310802,
+  "txt:syna world x nike nike nocta polo ralph lauren syna world essentials 1977 angel palm celine philipp plein denim tears hellstar cor|price$14.43": 1798622933.3310802,
+  "item:weidian:7940795900": 1798622933.3310802,
+  "txt:chaqueta cortavientos con capucha gore tex de la seleccion brasilena de nike|price$9.13": 1798622933.3310802
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -2646,6 +2682,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "268792936",
+    "268791531",
     "268790392",
     "268789973",
     "268789687",
@@ -7269,29 +7307,29 @@
     "249059484",
     "81533869",
     "86381703",
-    "268791496",
-    "268791475",
-    "268791467",
-    "268791460",
-    "268791439",
-    "268791433",
-    "268791411",
-    "268791387",
-    "268791382",
-    "268791376",
-    "268791364",
-    "268791320",
-    "268791317",
-    "268791296",
-    "268791286",
-    "268791276",
-    "268791271",
-    "268791265",
-    "268791240",
-    "268791232",
-    "268791226",
-    "268791217",
-    "268791213",
+    "268791817",
+    "268791806",
+    "268791777",
+    "268791735",
+    "268791722",
+    "268791715",
+    "268791709",
+    "268791699",
+    "268791694",
+    "268791672",
+    "268791653",
+    "268791636",
+    "268791626",
+    "268791618",
+    "268791614",
+    "268791605",
+    "268791603",
+    "268791566",
+    "268791553",
+    "268791547",
+    "268791539",
+    "268791532",
+    "268791518",
     "268520701",
     "268520724",
     "268520717",
@@ -7338,6 +7376,29 @@
     "260637705",
     "260175612",
     "259244520",
+    "268791496",
+    "268791475",
+    "268791467",
+    "268791460",
+    "268791439",
+    "268791433",
+    "268791411",
+    "268791387",
+    "268791382",
+    "268791376",
+    "268791364",
+    "268791320",
+    "268791317",
+    "268791296",
+    "268791286",
+    "268791276",
+    "268791271",
+    "268791265",
+    "268791240",
+    "268791232",
+    "268791226",
+    "268791217",
+    "268791213",
     "268672141",
     "268670289",
     "268670280",
@@ -7519,30 +7580,7 @@
     "268301654",
     "268301646",
     "268301639",
-    "268301632",
-    "268301628",
-    "267397280",
-    "266253633",
-    "266253625",
-    "266253620",
-    "266253612",
-    "266253607",
-    "265969384",
-    "256831352",
-    "256646939",
-    "256277875",
-    "255828986",
-    "255935364",
-    "255650990",
-    "255470623",
-    "268388349",
-    "268388300",
-    "268388283",
-    "268388280",
-    "268388273",
-    "268388257",
-    "268388250",
-    "268388245"
+    "268301632"
    ],
    "init": true,
    "cats_done": [
@@ -13381,6 +13419,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "268792766",
+    "268792479",
+    "268792304",
+    "268791953",
     "268791339",
     "268790927",
     "268790692",
@@ -13400,10 +13442,6 @@
     "268785823",
     "268785530",
     "268785227",
-    "268783976",
-    "268783668",
-    "268783261",
-    "268782749",
     "262791865",
     "262691815",
     "262299678",
@@ -13446,6 +13484,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "268783976",
+    "268783668",
+    "268783261",
+    "268782749",
     "268782266",
     "268781465",
     "268781004",
@@ -13491,11 +13533,7 @@
     "267650306",
     "267649776",
     "267649577",
-    "267649296",
-    "267765679",
-    "267762882",
-    "267761439",
-    "267758979"
+    "267649296"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -34325,7 +34363,7 @@
      "Promotion"
     ]
    ],
-   "cats_at": 1798536035.945638,
+   "cats_at": 1798622952.1872716,
    "seen": [
     "263036030",
     "9924396",
@@ -43083,8 +43121,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 168,
- "tandas": {},
+ "yupoo_cursor": 129,
+ "tandas": {
+  "syna world x nike / nike nocta / polo ralph lauren / syna world / essentials / angel palm / celine / philipp plein / denim tears / hellstar / cor": [
+   {
+    "start": 1798622933.3310802,
+    "first": "1977",
+    "lo": 1977,
+    "hi": 1977,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -44135,7 +44183,8 @@
     "goodrepsfinds/403661",
     "goodrepsfinds/403662",
     "goodrepsfinds/403663",
-    "goodrepsfinds/403664"
+    "goodrepsfinds/403664",
+    "goodrepsfinds/403667"
    ],
    "yupoo:stos": [
     "yupoo:stos:268762726",
@@ -44666,7 +44715,8 @@
     "enlaces_hacoo/39702",
     "enlaces_hacoo/39709",
     "enlaces_hacoo/39715",
-    "enlaces_hacoo/39721"
+    "enlaces_hacoo/39721",
+    "enlaces_hacoo/39727"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -44810,10 +44860,12 @@
     "usfans/134051"
    ],
    "tg:daubuyfinds": [
-    "daubuyfinds/140191"
+    "daubuyfinds/140191",
+    "daubuyfinds/140192"
    ],
    "tg:hipobuyfindsesp": [
-    "hipobuyfindsesp/113459"
+    "hipobuyfindsesp/113459",
+    "hipobuyfindsesp/113460"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -44991,7 +45043,8 @@
    "tg:happycnfansabc",
    "tg:pandabuy_buy_finds_italia",
    "tg:hoobuy_buy_top_finds",
-   "yupoo:jinlaifu888"
+   "yupoo:jinlaifu888",
+   "tg:goodrepsfinds"
   ]
  }
 }
