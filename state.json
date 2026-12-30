@@ -1359,18 +1359,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77668",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7879107820": 1798616431.101252,
-  "txt:lv beanieknitted hatlouis vuitton scarf set|lvbeanieknittedhatlouisvuittonscarfset11topquality3$lienlove": 1798616431.101252,
-  "item:weidian:7811919820": 1798616431.101252,
-  "txt:ess essentials corteiz ua under armour nike moncler prada synaword miami cb cole buxton chrome hearts t shirt tee shorts suit 40 styles|essessentialscorteizuaunderarmournikemonclerpradasynawordmia": 1798616431.101252,
-  "item:weidian:7838987296": 1798616431.101252,
-  "txt:ralph lauren hoodie sweatpants set suit|ralphlaurenhoodiesweatpantssetsuitcssbuykakobuy7.64€highvers": 1798616431.101252,
   "item:weidian:7809558483": 1798616641.9940715,
   "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798616641.9940715,
   "item:weidian:7831663508": 1798616641.9940715,
@@ -1423,7 +1427,9 @@
   "txt:nike bag|price8.5€": 1798619422.6683428,
   "txt:20y 盲盒 blind box necklace 项链|20yblindboxnecklacefactoryspecialofferpromotion": 1798619422.6683428,
   "item:weidian:7946007815": 1798619422.6683428,
-  "txt:220y dgc batch n k aj series special offers|220ydgcbatchnkajseriesspecialofferssale11.11": 1798619422.6683428
+  "txt:220y dgc batch n k aj series special offers|220ydgcbatchnkajseriesspecialofferssale11.11": 1798619422.6683428,
+  "item:weidian:7928898763": 1798620045.8243797,
+  "txt:articolo|price$9": 1798620045.8243797
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -8493,7 +8499,6 @@
     "264632016",
     "264235987",
     "264235929",
-    "263556210",
     "262706921",
     "262706961",
     "262706990",
@@ -8506,13 +8511,14 @@
     "261569948",
     "261570089",
     "261570222",
+    "261570662",
+    "263556210",
     "258901784",
     "256235088",
     "256235298",
     "223262870",
     "223263595",
     "176482718",
-    "261570662",
     "258707336",
     "258070466",
     "257661593",
@@ -13051,6 +13057,8 @@
     "257143824",
     "257147137",
     "257144330",
+    "268785530",
+    "268785227",
     "268783976",
     "268783668",
     "268783261",
@@ -42744,27 +42752,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 21,
- "tandas": {
-  "new balance sports shoes": [
-   {
-    "start": 1798618221.3258219,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ],
-  "chivas goalkeeper retro yupoo cheap soccer jerseys": [
-   {
-    "start": 1798618221.3258219,
-    "first": "2006",
-    "lo": 2006,
-    "hi": 2006,
-    "src": "hotclubjersey|"
-   }
-  ]
- },
+ "yupoo_cursor": 198,
+ "tandas": {},
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -44052,7 +44041,11 @@
     "Cnfansofficial/202151",
     "Cnfansofficial/202154",
     "Cnfansofficial/202158",
-    "Cnfansofficial/202162"
+    "Cnfansofficial/202162",
+    "Cnfansofficial/202166",
+    "Cnfansofficial/202170",
+    "Cnfansofficial/202173",
+    "Cnfansofficial/202174"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/514222",
@@ -44250,7 +44243,9 @@
     "yupoo:andyrep:268782749",
     "yupoo:andyrep:268783261",
     "yupoo:andyrep:268783668",
-    "yupoo:andyrep:268783976"
+    "yupoo:andyrep:268783976",
+    "yupoo:andyrep:268785227",
+    "yupoo:andyrep:268785530"
    ],
    "yupoo:hotclubjersey": [
     "yupoo:hotclubjersey:268774282",
@@ -44275,7 +44270,8 @@
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39694",
-    "enlaces_hacoo/39702"
+    "enlaces_hacoo/39702",
+    "enlaces_hacoo/39709"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -44319,6 +44315,18 @@
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:268783400"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/77663",
+    "tiagoxfinds/77664",
+    "tiagoxfinds/77665",
+    "tiagoxfinds/77666",
+    "tiagoxfinds/77667",
+    "tiagoxfinds/77668",
+    "tiagoxfinds/77669",
+    "tiagoxfinds/77670",
+    "tiagoxfinds/77671",
+    "tiagoxfinds/77672"
    ]
   },
   "sent": [
@@ -44361,7 +44369,8 @@
    "tg:allchinabuyfinds",
    "yupoo:hotclubjersey",
    "yupoo:yolo66",
-   "yupoo:7eeshop"
+   "yupoo:7eeshop",
+   "tg:tiagoxfinds"
   ],
   "blocked": [
    "yupoo:copy-brand",
