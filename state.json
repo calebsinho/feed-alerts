@@ -599,14 +599,22 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple AirPods with Charging Case",
+   "link": "https://t.me/kakobuyfinds/6910",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 9.89,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7469889481": 1798605041.8507392,
-  "txt:corteiz vest shorts 35styles|price¥69$9.58": 1798605041.8507392,
   "item:weidian:7469887489": 1798605207.6774144,
   "txt:nike training wear t shirt vest shorts 40styles|price¥69$9.58": 1798605207.6774144,
   "item:weidian:7629851665": 1798605634.6117554,
@@ -622,7 +630,8 @@
   "item:weidian:7530756921": 1798607441.3615751,
   "txt:ethika underwear|price$5.51": 1798607441.3615751,
   "txt:26 27 player manchester united 125th anniversary kit s 3xl cheap football jersey wholesale yupoo|2627playermanchesterunited125thanniversarykits3xlcheapfootba": 1798608623.519002,
-  "txt:26 27 player manchester united 125th anniversary long sleeve kit s 4xl cheap football jersey wholesa|2627playermanchesterunited125thanniversarylongsleevekits4xlc": 1798608623.519002
+  "txt:26 27 player manchester united 125th anniversary long sleeve kit s 4xl cheap football jersey wholesa|2627playermanchesterunited125thanniversarylongsleevekits4xlc": 1798608623.519002,
+  "txt:apple airpods with charging case|appleairpodswithchargingcase$9.89": 1798608802.9130275
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -41835,7 +41844,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 173,
+ "yupoo_cursor": 134,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -42113,7 +42122,8 @@
     "oopbuy/318365",
     "oopbuy/318367",
     "oopbuy/318369",
-    "oopbuy/318371"
+    "oopbuy/318371",
+    "oopbuy/318373"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/718987",
@@ -42186,7 +42196,8 @@
     "oopbuysheets/357629",
     "oopbuysheets/357633",
     "oopbuysheets/357638",
-    "oopbuysheets/357643"
+    "oopbuysheets/357643",
+    "oopbuysheets/357646"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/895688",
@@ -42295,7 +42306,8 @@
     "hoobuy/258100",
     "hoobuy/258102",
     "hoobuy/258104",
-    "hoobuy/258106"
+    "hoobuy/258106",
+    "hoobuy/258108"
    ],
    "tg:dress_and_more": [
     "dress_and_more/490649",
@@ -42424,7 +42436,8 @@
     "pandabuyvip/428411",
     "pandabuyvip/428415",
     "pandabuyvip/428418",
-    "pandabuyvip/428421"
+    "pandabuyvip/428421",
+    "pandabuyvip/428425"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/644653",
@@ -42656,7 +42669,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/221491",
-    "hacoouk/221501"
+    "hacoouk/221501",
+    "hacoouk/221511"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371"
@@ -42699,7 +42713,8 @@
    "tg:bullfinds",
    "tg:cnfansfinds9",
    "tg:findslovegobuyy97",
-   "yupoo:nicejerseyshop"
+   "yupoo:nicejerseyshop",
+   "tg:kakobuyfinds"
   ],
   "blocked": [
    "yupoo:copy-brand",
