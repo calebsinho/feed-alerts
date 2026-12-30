@@ -3419,15 +3419,37 @@
    "usd": 4.57,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Zoom Kobe 6 Kobe 8 Protro shoes sneaker（1:1 Top quality）",
+   "link": "https://t.me/kakobuyfindd/296",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 22.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Estampado Camiseta Carhartt",
+   "link": "https://t.me/canfansoopbuy/7570",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.67,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:post sin texto|$9.59": 1798656622.0432146,
   "txt:universal top find|price7.06$": 1798657820.7507482,
-  "txt:chic pulsera van cleef|chicpulseravancleefpulseravancleef,vancleefjoyas,pulseradiam": 1798659619.0392082
+  "txt:chic pulsera van cleef|chicpulseravancleefpulseravancleef,vancleefjoyas,pulseradiam": 1798659619.0392082,
+  "item:weidian:7933954212": 1798660836.8697116,
+  "txt:nike zoom kobe 6 kobe 8 protro shoes sneaker 1 1 top quality|prix22.28$": 1798660836.8697116,
+  "txt:estampado camiseta carhartt|estampadocamisetacarharttcamisetahombre,carhartttee,casualca": 1798660836.8697116
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -35133,6 +35155,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268857849",
+    "268857807",
     "268857735",
     "268857626",
     "268857521",
@@ -35154,8 +35178,6 @@
     "268853955",
     "268853820",
     "268853609",
-    "268850635",
-    "268850151",
     "190833797",
     "183049891",
     "183049563",
@@ -35216,6 +35238,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268850635",
+    "268850151",
     "268849773",
     "268849450",
     "268849079",
@@ -35412,9 +35436,7 @@
     "268408222",
     "268407838",
     "268403475",
-    "268402289",
-    "268401592",
-    "268400489"
+    "268402289"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44903,7 +44925,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 117,
+ "yupoo_cursor": 211,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -47183,7 +47205,8 @@
     "hacooesp/48166",
     "hacooesp/48167",
     "hacooesp/48168",
-    "hacooesp/48169"
+    "hacooesp/48169",
+    "hacooesp/48175"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7563",
@@ -47191,7 +47214,14 @@
     "canfansoopbuy/7565",
     "canfansoopbuy/7566",
     "canfansoopbuy/7567",
-    "canfansoopbuy/7568"
+    "canfansoopbuy/7568",
+    "canfansoopbuy/7569",
+    "canfansoopbuy/7570",
+    "canfansoopbuy/7571",
+    "canfansoopbuy/7572",
+    "canfansoopbuy/7573",
+    "canfansoopbuy/7574",
+    "canfansoopbuy/7575"
    ],
    "yupoo:lufilostudio": [
     "yupoo:lufilostudio:268796260"
@@ -47781,7 +47811,12 @@
     "hacooeu/29090",
     "hacooeu/29091",
     "hacooeu/29092",
-    "hacooeu/29093"
+    "hacooeu/29093",
+    "hacooeu/29094",
+    "hacooeu/29095",
+    "hacooeu/29096",
+    "hacooeu/29097",
+    "hacooeu/29098"
    ],
    "yupoo:dragonrep333": [
     "yupoo:dragonrep333:268847209",
@@ -47971,7 +48006,8 @@
    "tg:hoobuy_links",
    "tg:hacoouk",
    "tg:usfans_oopbuy_litbuy",
-   "tg:cnfans_official_channel"
+   "tg:cnfans_official_channel",
+   "tg:hacooesp"
   ]
  }
 }
