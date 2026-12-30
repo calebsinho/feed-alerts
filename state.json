@@ -3059,20 +3059,22 @@
    "usd": 8.45,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "(post sin texto)",
+   "link": "https://t.me/kakobuyfinds/6911",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:estampado stussy verano|estampadostussyveranocamisetastussy,stussytshirt,stussyveran": 1798642823.4941063,
-  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,pulseraoro,corteizjoya": 1798642823.4941063,
-  "txt:louis vuitton|precio9.3€": 1798642823.4941063,
-  "txt:ralph lauren tracksuit hoodie pants|precio9.25€": 1798642823.4941063,
-  "txt:ralph lauren beanie|precio6.16€": 1798642823.4941063,
-  "txt:burberry gucci fendi louis vuitton belt|precio9.94€": 1798642823.4941063,
-  "txt:rimowa ch chrome hearts dior st stone island iphone 13 14 15 16 17 pro max promax phone case mobile phone shell|price$0.88": 1798642823.4941063,
-  "txt:17 20y 盲盒 blind box earbuds 耳机|1720yblindboxearbudsfactoryspecialofferpromotion": 1798642823.4941063,
   "item:weidian:7886790204": 1798643418.3743606,
   "txt:universal top find|price16$": 1798643418.3743606,
   "txt:corteiz crtz flamengo jersey retro football polo t shirt tee jeans football pants swimming trunks quick dry beach shorts|price$9.8": 1798643418.3743606,
@@ -3112,7 +3114,8 @@
   "item:weidian:7945485001": 1798645818.891716,
   "txt:darticle cp c p company canada goose moncler cardigan parajumpers maya puffer down jackets 40 styles|price18.20€": 1798645818.891716,
   "item:weidian:7567726545": 1798645818.891716,
-  "txt:nike vest sun protection shirt nike suit cotton clothes|price8.45$": 1798645818.891716
+  "txt:nike vest sun protection shirt nike suit cotton clothes|price8.45$": 1798645818.891716,
+  "txt:post sin texto|$9.59": 1798646426.0965447
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -24118,6 +24121,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "268832612",
     "268827822",
     "268826208",
     "268825729",
@@ -34801,6 +34805,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268832716",
+    "268831444",
     "268830446",
     "268829144",
     "268828554",
@@ -34822,8 +34828,6 @@
     "268719736",
     "268719597",
     "268719447",
-    "268719322",
-    "268719159",
     "190833797",
     "183049891",
     "183049563",
@@ -34884,6 +34888,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268719322",
+    "268719159",
     "268719005",
     "268718798",
     "268718533",
@@ -35080,9 +35086,7 @@
     "268320742",
     "268320642",
     "268320528",
-    "268320442",
-    "268320325",
-    "268320221"
+    "268320442"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44568,18 +44572,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 77,
- "tandas": {
-  "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
-   {
-    "start": 1798644020.4433773,
-    "first": "1996",
-    "lo": 1996,
-    "hi": 1996,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 38,
+ "tandas": {},
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -46652,7 +46646,8 @@
     "daubuyfinds/140258",
     "daubuyfinds/140262",
     "daubuyfinds/140270",
-    "daubuyfinds/140274"
+    "daubuyfinds/140274",
+    "daubuyfinds/140275"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -46679,7 +46674,8 @@
     "hipobuyfindsesp/113531",
     "hipobuyfindsesp/113535",
     "hipobuyfindsesp/113536",
-    "hipobuyfindsesp/113541"
+    "hipobuyfindsesp/113541",
+    "hipobuyfindsesp/113547"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46746,7 +46742,8 @@
     "pandaxhoobuy/264672"
    ],
    "tg:hacoolinkssesp": [
-    "hacoolinkssesp/8173"
+    "hacoolinkssesp/8173",
+    "hacoolinkssesp/8174"
    ],
    "tg:hacoofam": [
     "hacoofam/3905",
@@ -47057,7 +47054,8 @@
     "daubarfinds/195632",
     "daubarfinds/195642",
     "daubarfinds/195643",
-    "daubarfinds/195649"
+    "daubarfinds/195649",
+    "daubarfinds/195650"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/175190",
@@ -47135,7 +47133,9 @@
     "yupoo:repsunofficial:268827754",
     "yupoo:repsunofficial:268828554",
     "yupoo:repsunofficial:268829144",
-    "yupoo:repsunofficial:268830446"
+    "yupoo:repsunofficial:268830446",
+    "yupoo:repsunofficial:268831444",
+    "yupoo:repsunofficial:268832716"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34648",
@@ -47212,7 +47212,8 @@
     "yupoo:hanfei001-011:268825291",
     "yupoo:hanfei001-011:268825729",
     "yupoo:hanfei001-011:268826208",
-    "yupoo:hanfei001-011:268827822"
+    "yupoo:hanfei001-011:268827822",
+    "yupoo:hanfei001-011:268832612"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14731",
@@ -47273,10 +47274,13 @@
     "hacoolinks/80692",
     "hacoolinks/80693",
     "hacoolinks/80694",
-    "hacoolinks/80695"
+    "hacoolinks/80695",
+    "hacoolinks/80696",
+    "hacoolinks/80697"
    ],
    "tg:iammmchannel": [
-    "iammmchannel/16271"
+    "iammmchannel/16271",
+    "iammmchannel/16272"
    ]
   },
   "sent": [
@@ -47419,7 +47423,9 @@
    "tg:universalfind",
    "tg:globalfind",
    "tg:cssbuyfinds",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:daubuyfinds",
+   "tg:hipobuyfindsesp"
   ]
  }
 }
