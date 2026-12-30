@@ -28730,7 +28730,7 @@
      "🔥Special offers🔥"
     ]
    ],
-   "cats_at": 1798570239.2445488,
+   "cats_at": 1798657244.98814,
    "seen": [
     "261186112",
     "252076777",
@@ -28999,7 +28999,7 @@
      "Big sales"
     ]
    ],
-   "cats_at": 1798570239.2445488,
+   "cats_at": 1798657244.98814,
    "seen": [
     "248483202",
     "248483194",
@@ -29143,7 +29143,7 @@
      "{Promotion products}"
     ]
    ],
-   "cats_at": 1798570239.2445488,
+   "cats_at": 1798657244.98814,
    "seen": [
     "174861079",
     "174860734",
@@ -29434,7 +29434,7 @@
      "Special Sale"
     ]
    ],
-   "cats_at": 1798570239.2445488,
+   "cats_at": 1798657244.98814,
    "seen": [
     "218838959",
     "153169114",
@@ -35141,6 +35141,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268855502",
+    "268855366",
     "268854606",
     "268854201",
     "268854129",
@@ -35162,8 +35164,6 @@
     "268845934",
     "268845548",
     "268845231",
-    "268844817",
-    "268844389",
     "190833797",
     "183049891",
     "183049563",
@@ -35224,6 +35224,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268844817",
+    "268844389",
     "268844005",
     "268843642",
     "268842892",
@@ -35420,9 +35422,7 @@
     "268390167",
     "268388908",
     "268387769",
-    "268383506",
-    "268327866",
-    "268327662"
+    "268383506"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44911,7 +44911,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 112,
+ "yupoo_cursor": 73,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -46346,7 +46346,8 @@
     "USFANS_OOPBUY_LITBUY/172592",
     "USFANS_OOPBUY_LITBUY/172595",
     "USFANS_OOPBUY_LITBUY/172596",
-    "USFANS_OOPBUY_LITBUY/172597"
+    "USFANS_OOPBUY_LITBUY/172597",
+    "USFANS_OOPBUY_LITBUY/172598"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157358",
@@ -46373,7 +46374,8 @@
     "CNFans_Official_Channel/157413",
     "CNFans_Official_Channel/157416",
     "CNFans_Official_Channel/157417",
-    "CNFans_Official_Channel/157418"
+    "CNFans_Official_Channel/157418",
+    "CNFans_Official_Channel/157419"
    ],
    "yupoo:cheap-soccerjerseys": [
     "yupoo:cheap-soccerjerseys:268760310",
@@ -47673,7 +47675,9 @@
     "cnfanssfind/402339",
     "cnfanssfind/402340",
     "cnfanssfind/402341",
-    "cnfanssfind/402342"
+    "cnfanssfind/402342",
+    "cnfanssfind/402343",
+    "cnfanssfind/402344"
    ],
    "yupoo:hanfei001-011": [
     "yupoo:hanfei001-011:268823403",
@@ -47950,7 +47954,9 @@
    "tg:daubarfinds",
    "tg:hacoolinkssesp",
    "tg:hoobuy_links",
-   "tg:hacoouk"
+   "tg:hacoouk",
+   "tg:usfans_oopbuy_litbuy",
+   "tg:cnfans_official_channel"
   ]
  }
 }
