@@ -41812,7 +41812,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 12,
+ "yupoo_cursor": 212,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -41866,7 +41866,8 @@
     "RepCN/296258",
     "RepCN/296260",
     "RepCN/296262",
-    "RepCN/296264"
+    "RepCN/296264",
+    "RepCN/296266"
    ],
    "tg:joyagoobuy": [
     "joyagoobuy/512235",
@@ -42085,7 +42086,8 @@
     "oopbuy/318361",
     "oopbuy/318363",
     "oopbuy/318365",
-    "oopbuy/318367"
+    "oopbuy/318367",
+    "oopbuy/318369"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/718987",
@@ -42156,7 +42158,8 @@
     "oopbuysheets/357615",
     "oopbuysheets/357624",
     "oopbuysheets/357629",
-    "oopbuysheets/357633"
+    "oopbuysheets/357633",
+    "oopbuysheets/357638"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/895688",
@@ -42262,7 +42265,9 @@
     "hoobuy/258094",
     "hoobuy/258096",
     "hoobuy/258098",
-    "hoobuy/258100"
+    "hoobuy/258100",
+    "hoobuy/258102",
+    "hoobuy/258104"
    ],
    "tg:dress_and_more": [
     "dress_and_more/490649",
@@ -42389,7 +42394,8 @@
     "pandabuyvip/428403",
     "pandabuyvip/428406",
     "pandabuyvip/428411",
-    "pandabuyvip/428415"
+    "pandabuyvip/428415",
+    "pandabuyvip/428418"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/644653",
@@ -42444,7 +42450,8 @@
     "CNfanskakobuyFind/446294",
     "CNfanskakobuyFind/446298",
     "CNfanskakobuyFind/446302",
-    "CNfanskakobuyFind/446306"
+    "CNfanskakobuyFind/446306",
+    "CNfanskakobuyFind/446310"
    ],
    "tg:cnw2c": [
     "cnw2c/2332293",
@@ -42513,7 +42520,8 @@
     "kakobuy_officials/329194",
     "kakobuy_officials/329196",
     "kakobuy_officials/329200",
-    "kakobuy_officials/329204"
+    "kakobuy_officials/329204",
+    "kakobuy_officials/329208"
    ],
    "tg:repplug1": [
     "repplug1/890053",
@@ -42525,7 +42533,12 @@
     "repplug1/890059",
     "repplug1/890060",
     "repplug1/890061",
-    "repplug1/890062"
+    "repplug1/890062",
+    "repplug1/890063",
+    "repplug1/890064",
+    "repplug1/890065",
+    "repplug1/890066",
+    "repplug1/890067"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:268743055",
@@ -42670,7 +42683,8 @@
    "tg:oopbuy_official",
    "tg:zhenskiy_vybor_stil",
    "tg:fashionrepfind",
-   "tg:fashionrepsfind"
+   "tg:fashionrepsfind",
+   "tg:cnfanskakobuyfind"
   ]
  }
 }
