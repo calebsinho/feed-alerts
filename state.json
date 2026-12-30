@@ -1949,31 +1949,32 @@
    "usd": 19.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Pasamontañas Nike",
+   "link": "https://t.me/AlphaFinds/447144",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.46,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike Zoom Kobe 6 Kobe 8 Protro shoes sneaker（1:1 Top quality）",
+   "link": "https://t.me/repfound/68460",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 22.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7872924559": 1798621821.0851598,
-  "txt:best spread sheet|price5$": 1798621821.0851598,
-  "txt:estampado stussy verano|estampadostussyveranocamisetastussy,stussytshirt,stussyveran": 1798622418.5766716,
-  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,pulseraoro,corteizjoya": 1798622418.5766716,
-  "txt:louis vuitton|precio9.3€": 1798622418.5766716,
-  "txt:ralph lauren tracksuit hoodie pants|precio9.25€": 1798622418.5766716,
-  "txt:ralph lauren beanie|precio6.16€": 1798622418.5766716,
-  "txt:burberry gucci fendi louis vuitton belt|precio9.94€": 1798622418.5766716,
-  "item:weidian:7934385919": 1798622418.5766716,
-  "txt:nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri ma 1 crystal prada america s cup low|price$16.35": 1798622418.5766716,
-  "item:weidian:7937420074": 1798622418.5766716,
-  "txt:dior rimowa suitcase bag watch box phone case card pack 40 style|price$5.22": 1798622418.5766716,
-  "item:weidian:7937481622": 1798622418.5766716,
-  "txt:burberry sp5der dior cd corteiz alcatraz stone island celine ralph lauren ami paris syna world ess essentials nike tech suit set|price$13.28": 1798622418.5766716,
-  "item:weidian:7937433942": 1798622418.5766716,
-  "txt:moncler louis vuitton st stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami|price$8.63": 1798622418.5766716,
-  "item:weidian:7937348406": 1798622418.5766716,
-  "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798622418.5766716,
-  "txt:27 28 psg third away kit s 4xl cheap football jersey wholesale yupoo|2728psgthirdawaykits4xlcheapfootballjerseywholesaleyupoo": 1798622418.5766716,
   "item:weidian:7937666113": 1798622933.3310802,
   "txt:moncler maglione tricot cardigan de plumon con capucha chaleco barant chaleco ghany c p company parajumpers pjs abrigo dior oblique chaqueta|price$21.2": 1798622933.3310802,
   "item:weidian:7937707951": 1798622933.3310802,
@@ -2020,7 +2021,11 @@
   "item:weidian:7831663508": 1798625418.0377226,
   "txt:nike af1 air force 1 shoes sneakers|price$7": 1798625418.0377226,
   "item:weidian:7811920815": 1798625418.0377226,
-  "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798625418.0377226
+  "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798625418.0377226,
+  "item:weidian:7873155552": 1798626025.9309752,
+  "txt:pasamontanas nike|price$6.46": 1798626025.9309752,
+  "item:weidian:7933954212": 1798626025.9309752,
+  "txt:nike zoom kobe 6 kobe 8 protro shoes sneaker 1 1 top quality|prix22.28$": 1798626025.9309752
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -24353,6 +24358,8 @@
     "264008168",
     "262907849",
     "261317211",
+    "268800517",
+    "268800382",
     "268796514",
     "268796428",
     "268492683",
@@ -24374,8 +24381,6 @@
     "267783084",
     "267782494",
     "267748956",
-    "267748480",
-    "267747896",
     "268772424",
     "268770951",
     "268769431",
@@ -24422,6 +24427,8 @@
     "264444571",
     "264010301",
     "263727659",
+    "267748480",
+    "267747896",
     "267747612",
     "267747280",
     "268141652",
@@ -43372,7 +43379,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 56,
+ "yupoo_cursor": 151,
  "tandas": {
   "💰(€35=290cny)nigo collaboration hoodie (blue print) item id:": [
    {
@@ -44388,7 +44395,9 @@
     "yupoo:iyuebaby:268770951",
     "yupoo:iyuebaby:268772424",
     "yupoo:iyuebaby:268796428",
-    "yupoo:iyuebaby:268796514"
+    "yupoo:iyuebaby:268796514",
+    "yupoo:iyuebaby:268800382",
+    "yupoo:iyuebaby:268800517"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268761500",
@@ -44545,7 +44554,13 @@
     "AlphaFinds/447138",
     "AlphaFinds/447139",
     "AlphaFinds/447140",
-    "AlphaFinds/447141"
+    "AlphaFinds/447141",
+    "AlphaFinds/447143",
+    "AlphaFinds/447144",
+    "AlphaFinds/447145",
+    "AlphaFinds/447146",
+    "AlphaFinds/447147",
+    "AlphaFinds/447148"
    ],
    "tg:brand_copies_replicas_repliki": [
     "brand_copies_replicas_repliki/8352",
@@ -45054,7 +45069,8 @@
     "enlaces_hacoo/39721",
     "enlaces_hacoo/39727",
     "enlaces_hacoo/39734",
-    "enlaces_hacoo/39739"
+    "enlaces_hacoo/39739",
+    "enlaces_hacoo/39748"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45206,12 +45222,14 @@
    "tg:daubuyfinds": [
     "daubuyfinds/140191",
     "daubuyfinds/140192",
-    "daubuyfinds/140193"
+    "daubuyfinds/140193",
+    "daubuyfinds/140199"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
     "hipobuyfindsesp/113460",
-    "hipobuyfindsesp/113469"
+    "hipobuyfindsesp/113469",
+    "hipobuyfindsesp/113470"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -45343,6 +45361,39 @@
     "yupoo:andymade:215787133",
     "yupoo:andymade:252687252",
     "yupoo:andymade:252687269"
+   ],
+   "tg:kakobuyfindd": [
+    "kakobuyfindd/289",
+    "kakobuyfindd/290",
+    "kakobuyfindd/291",
+    "kakobuyfindd/292",
+    "kakobuyfindd/293"
+   ],
+   "tg:usfansitems": [
+    "usfansitems/283",
+    "usfansitems/284",
+    "usfansitems/285",
+    "usfansitems/286",
+    "usfansitems/287"
+   ],
+   "tg:kakobuysfindss": [
+    "kakobuysfindss/285",
+    "kakobuysfindss/286",
+    "kakobuysfindss/287",
+    "kakobuysfindss/288",
+    "kakobuysfindss/289"
+   ],
+   "tg:repfound": [
+    "repfound/68448",
+    "repfound/68454",
+    "repfound/68455",
+    "repfound/68456",
+    "repfound/68457",
+    "repfound/68458",
+    "repfound/68459",
+    "repfound/68460",
+    "repfound/68461",
+    "repfound/68462"
    ]
   },
   "sent": [
@@ -45394,7 +45445,8 @@
    "tg:hacooesp",
    "tg:cnfansofficial",
    "tg:canfansoopbuy",
-   "yupoo:andymade"
+   "yupoo:andymade",
+   "tg:repfound"
   ],
   "blocked": [
    "yupoo:copy-brand",
@@ -45449,7 +45501,8 @@
    "yupoo:jinlaifu888",
    "tg:goodrepsfinds",
    "tg:italiauniversal",
-   "yupoo:mook-official"
+   "yupoo:mook-official",
+   "tg:alphafinds"
   ]
  }
 }
