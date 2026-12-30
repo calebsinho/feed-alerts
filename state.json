@@ -1,17 +1,27 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "Airpods Pro 4",
+   "link": "https://t.me/usfanseu/203735",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.98,
+   "wish": false,
+   "real": false
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price4€": 1798589419.59697,
-  "txt:bullfinds|price14.23€": 1798589419.59697,
-  "txt:bullfinds|price3.08€": 1798589419.59697,
   "txt:deepfinds|price10.00€": 1798590019.597194,
   "txt:deepfinds|price20.00€": 1798590019.597194,
   "txt:deepfinds|price6.00€": 1798590019.597194,
   "txt:deepfinds|price10.43€": 1798590019.597194,
-  "txt:deepfinds|price4.35€": 1798590019.597194
+  "txt:deepfinds|price4.35€": 1798590019.597194,
+  "item:weidian:7697314663": 1798593021.7559488,
+  "txt:airpods pro 4|price9.98$": 1798593021.7559488
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -22733,6 +22743,17 @@
     "62507501",
     "70407208",
     "27412818",
+    "268730879",
+    "268730806",
+    "268730753",
+    "268730732",
+    "268730700",
+    "268730642",
+    "268730609",
+    "268730403",
+    "268730363",
+    "268730329",
+    "268730296",
     "267797780",
     "267812135",
     "267812193",
@@ -22745,17 +22766,6 @@
     "268343634",
     "268343608",
     "268339186",
-    "268338613",
-    "268156685",
-    "268156584",
-    "268156519",
-    "268156460",
-    "268156420",
-    "268156297",
-    "268156034",
-    "268155982",
-    "268155938",
-    "268155910",
     "268364799",
     "266992420",
     "267828362",
@@ -22825,6 +22835,17 @@
     "267831183",
     "267831154",
     "267831145",
+    "268338613",
+    "268156685",
+    "268156584",
+    "268156519",
+    "268156460",
+    "268156420",
+    "268156297",
+    "268156034",
+    "268155982",
+    "268155938",
+    "268155910",
     "268155857",
     "261332909",
     "268155197",
@@ -41150,8 +41171,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 38,
- "tandas": {},
+ "yupoo_cursor": 238,
+ "tandas": {
+  "airpods pro": [
+   {
+    "start": 1798593021.7559488,
+    "first": "4",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-29",
   "src": {
@@ -44151,6 +44182,26 @@
    "yupoo:huali-1837": [
     "yupoo:huali-1837:268730079",
     "yupoo:huali-1837:268730104"
+   ],
+   "tg:usfanseu": [
+    "usfanseu/203723",
+    "usfanseu/203727",
+    "usfanseu/203731",
+    "usfanseu/203735",
+    "usfanseu/203739"
+   ],
+   "yupoo:jessieyeezy": [
+    "yupoo:jessieyeezy:268730296",
+    "yupoo:jessieyeezy:268730329",
+    "yupoo:jessieyeezy:268730363",
+    "yupoo:jessieyeezy:268730403",
+    "yupoo:jessieyeezy:268730609",
+    "yupoo:jessieyeezy:268730642",
+    "yupoo:jessieyeezy:268730700",
+    "yupoo:jessieyeezy:268730732",
+    "yupoo:jessieyeezy:268730753",
+    "yupoo:jessieyeezy:268730806",
+    "yupoo:jessieyeezy:268730879"
    ]
   },
   "sent": [
@@ -44218,7 +44269,8 @@
    "tg:hoobuyfinds5",
    "tg:hacoo_findss",
    "tg:hacoofam",
-   "tg:bullfinds"
+   "tg:bullfinds",
+   "tg:usfanseu"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
