@@ -3019,16 +3019,32 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Pantalones Yoga Mujer",
+   "link": "https://t.me/canfansoopbuy/7563",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.43,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV Burberry Gucci Prada Dior Hermes Tie",
+   "link": "https://t.me/hipobuyfindsesp/113541",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.16,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7731228250": 1798641043.664074,
-  "txt:articolo|price$8.04": 1798641043.664074,
-  "item:weidian:7282139739": 1798641043.664074,
-  "txt:articolo|price$9.71": 1798641043.664074,
   "txt:estampado stussy verano|estampadostussyveranocamisetastussy,stussytshirt,stussyveran": 1798642823.4941063,
   "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,pulseraoro,corteizjoya": 1798642823.4941063,
   "txt:louis vuitton|precio9.3€": 1798642823.4941063,
@@ -3070,7 +3086,9 @@
   "item:weidian:7889133373": 1798644625.7857027,
   "txt:zalerxfinds|price11.94€": 1798644625.7857027,
   "item:weidian:7840549787": 1798644625.7857027,
-  "txt:chrome hearts ch crosses hollywood trucker cap flat brimmed baseball cap mesh sun hat 82 styles|price$8.00": 1798644625.7857027
+  "txt:chrome hearts ch crosses hollywood trucker cap flat brimmed baseball cap mesh sun hat 82 styles|price$8.00": 1798644625.7857027,
+  "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798645219.7419007,
+  "txt:lv burberry gucci prada dior hermes tie|price17.99€": 1798645219.7419007
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -5724,6 +5742,7 @@
     "224887008",
     "224886945",
     "224886942",
+    "268748330",
     "268589131",
     "268589112",
     "268589091",
@@ -5842,7 +5861,6 @@
     "268454344",
     "268454327",
     "268454208",
-    "268748330",
     "265376613",
     "268454199",
     "268454189",
@@ -22098,6 +22116,7 @@
     "256952771",
     "256952709",
     "255692010",
+    "268828041",
     "267099099",
     "265862542",
     "265856832",
@@ -24074,6 +24093,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "268827822",
     "268826208",
     "268825729",
     "268825291",
@@ -31767,11 +31787,6 @@
     "234128341",
     "224796251",
     "224796217",
-    "268822400",
-    "268822189",
-    "268822050",
-    "268821880",
-    "268821437",
     "268533032",
     "268477350",
     "267540395",
@@ -31892,6 +31907,11 @@
     "267049516",
     "266875298",
     "266755589",
+    "268822400",
+    "268822189",
+    "268822050",
+    "268821880",
+    "268821437",
     "266752318",
     "266748404",
     "267501474",
@@ -34756,6 +34776,12 @@
     "166143191",
     "166142727",
     "166237495",
+    "268828554",
+    "268827754",
+    "268827014",
+    "268826525",
+    "268826199",
+    "268824382",
     "268823556",
     "268822915",
     "268822483",
@@ -34773,12 +34799,6 @@
     "268719159",
     "268719005",
     "268718798",
-    "268718533",
-    "268718378",
-    "268718185",
-    "268717904",
-    "268716820",
-    "268716708",
     "190833797",
     "183049891",
     "183049563",
@@ -34839,7 +34859,12 @@
     "267484918",
     "267484904",
     "267484902",
-    "268824382",
+    "268718533",
+    "268718378",
+    "268718185",
+    "268717904",
+    "268716820",
+    "268716708",
     "268716601",
     "268716561",
     "268713618",
@@ -35032,12 +35057,7 @@
     "268320325",
     "268320221",
     "268319860",
-    "268319689",
-    "268319502",
-    "268319230",
-    "268318932",
-    "268318506",
-    "268318197"
+    "268319689"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -36514,7 +36534,6 @@
    "cats_at": 1798568031.371472,
    "seen": [
     "210635984",
-    "189318003",
     "184806591",
     "137714165",
     "140453433",
@@ -36645,6 +36664,7 @@
     "265973543",
     "265973510",
     "265855278",
+    "189318003",
     "265852247",
     "265367297",
     "264711442",
@@ -44523,17 +44543,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 155,
+ "yupoo_cursor": 116,
  "tandas": {
-  "panini fifa world cup souvenirs stickers photo album mascot keychainkeychain": [
-   {
-    "start": 1798643418.3743606,
-    "first": "2026",
-    "lo": 2026,
-    "hi": 2026,
-    "src": null
-   }
-  ],
   "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
    {
     "start": 1798644020.4433773,
@@ -45456,7 +45467,8 @@
     "hacoouk/221660",
     "hacoouk/221670",
     "hacoouk/221680",
-    "hacoouk/221690"
+    "hacoouk/221690",
+    "hacoouk/221700"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -46604,7 +46616,8 @@
     "daubuyfinds/140254",
     "daubuyfinds/140258",
     "daubuyfinds/140262",
-    "daubuyfinds/140270"
+    "daubuyfinds/140270",
+    "daubuyfinds/140274"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -46630,7 +46643,8 @@
     "hipobuyfindsesp/113527",
     "hipobuyfindsesp/113531",
     "hipobuyfindsesp/113535",
-    "hipobuyfindsesp/113536"
+    "hipobuyfindsesp/113536",
+    "hipobuyfindsesp/113541"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46744,7 +46758,15 @@
     "hacooesp/48151",
     "hacooesp/48152",
     "hacooesp/48153",
-    "hacooesp/48161"
+    "hacooesp/48161",
+    "hacooesp/48162",
+    "hacooesp/48163",
+    "hacooesp/48164",
+    "hacooesp/48165",
+    "hacooesp/48166",
+    "hacooesp/48167",
+    "hacooesp/48168",
+    "hacooesp/48169"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7563",
@@ -46996,7 +47018,8 @@
     "daubarfinds/195625",
     "daubarfinds/195629",
     "daubarfinds/195632",
-    "daubarfinds/195642"
+    "daubarfinds/195642",
+    "daubarfinds/195643"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/175190",
@@ -47067,7 +47090,12 @@
     "yupoo:repsunofficial:268822483",
     "yupoo:repsunofficial:268822915",
     "yupoo:repsunofficial:268823556",
-    "yupoo:repsunofficial:268824382"
+    "yupoo:repsunofficial:268824382",
+    "yupoo:repsunofficial:268826199",
+    "yupoo:repsunofficial:268826525",
+    "yupoo:repsunofficial:268827014",
+    "yupoo:repsunofficial:268827754",
+    "yupoo:repsunofficial:268828554"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34648",
@@ -47143,7 +47171,8 @@
     "yupoo:hanfei001-011:268824851",
     "yupoo:hanfei001-011:268825291",
     "yupoo:hanfei001-011:268825729",
-    "yupoo:hanfei001-011:268826208"
+    "yupoo:hanfei001-011:268826208",
+    "yupoo:hanfei001-011:268827822"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14731",
@@ -47166,6 +47195,31 @@
     "BestUSFansFIND/14748",
     "BestUSFansFIND/14749",
     "BestUSFansFIND/14750"
+   ],
+   "tg:onlyreeps": [
+    "onlyreeps/57588",
+    "onlyreeps/57589",
+    "onlyreeps/57590",
+    "onlyreeps/57591",
+    "onlyreeps/57592",
+    "onlyreeps/57593",
+    "onlyreeps/57594",
+    "onlyreeps/57595",
+    "onlyreeps/57596",
+    "onlyreeps/57597",
+    "onlyreeps/57598",
+    "onlyreeps/57599",
+    "onlyreeps/57600",
+    "onlyreeps/57601",
+    "onlyreeps/57602",
+    "onlyreeps/57603",
+    "onlyreeps/57604",
+    "onlyreeps/57605",
+    "onlyreeps/57606",
+    "onlyreeps/57607"
+   ],
+   "yupoo:fatiao1": [
+    "yupoo:fatiao1:268828041"
    ]
   },
   "sent": [
