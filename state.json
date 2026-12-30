@@ -15,11 +15,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:deepfinds|price10.00€": 1798590019.597194,
-  "txt:deepfinds|price20.00€": 1798590019.597194,
-  "txt:deepfinds|price6.00€": 1798590019.597194,
-  "txt:deepfinds|price10.43€": 1798590019.597194,
-  "txt:deepfinds|price4.35€": 1798590019.597194,
   "item:weidian:7697314663": 1798593021.7559488,
   "txt:airpods pro 4|price9.98$": 1798593021.7559488
  },
@@ -4069,6 +4064,10 @@
    ],
    "cats_at": 1798539636.1478918,
    "seen": [
+    "268730908",
+    "268730885",
+    "268730862",
+    "268730844",
     "268730104",
     "268730079",
     "268590620",
@@ -41178,7 +41177,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 199,
+ "yupoo_cursor": 160,
  "tandas": {
   "airpods pro": [
    {
@@ -44192,7 +44191,11 @@
    ],
    "yupoo:huali-1837": [
     "yupoo:huali-1837:268730079",
-    "yupoo:huali-1837:268730104"
+    "yupoo:huali-1837:268730104",
+    "yupoo:huali-1837:268730844",
+    "yupoo:huali-1837:268730862",
+    "yupoo:huali-1837:268730885",
+    "yupoo:huali-1837:268730908"
    ],
    "tg:usfanseu": [
     "usfanseu/203723",
@@ -44204,7 +44207,12 @@
     "usfanseu/203783",
     "usfanseu/203788",
     "usfanseu/203792",
-    "usfanseu/203796"
+    "usfanseu/203796",
+    "usfanseu/203835",
+    "usfanseu/203839",
+    "usfanseu/203843",
+    "usfanseu/203847",
+    "usfanseu/203851"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268730296",
