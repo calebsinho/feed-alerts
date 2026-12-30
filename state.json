@@ -2489,18 +2489,32 @@
    "usd": 41.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/195621",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.52,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175191",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.72,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7731228250": 1798629616.2669768,
-  "txt:articolo|price$8.04": 1798629616.2669768,
-  "item:weidian:7282139739": 1798629616.2669768,
-  "txt:articolo|price$9.71": 1798629616.2669768,
-  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price18.86$": 1798629616.2669768,
-  "txt:ralph lauren t shirts moncler essentials tee lv louis vuitton burberry balenciaga dior gucci polo shirts|price18.86$": 1798629616.2669768,
   "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798630223.1410995,
   "txt:lego flores muchas diferentes|legofloresmuchasdiferentes3€enlacedirectoregistratedesdeeste": 1798631421.0867937,
   "txt:cinturon lv|cinturonlv7€enlacedirectoregistratedesdeesteenlaceyobten500€": 1798631421.0867937,
@@ -2529,7 +2543,11 @@
   "item:weidian:7489290287": 1798632618.830923,
   "txt:hellstar hoodie|price$11.53": 1798632618.830923,
   "item:weidian:7949710888": 1798632618.830923,
-  "txt:279cny plaid wool jacket item id 113972|279cnyplaidwooljacketitemid113972discountedstock": 1798632618.830923
+  "txt:279cny plaid wool jacket item id 113972|279cnyplaidwooljacketitemid113972discountedstock": 1798632618.830923,
+  "item:weidian:7650939169": 1798633219.1764588,
+  "txt:darticle|price€8": 1798633219.1764588,
+  "item:weidian:7889133373": 1798633219.1764588,
+  "txt:zalerxfinds|price11.94€": 1798633219.1764588
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -43937,7 +43955,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 182,
+ "yupoo_cursor": 143,
  "tandas": {
   "💰(169cny) letter embossed crewneck sweater item id:": [
    {
@@ -44821,7 +44839,12 @@
     "haulvault/1486021",
     "haulvault/1486024",
     "haulvault/1486028",
-    "haulvault/1486030"
+    "haulvault/1486030",
+    "haulvault/1486052",
+    "haulvault/1486056",
+    "haulvault/1486060",
+    "haulvault/1486064",
+    "haulvault/1486068"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268748144",
@@ -45101,7 +45124,13 @@
     "globalfind/619942",
     "globalfind/619948",
     "globalfind/619952",
-    "globalfind/619954"
+    "globalfind/619954",
+    "globalfind/620020",
+    "globalfind/620023",
+    "globalfind/620027",
+    "globalfind/620033",
+    "globalfind/620036",
+    "globalfind/620037"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268767288"
@@ -45400,7 +45429,8 @@
     "cnfansfranca/738968",
     "cnfansfranca/738973",
     "cnfansfranca/738977",
-    "cnfansfranca/738981"
+    "cnfansfranca/738981",
+    "cnfansfranca/738999"
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/202126",
@@ -45444,7 +45474,12 @@
     "cssbuyfinds/514232",
     "cssbuyfinds/514235",
     "cssbuyfinds/514238",
-    "cssbuyfinds/514241"
+    "cssbuyfinds/514241",
+    "cssbuyfinds/514244",
+    "cssbuyfinds/514245",
+    "cssbuyfinds/514246",
+    "cssbuyfinds/514247",
+    "cssbuyfinds/514248"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820721",
@@ -45714,7 +45749,9 @@
     "enlaces_hacoo/39801",
     "enlaces_hacoo/39802",
     "enlaces_hacoo/39808",
-    "enlaces_hacoo/39809"
+    "enlaces_hacoo/39809",
+    "enlaces_hacoo/39816",
+    "enlaces_hacoo/39825"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45889,7 +45926,8 @@
     "daubuyfinds/140200",
     "daubuyfinds/140205",
     "daubuyfinds/140206",
-    "daubuyfinds/140215"
+    "daubuyfinds/140215",
+    "daubuyfinds/140222"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -45899,7 +45937,8 @@
     "hipobuyfindsesp/113474",
     "hipobuyfindsesp/113482",
     "hipobuyfindsesp/113488",
-    "hipobuyfindsesp/113489"
+    "hipobuyfindsesp/113489",
+    "hipobuyfindsesp/113494"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46235,10 +46274,23 @@
     "usfansfindofficial/351368",
     "usfansfindofficial/351371",
     "usfansfindofficial/351374",
-    "usfansfindofficial/351377"
+    "usfansfindofficial/351377",
+    "usfansfindofficial/351380",
+    "usfansfindofficial/351383",
+    "usfansfindofficial/351386"
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:268809097"
+   ],
+   "tg:daubarfinds": [
+    "daubarfinds/195619",
+    "daubarfinds/195620",
+    "daubarfinds/195621"
+   ],
+   "tg:hoobuy_links": [
+    "hoobuy_links/175190",
+    "hoobuy_links/175191",
+    "hoobuy_links/175192"
    ]
   },
   "sent": [
@@ -46298,7 +46350,8 @@
    "tg:hipobuyfindsesp",
    "tg:hacoo_findss",
    "tg:usfansfindofficial",
-   "tg:cnfans_official_channel"
+   "tg:cnfans_official_channel",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "yupoo:copy-brand",
@@ -46364,7 +46417,8 @@
    "tg:generalfind",
    "tg:allchinabuyfinds",
    "tg:usfans",
-   "tg:hacoo_findss"
+   "tg:hacoo_findss",
+   "tg:cnfansfranca"
   ]
  }
 }
