@@ -3489,6 +3489,16 @@
    "usd": 6.62,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "AirPods 5",
+   "link": "https://t.me/hoobuyfinds5/54923",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3497,7 +3507,8 @@
  "recent": {
   "txt:universal top find|price8.82$": 1798665617.228821,
   "txt:universal top find|price15.60$": 1798665617.228821,
-  "txt:universal top find|price6.62$": 1798666817.446021
+  "txt:universal top find|price6.62$": 1798666817.446021,
+  "txt:airpods 5|price9$": 1798668023.3808143
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -44973,8 +44984,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 153,
- "tandas": {},
+ "yupoo_cursor": 114,
+ "tandas": {
+  "airpods": [
+   {
+    "start": 1798668023.3808143,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-30",
   "src": {
