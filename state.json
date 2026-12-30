@@ -615,8 +615,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7469887489": 1798605207.6774144,
-  "txt:nike training wear t shirt vest shorts 40styles|price¥69$9.58": 1798605207.6774144,
   "item:weidian:7629851665": 1798605634.6117554,
   "txt:fear of god essentials logo shorts essentials print white 34 styles|price¥69$10.33": 1798605634.6117554,
   "item:weidian:7471792698": 1798605634.6117554,
@@ -1531,6 +1529,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "268759887",
+    "268759519",
     "268758255",
     "268758009",
     "268757852",
@@ -41844,7 +41844,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 134,
+ "yupoo_cursor": 95,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -41901,7 +41901,8 @@
     "RepCN/296264",
     "RepCN/296266",
     "RepCN/296268",
-    "RepCN/296270"
+    "RepCN/296270",
+    "RepCN/296272"
    ],
    "tg:joyagoobuy": [
     "joyagoobuy/512235",
@@ -42123,7 +42124,8 @@
     "oopbuy/318367",
     "oopbuy/318369",
     "oopbuy/318371",
-    "oopbuy/318373"
+    "oopbuy/318373",
+    "oopbuy/318375"
    ],
    "tg:cnbuyvip": [
     "cnbuyvip/718987",
@@ -42197,7 +42199,8 @@
     "oopbuysheets/357633",
     "oopbuysheets/357638",
     "oopbuysheets/357643",
-    "oopbuysheets/357646"
+    "oopbuysheets/357646",
+    "oopbuysheets/357654"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/895688",
@@ -42307,7 +42310,8 @@
     "hoobuy/258102",
     "hoobuy/258104",
     "hoobuy/258106",
-    "hoobuy/258108"
+    "hoobuy/258108",
+    "hoobuy/258110"
    ],
    "tg:dress_and_more": [
     "dress_and_more/490649",
@@ -42564,7 +42568,8 @@
     "kakobuy_officials/329200",
     "kakobuy_officials/329204",
     "kakobuy_officials/329208",
-    "kakobuy_officials/329212"
+    "kakobuy_officials/329212",
+    "kakobuy_officials/329216"
    ],
    "tg:repplug1": [
     "repplug1/890053",
