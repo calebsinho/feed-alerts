@@ -19,6 +19,16 @@
    "usd": 9.89,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "¥55",
+   "link": "https://pengreps.x.yupoo.com/albums/268734324?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.23,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -27,7 +37,9 @@
  "recent": {
   "item:weidian:7697314663": 1798593021.7559488,
   "txt:airpods pro 4|price9.98$": 1798593021.7559488,
-  "txt:apple airpods with charging case|appleairpodswithchargingcase$9.89": 1798594818.3017254
+  "txt:apple airpods with charging case|appleairpodswithchargingcase$9.89": 1798594818.3017254,
+  "item:weidian:7933173525": 1798596621.0674672,
+  "txt:55  55 super discount no restock |¥55superdiscountnorestock": 1798596621.0674672
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -26305,6 +26317,11 @@
     "258384792",
     "258235937",
     "258235841",
+    "268734548",
+    "268734517",
+    "268734478",
+    "268734436",
+    "268734044",
     "268590679",
     "268590618",
     "268590595",
@@ -29632,6 +29649,7 @@
     "199257863",
     "202141785",
     "188637275",
+    "268734324",
     "266567637",
     "266567882",
     "252301727",
@@ -29750,7 +29768,6 @@
     "255042766",
     "255499504",
     "255047740",
-    "255496437",
     "263234644",
     "263235050",
     "263235191",
@@ -29795,6 +29812,7 @@
     "261536625",
     "261536088",
     "261535759",
+    "255496437",
     "261535436"
    ],
    "cats_done": [
@@ -41191,7 +41209,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 128,
+ "yupoo_cursor": 89,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -42981,7 +42999,12 @@
     "yupoo:baymaxcloth:268710182"
    ],
    "yupoo:liulang666": [
-    "yupoo:liulang666:258235841"
+    "yupoo:liulang666:258235841",
+    "yupoo:liulang666:268734044",
+    "yupoo:liulang666:268734436",
+    "yupoo:liulang666:268734478",
+    "yupoo:liulang666:268734517",
+    "yupoo:liulang666:268734548"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/171620",
@@ -44247,6 +44270,9 @@
     "yupoo:jessieyeezy:268731150",
     "yupoo:jessieyeezy:268731193",
     "yupoo:jessieyeezy:268731222"
+   ],
+   "yupoo:pengreps": [
+    "yupoo:pengreps:268734324"
    ]
   },
   "sent": [
@@ -44316,7 +44342,8 @@
    "tg:hacoofam",
    "tg:bullfinds",
    "tg:usfanseu",
-   "tg:kakobuyfinds"
+   "tg:kakobuyfinds",
+   "yupoo:pengreps"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
