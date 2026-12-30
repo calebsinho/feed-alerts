@@ -2649,14 +2649,22 @@
    "usd": 14.71,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "9️⃣色P285折叠盒 香奈儿Chanel 27C水桶包​​ 包身搭配醒目的双C标识，撞色设计自带复古感。水桶包型容量可观，适合秋冬日常搭配。尺寸中号：20 24",
+   "link": "https://hcxb.x.yupoo.com/albums/268819502?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798634434.115702,
-  "txt:estampado the north face|estampadothenorthfacetnfcamiseta,camisetatnf,camisetaestampa": 1798635016.2942727,
   "txt:post sin texto|$9.59": 1798635639.8646438,
   "item:weidian:7811920815": 1798636217.6297345,
   "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798636217.6297345,
@@ -2676,7 +2684,8 @@
   "txt:versace dior tom ford creed perfume|price$13": 1798637422.6514466,
   "item:weidian:7290064110": 1798638017.7001662,
   "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1798638017.7001662,
-  "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price13.81€": 1798638017.7001662
+  "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price13.81€": 1798638017.7001662,
+  "txt:9 色p285折叠盒 香奈儿chanel 27c水桶包 包身搭配醒目的双c标识 撞色设计自带复古感 水桶包型容量可观 适合秋冬日常搭配 尺寸中号 20 24|9p285chanel27cc,,2024": 1798638621.5279162
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -8064,7 +8073,6 @@
     "262845336",
     "262845077",
     "261959349",
-    "268818358",
     "253661805",
     "265727820",
     "253346474",
@@ -8102,6 +8110,7 @@
     "246834141",
     "246834000",
     "246833838",
+    "268818358",
     "150112893",
     "150113308",
     "188986160",
@@ -24000,6 +24009,10 @@
     "107185450",
     "107184441",
     "105192100",
+    "268819502",
+    "268819447",
+    "268819357",
+    "268819314",
     "268396682",
     "268396393",
     "268396159",
@@ -44094,8 +44107,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 94,
- "tandas": {},
+ "yupoo_cursor": 55,
+ "tandas": {
+  "9️⃣色p285折叠盒 香奈儿chanel 27c水桶包​​ 包身搭配醒目的双c标识,撞色设计自带复古感。水桶包型容量可观,适合秋冬日常搭配。尺寸中号:20": [
+   {
+    "start": 1798638621.5279162,
+    "first": "24",
+    "lo": null,
+    "hi": null,
+    "src": "hcxb|"
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -46503,6 +46526,12 @@
    ],
    "yupoo:hotdog-official": [
     "yupoo:hotdog-official:268818358"
+   ],
+   "yupoo:hcxb": [
+    "yupoo:hcxb:268819314",
+    "yupoo:hcxb:268819357",
+    "yupoo:hcxb:268819447",
+    "yupoo:hcxb:268819502"
    ]
   },
   "sent": [
@@ -46563,7 +46592,8 @@
    "tg:hacoo_findss",
    "tg:usfansfindofficial",
    "tg:cnfans_official_channel",
-   "tg:hoobuy_links"
+   "tg:hoobuy_links",
+   "yupoo:hcxb"
   ],
   "blocked": [
    "yupoo:copy-brand",
