@@ -3289,13 +3289,45 @@
    "usd": 7.36,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477869",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.26,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477872",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.16,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/477879",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.28,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta lana invierno ralph lauren|chaquetalanainviernoralphlaurenrlgorroinvierno,gorrolanamuje": 1798585818.132238
+  "txt:bullfinds|price4€": 1798589419.59697,
+  "txt:bullfinds|price14.23€": 1798589419.59697,
+  "txt:bullfinds|price3.08€": 1798589419.59697
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -44432,7 +44464,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 179,
+ "yupoo_cursor": 140,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -47372,6 +47404,17 @@
    ],
    "tg:ryukkfinds": [
     "ryukkfinds/540322"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/477865",
+    "bullfinds/477869",
+    "bullfinds/477870",
+    "bullfinds/477871",
+    "bullfinds/477872",
+    "bullfinds/477876",
+    "bullfinds/477879",
+    "bullfinds/477880",
+    "bullfinds/477884"
    ]
   },
   "sent": [
@@ -47438,7 +47481,8 @@
    "tg:hoobuy_links",
    "tg:hoobuyfinds5",
    "tg:hacoo_findss",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "tg:bullfinds"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
