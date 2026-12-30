@@ -3409,6 +3409,16 @@
    "usd": 7.06,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Pulsera Van Cleef",
+   "link": "https://t.me/hacoofam/3914",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.57,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3419,7 +3429,8 @@
   "txt:nike vest sun protection shirt nike suit cotton clothes|price8.45$": 1798656019.4248703,
   "txt:universal top find|price13.23$": 1798656019.4248703,
   "txt:post sin texto|$9.59": 1798656622.0432146,
-  "txt:universal top find|price7.06$": 1798657820.7507482
+  "txt:universal top find|price7.06$": 1798657820.7507482,
+  "txt:chic pulsera van cleef|chicpulseravancleefpulseravancleef,vancleefjoyas,pulseradiam": 1798659619.0392082
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -5276,17 +5287,21 @@
     "222157668",
     "209488492",
     "267603180",
-    "175879054",
     "149497181",
     "149497561",
     "149496432",
     "132331314",
     "149497184",
     "149497177",
+    "135254889",
+    "145591041",
     "132325561",
     "154352152",
     "141020472",
     "184379592",
+    "155818344",
+    "155818339",
+    "155819167",
     "155818352",
     "155725530",
     "155819176",
@@ -5294,10 +5309,6 @@
     "155723661",
     "155818326",
     "155723646",
-    "155725539",
-    "138849921",
-    "132545215",
-    "165952479",
     "186648315",
     "186941745",
     "186950495",
@@ -5333,11 +5344,11 @@
     "192495113",
     "169098550",
     "178859293",
-    "135254889",
-    "145591041",
-    "155818344",
-    "155818339",
-    "155819167",
+    "175879054",
+    "155725539",
+    "138849921",
+    "132545215",
+    "165952479",
     "132628806",
     "132325583",
     "153150310",
@@ -40247,7 +40258,7 @@
      "AI*R JORDA*N 1 M*ID REA*L P*ICS"
     ]
    ],
-   "cats_at": 1798572037.2701786,
+   "cats_at": 1798659637.1100833,
    "seen": [
     "165908408",
     "165908372",
@@ -44895,7 +44906,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 195,
+ "yupoo_cursor": 156,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -47123,7 +47134,13 @@
     "hacoofam/3908",
     "hacoofam/3909",
     "hacoofam/3910",
-    "hacoofam/3911"
+    "hacoofam/3911",
+    "hacoofam/3912",
+    "hacoofam/3913",
+    "hacoofam/3914",
+    "hacoofam/3915",
+    "hacoofam/3916",
+    "hacoofam/3917"
    ],
    "tg:hacoolinkfinds": [
     "hacoolinkfinds/2616",
@@ -47289,7 +47306,13 @@
     "DavidTheTester/2420",
     "DavidTheTester/2421",
     "DavidTheTester/2422",
-    "DavidTheTester/2423"
+    "DavidTheTester/2423",
+    "DavidTheTester/2424",
+    "DavidTheTester/2425",
+    "DavidTheTester/2426",
+    "DavidTheTester/2427",
+    "DavidTheTester/2428",
+    "DavidTheTester/2429"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:241003828",
@@ -47760,7 +47783,8 @@
     "hacooeu/29089",
     "hacooeu/29090",
     "hacooeu/29091",
-    "hacooeu/29092"
+    "hacooeu/29092",
+    "hacooeu/29093"
    ],
    "yupoo:dragonrep333": [
     "yupoo:dragonrep333:268847209",
