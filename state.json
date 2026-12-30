@@ -2999,6 +2999,26 @@
    "usd": 7.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175191",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chrome Hearts CH Crosses Hollywood Trucker Cap Flat-brimmed Baseball Cap Mesh Sun Hat (82+styles)",
+   "link": "https://t.me/smilingggg_Face/324275",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -3046,7 +3066,11 @@
   "item:weidian:7930854612": 1798644020.4433773,
   "txt:travis scott air jordan 1 aj1 nike shoes basketball sneakers shoe|price$16.63": 1798644020.4433773,
   "item:weidian:7927872153": 1798644020.4433773,
-  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798644020.4433773
+  "txt:nike under armour reflective running apparel collections athletic shorts and pants|price$7.86": 1798644020.4433773,
+  "item:weidian:7889133373": 1798644625.7857027,
+  "txt:zalerxfinds|price11.94€": 1798644625.7857027,
+  "item:weidian:7840549787": 1798644625.7857027,
+  "txt:chrome hearts ch crosses hollywood trucker cap flat brimmed baseball cap mesh sun hat 82 styles|price$8.00": 1798644625.7857027
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -5700,7 +5724,6 @@
     "224887008",
     "224886945",
     "224886942",
-    "268748330",
     "268589131",
     "268589112",
     "268589091",
@@ -5819,6 +5842,7 @@
     "268454344",
     "268454327",
     "268454208",
+    "268748330",
     "265376613",
     "268454199",
     "268454189",
@@ -13668,6 +13692,8 @@
     "265181306",
     "265179096",
     "268753973",
+    "268600684",
+    "268600677",
     "241598844",
     "261370128",
     "265202802",
@@ -14188,6 +14214,15 @@
    "seen": [
     "260974729",
     "245147293",
+    "268800060",
+    "268799926",
+    "268799753",
+    "226741553",
+    "252687252",
+    "252687269",
+    "215787133",
+    "253095635",
+    "221986621",
     "266650830",
     "266650358",
     "266650254",
@@ -14217,7 +14252,6 @@
     "260583009",
     "260582918",
     "265923660",
-    "265922882",
     "265922676",
     "261481522",
     "261482443",
@@ -14298,14 +14332,6 @@
     "218888836",
     "236252199",
     "218888808",
-    "236252368",
-    "236249862",
-    "236251773",
-    "236250497",
-    "236251395",
-    "218888926",
-    "218888879",
-    "218888869",
     "260974071",
     "250866741",
     "216409272",
@@ -14359,15 +14385,6 @@
     "254252486",
     "254232054",
     "254247526",
-    "268800060",
-    "268799926",
-    "268799753",
-    "226741553",
-    "252687252",
-    "252687269",
-    "215787133",
-    "253095635",
-    "221986621",
     "260975257",
     "245147366",
     "268257398",
@@ -14391,6 +14408,15 @@
     "224067639",
     "255639391",
     "241090580",
+    "265922882",
+    "236252368",
+    "236249862",
+    "236251773",
+    "236250497",
+    "236251395",
+    "218888926",
+    "218888879",
+    "218888869",
     "218888856",
     "268689358",
     "258375658",
@@ -23724,7 +23750,6 @@
     "263833144",
     "264508760",
     "265497255",
-    "265497275",
     "268803405",
     "268694689",
     "268174017",
@@ -23764,6 +23789,7 @@
     "176399819",
     "177558255",
     "177699004",
+    "265497275",
     "267693794",
     "267419910",
     "266900670",
@@ -24048,6 +24074,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "268826208",
     "268825729",
     "268825291",
     "268824851",
@@ -44496,7 +44523,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 229,
+ "yupoo_cursor": 155,
  "tandas": {
   "panini fifa world cup souvenirs stickers photo album mascot keychainkeychain": [
    {
@@ -45450,7 +45477,9 @@
     "yupoo:jinlaifu888:268791382"
    ],
    "yupoo:alaskareps": [
-    "yupoo:alaskareps:268753973"
+    "yupoo:alaskareps:268753973",
+    "yupoo:alaskareps:268600677",
+    "yupoo:alaskareps:268600684"
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:268754948",
@@ -46713,7 +46742,9 @@
     "hacooesp/48149",
     "hacooesp/48150",
     "hacooesp/48151",
-    "hacooesp/48152"
+    "hacooesp/48152",
+    "hacooesp/48153",
+    "hacooesp/48161"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7563",
@@ -46964,7 +46995,8 @@
     "daubarfinds/195622",
     "daubarfinds/195625",
     "daubarfinds/195629",
-    "daubarfinds/195632"
+    "daubarfinds/195632",
+    "daubarfinds/195642"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/175190",
@@ -47092,7 +47124,12 @@
     "smilingggg_Face/324269",
     "smilingggg_Face/324270",
     "smilingggg_Face/324271",
-    "smilingggg_Face/324272"
+    "smilingggg_Face/324272",
+    "smilingggg_Face/324273",
+    "smilingggg_Face/324274",
+    "smilingggg_Face/324275",
+    "smilingggg_Face/324276",
+    "smilingggg_Face/324277"
    ],
    "tg:cnfanssfind": [
     "cnfanssfind/402308",
@@ -47105,7 +47142,8 @@
     "yupoo:hanfei001-011:268823403",
     "yupoo:hanfei001-011:268824851",
     "yupoo:hanfei001-011:268825291",
-    "yupoo:hanfei001-011:268825729"
+    "yupoo:hanfei001-011:268825729",
+    "yupoo:hanfei001-011:268826208"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14731",
@@ -47268,7 +47306,8 @@
    "tg:haulvault",
    "tg:universalfind",
    "tg:globalfind",
-   "tg:cssbuyfinds"
+   "tg:cssbuyfinds",
+   "tg:smilingggg_face"
   ]
  }
 }
