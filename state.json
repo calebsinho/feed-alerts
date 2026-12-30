@@ -2199,6 +2199,26 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior sweater",
+   "link": "https://t.me/Cnfansofficial/202197",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.91,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton/Dior/Gucci/Burberry wallet",
+   "link": "https://t.me/COSTPRICEBUY/171832",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2290,7 +2310,11 @@
   "item:weidian:7880504388": 1798627216.7354658,
   "txt:vintage ysl heavyweight 1 4 zip pullover jumper|vintageyslheavyweight14zippulloverjumpernewyearsale": 1798627216.7354658,
   "item:weidian:7872994250": 1798627216.7354658,
-  "txt:cdg vintage waffle long sleeve|cdgvintagewafflelongsleevenewyearsale": 1798627216.7354658
+  "txt:cdg vintage waffle long sleeve|cdgvintagewafflelongsleevenewyearsale": 1798627216.7354658,
+  "item:weidian:7528316311": 1798627819.528252,
+  "txt:dior sweater|price16.91$": 1798627819.528252,
+  "item:weidian:7933590734": 1798627819.528252,
+  "txt:louis vuitton dior gucci burberry wallet|price$12": 1798627819.528252
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -3190,6 +3214,10 @@
     "239067494",
     "239551072",
     "70664935",
+    "268803868",
+    "268803690",
+    "268803064",
+    "268802877",
     "268802701",
     "239887413",
     "249077948",
@@ -20454,31 +20482,22 @@
    ],
    "cats_at": 1798569657.1487312,
    "seen": [
+    "259589824",
+    "255282668",
+    "241003828",
+    "247613020",
+    "244799838",
+    "247613218",
+    "244799890",
+    "244799902",
+    "244028246",
+    "252653749",
     "251964233",
     "258517229",
     "260046773",
     "260046297",
     "260288250",
     "248151852",
-    "242981915",
-    "243430533",
-    "242980369",
-    "240999162",
-    "242752677",
-    "241895547",
-    "241238340",
-    "241924981",
-    "261192809",
-    "261192442",
-    "261190791",
-    "260486508",
-    "260486480",
-    "260483801",
-    "247613020",
-    "244799838",
-    "247613218",
-    "244799890",
-    "244799902",
     "259204852",
     "254214660",
     "258285885",
@@ -20506,12 +20525,23 @@
     "247028549",
     "248920912",
     "244215244",
-    "244922450",
+    "242981915",
+    "243430533",
+    "242752677",
+    "240999162",
+    "242980369",
+    "241895547",
+    "241238340",
+    "241924981",
+    "261192809",
+    "261192442",
+    "261190791",
+    "260486508",
+    "260486480",
+    "260483801",
     "241238011",
     "241240024",
     "241895583",
-    "244028246",
-    "252653749",
     "265118044",
     "265116332",
     "265093002",
@@ -20522,7 +20552,6 @@
     "250689213",
     "250232420",
     "241747419",
-    "241003828",
     "268801388",
     "268654435",
     "268503341",
@@ -20569,6 +20598,7 @@
     "266909383",
     "266909229",
     "266909107",
+    "244922450",
     "265792402",
     "265691457",
     "266908972",
@@ -42020,6 +42050,7 @@
     "99136353",
     "152083510",
     "152083505",
+    "268802981",
     "268541363",
     "268364900",
     "268172058",
@@ -42042,7 +42073,6 @@
     "265242363",
     "265130410",
     "264991867",
-    "264989483",
     "101441230",
     "97914589",
     "97914474",
@@ -42089,6 +42119,7 @@
     "98138623",
     "98138568",
     "98138506",
+    "264989483",
     "264980662",
     "264701956",
     "264609305",
@@ -43670,7 +43701,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 55,
+ "yupoo_cursor": 16,
  "tandas": {
   "new balance sports shoes": [
    {
@@ -45137,7 +45168,13 @@
     "Cnfansofficial/202181",
     "Cnfansofficial/202185",
     "Cnfansofficial/202189",
-    "Cnfansofficial/202193"
+    "Cnfansofficial/202193",
+    "Cnfansofficial/202197",
+    "Cnfansofficial/202200",
+    "Cnfansofficial/202204",
+    "Cnfansofficial/202205",
+    "Cnfansofficial/202209",
+    "Cnfansofficial/202213"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/514222",
@@ -45381,7 +45418,8 @@
     "enlaces_hacoo/39734",
     "enlaces_hacoo/39739",
     "enlaces_hacoo/39748",
-    "enlaces_hacoo/39757"
+    "enlaces_hacoo/39757",
+    "enlaces_hacoo/39766"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45403,7 +45441,13 @@
     "COSTPRICEBUY/171797",
     "COSTPRICEBUY/171800",
     "COSTPRICEBUY/171804",
-    "COSTPRICEBUY/171808"
+    "COSTPRICEBUY/171808",
+    "COSTPRICEBUY/171818",
+    "COSTPRICEBUY/171822",
+    "COSTPRICEBUY/171825",
+    "COSTPRICEBUY/171828",
+    "COSTPRICEBUY/171832",
+    "COSTPRICEBUY/171835"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267627997"
@@ -45730,7 +45774,14 @@
     "yupoo:tianjin-no1:268800847"
    ],
    "tg:davidthetester": [
-    "DavidTheTester/2413"
+    "DavidTheTester/2413",
+    "DavidTheTester/2414",
+    "DavidTheTester/2415",
+    "DavidTheTester/2416",
+    "DavidTheTester/2417",
+    "DavidTheTester/2418",
+    "DavidTheTester/2419",
+    "DavidTheTester/2420"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:241003828",
@@ -45747,7 +45798,50 @@
     "yupoo:eliterep:255282200",
     "yupoo:eliterep:257810553",
     "yupoo:eliterep:268654435",
-    "yupoo:eliterep:268801388"
+    "yupoo:eliterep:268801388",
+    "yupoo:eliterep:255282668"
+   ],
+   "tg:saramarthacoolinks": [
+    "SaramartHacooLinks/13997",
+    "SaramartHacooLinks/14000",
+    "SaramartHacooLinks/14001",
+    "SaramartHacooLinks/14002",
+    "SaramartHacooLinks/14003",
+    "SaramartHacooLinks/14006",
+    "SaramartHacooLinks/14009",
+    "SaramartHacooLinks/14010",
+    "SaramartHacooLinks/14011",
+    "SaramartHacooLinks/14012",
+    "SaramartHacooLinks/14013",
+    "SaramartHacooLinks/14014",
+    "SaramartHacooLinks/14015",
+    "SaramartHacooLinks/14016",
+    "SaramartHacooLinks/14017"
+   ],
+   "tg:hacooi": [
+    "hacooi/5377",
+    "hacooi/5378",
+    "hacooi/5379",
+    "hacooi/5380",
+    "hacooi/5381",
+    "hacooi/5382",
+    "hacooi/5383",
+    "hacooi/5384",
+    "hacooi/5385",
+    "hacooi/5386",
+    "hacooi/5387",
+    "hacooi/5388",
+    "hacooi/5389",
+    "hacooi/5390",
+    "hacooi/5391",
+    "hacooi/5392",
+    "hacooi/5393",
+    "hacooi/5394",
+    "hacooi/5395",
+    "hacooi/5396"
+   ],
+   "yupoo:yupoolyp": [
+    "yupoo:yupoolyp:268802981"
    ]
   },
   "sent": [
@@ -45802,7 +45896,8 @@
    "yupoo:andymade",
    "tg:repfound",
    "tg:daubuyfinds",
-   "yupoo:eliterep"
+   "yupoo:eliterep",
+   "tg:costpricebuy"
   ],
   "blocked": [
    "yupoo:copy-brand",
@@ -45859,7 +45954,9 @@
    "tg:italiauniversal",
    "yupoo:mook-official",
    "tg:alphafinds",
-   "yupoo:tianjin-no1"
+   "yupoo:tianjin-no1",
+   "tg:cnfansofficial",
+   "yupoo:eliterep"
   ]
  }
 }
