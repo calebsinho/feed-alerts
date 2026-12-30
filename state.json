@@ -2529,6 +2529,16 @@
    "usd": 9.43,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Estampado The North Face",
+   "link": "https://t.me/canfansoopbuy/7564",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.14,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2568,7 +2578,8 @@
   "item:weidian:7889133373": 1798633219.1764588,
   "txt:zalerxfinds|price11.94€": 1798633219.1764588,
   "txt:essentials 9|essentials9€16colores": 1798633821.440162,
-  "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798634434.115702
+  "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798634434.115702,
+  "txt:estampado the north face|estampadothenorthfacetnfcamiseta,camisetatnf,camisetaestampa": 1798635016.2942727
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -7140,9 +7151,6 @@
    "seen": [
     "264288792",
     "248193189",
-    "251508579",
-    "251510322",
-    "251510601",
     "252097328",
     "252098470",
     "252099192",
@@ -7186,10 +7194,6 @@
     "222644002",
     "222182560",
     "221339429",
-    "221324831",
-    "221325047",
-    "221325222",
-    "221324521",
     "221324289",
     "221324048",
     "214665291",
@@ -7260,6 +7264,13 @@
     "171591700",
     "174825711",
     "175118267",
+    "251508579",
+    "251510322",
+    "251510601",
+    "221324831",
+    "221325047",
+    "221325222",
+    "221324521",
     "246181638",
     "261151032",
     "260446289",
@@ -13229,6 +13240,7 @@
     "261335266",
     "255402232",
     "268154720",
+    "267146686",
     "261133959",
     "234308241",
     "232621008",
@@ -13339,7 +13351,6 @@
     "267146768",
     "267146757",
     "267146696",
-    "267146686",
     "267146656",
     "264594074",
     "266996824",
@@ -14230,6 +14241,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "268814831",
+    "268814596",
+    "268814181",
+    "268813865",
     "268812956",
     "268812731",
     "268812464",
@@ -14249,10 +14264,6 @@
     "268799930",
     "268799554",
     "268799293",
-    "268798930",
-    "268798468",
-    "268798076",
-    "268797659",
     "262791865",
     "262691815",
     "262299678",
@@ -14295,6 +14306,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "268798930",
+    "268798468",
+    "268798076",
+    "268797659",
     "268797461",
     "268797235",
     "268797038",
@@ -14340,11 +14355,7 @@
     "268782749",
     "268782266",
     "268781465",
-    "268781004",
-    "267902809",
-    "267902581",
-    "266532705",
-    "266532268"
+    "268781004"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -27964,6 +27975,15 @@
     "190717539",
     "190717079",
     "254274278",
+    "268799767",
+    "268799094",
+    "268798751",
+    "268797918",
+    "268794189",
+    "223152947",
+    "223152854",
+    "222469855",
+    "200386761",
     "268676249",
     "268352587",
     "268161575",
@@ -43976,7 +43996,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 200,
+ "yupoo_cursor": 161,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -45005,7 +45025,8 @@
     "hypeallie/781962",
     "hypeallie/781964",
     "hypeallie/781966",
-    "hypeallie/781974"
+    "hypeallie/781974",
+    "hypeallie/781976"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347298",
@@ -45721,7 +45742,16 @@
     "yupoo:hotclubjersey:268778872"
    ],
    "yupoo:lady-mia": [
-    "yupoo:lady-mia:268676249"
+    "yupoo:lady-mia:268676249",
+    "yupoo:lady-mia:200386761",
+    "yupoo:lady-mia:222469855",
+    "yupoo:lady-mia:223152854",
+    "yupoo:lady-mia:223152947",
+    "yupoo:lady-mia:268794189",
+    "yupoo:lady-mia:268797918",
+    "yupoo:lady-mia:268798751",
+    "yupoo:lady-mia:268799094",
+    "yupoo:lady-mia:268799767"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39694",
@@ -45745,7 +45775,9 @@
     "enlaces_hacoo/39816",
     "enlaces_hacoo/39825",
     "enlaces_hacoo/39826",
-    "enlaces_hacoo/39832"
+    "enlaces_hacoo/39832",
+    "enlaces_hacoo/39833",
+    "enlaces_hacoo/39842"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45921,7 +45953,8 @@
     "daubuyfinds/140205",
     "daubuyfinds/140206",
     "daubuyfinds/140215",
-    "daubuyfinds/140222"
+    "daubuyfinds/140222",
+    "daubuyfinds/140223"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -45932,7 +45965,8 @@
     "hipobuyfindsesp/113482",
     "hipobuyfindsesp/113488",
     "hipobuyfindsesp/113489",
-    "hipobuyfindsesp/113494"
+    "hipobuyfindsesp/113494",
+    "hipobuyfindsesp/113495"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46137,7 +46171,8 @@
     "DavidTheTester/2417",
     "DavidTheTester/2418",
     "DavidTheTester/2419",
-    "DavidTheTester/2420"
+    "DavidTheTester/2420",
+    "DavidTheTester/2421"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:241003828",
