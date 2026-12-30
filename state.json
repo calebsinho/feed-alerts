@@ -2719,20 +2719,32 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77759",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.04,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/77762",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.71,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7933954212": 1798637422.6514466,
-  "txt:nike zoom kobe 6 kobe 8 protro shoes sneaker 1 1 top quality|prix22.28$": 1798637422.6514466,
-  "item:weidian:7659546794": 1798637422.6514466,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1798637422.6514466,
-  "item:weidian:7870115256": 1798637422.6514466,
-  "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798637422.6514466,
-  "item:weidian:7551604586": 1798637422.6514466,
-  "txt:versace dior tom ford creed perfume|price$13": 1798637422.6514466,
   "item:weidian:7290064110": 1798638017.7001662,
   "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1798638017.7001662,
   "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price13.81€": 1798638017.7001662,
@@ -2745,7 +2757,11 @@
   "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price13$": 1798639843.6225023,
   "item:weidian:7851703359": 1798640420.0735278,
   "txt:repshub  repshub official store product hermes louis vuitton burberry belt offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducthermeslouisvuittonburberrybeltoff": 1798640420.0735278,
-  "txt:p190折叠盒 迪奥dior老花抽绳水桶包 经典老花图案搭配抽绳水桶包型 正面带有标志性金属徽标 小巧精致 适合日常休闲或通勤搭配 尺寸19 13|p190dior,,,1913": 1798640420.0735278
+  "txt:p190折叠盒 迪奥dior老花抽绳水桶包 经典老花图案搭配抽绳水桶包型 正面带有标志性金属徽标 小巧精致 适合日常休闲或通勤搭配 尺寸19 13|p190dior,,,1913": 1798640420.0735278,
+  "item:weidian:7731228250": 1798641043.664074,
+  "txt:articolo|price$8.04": 1798641043.664074,
+  "item:weidian:7282139739": 1798641043.664074,
+  "txt:articolo|price$9.71": 1798641043.664074
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -31429,6 +31445,10 @@
     "234128341",
     "224796251",
     "224796217",
+    "268822189",
+    "268822050",
+    "268821880",
+    "268821437",
     "268533032",
     "268477350",
     "267540395",
@@ -34413,6 +34433,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268822096",
     "268720685",
     "268720485",
     "268720199",
@@ -34435,7 +34456,6 @@
     "268716561",
     "268713618",
     "268713183",
-    "268712655",
     "190833797",
     "183049891",
     "183049563",
@@ -34496,6 +34516,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268712655",
     "268574976",
     "268574901",
     "268574789",
@@ -34693,8 +34714,7 @@
     "268315398",
     "268315185",
     "268314875",
-    "268314571",
-    "268314237"
+    "268314571"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44178,26 +44198,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 57,
+ "yupoo_cursor": 13,
  "tandas": {
-  "9️⃣色p285折叠盒 香奈儿chanel 27c水桶包​​ 包身搭配醒目的双c标识,撞色设计自带复古感。水桶包型容量可观,适合秋冬日常搭配。尺寸中号:20": [
-   {
-    "start": 1798638621.5279162,
-    "first": "24",
-    "lo": null,
-    "hi": null,
-    "src": "hcxb|"
-   }
-  ],
-  "4️⃣色纯牛皮p285折叠盒 dior(迪奥)​​promenade​​ 系列托特包 版型利落挺括,既有容量又能保持优雅轮廓。 营造出温柔的氛围感,是精致女生的刚需单品。 尺寸:31": [
-   {
-    "start": 1798639223.706917,
-    "first": "16",
-    "lo": null,
-    "hi": null,
-    "src": "hcxb|"
-   }
-  ],
   "p190折叠盒 迪奥dior老花抽绳水桶包​​ 经典老花图案搭配抽绳水桶包型,正面带有标志性金属徽标,小巧精致,适合日常休闲或通勤搭配。 尺寸19": [
    {
     "start": 1798640420.0735278,
@@ -45621,7 +45623,8 @@
     "CNFans_Official_Channel/157399",
     "CNFans_Official_Channel/157403",
     "CNFans_Official_Channel/157406",
-    "CNFans_Official_Channel/157410"
+    "CNFans_Official_Channel/157410",
+    "CNFans_Official_Channel/157411"
    ],
    "yupoo:cheap-soccerjerseys": [
     "yupoo:cheap-soccerjerseys:268760310",
@@ -46237,7 +46240,8 @@
     "daubuyfinds/140223",
     "daubuyfinds/140224",
     "daubuyfinds/140229",
-    "daubuyfinds/140230"
+    "daubuyfinds/140230",
+    "daubuyfinds/140235"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -46252,7 +46256,8 @@
     "hipobuyfindsesp/113495",
     "hipobuyfindsesp/113496",
     "hipobuyfindsesp/113497",
-    "hipobuyfindsesp/113500"
+    "hipobuyfindsesp/113500",
+    "hipobuyfindsesp/113504"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46363,7 +46368,8 @@
     "hacooesp/48148",
     "hacooesp/48149",
     "hacooesp/48150",
-    "hacooesp/48151"
+    "hacooesp/48151",
+    "hacooesp/48152"
    ],
    "tg:canfansoopbuy": [
     "canfansoopbuy/7563",
@@ -46670,6 +46676,15 @@
    ],
    "yupoo:666factory": [
     "yupoo:666factory:268412325"
+   ],
+   "yupoo:onfind": [
+    "yupoo:onfind:268821437",
+    "yupoo:onfind:268821880",
+    "yupoo:onfind:268822050",
+    "yupoo:onfind:268822189"
+   ],
+   "yupoo:repsunofficial": [
+    "yupoo:repsunofficial:268822096"
    ]
   },
   "sent": [
