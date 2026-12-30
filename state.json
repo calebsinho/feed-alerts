@@ -3119,18 +3119,22 @@
    "usd": 13.51,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172591",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7889133373": 1798644625.7857027,
-  "txt:zalerxfinds|price11.94€": 1798644625.7857027,
-  "item:weidian:7840549787": 1798644625.7857027,
-  "txt:chrome hearts ch crosses hollywood trucker cap flat brimmed baseball cap mesh sun hat 82 styles|price$8.00": 1798644625.7857027,
-  "txt:chic pantalones yoga mujer|chicpantalonesyogamujerleggingsyoga,pantalonesdeporte,pantal": 1798645219.7419007,
-  "txt:lv burberry gucci prada dior hermes tie|price17.99€": 1798645219.7419007,
   "item:weidian:7945485001": 1798645818.891716,
   "txt:darticle cp c p company canada goose moncler cardigan parajumpers maya puffer down jackets 40 styles|price18.20€": 1798645818.891716,
   "item:weidian:7567726545": 1798645818.891716,
@@ -3144,7 +3148,9 @@
   "item:weidian:7650939169": 1798647617.7710986,
   "txt:darticle|price€8": 1798647617.7710986,
   "item:weidian:7889165405": 1798647617.7710986,
-  "txt:zalerxfinds|price12.68€": 1798647617.7710986
+  "txt:zalerxfinds|price12.68€": 1798647617.7710986,
+  "item:weidian:7894295508": 1798648820.0961907,
+  "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798648820.0961907
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -34836,6 +34842,7 @@
     "166143191",
     "166142727",
     "166237495",
+    "268839781",
     "268833512",
     "268832716",
     "268831444",
@@ -34858,7 +34865,6 @@
     "268720017",
     "268719851",
     "268719736",
-    "268719597",
     "190833797",
     "183049891",
     "183049563",
@@ -34919,6 +34925,7 @@
     "267484918",
     "267484904",
     "267484902",
+    "268719597",
     "268719447",
     "268719322",
     "268719159",
@@ -35116,8 +35123,7 @@
     "268320933",
     "268320841",
     "268320742",
-    "268320642",
-    "268320528"
+    "268320642"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44603,7 +44609,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 102,
+ "yupoo_cursor": 63,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -45519,7 +45525,8 @@
     "hacoouk/221680",
     "hacoouk/221690",
     "hacoouk/221700",
-    "hacoouk/221710"
+    "hacoouk/221710",
+    "hacoouk/221720"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -45654,7 +45661,8 @@
     "hypeallie/781976",
     "hypeallie/781980",
     "hypeallie/781985",
-    "hypeallie/781994"
+    "hypeallie/781994",
+    "hypeallie/782001"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347298",
@@ -46024,7 +46032,12 @@
     "USFANS_OOPBUY_LITBUY/172582",
     "USFANS_OOPBUY_LITBUY/172585",
     "USFANS_OOPBUY_LITBUY/172589",
-    "USFANS_OOPBUY_LITBUY/172590"
+    "USFANS_OOPBUY_LITBUY/172590",
+    "USFANS_OOPBUY_LITBUY/172591",
+    "USFANS_OOPBUY_LITBUY/172592",
+    "USFANS_OOPBUY_LITBUY/172595",
+    "USFANS_OOPBUY_LITBUY/172596",
+    "USFANS_OOPBUY_LITBUY/172597"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157358",
@@ -46046,7 +46059,12 @@
     "CNFans_Official_Channel/157403",
     "CNFans_Official_Channel/157406",
     "CNFans_Official_Channel/157410",
-    "CNFans_Official_Channel/157411"
+    "CNFans_Official_Channel/157411",
+    "CNFans_Official_Channel/157412",
+    "CNFans_Official_Channel/157413",
+    "CNFans_Official_Channel/157416",
+    "CNFans_Official_Channel/157417",
+    "CNFans_Official_Channel/157418"
    ],
    "yupoo:cheap-soccerjerseys": [
     "yupoo:cheap-soccerjerseys:268760310",
@@ -47302,7 +47320,9 @@
     "cnfanssfind/402320",
     "cnfanssfind/402324",
     "cnfanssfind/402328",
-    "cnfanssfind/402329"
+    "cnfanssfind/402329",
+    "cnfanssfind/402330",
+    "cnfanssfind/402331"
    ],
    "yupoo:hanfei001-011": [
     "yupoo:hanfei001-011:268823403",
