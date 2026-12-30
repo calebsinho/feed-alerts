@@ -779,6 +779,66 @@
    "usd": 15.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "YSL Saint Laurent/CB Cole Buxton/Dior/AMI/Studios sweater hoodie",
+   "link": "https://t.me/hoobuyfindsw/820716",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hermes Louis Vuitton Gucci AMIRI Diesel",
+   "link": "https://t.me/hoobuyfindsw/820720",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Goyard",
+   "link": "https://t.me/ItaliaUniversal/534742",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler Maglione Tricot, cárdigan de plumón con capucha, chaleco Barant, chaleco Ghany, C.P. Company, Parajumpers (PJS), abrigo Dior Oblique, chaqueta",
+   "link": "https://t.me/AlphaFinds/447125",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.2,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Syna World x Nike / Nike NOCTA / Polo Ralph Lauren / Syna World / Essentials 1977 / Angel Palm / CELINE / Philipp Plein / DENIM TEARS / Hellstar / Cor",
+   "link": "https://t.me/AlphaFinds/447127",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.43,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chaqueta cortavientos con capucha Gore-Tex de la selección brasileña de Nike",
+   "link": "https://t.me/AlphaFinds/447129",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.13,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -809,7 +869,19 @@
   "item:weidian:7623300663": 1798612258.8260875,
   "txt:ami alexandre mattiussi ribbed socks in pastel colors|price6$": 1798612258.8260875,
   "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 cdg play denim tears ce|pricecny¥112": 1798612818.228619,
-  "txt:moncler lv louis vuitton stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami acne studios maison mar|pricecny¥106": 1798612818.228619
+  "txt:moncler lv louis vuitton stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami acne studios maison mar|pricecny¥106": 1798612818.228619,
+  "item:weidian:7659546794": 1798614022.4286249,
+  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1798614022.4286249,
+  "item:weidian:7870115256": 1798614022.4286249,
+  "txt:hermes louis vuitton gucci amiri diesel|price$8": 1798614022.4286249,
+  "item:weidian:7831921944": 1798614022.4286249,
+  "txt:goyard  article goyard dior louis vuitton lv hermes gucci bags price 21 weidian link usfans link hoobuy link kakobuy link hipob|price21$": 1798614022.4286249,
+  "item:weidian:7937666113": 1798614022.4286249,
+  "txt:moncler maglione tricot cardigan de plumon con capucha chaleco barant chaleco ghany c p company parajumpers pjs abrigo dior oblique chaqueta|price$21.2": 1798614022.4286249,
+  "item:weidian:7937707951": 1798614022.4286249,
+  "txt:syna world x nike nike nocta polo ralph lauren syna world essentials 1977 angel palm celine philipp plein denim tears hellstar cor|price$14.43": 1798614022.4286249,
+  "item:weidian:7940795900": 1798614022.4286249,
+  "txt:chaqueta cortavientos con capucha gore tex de la seleccion brasilena de nike|price$9.13": 1798614022.4286249
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -1709,6 +1781,11 @@
     "239067494",
     "239551072",
     "70664935",
+    "268769830",
+    "268769731",
+    "268768793",
+    "268768435",
+    "268768056",
     "268766262",
     "268761542",
     "268761144",
@@ -2135,6 +2212,8 @@
     "242817465",
     "245804695",
     "211462610",
+    "268768659",
+    "268768545",
     "268491846",
     "268491427",
     "268491354",
@@ -7414,6 +7493,9 @@
     "212624869",
     "191779779",
     "193738362",
+    "268730678",
+    "268730675",
+    "268730571",
     "188664610",
     "233302857",
     "229721205",
@@ -34599,7 +34681,7 @@
      "Weidian Final Sale - the exact pair you'll receive"
     ]
    ],
-   "cats_at": 1798527092.512717,
+   "cats_at": 1798614039.738511,
    "seen": [
     "267742178",
     "267741203",
@@ -36761,6 +36843,12 @@
     "205523826",
     "211499801",
     "214072735",
+    "268766080",
+    "268766076",
+    "268766073",
+    "268766045",
+    "268766041",
+    "268766039",
     "268743516",
     "268743491",
     "268743472",
@@ -36934,13 +37022,7 @@
     "268489114",
     "268489107",
     "268489101",
-    "268482013",
-    "268482009",
-    "268482004",
-    "268481999",
-    "268481997",
-    "268481993",
-    "268481990"
+    "268482013"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -42050,8 +42132,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 152,
- "tandas": {},
+ "yupoo_cursor": 113,
+ "tandas": {
+  "syna world x nike / nike nocta / polo ralph lauren / syna world / essentials / angel palm / celine / philipp plein / denim tears / hellstar / cor": [
+   {
+    "start": 1798614022.4286249,
+    "first": "1977",
+    "lo": 1977,
+    "hi": 1977,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -42414,7 +42506,8 @@
     "oopbuysheets/357674",
     "oopbuysheets/357679",
     "oopbuysheets/357683",
-    "oopbuysheets/357692"
+    "oopbuysheets/357692",
+    "oopbuysheets/357699"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/895688",
@@ -42663,7 +42756,8 @@
     "pandabuyvip/428438",
     "pandabuyvip/428442",
     "pandabuyvip/428447",
-    "pandabuyvip/428452"
+    "pandabuyvip/428452",
+    "pandabuyvip/428456"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/644653",
@@ -42798,7 +42892,8 @@
     "kakobuy_officials/329230",
     "kakobuy_officials/329233",
     "kakobuy_officials/329236",
-    "kakobuy_officials/329240"
+    "kakobuy_officials/329240",
+    "kakobuy_officials/329243"
    ],
    "tg:repplug1": [
     "repplug1/890053",
@@ -43080,6 +43175,50 @@
     "hoobuyofficial/249430",
     "hoobuyofficial/249435",
     "hoobuyofficial/249437"
+   ],
+   "tg:alphafinds": [
+    "AlphaFinds/447122",
+    "AlphaFinds/447123",
+    "AlphaFinds/447124",
+    "AlphaFinds/447125",
+    "AlphaFinds/447126",
+    "AlphaFinds/447127",
+    "AlphaFinds/447128",
+    "AlphaFinds/447129",
+    "AlphaFinds/447130",
+    "AlphaFinds/447131",
+    "AlphaFinds/447132",
+    "AlphaFinds/447133",
+    "AlphaFinds/447134",
+    "AlphaFinds/447135",
+    "AlphaFinds/447136",
+    "AlphaFinds/447137",
+    "AlphaFinds/447138",
+    "AlphaFinds/447139",
+    "AlphaFinds/447140",
+    "AlphaFinds/447141"
+   ],
+   "tg:brand_copies_replicas_repliki": [
+    "brand_copies_replicas_repliki/8352",
+    "brand_copies_replicas_repliki/8355"
+   ],
+   "tg:w2cfinds": [
+    "w2cFinds/943231",
+    "w2cFinds/943234",
+    "w2cFinds/943237",
+    "w2cFinds/943240",
+    "w2cFinds/943243",
+    "w2cFinds/943246",
+    "w2cFinds/943249"
+   ],
+   "yupoo:yunnan0594": [
+    "yupoo:yunnan0594:268768545",
+    "yupoo:yunnan0594:268768659"
+   ],
+   "yupoo:rainbowreps": [
+    "yupoo:rainbowreps:268730571",
+    "yupoo:rainbowreps:268730675",
+    "yupoo:rainbowreps:268730678"
    ]
   },
   "sent": [
@@ -43105,7 +43244,9 @@
    "tg:happycnfansabc",
    "tg:globalfind",
    "tg:modernluxury1",
-   "tg:goodrepsfinds"
+   "tg:goodrepsfinds",
+   "tg:hoobuyfindsw",
+   "tg:alphafinds"
   ],
   "blocked": [
    "yupoo:copy-brand",
