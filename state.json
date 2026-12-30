@@ -2299,16 +2299,22 @@
    "usd": 18.86,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets",
+   "link": "https://t.me/hipobuyfindsesp/113488",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.32,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7873155552": 1798626025.9309752,
-  "txt:pasamontanas nike|price$6.46": 1798626025.9309752,
-  "item:weidian:7933954212": 1798626025.9309752,
-  "txt:nike zoom kobe 6 kobe 8 protro shoes sneaker 1 1 top quality|prix22.28$": 1798626025.9309752,
   "item:weidian:7533048342": 1798626623.9281704,
   "txt:article  article ralph lauren hoodie pants price 9 89 weidian link usfans link uidbuy link oopbuy link usfans 40 off uidbuy 40 o|price$9.89": 1798626623.9281704,
   "item:weidian:7648835648": 1798626623.9281704,
@@ -2370,7 +2376,8 @@
   "item:weidian:7282139739": 1798629616.2669768,
   "txt:articolo|price$9.71": 1798629616.2669768,
   "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price18.86$": 1798629616.2669768,
-  "txt:ralph lauren t shirts moncler essentials tee lv louis vuitton burberry balenciaga dior gucci polo shirts|price18.86$": 1798629616.2669768
+  "txt:ralph lauren t shirts moncler essentials tee lv louis vuitton burberry balenciaga dior gucci polo shirts|price18.86$": 1798629616.2669768,
+  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|price12.51€": 1798630223.1410995
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -3270,6 +3277,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "268807495",
     "268806655",
     "268806482",
     "268806293",
@@ -3565,8 +3573,7 @@
     "260785226",
     "260784856",
     "260784708",
-    "260782034",
-    "260781693"
+    "260782034"
    ],
    "init": true,
    "cats_done": [
@@ -43758,7 +43765,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 138,
+ "yupoo_cursor": 99,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -45477,7 +45484,8 @@
     "enlaces_hacoo/39757",
     "enlaces_hacoo/39766",
     "enlaces_hacoo/39774",
-    "enlaces_hacoo/39783"
+    "enlaces_hacoo/39783",
+    "enlaces_hacoo/39792"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45644,7 +45652,8 @@
     "daubuyfinds/140193",
     "daubuyfinds/140199",
     "daubuyfinds/140200",
-    "daubuyfinds/140205"
+    "daubuyfinds/140205",
+    "daubuyfinds/140206"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -45652,7 +45661,8 @@
     "hipobuyfindsesp/113469",
     "hipobuyfindsesp/113470",
     "hipobuyfindsesp/113474",
-    "hipobuyfindsesp/113482"
+    "hipobuyfindsesp/113482",
+    "hipobuyfindsesp/113488"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -45979,7 +45989,8 @@
    "tg:repfound",
    "tg:daubuyfinds",
    "yupoo:eliterep",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:hipobuyfindsesp"
   ],
   "blocked": [
    "yupoo:copy-brand",
