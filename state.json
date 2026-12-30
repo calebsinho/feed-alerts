@@ -9,6 +9,16 @@
    "usd": 9.98,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Apple AirPods with Charging Case",
+   "link": "https://t.me/kakobuyfinds/6910",
+   "trust": 80,
+   "trust_emoji": "⭐️",
+   "discount": 0,
+   "usd": 9.89,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -16,7 +26,8 @@
  "paused": false,
  "recent": {
   "item:weidian:7697314663": 1798593021.7559488,
-  "txt:airpods pro 4|price9.98$": 1798593021.7559488
+  "txt:airpods pro 4|price9.98$": 1798593021.7559488,
+  "txt:apple airpods with charging case|appleairpodswithchargingcase$9.89": 1798594818.3017254
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -6590,11 +6601,6 @@
     "212624869",
     "191779779",
     "193738362",
-    "268588414",
-    "268588419",
-    "268588444",
-    "268588435",
-    "268588437",
     "188664610",
     "233302857",
     "229721205",
@@ -6682,11 +6688,6 @@
     "261995597",
     "260123675",
     "188364441",
-    "265319551",
-    "265319534",
-    "265319492",
-    "265319582",
-    "265055800",
     "188364668",
     "188364639",
     "212200276",
@@ -6696,6 +6697,16 @@
     "211423087",
     "211423092",
     "220760667",
+    "268588414",
+    "268588419",
+    "268588444",
+    "268588435",
+    "268588437",
+    "265319551",
+    "265319534",
+    "265319492",
+    "265319582",
+    "265055800",
     "263168920",
     "263444810",
     "263444833",
@@ -41177,7 +41188,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 160,
+ "yupoo_cursor": 121,
  "tandas": {
   "airpods pro": [
    {
@@ -44033,7 +44044,8 @@
    "tg:kakobuyfinds": [
     "kakobuyfinds/6905",
     "kakobuyfinds/6906",
-    "kakobuyfinds/6909"
+    "kakobuyfinds/6909",
+    "kakobuyfinds/6910"
    ],
    "tg:cnfansuniversal": [
     "cnfansuniversal/752226",
@@ -44212,7 +44224,9 @@
     "usfanseu/203839",
     "usfanseu/203843",
     "usfanseu/203847",
-    "usfanseu/203851"
+    "usfanseu/203851",
+    "usfanseu/203855",
+    "usfanseu/203859"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268730296",
@@ -44299,7 +44313,8 @@
    "tg:hacoo_findss",
    "tg:hacoofam",
    "tg:bullfinds",
-   "tg:usfanseu"
+   "tg:usfanseu",
+   "tg:kakobuyfinds"
   ],
   "blocked": [
    "yupoo:scorpio-reps",
