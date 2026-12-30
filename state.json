@@ -1719,6 +1719,26 @@
    "usd": 9.13,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ESSENTIALS —-> 9€",
+   "link": "https://t.me/hacooesp/48140",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.59,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Syna World Set",
+   "link": "https://t.me/haulvault/1486000",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1775,7 +1795,10 @@
   "item:weidian:7937707951": 1798622933.3310802,
   "txt:syna world x nike nike nocta polo ralph lauren syna world essentials 1977 angel palm celine philipp plein denim tears hellstar cor|price$14.43": 1798622933.3310802,
   "item:weidian:7940795900": 1798622933.3310802,
-  "txt:chaqueta cortavientos con capucha gore tex de la seleccion brasilena de nike|price$9.13": 1798622933.3310802
+  "txt:chaqueta cortavientos con capucha gore tex de la seleccion brasilena de nike|price$9.13": 1798622933.3310802,
+  "txt:essentials 9|essentials9€16colores": 1798623615.2871225,
+  "item:weidian:7392236016": 1798623615.2871225,
+  "txt:syna world set|price15$": 1798623615.2871225
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -2675,6 +2698,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "268794430",
     "268791531",
     "268790392",
     "268789973",
@@ -6073,7 +6097,7 @@
      "💝Global sales-Tracking number"
     ]
    ],
-   "cats_at": 1798536639.1241908,
+   "cats_at": 1798623630.6856763,
    "seen": [
     "192201352",
     "192201522",
@@ -43114,7 +43138,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 90,
+ "yupoo_cursor": 51,
  "tandas": {
   "syna world x nike / nike nocta / polo ralph lauren / syna world / essentials / angel palm / celine / philipp plein / denim tears / hellstar / cor": [
    {
@@ -43961,7 +43985,12 @@
     "haulvault/1485979",
     "haulvault/1485982",
     "haulvault/1485987",
-    "haulvault/1485993"
+    "haulvault/1485993",
+    "haulvault/1485995",
+    "haulvault/1486000",
+    "haulvault/1486005",
+    "haulvault/1486009",
+    "haulvault/1486012"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268748144",
@@ -44004,7 +44033,8 @@
     "hacoouk/221540",
     "hacoouk/221550",
     "hacoouk/221560",
-    "hacoouk/221570"
+    "hacoouk/221570",
+    "hacoouk/221580"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -44218,7 +44248,14 @@
     "globalfind/619876",
     "globalfind/619880",
     "globalfind/619885",
-    "globalfind/619887"
+    "globalfind/619887",
+    "globalfind/619933",
+    "globalfind/619937",
+    "globalfind/619941",
+    "globalfind/619942",
+    "globalfind/619948",
+    "globalfind/619952",
+    "globalfind/619954"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268767288"
@@ -44725,7 +44762,13 @@
     "COSTPRICEBUY/171767",
     "COSTPRICEBUY/171770",
     "COSTPRICEBUY/171774",
-    "COSTPRICEBUY/171778"
+    "COSTPRICEBUY/171778",
+    "COSTPRICEBUY/171789",
+    "COSTPRICEBUY/171793",
+    "COSTPRICEBUY/171797",
+    "COSTPRICEBUY/171800",
+    "COSTPRICEBUY/171804",
+    "COSTPRICEBUY/171808"
    ],
    "yupoo:windvane168": [
     "yupoo:windvane168:267627997"
@@ -44940,7 +44983,12 @@
    ],
    "tg:hacooesp": [
     "hacooesp/48129",
-    "hacooesp/48130"
+    "hacooesp/48130",
+    "hacooesp/48131",
+    "hacooesp/48135",
+    "hacooesp/48136",
+    "hacooesp/48140",
+    "hacooesp/48141"
    ]
   },
   "sent": [
@@ -44988,7 +45036,8 @@
    "tg:usfans",
    "tg:pandaxhoobuy",
    "tg:hacoofam",
-   "tg:cnfansfindsforyouu"
+   "tg:cnfansfindsforyouu",
+   "tg:hacooesp"
   ],
   "blocked": [
    "yupoo:copy-brand",
