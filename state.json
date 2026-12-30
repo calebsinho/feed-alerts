@@ -3149,25 +3149,40 @@
    "usd": 12.7,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172590",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gymshark camiseta manga corta",
+   "link": "https://t.me/hacooeu/29087",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.46,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7892233232": 1798647617.7710986,
-  "txt:zalerxfinds|price9.32€": 1798647617.7710986,
-  "item:weidian:7889271649": 1798647617.7710986,
-  "txt:zalerxfinds|price13.63€": 1798647617.7710986,
-  "item:weidian:7650939169": 1798647617.7710986,
-  "txt:darticle|price€8": 1798647617.7710986,
-  "item:weidian:7889165405": 1798647617.7710986,
-  "txt:zalerxfinds|price12.68€": 1798647617.7710986,
   "item:weidian:7894295508": 1798648820.0961907,
   "txt:repshub  repshub official store product valley dreams oversize print short sleeve t shirt tee denim pants shorts jeans offer pri|repshubofficialstoreproductvalleydreamsoversizeprintshortsle": 1798648820.0961907,
   "item:weidian:7933954212": 1798650618.9824855,
   "txt:nike zoom kobe 6 kobe 8 protro shoes sneaker 1 1 top quality|prix22.28$": 1798650618.9824855,
-  "txt:universal top find|price12.70$": 1798650913.730097
+  "txt:universal top find|price12.70$": 1798650913.730097,
+  "item:weidian:7851703359": 1798651218.185671,
+  "txt:repshub  repshub official store product hermes louis vuitton burberry belt offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducthermeslouisvuittonburberrybeltoff": 1798651218.185671,
+  "txt:gymshark camiseta manga corta|gymsharkcamisetamangacortadesde7€9opcioneshastatalla2xl": 1798651218.185671
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -34862,6 +34877,9 @@
     "166143191",
     "166142727",
     "166237495",
+    "268845231",
+    "268844817",
+    "268844389",
     "268844005",
     "268843642",
     "268842892",
@@ -34882,9 +34900,6 @@
     "268826199",
     "268824382",
     "268823556",
-    "268822915",
-    "268822483",
-    "268822337",
     "190833797",
     "183049891",
     "183049563",
@@ -34945,6 +34960,9 @@
     "267484918",
     "267484904",
     "267484902",
+    "268822915",
+    "268822483",
+    "268822337",
     "268822096",
     "268720685",
     "268720485",
@@ -35140,10 +35158,7 @@
     "268323643",
     "268323458",
     "268323220",
-    "268322719",
-    "268322363",
-    "164235665",
-    "202074183"
+    "268322719"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44629,7 +44644,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 146,
+ "yupoo_cursor": 94,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -47450,6 +47465,9 @@
     "Designer_Outlet_UK_Stock/180231",
     "Designer_Outlet_UK_Stock/180239",
     "Designer_Outlet_UK_Stock/180240"
+   ],
+   "tg:hacooeu": [
+    "hacooeu/29087"
    ]
   },
   "sent": [
@@ -47516,7 +47534,8 @@
    "tg:cnfanssfind",
    "tg:bestusfansfind",
    "tg:hoobuyofficial",
-   "tg:kakobuyfindd"
+   "tg:kakobuyfindd",
+   "tg:hacooeu"
   ],
   "blocked": [
    "yupoo:copy-brand",
