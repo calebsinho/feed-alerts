@@ -1029,16 +1029,42 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV Beanieknitted hatLouis Vuitton Scarf Set",
+   "link": "https://t.me/cnfansfranca/738927",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ESS Essentials/Corteiz/UA Under Armour/Nike/Moncler/Prada/Synaword/Miami/CB Cole Buxton/Chrome Hearts T-shirt/tee/shorts/suit（40 styles）",
+   "link": "https://t.me/cssbuyfinds/514223",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.73,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren Hoodie Sweatpants set suit",
+   "link": "https://t.me/cssbuyfinds/514226",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.14,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7623300663": 1798612258.8260875,
-  "txt:ami alexandre mattiussi ribbed socks in pastel colors|price6$": 1798612258.8260875,
-  "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 cdg play denim tears ce|pricecny¥112": 1798612818.228619,
-  "txt:moncler lv louis vuitton stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami acne studios maison mar|pricecny¥106": 1798612818.228619,
   "item:weidian:7659546794": 1798614022.4286249,
   "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1798614022.4286249,
   "item:weidian:7870115256": 1798614022.4286249,
@@ -1077,7 +1103,13 @@
   "txt:26 27 luton away kids cheap soccer jerseys yupoo|2627lutonawaykidscheapsoccerjerseysyupoopremierleaguecheapso": 1798615824.8213768,
   "txt:26 27 luton home kids cheap soccer jerseys yupoo|2627lutonhomekidscheapsoccerjerseysyupoopremierleaguecheapso": 1798615824.8213768,
   "txt:2026 brazil special player version cheap soccer jerseys yupoo|2026brazilspecialplayerversioncheapsoccerjerseysyupoo": 1798615824.8213768,
-  "txt:26 27 barc training soccer suit yupoo|2627barctrainingsoccersuityupoolaligaleaguecheapsoccerjersey": 1798615824.8213768
+  "txt:26 27 barc training soccer suit yupoo|2627barctrainingsoccersuityupoolaligaleaguecheapsoccerjersey": 1798615824.8213768,
+  "item:weidian:7879107820": 1798616431.101252,
+  "txt:lv beanieknitted hatlouis vuitton scarf set|lvbeanieknittedhatlouisvuittonscarfset11topquality3$lienlove": 1798616431.101252,
+  "item:weidian:7811919820": 1798616431.101252,
+  "txt:ess essentials corteiz ua under armour nike moncler prada synaword miami cb cole buxton chrome hearts t shirt tee shorts suit 40 styles|essessentialscorteizuaunderarmournikemonclerpradasynawordmia": 1798616431.101252,
+  "item:weidian:7838987296": 1798616431.101252,
+  "txt:ralph lauren hoodie sweatpants set suit|ralphlaurenhoodiesweatpantssetsuitcssbuykakobuy7.64€highvers": 1798616431.101252
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -1977,6 +2009,11 @@
     "239067494",
     "239551072",
     "70664935",
+    "268776176",
+    "268775013",
+    "268774722",
+    "268773716",
+    "268773262",
     "268772834",
     "268772257",
     "268771926",
@@ -7708,6 +7745,8 @@
     "268730632",
     "268730675",
     "268730629",
+    "268730590",
+    "268730616",
     "268730622",
     "268730591",
     "268730611",
@@ -7720,6 +7759,7 @@
     "268730595",
     "268730587",
     "268730585",
+    "268730581",
     "268730578",
     "268730576",
     "268730571",
@@ -7843,10 +7883,7 @@
     "263169030",
     "263169014",
     "263169008",
-    "263168993",
-    "263168989",
-    "263169001",
-    "263168988"
+    "263168993"
    ],
    "init": true,
    "cats_done": [
@@ -42342,7 +42379,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 235,
+ "yupoo_cursor": 78,
  "tandas": {
   "brazil special player version cheap soccer jerseys yupoo": [
    {
@@ -43134,7 +43171,8 @@
     "repplug1/890084",
     "repplug1/890093",
     "repplug1/890100",
-    "repplug1/890101"
+    "repplug1/890101",
+    "repplug1/890111"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:268743055",
@@ -43226,7 +43264,8 @@
     "hacoouk/221511",
     "hacoouk/221520",
     "hacoouk/221530",
-    "hacoouk/221540"
+    "hacoouk/221540",
+    "hacoouk/221550"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371"
@@ -43582,6 +43621,46 @@
    ],
    "yupoo:zoestreet": [
     "yupoo:zoestreet:268623075"
+   ],
+   "tg:pandabuysng": [
+    "pandabuysng/5337"
+   ],
+   "tg:cnfansfranca": [
+    "cnfansfranca/738926",
+    "cnfansfranca/738927",
+    "cnfansfranca/738928",
+    "cnfansfranca/738929",
+    "cnfansfranca/738930",
+    "cnfansfranca/738931",
+    "cnfansfranca/738932",
+    "cnfansfranca/738933",
+    "cnfansfranca/738934",
+    "cnfansfranca/738935",
+    "cnfansfranca/738936",
+    "cnfansfranca/738937",
+    "cnfansfranca/738938",
+    "cnfansfranca/738939",
+    "cnfansfranca/738940",
+    "cnfansfranca/738941",
+    "cnfansfranca/738942",
+    "cnfansfranca/738943",
+    "cnfansfranca/738944",
+    "cnfansfranca/738945"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/202126",
+    "Cnfansofficial/202130",
+    "Cnfansofficial/202133",
+    "Cnfansofficial/202136",
+    "Cnfansofficial/202140",
+    "Cnfansofficial/202144"
+   ],
+   "tg:cssbuyfinds": [
+    "cssbuyfinds/514222",
+    "cssbuyfinds/514223",
+    "cssbuyfinds/514224",
+    "cssbuyfinds/514225",
+    "cssbuyfinds/514226"
    ]
   },
   "sent": [
@@ -43613,7 +43692,9 @@
    "tg:lovegobuyf",
    "tg:fashionrep",
    "tg:usfans_oopbuy_litbuy",
-   "yupoo:cheap-soccerjerseys"
+   "yupoo:cheap-soccerjerseys",
+   "tg:cnfansfranca",
+   "tg:cssbuyfinds"
   ],
   "blocked": [
    "yupoo:copy-brand",
