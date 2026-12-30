@@ -3645,14 +3645,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price3.98€": 1798669821.0373013,
-  "txt:bullfinds|price9.9€": 1798669821.0373013,
-  "txt:bullfinds|price13.39€": 1798669821.0373013,
-  "txt:bullfinds|price6.86$": 1798669821.0373013,
-  "txt:bullfinds|price6€": 1798669821.0373013,
-  "txt:deepfinds|price10.00€": 1798669821.0373013,
-  "txt:deepfinds|price20.00€": 1798669821.0373013,
-  "txt:deepfinds|price7.83€": 1798669821.0373013,
   "txt:chic pulsera van cleef|chicpulseravancleefpulseravancleef,vancleefjoyas,pulseradiam": 1798671621.6294188,
   "txt:estampado camiseta carhartt|estampadocamisetacarharttcamisetahombre,carhartttee,casualca": 1798672819.4028952
  },
@@ -45130,7 +45122,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 2,
+ "yupoo_cursor": 202,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -48128,6 +48120,10 @@
     "cnfansfinds9/251041",
     "cnfansfinds9/251042",
     "cnfansfinds9/251043"
+   ],
+   "tg:ganguillas": [
+    "ganguillas/8698",
+    "ganguillas/8699"
    ]
   },
   "sent": [
