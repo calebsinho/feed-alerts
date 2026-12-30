@@ -3499,6 +3499,46 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/402342",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.23,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/752588",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/478143",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 13.27,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/478154",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.07,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3508,7 +3548,12 @@
   "txt:universal top find|price8.82$": 1798665617.228821,
   "txt:universal top find|price15.60$": 1798665617.228821,
   "txt:universal top find|price6.62$": 1798666817.446021,
-  "txt:airpods 5|price9$": 1798668023.3808143
+  "txt:airpods 5|price9$": 1798668023.3808143,
+  "txt:universal top find|price13.23$": 1798669216.5432982,
+  "item:weidian:7889054053": 1798669216.5432982,
+  "txt:universal top find|price17.9$": 1798669216.5432982,
+  "txt:bullfinds|price12.46€": 1798669216.5432982,
+  "txt:bullfinds|price10.39€": 1798669216.5432982
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -44984,7 +45029,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 75,
+ "yupoo_cursor": 36,
  "tandas": {
   "airpods": [
    {
@@ -47919,7 +47964,16 @@
     "cnfansuniversal/752483",
     "cnfansuniversal/752484",
     "cnfansuniversal/752485",
-    "cnfansuniversal/752486"
+    "cnfansuniversal/752486",
+    "cnfansuniversal/752588",
+    "cnfansuniversal/752592",
+    "cnfansuniversal/752596",
+    "cnfansuniversal/752600",
+    "cnfansuniversal/752604",
+    "cnfansuniversal/752605",
+    "cnfansuniversal/752606",
+    "cnfansuniversal/752607",
+    "cnfansuniversal/752608"
    ],
    "yupoo:tmf001": [
     "yupoo:tmf001:268849160",
@@ -47936,6 +47990,14 @@
    "yupoo:eaglerep": [
     "yupoo:eaglerep:268853109",
     "yupoo:eaglerep:268853252"
+   ],
+   "tg:bullfinds": [
+    "bullfinds/478139",
+    "bullfinds/478143",
+    "bullfinds/478146",
+    "bullfinds/478150",
+    "bullfinds/478154",
+    "bullfinds/478158"
    ]
   },
   "sent": [
