@@ -3079,6 +3079,46 @@
    "usd": 7.06,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175238",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.93,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175241",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.52,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/195682",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.52,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175246",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.51,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3118,7 +3158,15 @@
   "item:weidian:7567726545": 1798645818.891716,
   "txt:nike vest sun protection shirt nike suit cotton clothes|price8.45$": 1798645818.891716,
   "txt:post sin texto|$9.59": 1798646426.0965447,
-  "txt:universal top find|price7.06$": 1798647019.1549046
+  "txt:universal top find|price7.06$": 1798647019.1549046,
+  "item:weidian:7892233232": 1798647617.7710986,
+  "txt:zalerxfinds|price9.32€": 1798647617.7710986,
+  "item:weidian:7889271649": 1798647617.7710986,
+  "txt:zalerxfinds|price13.63€": 1798647617.7710986,
+  "item:weidian:7650939169": 1798647617.7710986,
+  "txt:darticle|price€8": 1798647617.7710986,
+  "item:weidian:7889165405": 1798647617.7710986,
+  "txt:zalerxfinds|price12.68€": 1798647617.7710986
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -24125,6 +24173,7 @@
     "235967950",
     "235967880",
     "235967817",
+    "268836666",
     "268832612",
     "268827822",
     "268826208",
@@ -44576,7 +44625,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 238,
+ "yupoo_cursor": 141,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -46760,7 +46809,14 @@
     "hacoolinkssesp/8182",
     "hacoolinkssesp/8183",
     "hacoolinkssesp/8184",
-    "hacoolinkssesp/8185"
+    "hacoolinkssesp/8185",
+    "hacoolinkssesp/8186",
+    "hacoolinkssesp/8187",
+    "hacoolinkssesp/8188",
+    "hacoolinkssesp/8189",
+    "hacoolinkssesp/8190",
+    "hacoolinkssesp/8191",
+    "hacoolinkssesp/8192"
    ],
    "tg:hacoofam": [
     "hacoofam/3905",
@@ -47072,12 +47128,47 @@
     "daubarfinds/195642",
     "daubarfinds/195643",
     "daubarfinds/195649",
-    "daubarfinds/195650"
+    "daubarfinds/195650",
+    "daubarfinds/195669",
+    "daubarfinds/195670",
+    "daubarfinds/195671",
+    "daubarfinds/195672",
+    "daubarfinds/195673",
+    "daubarfinds/195674",
+    "daubarfinds/195678",
+    "daubarfinds/195679",
+    "daubarfinds/195680",
+    "daubarfinds/195681",
+    "daubarfinds/195682",
+    "daubarfinds/195683",
+    "daubarfinds/195684",
+    "daubarfinds/195685",
+    "daubarfinds/195686"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/175190",
     "hoobuy_links/175191",
-    "hoobuy_links/175192"
+    "hoobuy_links/175192",
+    "hoobuy_links/175238",
+    "hoobuy_links/175239",
+    "hoobuy_links/175240",
+    "hoobuy_links/175241",
+    "hoobuy_links/175242",
+    "hoobuy_links/175243",
+    "hoobuy_links/175244",
+    "hoobuy_links/175245",
+    "hoobuy_links/175246",
+    "hoobuy_links/175247",
+    "hoobuy_links/175248",
+    "hoobuy_links/175249",
+    "hoobuy_links/175250",
+    "hoobuy_links/175251",
+    "hoobuy_links/175252",
+    "hoobuy_links/175253",
+    "hoobuy_links/175254",
+    "hoobuy_links/175255",
+    "hoobuy_links/175256",
+    "hoobuy_links/175257"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6911",
@@ -47157,7 +47248,10 @@
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34648",
-    "compartiendolinkshacoo/34649"
+    "compartiendolinkshacoo/34649",
+    "compartiendolinkshacoo/34650",
+    "compartiendolinkshacoo/34651",
+    "compartiendolinkshacoo/34652"
    ],
    "yupoo:elderlydogs": [
     "yupoo:elderlydogs:268773342",
@@ -47232,7 +47326,8 @@
     "yupoo:hanfei001-011:268825729",
     "yupoo:hanfei001-011:268826208",
     "yupoo:hanfei001-011:268827822",
-    "yupoo:hanfei001-011:268832612"
+    "yupoo:hanfei001-011:268832612",
+    "yupoo:hanfei001-011:268836666"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14731",
@@ -47445,7 +47540,8 @@
    "tg:smilingggg_face",
    "tg:daubuyfinds",
    "tg:hipobuyfindsesp",
-   "yupoo:repsunofficial"
+   "yupoo:repsunofficial",
+   "tg:daubarfinds"
   ]
  }
 }
