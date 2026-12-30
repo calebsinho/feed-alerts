@@ -2629,6 +2629,26 @@
    "usd": 13.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Burberry scarf",
+   "link": "https://t.me/cssbuyfinds/514238",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Canada Goose / Moncler / Ralph Lauren / Burberry / Prada / The North Face / Down Jacket / Vest",
+   "link": "https://t.me/daubuyfinds/140229",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.71,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2653,7 +2673,10 @@
   "item:weidian:7870115256": 1798637422.6514466,
   "txt:amiri  article amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt price 8 kakobuy link hipobuy|price$8": 1798637422.6514466,
   "item:weidian:7551604586": 1798637422.6514466,
-  "txt:versace dior tom ford creed perfume|price$13": 1798637422.6514466
+  "txt:versace dior tom ford creed perfume|price$13": 1798637422.6514466,
+  "item:weidian:7290064110": 1798638017.7001662,
+  "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1798638017.7001662,
+  "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price13.81€": 1798638017.7001662
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -8041,6 +8064,7 @@
     "262845336",
     "262845077",
     "261959349",
+    "268818358",
     "253661805",
     "265727820",
     "253346474",
@@ -44070,7 +44094,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 147,
+ "yupoo_cursor": 94,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -44924,7 +44948,12 @@
     "haulvault/1486064",
     "haulvault/1486068",
     "haulvault/1486072",
-    "haulvault/1486073"
+    "haulvault/1486073",
+    "haulvault/1486092",
+    "haulvault/1486098",
+    "haulvault/1486101",
+    "haulvault/1486105",
+    "haulvault/1486109"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:268748144",
@@ -44975,7 +45004,8 @@
     "hacoouk/221620",
     "hacoouk/221630",
     "hacoouk/221640",
-    "hacoouk/221650"
+    "hacoouk/221650",
+    "hacoouk/221660"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -45103,7 +45133,8 @@
     "hypeallie/781964",
     "hypeallie/781966",
     "hypeallie/781974",
-    "hypeallie/781976"
+    "hypeallie/781976",
+    "hypeallie/781980"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347298",
@@ -46069,7 +46100,8 @@
     "daubuyfinds/140215",
     "daubuyfinds/140222",
     "daubuyfinds/140223",
-    "daubuyfinds/140224"
+    "daubuyfinds/140224",
+    "daubuyfinds/140229"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113459",
@@ -46082,7 +46114,8 @@
     "hipobuyfindsesp/113489",
     "hipobuyfindsesp/113494",
     "hipobuyfindsesp/113495",
-    "hipobuyfindsesp/113496"
+    "hipobuyfindsesp/113496",
+    "hipobuyfindsesp/113497"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:268785896",
@@ -46467,6 +46500,9 @@
     "thecnfindz/1213",
     "thecnfindz/1214",
     "thecnfindz/1215"
+   ],
+   "yupoo:hotdog-official": [
+    "yupoo:hotdog-official:268818358"
    ]
   },
   "sent": [
@@ -46599,7 +46635,8 @@
    "tg:enlaces_hacoo",
    "tg:fashionrep",
    "tg:hoobuyfindsw",
-   "tg:cnfansssfinds"
+   "tg:cnfansssfinds",
+   "tg:haulvault"
   ]
  }
 }
