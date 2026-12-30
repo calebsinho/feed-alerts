@@ -2315,50 +2315,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7533048342": 1798626623.9281704,
-  "txt:article  article ralph lauren hoodie pants price 9 89 weidian link usfans link uidbuy link oopbuy link usfans 40 off uidbuy 40 o|price$9.89": 1798626623.9281704,
-  "item:weidian:7648835648": 1798626623.9281704,
-  "txt:new balance 9060 sports shoes|price16$": 1798626623.9281704,
-  "item:weidian:7904614581": 1798626623.9281704,
-  "txt:dior lacoste kenzo tommy supreme ck burberry versace underwear|price5$": 1798626623.9281704,
-  "item:weidian:7848841309": 1798626623.9281704,
-  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798626623.9281704,
-  "item:weidian:7943312823": 1798626623.9281704,
-  "txt:apple louis vuitton lv airpods series earphone headset beats studio3 wireless stylus watch fendi electric toothbrush|price10.63$": 1798626623.9281704,
-  "item:weidian:7839279226": 1798626623.9281704,
-  "txt:air pods and airpods max and apple watch|price10$": 1798626623.9281704,
-  "item:weidian:7849922629": 1798626623.9281704,
-  "txt:pradalacostedieselburberry|price8$": 1798626623.9281704,
-  "item:weidian:7917152539": 1798626623.9281704,
-  "txt:ralph lauren essentials|price8$": 1798626623.9281704,
-  "item:weidian:7290064110": 1798626623.9281704,
-  "txt:burberry scarf|burberryscarfcssbuykakobuy9$highversiontopversion": 1798626623.9281704,
-  "item:weidian:7652895276": 1798626623.9281704,
-  "txt:169cny sheep wool cardigan sweater item id 10005276|169cnysheepwoolcardigansweateritemid10005276discountedstock": 1798626623.9281704,
-  "item:weidian:7565038760": 1798626623.9281704,
-  "txt:129cny gradient letter embroidered crew neck sweatshirt item id 10008760|129cnygradientletterembroideredcrewnecksweatshirtitemid10008": 1798626623.9281704,
-  "item:weidian:7843811561": 1798626623.9281704,
-  "txt:169cny suede jacket shirt item id 111295|169cnysuedejacketshirtitemid111295discountedstock": 1798626623.9281704,
-  "item:weidian:7840507537": 1798627216.7354658,
-  "txt:air jordan 4 asics gel nyc dior b22 b30 b25 lv trainer shoes nike air force 1 af1 prada shoes off white be right back nike x nocta hot stepshoes 1|price10$": 1798627216.7354658,
-  "txt:lacoste bracelet|price6.32€": 1798627216.7354658,
-  "item:weidian:7921038331": 1798627216.7354658,
-  "txt:ysl vintage knit navy blue|yslvintageknitnavybluenewyearsale": 1798627216.7354658,
-  "txt:stone island heat reactive knit|stoneislandheatreactiveknitnewyearsale": 1798627216.7354658,
-  "item:weidian:7835049390": 1798627216.7354658,
-  "txt:supreme fox racing fw25 week9 sweater black|supremefoxracingfw25week9sweaterblacknewyearsale": 1798627216.7354658,
-  "item:weidian:7831879143": 1798627216.7354658,
-  "txt:supreme fox racing fw25 week9 sweater white|supremefoxracingfw25week9sweaterwhitenewyearsale": 1798627216.7354658,
-  "item:weidian:7881920543": 1798627216.7354658,
-  "txt:supreme faux fur reversible hooded track jacket red|supremefauxfurreversiblehoodedtrackjacketrednewyearsale": 1798627216.7354658,
-  "item:weidian:7884986266": 1798627216.7354658,
-  "txt:supreme faux fur reversible hooded track jacket black|supremefauxfurreversiblehoodedtrackjacketblacknewyearsale": 1798627216.7354658,
-  "item:weidian:7867101238": 1798627216.7354658,
-  "txt:supreme stripe mohair sweater|supremestripemohairsweaternewyearsale": 1798627216.7354658,
-  "item:weidian:7880504388": 1798627216.7354658,
-  "txt:vintage ysl heavyweight 1 4 zip pullover jumper|vintageyslheavyweight14zippulloverjumpernewyearsale": 1798627216.7354658,
-  "item:weidian:7872994250": 1798627216.7354658,
-  "txt:cdg vintage waffle long sleeve|cdgvintagewafflelongsleevenewyearsale": 1798627216.7354658,
   "item:weidian:7528316311": 1798627819.528252,
   "txt:dior sweater|price16.91$": 1798627819.528252,
   "item:weidian:7933590734": 1798627819.528252,
@@ -3277,7 +3233,9 @@
     "239067494",
     "239551072",
     "70664935",
-    "268807495",
+    "268808778",
+    "268808571",
+    "268807828",
     "268806655",
     "268806482",
     "268806293",
@@ -3331,6 +3289,7 @@
     "268768435",
     "268768056",
     "268766262",
+    "268807495",
     "268761542",
     "268761144",
     "268760962",
@@ -3570,10 +3529,7 @@
     "260785737",
     "260785606",
     "260785391",
-    "260785226",
-    "260784856",
-    "260784708",
-    "260782034"
+    "260785226"
    ],
    "init": true,
    "cats_done": [
@@ -33492,6 +33448,13 @@
     "201182912",
     "201182898",
     "209735844",
+    "268808608",
+    "268808600",
+    "268808598",
+    "268808593",
+    "268808589",
+    "268808587",
+    "268808553",
     "268279183",
     "268279049",
     "268279026",
@@ -43765,18 +43728,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 99,
- "tandas": {
-  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
-   {
-    "start": 1798629015.9283864,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 60,
+ "tandas": {},
  "flood": {
   "day": "2026-12-30",
   "src": {
@@ -44669,7 +44622,8 @@
     "hacoouk/221580",
     "hacoouk/221590",
     "hacoouk/221600",
-    "hacoouk/221610"
+    "hacoouk/221610",
+    "hacoouk/221620"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -45485,7 +45439,8 @@
     "enlaces_hacoo/39766",
     "enlaces_hacoo/39774",
     "enlaces_hacoo/39783",
-    "enlaces_hacoo/39792"
+    "enlaces_hacoo/39792",
+    "enlaces_hacoo/39801"
    ],
    "tg:pelefinds": [
     "pelefinds/5042",
@@ -45934,6 +45889,20 @@
    ],
    "yupoo:gxmade": [
     "yupoo:gxmade:268803405"
+   ],
+   "tg:hacoo_findss": [
+    "hacoo_findss/10747",
+    "hacoo_findss/10748",
+    "hacoo_findss/10749"
+   ],
+   "yupoo:repbox": [
+    "yupoo:repbox:268808553",
+    "yupoo:repbox:268808587",
+    "yupoo:repbox:268808589",
+    "yupoo:repbox:268808593",
+    "yupoo:repbox:268808598",
+    "yupoo:repbox:268808600",
+    "yupoo:repbox:268808608"
    ]
   },
   "sent": [
