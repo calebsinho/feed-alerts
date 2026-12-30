@@ -3319,6 +3319,56 @@
    "usd": 3.28,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250910",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.65,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250912",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 21.3,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250921",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.39,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250924",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.11,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/250925",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.63,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3327,7 +3377,12 @@
  "recent": {
   "txt:bullfinds|price4€": 1798589419.59697,
   "txt:bullfinds|price14.23€": 1798589419.59697,
-  "txt:bullfinds|price3.08€": 1798589419.59697
+  "txt:bullfinds|price3.08€": 1798589419.59697,
+  "txt:deepfinds|price10.00€": 1798590019.597194,
+  "txt:deepfinds|price20.00€": 1798590019.597194,
+  "txt:deepfinds|price6.00€": 1798590019.597194,
+  "txt:deepfinds|price10.43€": 1798590019.597194,
+  "txt:deepfinds|price4.35€": 1798590019.597194
  },
  "last_summary": "2026-12-28",
  "yupoo": {
@@ -44464,7 +44519,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 140,
+ "yupoo_cursor": 101,
  "tandas": {},
  "flood": {
   "day": "2026-12-29",
@@ -47415,6 +47470,28 @@
     "bullfinds/477879",
     "bullfinds/477880",
     "bullfinds/477884"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/250907",
+    "cnfansfinds9/250908",
+    "cnfansfinds9/250909",
+    "cnfansfinds9/250910",
+    "cnfansfinds9/250911",
+    "cnfansfinds9/250912",
+    "cnfansfinds9/250913",
+    "cnfansfinds9/250914",
+    "cnfansfinds9/250915",
+    "cnfansfinds9/250916",
+    "cnfansfinds9/250917",
+    "cnfansfinds9/250918",
+    "cnfansfinds9/250919",
+    "cnfansfinds9/250920",
+    "cnfansfinds9/250921",
+    "cnfansfinds9/250922",
+    "cnfansfinds9/250923",
+    "cnfansfinds9/250924",
+    "cnfansfinds9/250925",
+    "cnfansfinds9/250926"
    ]
   },
   "sent": [
