@@ -3169,6 +3169,26 @@
    "usd": 7.46,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175258",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.24,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175259",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.09,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -3182,7 +3202,11 @@
   "txt:universal top find|price12.70$": 1798650913.730097,
   "item:weidian:7851703359": 1798651218.185671,
   "txt:repshub  repshub official store product hermes louis vuitton burberry belt offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducthermeslouisvuittonburberrybeltoff": 1798651218.185671,
-  "txt:gymshark camiseta manga corta|gymsharkcamisetamangacortadesde7€9opcioneshastatalla2xl": 1798651218.185671
+  "txt:gymshark camiseta manga corta|gymsharkcamisetamangacortadesde7€9opcioneshastatalla2xl": 1798651218.185671,
+  "item:weidian:7892293762": 1798651823.1315544,
+  "txt:zalerxfinds|price7.74€": 1798651823.1315544,
+  "item:weidian:7889215211": 1798651823.1315544,
+  "txt:zalerxfinds|price12.29€": 1798651823.1315544
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -34877,6 +34901,10 @@
     "166143191",
     "166142727",
     "166237495",
+    "268846653",
+    "268846299",
+    "268845934",
+    "268845548",
     "268845231",
     "268844817",
     "268844389",
@@ -34896,10 +34924,6 @@
     "268828554",
     "268827754",
     "268827014",
-    "268826525",
-    "268826199",
-    "268824382",
-    "268823556",
     "190833797",
     "183049891",
     "183049563",
@@ -34960,6 +34984,10 @@
     "267484918",
     "267484904",
     "267484902",
+    "268826525",
+    "268826199",
+    "268824382",
+    "268823556",
     "268822915",
     "268822483",
     "268822337",
@@ -35154,11 +35182,7 @@
     "268324422",
     "268324214",
     "268323992",
-    "268323809",
-    "268323643",
-    "268323458",
-    "268323220",
-    "268322719"
+    "268323809"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44644,7 +44668,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 94,
+ "yupoo_cursor": 55,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -47224,7 +47248,10 @@
     "hoobuy_links/175254",
     "hoobuy_links/175255",
     "hoobuy_links/175256",
-    "hoobuy_links/175257"
+    "hoobuy_links/175257",
+    "hoobuy_links/175258",
+    "hoobuy_links/175259",
+    "hoobuy_links/175260"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6911",
@@ -47381,7 +47408,8 @@
     "cnfanssfind/402331",
     "cnfanssfind/402332",
     "cnfanssfind/402333",
-    "cnfanssfind/402334"
+    "cnfanssfind/402334",
+    "cnfanssfind/402335"
    ],
    "yupoo:hanfei001-011": [
     "yupoo:hanfei001-011:268823403",
@@ -47617,7 +47645,8 @@
    "tg:hipobuyfindsesp",
    "yupoo:repsunofficial",
    "tg:daubarfinds",
-   "tg:hacoolinkssesp"
+   "tg:hacoolinkssesp",
+   "tg:hoobuy_links"
   ]
  }
 }
