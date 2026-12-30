@@ -1059,6 +1059,46 @@
    "usd": 8.14,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyfindsw/820721",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/hoobuyfindsw/820726",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/hoobuyfindsw/820729",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "¥15🔥discount🔥Corteiz Alcatraz Bucket Hat",
+   "link": "https://angelking47.x.yupoo.com/albums/175879054?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.24,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1109,7 +1149,15 @@
   "item:weidian:7811919820": 1798616431.101252,
   "txt:ess essentials corteiz ua under armour nike moncler prada synaword miami cb cole buxton chrome hearts t shirt tee shorts suit 40 styles|essessentialscorteizuaunderarmournikemonclerpradasynawordmia": 1798616431.101252,
   "item:weidian:7838987296": 1798616431.101252,
-  "txt:ralph lauren hoodie sweatpants set suit|ralphlaurenhoodiesweatpantssetsuitcssbuykakobuy7.64€highvers": 1798616431.101252
+  "txt:ralph lauren hoodie sweatpants set suit|ralphlaurenhoodiesweatpantssetsuitcssbuykakobuy7.64€highvers": 1798616431.101252,
+  "item:weidian:7809558483": 1798616641.9940715,
+  "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798616641.9940715,
+  "item:weidian:7831663508": 1798616641.9940715,
+  "txt:nike af1 air force 1 shoes sneakers|price$7": 1798616641.9940715,
+  "item:weidian:7811920815": 1798616641.9940715,
+  "txt:nike  article nike air max 90 sneakers price 19 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfans link |price$19": 1798616641.9940715,
+  "item:taobao:925861593765": 1798616641.9940715,
+  "txt:15 discount corteiz alcatraz bucket hat|¥15discountcorteizalcatrazbuckethat": 1798616641.9940715
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -2009,7 +2057,6 @@
     "239067494",
     "239551072",
     "70664935",
-    "268776176",
     "268775013",
     "268774722",
     "268773716",
@@ -2073,6 +2120,7 @@
     "268518225",
     "268515416",
     "268515114",
+    "268776176",
     "268514029",
     "268513853",
     "268513658",
@@ -2937,6 +2985,7 @@
     "222157668",
     "209488492",
     "267603180",
+    "175879054",
     "149497181",
     "149497561",
     "149496432",
@@ -2958,7 +3007,6 @@
     "155723656",
     "155723661",
     "155818326",
-    "155723646",
     "186648315",
     "186941745",
     "186950495",
@@ -2994,6 +3042,7 @@
     "192495113",
     "169098550",
     "178859293",
+    "155723646",
     "132628806",
     "132325583",
     "153150310",
@@ -37089,6 +37138,15 @@
     "205523826",
     "211499801",
     "214072735",
+    "268767625",
+    "268767617",
+    "268767611",
+    "268767604",
+    "268767453",
+    "268767427",
+    "268767401",
+    "268766918",
+    "268766849",
     "268766080",
     "268766076",
     "268766073",
@@ -37259,16 +37317,7 @@
     "268598007",
     "268598000",
     "268597991",
-    "268597985",
-    "268597981",
-    "268597972",
-    "268489315",
-    "268489309",
-    "268489302",
-    "268489270",
-    "268489238",
-    "268489096",
-    "268489088"
+    "268597985"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -41518,6 +41567,8 @@
     "68279577",
     "68279621",
     "68279634",
+    "268624932",
+    "268624717",
     "268623075",
     "268637842",
     "268625502",
@@ -41539,8 +41590,6 @@
     "268272198",
     "268271764",
     "268270844",
-    "268251683",
-    "268016306",
     "264860139",
     "264848950",
     "264692738",
@@ -41596,6 +41645,8 @@
     "228877691",
     "228877265",
     "228876809",
+    "268251683",
+    "268016306",
     "268022807",
     "268021811",
     "268021064",
@@ -42379,7 +42430,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 78,
+ "yupoo_cursor": 39,
  "tandas": {
   "brazil special player version cheap soccer jerseys yupoo": [
    {
@@ -43620,7 +43671,9 @@
     "yupoo:cheap-soccerjerseys:268764005"
    ],
    "yupoo:zoestreet": [
-    "yupoo:zoestreet:268623075"
+    "yupoo:zoestreet:268623075",
+    "yupoo:zoestreet:268624717",
+    "yupoo:zoestreet:268624932"
    ],
    "tg:pandabuysng": [
     "pandabuysng/5337"
@@ -43660,7 +43713,39 @@
     "cssbuyfinds/514223",
     "cssbuyfinds/514224",
     "cssbuyfinds/514225",
-    "cssbuyfinds/514226"
+    "cssbuyfinds/514226",
+    "cssbuyfinds/514227",
+    "cssbuyfinds/514228",
+    "cssbuyfinds/514229",
+    "cssbuyfinds/514230",
+    "cssbuyfinds/514231"
+   ],
+   "tg:hoobuyfindsw": [
+    "hoobuyfindsw/820721",
+    "hoobuyfindsw/820722",
+    "hoobuyfindsw/820723",
+    "hoobuyfindsw/820724",
+    "hoobuyfindsw/820725",
+    "hoobuyfindsw/820726",
+    "hoobuyfindsw/820727",
+    "hoobuyfindsw/820728",
+    "hoobuyfindsw/820729",
+    "hoobuyfindsw/820730"
+   ],
+   "tg:cnfansssfinds": [
+    "cnfansssfinds/105429",
+    "cnfansssfinds/105430",
+    "cnfansssfinds/105431",
+    "cnfansssfinds/105432",
+    "cnfansssfinds/105433",
+    "cnfansssfinds/105434",
+    "cnfansssfinds/105435",
+    "cnfansssfinds/105436",
+    "cnfansssfinds/105437",
+    "cnfansssfinds/105438"
+   ],
+   "yupoo:angelking47": [
+    "yupoo:angelking47:175879054"
    ]
   },
   "sent": [
@@ -43694,7 +43779,8 @@
    "tg:usfans_oopbuy_litbuy",
    "yupoo:cheap-soccerjerseys",
    "tg:cnfansfranca",
-   "tg:cssbuyfinds"
+   "tg:cssbuyfinds",
+   "yupoo:angelking47"
   ],
   "blocked": [
    "yupoo:copy-brand",
