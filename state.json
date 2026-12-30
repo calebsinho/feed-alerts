@@ -785,10 +785,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7392860452": 1798609815.4873824,
-  "txt:dior hoodie sweatshirt 27 styles|price20€": 1798609815.4873824,
-  "item:weidian:7390141495": 1798609815.4873824,
-  "txt:nike bag|price8.5€": 1798609815.4873824,
   "item:weidian:7911920946": 1798611019.8039148,
   "txt:airpods pro 5 air pods airpods pro airpods2 airpods4 airpods max jbl filp 7 earphone headphone apple watch samsung galaxy watch ultra|price5€": 1798611019.8039148,
   "item:weidian:7708024659": 1798611019.8039148,
@@ -42054,7 +42050,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 61,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -42417,7 +42413,8 @@
     "oopbuysheets/357669",
     "oopbuysheets/357674",
     "oopbuysheets/357679",
-    "oopbuysheets/357683"
+    "oopbuysheets/357683",
+    "oopbuysheets/357692"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/895688",
@@ -42665,7 +42662,8 @@
     "pandabuyvip/428434",
     "pandabuyvip/428438",
     "pandabuyvip/428442",
-    "pandabuyvip/428447"
+    "pandabuyvip/428447",
+    "pandabuyvip/428452"
    ],
    "tg:fashionrepsfind": [
     "Fashionrepsfind/644653",
@@ -42799,7 +42797,8 @@
     "kakobuy_officials/329227",
     "kakobuy_officials/329230",
     "kakobuy_officials/329233",
-    "kakobuy_officials/329236"
+    "kakobuy_officials/329236",
+    "kakobuy_officials/329240"
    ],
    "tg:repplug1": [
     "repplug1/890053",
@@ -42820,7 +42819,8 @@
     "repplug1/890068",
     "repplug1/890072",
     "repplug1/890073",
-    "repplug1/890079"
+    "repplug1/890079",
+    "repplug1/890084"
    ],
    "yupoo:copy-brand": [
     "yupoo:copy-brand:268743055",
@@ -43073,6 +43073,13 @@
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268767288"
+   ],
+   "tg:hoobuyofficial": [
+    "hoobuyofficial/249422",
+    "hoobuyofficial/249426",
+    "hoobuyofficial/249430",
+    "hoobuyofficial/249435",
+    "hoobuyofficial/249437"
    ]
   },
   "sent": [
