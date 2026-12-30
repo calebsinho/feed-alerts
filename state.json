@@ -2439,20 +2439,62 @@
    "usd": 34.27,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/CNFans_Official_Channel/157379",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chrome Hearts iPhone case",
+   "link": "https://t.me/hoobuyfindsw/820735",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Airpods Pro 2",
+   "link": "https://t.me/usfansfindofficial/351362",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.75,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Hellstar Hoodie",
+   "link": "https://t.me/usfansfindofficial/351368",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.53,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "💰(279CNY)Plaid Wool Jacket Item ID:113972",
+   "link": "https://andymade.x.yupoo.com/albums/268800060?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 41.75,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7869442501": 1798629015.9283864,
-  "txt:ami denim tears dior stone island suvene essentials acne studios lacoste sp5der supreme burberry ralph lauren hoodie collection|price16.88$": 1798629015.9283864,
-  "item:weidian:7913289653": 1798629015.9283864,
-  "txt:gucci lv dior hermes wallets belts|price7.15$": 1798629015.9283864,
-  "item:weidian:7841472364": 1798629015.9283864,
-  "txt:asics  article asics gel nyc dior b22 b30 b25 prada shoes off white be right back nike x nocta hot stepshoes price 13 5 weidia|price13.5$": 1798629015.9283864,
-  "item:weidian:7899490085": 1798629015.9283864,
-  "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz|price12.5$": 1798629015.9283864,
   "item:weidian:7731228250": 1798629616.2669768,
   "txt:articolo|price$8.04": 1798629616.2669768,
   "item:weidian:7282139739": 1798629616.2669768,
@@ -2477,7 +2519,17 @@
   "item:weidian:7949847124": 1798632027.8797116,
   "txt:169cny letter embossed crewneck sweater item id 113974|169cnyletterembossedcrewnecksweateritemid113974discountedsto": 1798632027.8797116,
   "item:weidian:7949756792": 1798632027.8797116,
-  "txt:229cny xiaohua padded jacket black item id 113973|229cnyxiaohuapaddedjacketblackitemid113973discountedstock": 1798632027.8797116
+  "txt:229cny xiaohua padded jacket black item id 113973|229cnyxiaohuapaddedjacketblackitemid113973discountedstock": 1798632027.8797116,
+  "item:weidian:7807679618": 1798632618.830923,
+  "txt:repshub  repshub official store product goyard lv wallet goyard travel bag offer price 5 usfans link kakobuy link oopbuy link an|repshubofficialstoreproductgoyardlvwalletgoyardtravelbagoffe": 1798632618.830923,
+  "item:weidian:7549208611": 1798632618.830923,
+  "txt:chrome hearts iphone case|price8$": 1798632618.830923,
+  "item:weidian:7486130345": 1798632618.830923,
+  "txt:airpods pro 2|price$6.75": 1798632618.830923,
+  "item:weidian:7489290287": 1798632618.830923,
+  "txt:hellstar hoodie|price$11.53": 1798632618.830923,
+  "item:weidian:7949710888": 1798632618.830923,
+  "txt:279cny plaid wool jacket item id 113972|279cnyplaidwooljacketitemid113972discountedstock": 1798632618.830923
  },
  "last_summary": "2026-12-29",
  "yupoo": {
@@ -3377,6 +3429,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "268809892",
     "268809705",
     "268809509",
     "268809156",
@@ -3672,8 +3725,7 @@
     "260786309",
     "260786171",
     "260786072",
-    "260785913",
-    "260785737"
+    "260785913"
    ],
    "init": true,
    "cats_done": [
@@ -13617,6 +13669,7 @@
    "seen": [
     "260974729",
     "245147293",
+    "268800060",
     "268799926",
     "268799753",
     "226741553",
@@ -13734,7 +13787,6 @@
     "218888836",
     "236252199",
     "218888808",
-    "236252368",
     "260974071",
     "250866741",
     "216409272",
@@ -13811,6 +13863,7 @@
     "224067639",
     "255639391",
     "241090580",
+    "236252368",
     "236249862",
     "236251773",
     "236250497",
@@ -14138,6 +14191,11 @@
     "257143824",
     "257147137",
     "257144330",
+    "268811631",
+    "268811305",
+    "268810902",
+    "268810485",
+    "268810269",
     "268801739",
     "268801415",
     "268801137",
@@ -14156,11 +14214,6 @@
     "268797038",
     "268796845",
     "268796632",
-    "268796417",
-    "268796087",
-    "268795598",
-    "268795335",
-    "268795033",
     "262791865",
     "262691815",
     "262299678",
@@ -14203,6 +14256,11 @@
     "166250033",
     "166249897",
     "166249834",
+    "268796417",
+    "268796087",
+    "268795598",
+    "268795335",
+    "268795033",
     "268794766",
     "268794447",
     "268794152",
@@ -14247,12 +14305,7 @@
     "264480989",
     "264312284",
     "262658991",
-    "262658898",
-    "262658775",
-    "261928939",
-    "261605971",
-    "260765987",
-    "259114771"
+    "262658898"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -43884,7 +43937,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 221,
+ "yupoo_cursor": 182,
  "tandas": {
   "💰(169cny) letter embossed crewneck sweater item id:": [
    {
@@ -43901,6 +43954,24 @@
     "first": "113973",
     "lo": 113973,
     "hi": 113973,
+    "src": "andymade|🔥Discounted stock🔥"
+   }
+  ],
+  "airpods pro": [
+   {
+    "start": 1798632618.830923,
+    "first": "2",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "💰(279cny)plaid wool jacket item id:": [
+   {
+    "start": 1798632618.830923,
+    "first": "113972",
+    "lo": 113972,
+    "hi": 113972,
     "src": "andymade|🔥Discounted stock🔥"
    }
   ]
@@ -44798,7 +44869,8 @@
     "hacoouk/221590",
     "hacoouk/221600",
     "hacoouk/221610",
-    "hacoouk/221620"
+    "hacoouk/221620",
+    "hacoouk/221630"
    ],
    "yupoo:jinlaifu888": [
     "yupoo:jinlaifu888:268669371",
@@ -44924,7 +44996,8 @@
    "tg:hypeallie": [
     "hypeallie/781962",
     "hypeallie/781964",
-    "hypeallie/781966"
+    "hypeallie/781966",
+    "hypeallie/781974"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347298",
@@ -45249,7 +45322,11 @@
     "USFANS_OOPBUY_LITBUY/172552",
     "USFANS_OOPBUY_LITBUY/172556",
     "USFANS_OOPBUY_LITBUY/172557",
-    "USFANS_OOPBUY_LITBUY/172558"
+    "USFANS_OOPBUY_LITBUY/172558",
+    "USFANS_OOPBUY_LITBUY/172562",
+    "USFANS_OOPBUY_LITBUY/172566",
+    "USFANS_OOPBUY_LITBUY/172570",
+    "USFANS_OOPBUY_LITBUY/172574"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157358",
@@ -45261,7 +45338,12 @@
     "CNFans_Official_Channel/157369",
     "CNFans_Official_Channel/157373",
     "CNFans_Official_Channel/157377",
-    "CNFans_Official_Channel/157378"
+    "CNFans_Official_Channel/157378",
+    "CNFans_Official_Channel/157379",
+    "CNFans_Official_Channel/157383",
+    "CNFans_Official_Channel/157387",
+    "CNFans_Official_Channel/157391",
+    "CNFans_Official_Channel/157395"
    ],
    "yupoo:cheap-soccerjerseys": [
     "yupoo:cheap-soccerjerseys:268760310",
@@ -45290,7 +45372,8 @@
     "pandabuysng/5337",
     "pandabuysng/5343",
     "pandabuysng/5350",
-    "pandabuysng/5355"
+    "pandabuysng/5355",
+    "pandabuysng/5360"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/738926",
@@ -45373,7 +45456,12 @@
     "hoobuyfindsw/820727",
     "hoobuyfindsw/820728",
     "hoobuyfindsw/820729",
-    "hoobuyfindsw/820730"
+    "hoobuyfindsw/820730",
+    "hoobuyfindsw/820731",
+    "hoobuyfindsw/820735",
+    "hoobuyfindsw/820738",
+    "hoobuyfindsw/820742",
+    "hoobuyfindsw/820745"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/105429",
@@ -45385,7 +45473,12 @@
     "cnfansssfinds/105435",
     "cnfansssfinds/105436",
     "cnfansssfinds/105437",
-    "cnfansssfinds/105438"
+    "cnfansssfinds/105438",
+    "cnfansssfinds/105439",
+    "cnfansssfinds/105443",
+    "cnfansssfinds/105446",
+    "cnfansssfinds/105450",
+    "cnfansssfinds/105453"
    ],
    "yupoo:angelking47": [
     "yupoo:angelking47:175879054"
@@ -45949,7 +46042,8 @@
     "yupoo:andymade:226741553",
     "yupoo:andymade:253095635",
     "yupoo:andymade:268799753",
-    "yupoo:andymade:268799926"
+    "yupoo:andymade:268799926",
+    "yupoo:andymade:268800060"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/289",
@@ -46134,7 +46228,14 @@
     "usfansfindofficial/351107",
     "usfansfindofficial/351110",
     "usfansfindofficial/351113",
-    "usfansfindofficial/351116"
+    "usfansfindofficial/351116",
+    "usfansfindofficial/351359",
+    "usfansfindofficial/351362",
+    "usfansfindofficial/351365",
+    "usfansfindofficial/351368",
+    "usfansfindofficial/351371",
+    "usfansfindofficial/351374",
+    "usfansfindofficial/351377"
    ],
    "yupoo:godfather-studio": [
     "yupoo:godfather-studio:268809097"
@@ -46196,7 +46297,8 @@
    "tg:costpricebuy",
    "tg:hipobuyfindsesp",
    "tg:hacoo_findss",
-   "tg:usfansfindofficial"
+   "tg:usfansfindofficial",
+   "tg:cnfans_official_channel"
   ],
   "blocked": [
    "yupoo:copy-brand",
