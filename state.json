@@ -1879,6 +1879,36 @@
    "usd": 17.68,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Moncler/LV Louis Vuitton/Stone Island/RL Ralph Lauren/Burberry/Gucci/YSL Saint Laurent/CB Cole Buxton/Dior/Corteiz/Balenciaga/AMI/Acne Studios/Maison ",
+   "link": "https://t.me/Universalfind/832986",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Air Force 1/Louis Vuitton/Dior B30 B25 B22 B9S/ASICS GEL-Kayano 14/Prada America's Cup shoes sneakers",
+   "link": "https://t.me/Universalfind/832987",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "MLB RL Ralph Lauren Stone Island Fendi Gucci Dior Prada Loro Piana hat cap",
+   "link": "https://t.me/globalfind/620541",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.6,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1926,7 +1956,13 @@
   "txt:repshub  repshub official store product rl nikestone islandcp burberry sp5der cdg hoodie offer price 10 usfans link kakobuy link|repshubofficialstoreproductrlnikestoneislandcpburberrysp5der": 1798714823.4269643,
   "txt:stone island rl dior corteiz moncler maison margiela lv sweaters knitwear burberry|price14.46€": 1798715417.0021138,
   "txt:goyard saint sulpice wallet card pack lv louis vuitton goyard victoire bifold short wallet|price$5.72": 1798715417.0021138,
-  "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price$17.68": 1798715417.0021138
+  "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price$17.68": 1798715417.0021138,
+  "item:weidian:7831998659": 1798716014.126562,
+  "txt:moncler lv louis vuitton stone island rl ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami acne studios maison|price9$": 1798716014.126562,
+  "item:weidian:7855721180": 1798716014.126562,
+  "txt:nike air force 1 louis vuitton dior b30 b25 b22 b9s asics gel kayano 14 prada america s cup shoes sneakers|price12$": 1798716014.126562,
+  "item:weidian:7852678601": 1798716014.126562,
+  "txt:mlb rl ralph lauren stone island fendi gucci dior prada loro piana hat cap|price10€": 1798716014.126562
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -28054,6 +28090,7 @@
     "222950717",
     "222950696",
     "222950658",
+    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -28063,7 +28100,6 @@
     "187319122",
     "187318959",
     "187318650",
-    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -28089,7 +28125,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "222950555"
+    "187318509"
    ],
    "cats_done": [
     "Special Sale"
@@ -43592,7 +43628,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 191,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -44797,7 +44833,13 @@
     "globalfind/620458",
     "globalfind/620462",
     "globalfind/620463",
-    "globalfind/620469"
+    "globalfind/620469",
+    "globalfind/620541",
+    "globalfind/620545",
+    "globalfind/620548",
+    "globalfind/620549",
+    "globalfind/620552",
+    "globalfind/620556"
    ],
    "tg:fashionrep": [
     "FashionRep/685098",
@@ -45013,7 +45055,13 @@
     "Universalfind/832911",
     "Universalfind/832912",
     "Universalfind/832913",
-    "Universalfind/832914"
+    "Universalfind/832914",
+    "Universalfind/832984",
+    "Universalfind/832985",
+    "Universalfind/832986",
+    "Universalfind/832987",
+    "Universalfind/832988",
+    "Universalfind/832989"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/385644",
@@ -45529,7 +45577,8 @@
    "tg:canfansoopbuy",
    "tg:davidthetester",
    "tg:hacoo_findss",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:globalfind"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -45586,7 +45635,8 @@
    "tg:w2cfinds",
    "tg:pandaxhoobuy",
    "tg:pandabuyfind",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:universalfind"
   ]
  }
 }
