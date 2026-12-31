@@ -99,6 +99,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfansuniversal/752588",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.9,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -123,7 +133,9 @@
   "txt:mon knit m sweater 299|monknitmsweater299¥newrelease15th10off": 1798684222.19285,
   "item:weidian:7949080304": 1798684222.19285,
   "txt:si slub cotton knit polo 339|sislubcottonknitpolo339¥newrelease15th10off": 1798684222.19285,
-  "txt:today 10 off|today10offnewrelease15th10off": 1798684222.19285
+  "txt:today 10 off|today10offnewrelease15th10off": 1798684222.19285,
+  "item:weidian:7889054053": 1798685431.1141617,
+  "txt:universal top find|price17.9$": 1798685431.1141617
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -16645,6 +16657,19 @@
     "183842484",
     "183842724",
     "183842727",
+    "268782668",
+    "268782666",
+    "268782663",
+    "268782622",
+    "268782619",
+    "268782613",
+    "268782610",
+    "268782604",
+    "268782579",
+    "268782562",
+    "268652926",
+    "268652920",
+    "268658144",
     "268513268",
     "242794581",
     "262081598",
@@ -16909,20 +16934,7 @@
     "268257903",
     "268257899",
     "268257893",
-    "268257889",
-    "268257882",
-    "268257875",
-    "268257870",
-    "268257867",
-    "268257860",
-    "268257854",
-    "268257847",
-    "268257843",
-    "268257836",
-    "268257823",
-    "268257818",
-    "268257806",
-    "268257797"
+    "268257889"
    ],
    "cats_done": [
     "🔥SALE"
@@ -17060,6 +17072,8 @@
     "207657636",
     "207657613",
     "221035342",
+    "268871309",
+    "268871128",
     "268740058",
     "268492756",
     "268492685",
@@ -17080,8 +17094,6 @@
     "266611217",
     "266190970",
     "266190961",
-    "266046874",
-    "266046860",
     "210642777",
     "207673629",
     "207673610",
@@ -17119,6 +17131,8 @@
     "222613010",
     "222612985",
     "222612965",
+    "266046874",
+    "266046860",
     "265897525",
     "265897489",
     "265758796",
@@ -41617,7 +41631,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 61,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2026-12-30",
@@ -44654,6 +44668,25 @@
     "yupoo:madebykungfu:268771957",
     "yupoo:madebykungfu:268771988",
     "yupoo:madebykungfu:268819700"
+   ],
+   "yupoo:deateath": [
+    "yupoo:deateath:268652920",
+    "yupoo:deateath:268652926",
+    "yupoo:deateath:268658144",
+    "yupoo:deateath:268782562",
+    "yupoo:deateath:268782579",
+    "yupoo:deateath:268782604",
+    "yupoo:deateath:268782610",
+    "yupoo:deateath:268782613",
+    "yupoo:deateath:268782619",
+    "yupoo:deateath:268782622",
+    "yupoo:deateath:268782663",
+    "yupoo:deateath:268782666",
+    "yupoo:deateath:268782668"
+   ],
+   "yupoo:deepreps": [
+    "yupoo:deepreps:268871128",
+    "yupoo:deepreps:268871309"
    ]
   },
   "sent": [
