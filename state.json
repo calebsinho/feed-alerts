@@ -2009,30 +2009,22 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Dior & Chanel & Versace Perfume",
+   "link": "https://t.me/hipobuyfindsesp/113665",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.45,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7845600324": 1798714823.4269643,
-  "txt:prada lacoste burberry waist bags houlder bag|price10$": 1798714823.4269643,
-  "item:weidian:7902363387": 1798714823.4269643,
-  "txt:mea mea culpa hat cssbuy kakobuy 4 77 high version top version |meaculpahatcssbuykakobuy4.77€highversiontopversion": 1798714823.4269643,
-  "item:weidian:7533048342": 1798714823.4269643,
-  "txt:article  article ralph lauren hoodie pants price 9 89 weidian link usfans link uidbuy link oopbuy link usfans 40 off uidbuy 40 o|price$9.89": 1798714823.4269643,
-  "item:weidian:7835225118": 1798714823.4269643,
-  "txt:calvin klein underwear|price7$": 1798714823.4269643,
-  "item:weidian:7924108538": 1798714823.4269643,
-  "txt:lv louis vuitton arc teryx burberry ch chrome hearts dior the north face moncler canada goose balenciaga corteiz syna world prada polo ralph lauren be|price5.5$": 1798714823.4269643,
-  "item:weidian:7931092545": 1798714823.4269643,
-  "txt:chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shirt|price18.5$": 1798714823.4269643,
-  "item:weidian:7893160997": 1798714823.4269643,
-  "txt:nike air force 1 shoes travis scott x jordan air jordan 1 nike air zoom pegasus premium|price$12.81": 1798714823.4269643,
-  "item:weidian:7813359883": 1798714823.4269643,
-  "txt:repshub  repshub official store product rayban sunglasses offer price 6 usfans link kakobuy link oopbuy link any trouble follow |repshubofficialstoreproductraybansunglassesofferprice6$usfan": 1798714823.4269643,
-  "item:weidian:7851833843": 1798714823.4269643,
-  "txt:repshub  repshub official store product rl nikestone islandcp burberry sp5der cdg hoodie offer price 10 usfans link kakobuy link|repshubofficialstoreproductrlnikestoneislandcpburberrysp5der": 1798714823.4269643,
   "txt:stone island rl dior corteiz moncler maison margiela lv sweaters knitwear burberry|price14.46€": 1798715417.0021138,
   "txt:goyard saint sulpice wallet card pack lv louis vuitton goyard victoire bifold short wallet|price$5.72": 1798715417.0021138,
   "txt:canada goose moncler ralph lauren burberry prada the north face down jacket vest|price$17.68": 1798715417.0021138,
@@ -2059,7 +2051,8 @@
   "item:weidian:7275471569": 1798717821.2588718,
   "txt:chrome hearts jeans|price15.38$": 1798717821.2588718,
   "item:weidian:7257916072": 1798717821.2588718,
-  "txt:van cleef arpels bracelet|price$7": 1798717821.2588718
+  "txt:van cleef arpels bracelet|price$7": 1798717821.2588718,
+  "txt:dior chanel versace perfume|price17.4€": 1798718435.5045385
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -12723,15 +12716,18 @@
     "252311113",
     "264546151",
     "254784637",
+    "258644985",
     "252133408",
     "257073790",
     "256263651",
     "261353504",
-    "262273422",
     "261377628",
+    "264832041",
+    "262273422",
     "261376402",
     "261335266",
     "255402232",
+    "255402273",
     "268154720",
     "267146686",
     "261133959",
@@ -13742,6 +13738,11 @@
     "257143824",
     "257147137",
     "257144330",
+    "268936525",
+    "268936394",
+    "268936235",
+    "268936115",
+    "268935962",
     "268927193",
     "268926954",
     "268926688",
@@ -13760,11 +13761,6 @@
     "268923655",
     "268923427",
     "268923162",
-    "268922869",
-    "268922557",
-    "268922322",
-    "268922085",
-    "268921768",
     "262791865",
     "262691815",
     "262299678",
@@ -13807,6 +13803,11 @@
     "166250033",
     "166249897",
     "166249834",
+    "268922869",
+    "268922557",
+    "268922322",
+    "268922085",
+    "268921768",
     "268921506",
     "268921312",
     "268920407",
@@ -13851,12 +13852,7 @@
     "268816850",
     "268816620",
     "268816416",
-    "268816187",
-    "268815865",
-    "268815713",
-    "268815482",
-    "268815357",
-    "268815244"
+    "268816187"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -22763,7 +22759,6 @@
     "265932000",
     "265383862",
     "263062576",
-    "263849021",
     "263056001",
     "263093962",
     "266285830",
@@ -22813,6 +22808,7 @@
     "176399819",
     "177558255",
     "177699004",
+    "263849021",
     "265497275",
     "267693794",
     "267419910",
@@ -43725,7 +43721,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 28,
+ "yupoo_cursor": 119,
  "tandas": {
   "nike air max": [
    {
@@ -45147,7 +45143,8 @@
     "enlaces_hacoo/40045",
     "enlaces_hacoo/40051",
     "enlaces_hacoo/40056",
-    "enlaces_hacoo/40061"
+    "enlaces_hacoo/40061",
+    "enlaces_hacoo/40070"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45345,7 +45342,8 @@
     "daubuyfinds/140349",
     "daubuyfinds/140350",
     "daubuyfinds/140351",
-    "daubuyfinds/140360"
+    "daubuyfinds/140360",
+    "daubuyfinds/140366"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
@@ -45354,7 +45352,8 @@
     "hipobuyfindsesp/113649",
     "hipobuyfindsesp/113659",
     "hipobuyfindsesp/113660",
-    "hipobuyfindsesp/113661"
+    "hipobuyfindsesp/113661",
+    "hipobuyfindsesp/113665"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
@@ -45687,6 +45686,37 @@
     "Cnfansofficial/202263",
     "Cnfansofficial/202264",
     "Cnfansofficial/202268"
+   ],
+   "tg:saramarthacoolinks": [
+    "SaramartHacooLinks/14022",
+    "SaramartHacooLinks/14023",
+    "SaramartHacooLinks/14024",
+    "SaramartHacooLinks/14025",
+    "SaramartHacooLinks/14026",
+    "SaramartHacooLinks/14027",
+    "SaramartHacooLinks/14028",
+    "SaramartHacooLinks/14029",
+    "SaramartHacooLinks/14030",
+    "SaramartHacooLinks/14031",
+    "SaramartHacooLinks/14032",
+    "SaramartHacooLinks/14033",
+    "SaramartHacooLinks/14034"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/351398",
+    "usfansfindofficial/351401",
+    "usfansfindofficial/351404",
+    "usfansfindofficial/351407",
+    "usfansfindofficial/351410",
+    "usfansfindofficial/351411",
+    "usfansfindofficial/351412",
+    "usfansfindofficial/351413",
+    "usfansfindofficial/351414"
+   ],
+   "yupoo:alaskareps": [
+    "yupoo:alaskareps:255402273",
+    "yupoo:alaskareps:258644985",
+    "yupoo:alaskareps:264832041"
    ]
   },
   "sent": [
