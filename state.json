@@ -1969,23 +1969,52 @@
    "usd": 12.98,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Travis Scott x Air Jordan 1",
+   "link": "https://t.me/daubuyfinds/140346",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.15,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior hoodie (15%off)",
+   "link": "https://t.me/COSTPRICEBUY/171994",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 17.35,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "chrome hearts jeans",
+   "link": "https://t.me/COSTPRICEBUY/171998",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.38,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Van Cleef & Arpels Bracelet",
+   "link": "https://t.me/COSTPRICEBUY/172002",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7655551401": 1798713618.345822,
-  "txt:ysl saint laurent|price9.47$": 1798713618.345822,
-  "item:weidian:7782887765": 1798713618.345822,
-  "txt:lv louis vuitton burberry lacoste prada gucci dior messenger bag waist bag shoulder bag crossbody bag|price$20": 1798713618.345822,
-  "item:weidian:7867361741": 1798713618.345822,
-  "txt:hermes louis vuitton gucci amiri diesel|price$9": 1798713618.345822,
-  "item:weidian:7867041769": 1798713618.345822,
-  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|sylsaintlaurentdiorguccilvlouisvuittoncbburberrybalenciagaof": 1798713618.345822,
-  "item:weidian:7284735980": 1798713618.345822,
-  "txt:supreme belt|price7.12$": 1798713618.345822,
-  "txt:gucci lv dior hermes wallets belts|price15.81€": 1798713618.345822,
   "item:weidian:7845600324": 1798714823.4269643,
   "txt:prada lacoste burberry waist bags houlder bag|price10$": 1798714823.4269643,
   "item:weidian:7902363387": 1798714823.4269643,
@@ -2023,7 +2052,14 @@
   "item:weidian:7539499872": 1798717217.753554,
   "txt:nike air max 90|price18.75$": 1798717217.753554,
   "item:weidian:7467900509": 1798717217.753554,
-  "txt:nike  article nike air force 1 dior b25 b22 b30 louis vuitton trainer skate shoes 40 styles price 12 98 usfans link lovegobuy|price12.98$": 1798717217.753554
+  "txt:nike  article nike air force 1 dior b25 b22 b30 louis vuitton trainer skate shoes 40 styles price 12 98 usfans link lovegobuy|price12.98$": 1798717217.753554,
+  "txt:travis scott x air jordan 1|price11.46€": 1798717821.2588718,
+  "item:weidian:7321233993": 1798717821.2588718,
+  "txt:dior hoodie 15 off|price17.35$": 1798717821.2588718,
+  "item:weidian:7275471569": 1798717821.2588718,
+  "txt:chrome hearts jeans|price15.38$": 1798717821.2588718,
+  "item:weidian:7257916072": 1798717821.2588718,
+  "txt:van cleef arpels bracelet|price$7": 1798717821.2588718
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -43689,12 +43725,21 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 74,
+ "yupoo_cursor": 28,
  "tandas": {
   "nike air max": [
    {
     "start": 1798717217.753554,
     "first": "90",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "travis scott x air jordan": [
+   {
+    "start": 1798717821.2588718,
+    "first": "1",
     "lo": null,
     "hi": null,
     "src": null
@@ -45101,7 +45146,8 @@
     "enlaces_hacoo/40037",
     "enlaces_hacoo/40045",
     "enlaces_hacoo/40051",
-    "enlaces_hacoo/40056"
+    "enlaces_hacoo/40056",
+    "enlaces_hacoo/40061"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45183,7 +45229,12 @@
     "COSTPRICEBUY/171962",
     "COSTPRICEBUY/171966",
     "COSTPRICEBUY/171970",
-    "COSTPRICEBUY/171974"
+    "COSTPRICEBUY/171974",
+    "COSTPRICEBUY/171986",
+    "COSTPRICEBUY/171990",
+    "COSTPRICEBUY/171994",
+    "COSTPRICEBUY/171998",
+    "COSTPRICEBUY/172002"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/261366",
