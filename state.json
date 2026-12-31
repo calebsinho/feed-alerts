@@ -2299,16 +2299,52 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Corteiz ski mask",
+   "link": "https://t.me/daubuyfinds/140396",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.29,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175327",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.16,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175329",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.6,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175339",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.26,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:boxers calvin klein|boxerscalvinklein€3.62enlacedirectoregistratedesdeesteenlace": 1798724432.285395,
-  "txt:billetera maison margiela|billeteramaisonmargiela4€enlacedirectoregistratedesdeesteenl": 1798724432.285395,
-  "txt:mochila dior|mochiladior13€enlacedirectoregistratedesdeesteenlaceyobten50": 1798724432.285395,
-  "txt:corteiz ski mask|price4.99€": 1798724432.285395,
   "item:weidian:7851833843": 1798725620.6045046,
   "txt:repshub  repshub official store product rl nikestone islandcp burberry sp5der cdg hoodie offer price 10 usfans link kakobuy link|repshubofficialstoreproductrlnikestoneislandcpburberrysp5der": 1798725620.6045046,
   "txt:nike nk cotton sport socks 40 styles|price0.56€": 1798725620.6045046,
@@ -2319,7 +2355,14 @@
   "item:weidian:7927083917": 1798727422.1646075,
   "txt:moncler beanie 39 styles|price$8.63": 1798727422.1646075,
   "item:weidian:7237266789": 1798728017.561147,
-  "txt:gucci wallet|price$7": 1798728017.561147
+  "txt:gucci wallet|price$7": 1798728017.561147,
+  "txt:corteiz ski mask|price4.99€": 1798728617.2016351,
+  "item:weidian:7892455790": 1798728617.2016351,
+  "txt:zalerxfinds|price9.58€": 1798728617.2016351,
+  "item:weidian:7892503750": 1798728617.2016351,
+  "txt:zalerxfinds|price8.11€": 1798728617.2016351,
+  "item:weidian:7892487734": 1798728617.2016351,
+  "txt:zalerxfinds|price9.68€": 1798728617.2016351
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -44012,18 +44055,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
- "tandas": {
-  "dhgate january promo": [
-   {
-    "start": 1798726219.9769857,
-    "first": "2027",
-    "lo": 2027,
-    "hi": 2027,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 23,
+ "tandas": {},
  "flood": {
   "day": "2026-12-31",
   "src": {
@@ -45512,7 +45545,9 @@
     "cssbuyfinds/514311",
     "cssbuyfinds/514312",
     "cssbuyfinds/514313",
-    "cssbuyfinds/514314"
+    "cssbuyfinds/514314",
+    "cssbuyfinds/514336",
+    "cssbuyfinds/514342"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:252067190"
@@ -45561,7 +45596,10 @@
     "compartiendolinkshacoo/34670",
     "compartiendolinkshacoo/34671",
     "compartiendolinkshacoo/34672",
-    "compartiendolinkshacoo/34673"
+    "compartiendolinkshacoo/34673",
+    "compartiendolinkshacoo/34674",
+    "compartiendolinkshacoo/34675",
+    "compartiendolinkshacoo/34676"
    ],
    "tg:universalfind": [
     "Universalfind/832895",
@@ -45763,7 +45801,8 @@
     "daubuyfinds/140377",
     "daubuyfinds/140383",
     "daubuyfinds/140384",
-    "daubuyfinds/140392"
+    "daubuyfinds/140392",
+    "daubuyfinds/140396"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
@@ -45779,7 +45818,8 @@
     "hipobuyfindsesp/113681",
     "hipobuyfindsesp/113682",
     "hipobuyfindsesp/113685",
-    "hipobuyfindsesp/113689"
+    "hipobuyfindsesp/113689",
+    "hipobuyfindsesp/113693"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
@@ -45924,7 +45964,22 @@
    "tg:hoobuy_links": [
     "hoobuy_links/175261",
     "hoobuy_links/175262",
-    "hoobuy_links/175263"
+    "hoobuy_links/175263",
+    "hoobuy_links/175322",
+    "hoobuy_links/175323",
+    "hoobuy_links/175324",
+    "hoobuy_links/175325",
+    "hoobuy_links/175326",
+    "hoobuy_links/175327",
+    "hoobuy_links/175328",
+    "hoobuy_links/175329",
+    "hoobuy_links/175330",
+    "hoobuy_links/175331",
+    "hoobuy_links/175334",
+    "hoobuy_links/175338",
+    "hoobuy_links/175339",
+    "hoobuy_links/175340",
+    "hoobuy_links/175341"
    ],
    "tg:hacooi": [
     "hacooi/5527",
@@ -46320,6 +46375,16 @@
     "yupoo:lady-mia:268944497",
     "yupoo:lady-mia:268944500",
     "yupoo:lady-mia:268944503"
+   ],
+   "tg:hacoolinks": [
+    "hacoolinks/80698",
+    "hacoolinks/80699",
+    "hacoolinks/80700",
+    "hacoolinks/80701",
+    "hacoolinks/80702",
+    "hacoolinks/80703",
+    "hacoolinks/80704",
+    "hacoolinks/80705"
    ]
   },
   "sent": [
@@ -46373,7 +46438,8 @@
    "tg:hipobuyfindsrep",
    "tg:usfansitems",
    "tg:hypeallie",
-   "tg:bestusfansfind"
+   "tg:bestusfansfind",
+   "tg:hoobuy_links"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -46442,7 +46508,8 @@
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
    "tg:enlaces_hacoo",
-   "tg:cnfansofficial"
+   "tg:cnfansofficial",
+   "tg:cssbuyfinds"
   ]
  }
 }
