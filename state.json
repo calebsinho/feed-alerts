@@ -1069,32 +1069,42 @@
    "usd": 3.1,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LV wallet",
+   "link": "https://t.me/FashionRep/685102",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren baseball cap",
+   "link": "https://t.me/FashionRep/685106",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Knitted hat",
+   "link": "https://t.me/FashionRep/685110",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7934385919": 1798697418.9214692,
-  "txt:nike air force 1 af1 hot step 2 air terra lv trainer skate dior b30 b25 b22 b9s asics gel nyc gel kayano 14 amiri ma 1 crystal prada america s cup low|price$16.35": 1798697418.9214692,
-  "item:weidian:7937420074": 1798697418.9214692,
-  "txt:dior rimowa suitcase bag watch box phone case card pack 40 style|price$5.22": 1798697418.9214692,
-  "item:weidian:7937481622": 1798697418.9214692,
-  "txt:burberry sp5der dior cd corteiz alcatraz stone island celine ralph lauren ami paris syna world ess essentials nike tech suit set|price$13.28": 1798697418.9214692,
-  "item:weidian:7937433942": 1798697418.9214692,
-  "txt:moncler louis vuitton st stone island ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga ami|price$8.63": 1798697418.9214692,
-  "item:weidian:7937348406": 1798697418.9214692,
-  "txt:prada dior fendi jackets down jackets hoodies|price$12.13": 1798697418.9214692,
-  "item:weidian:7934392483": 1798697418.9214692,
-  "txt:rolex ap audemars piguet omega cartier watches watch strap 40 style|price$6.98": 1798697418.9214692,
-  "item:weidian:7937396786": 1798697418.9214692,
-  "txt:c p company moncler arc teryx ua under armour stone island asics nike corteiz the north face mertra windbreaker jacket 40 style|price$18.63": 1798697418.9214692,
-  "item:weidian:7937345330": 1798697418.9214692,
-  "txt:dior prada lv louis vuitton burberry windbreaker jackets puffer down jacket|price$18.92": 1798697418.9214692,
-  "item:weidian:7934314997": 1798697418.9214692,
-  "txt:balenciaga runner track led speed trainer sneakers shoes|price$28.19": 1798697418.9214692,
-  "item:weidian:7625190208": 1798697418.9214692,
-  "txt:pink dior embroidered baseball cap for women|price18$": 1798697418.9214692,
   "item:weidian:7809358758": 1798698019.251986,
   "txt:groupe de discussion|groupedediscussionlouisvuittondiorfendiguccidgshortsbeachsho": 1798698019.251986,
   "item:weidian:7910521416": 1798698019.251986,
@@ -1116,7 +1126,13 @@
   "item:weidian:7932816714": 1798700440.4540899,
   "txt:article  article syna world x nike nike nocta polo ralph lauren syna world essentials 1977 set angel palm celine philip plein ho|price9.2$": 1798700440.4540899,
   "item:weidian:7932750544": 1798700440.4540899,
-  "txt:article  article rimowa phone case goyard coach stone island phone case price 3 1 litbuy link acbuy link kakoduy link usfans lin|price3.1$": 1798700440.4540899
+  "txt:article  article rimowa phone case goyard coach stone island phone case price 3 1 litbuy link acbuy link kakoduy link usfans lin|price3.1$": 1798700440.4540899,
+  "item:weidian:7691045139": 1798701619.1435728,
+  "txt:lv wallet|price$8": 1798701619.1435728,
+  "item:weidian:7694108240": 1798701619.1435728,
+  "txt:ralph lauren baseball cap|price$7": 1798701619.1435728,
+  "item:weidian:7691080311": 1798701619.1435728,
+  "txt:ralph lauren knitted hat|price$8": 1798701619.1435728
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -5718,7 +5734,6 @@
     "259271601",
     "233762720",
     "226241619",
-    "227497011",
     "217507266",
     "218458388",
     "218461703",
@@ -5811,6 +5826,7 @@
     "171591700",
     "174825711",
     "175118267",
+    "227497011",
     "251508579",
     "251510322",
     "251510601",
@@ -7533,6 +7549,9 @@
     "268730639",
     "268588447",
     "268730691",
+    "268864971",
+    "268864969",
+    "268864965",
     "268588441",
     "268588415",
     "268588423",
@@ -7644,9 +7663,6 @@
     "265641536",
     "265641558",
     "265641544",
-    "265641533",
-    "265641530",
-    "265641525",
     "253751488",
     "195709789",
     "231900079",
@@ -7780,6 +7796,7 @@
     "212624869",
     "191779779",
     "193738362",
+    "268864959",
     "268730663",
     "268588426",
     "268730638",
@@ -7787,6 +7804,24 @@
     "268588420",
     "268730689",
     "268588450",
+    "268864976",
+    "268864974",
+    "268864962",
+    "268864956",
+    "268864953",
+    "268864951",
+    "268864944",
+    "268864942",
+    "268864937",
+    "268864934",
+    "268864930",
+    "268864929",
+    "268864925",
+    "268864919",
+    "268864915",
+    "268864913",
+    "268864907",
+    "268864902",
     "188664610",
     "233302857",
     "229721205",
@@ -7855,6 +7890,9 @@
     "231900091",
     "216241917",
     "222470933",
+    "265641533",
+    "265641530",
+    "265641525",
     "235327749",
     "231765462",
     "232897066",
@@ -7901,28 +7939,7 @@
     "268730637",
     "268730654",
     "268730632",
-    "268730675",
-    "268730629",
-    "268730590",
-    "268730616",
-    "268730622",
-    "268730591",
-    "268730611",
-    "268730606",
-    "268730592",
-    "268730598",
-    "268730626",
-    "268730597",
-    "268730588",
-    "268730595",
-    "268730587",
-    "268730585",
-    "268730581",
-    "268730578",
-    "268730576",
-    "268730571",
-    "268588414",
-    "268588419"
+    "268730675"
    ],
    "init": true,
    "cats_done": [
@@ -35824,7 +35841,6 @@
     "267352483",
     "267348780",
     "267231091",
-    "267201239",
     "267090734",
     "265593833",
     "264976422",
@@ -35931,6 +35947,7 @@
     "220893328",
     "220635198",
     "220434950",
+    "220394929",
     "245016625",
     "247152266",
     "216211527",
@@ -35950,6 +35967,8 @@
     "198638174",
     "166848328",
     "134623626",
+    "268903612",
+    "268903583",
     "268800847",
     "268800842",
     "268800834",
@@ -35971,8 +35990,6 @@
     "268521666",
     "268521649",
     "268521640",
-    "268521613",
-    "268521588",
     "268457601",
     "268360140",
     "268359546",
@@ -35996,6 +36013,9 @@
     "266599261",
     "266597400",
     "266502619",
+    "267201239",
+    "268521613",
+    "268521588",
     "268358131",
     "268281292",
     "268281277",
@@ -36019,7 +36039,6 @@
     "268276879",
     "268276871",
     "268276866",
-    "220394929",
     "220290155",
     "219583976",
     "268521528",
@@ -36108,9 +36127,7 @@
     "268032109",
     "268032093",
     "268032085",
-    "268032079",
-    "268032071",
-    "268032061"
+    "268032079"
    ],
    "cats_done": [
     "SALE",
@@ -42632,7 +42649,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 18,
+ "yupoo_cursor": 218,
  "tandas": {
   "syna world x nike & nike nocta& polo ralph lauren& syna world& essentials set& angel palm &celine &philip plein hoodie &denim tears &hellstar tra": [
    {
@@ -43386,7 +43403,20 @@
    "yupoo:rainbowreps": [
     "yupoo:rainbowreps:268588418",
     "yupoo:rainbowreps:268588439",
-    "yupoo:rainbowreps:268588450"
+    "yupoo:rainbowreps:268588450",
+    "yupoo:rainbowreps:268864902",
+    "yupoo:rainbowreps:268864907",
+    "yupoo:rainbowreps:268864913",
+    "yupoo:rainbowreps:268864915",
+    "yupoo:rainbowreps:268864919",
+    "yupoo:rainbowreps:268864925",
+    "yupoo:rainbowreps:268864929",
+    "yupoo:rainbowreps:268864930",
+    "yupoo:rainbowreps:268864934",
+    "yupoo:rainbowreps:268864937",
+    "yupoo:rainbowreps:268864942",
+    "yupoo:rainbowreps:268864944",
+    "yupoo:rainbowreps:268864951"
    ],
    "yupoo:copyaaa": [
     "yupoo:copyaaa:268872290",
@@ -43638,7 +43668,8 @@
     "DavidTheTester/2430",
     "DavidTheTester/2431",
     "DavidTheTester/2432",
-    "DavidTheTester/2433"
+    "DavidTheTester/2433",
+    "DavidTheTester/2434"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347621",
@@ -43719,6 +43750,17 @@
     "globalfind/620462",
     "globalfind/620463",
     "globalfind/620469"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/685098",
+    "FashionRep/685102",
+    "FashionRep/685106",
+    "FashionRep/685110",
+    "FashionRep/685114"
+   ],
+   "yupoo:tianjin-no1": [
+    "yupoo:tianjin-no1:268903583",
+    "yupoo:tianjin-no1:268903612"
    ]
   },
   "sent": [
@@ -43746,7 +43788,8 @@
    "tg:happycnfansabc",
    "tg:usfans_oopbuy_litbuy",
    "tg:modernluxury1",
-   "tg:goodrepsfinds"
+   "tg:goodrepsfinds",
+   "tg:fashionrep"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -43779,7 +43822,8 @@
    "yupoo:vipno1",
    "tg:cnbuyfinds",
    "tg:repplug1",
-   "tg:oopbuysheets"
+   "tg:oopbuysheets",
+   "yupoo:rainbowreps"
   ]
  }
 }
