@@ -1619,6 +1619,46 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV hat scarf",
+   "link": "https://t.me/cssbuyfinds/514296",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Carhartt Bolsa",
+   "link": "https://t.me/DavidTheTester/2435",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.15,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chic Cinturón Mujer",
+   "link": "https://t.me/DavidTheTester/2436",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.06,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chaqueta Supreme Lana",
+   "link": "https://t.me/DavidTheTester/2438",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.54,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1649,7 +1689,12 @@
   "item:weidian:7699062373": 1798711831.8248587,
   "txt:lv louis vuitton t shirt shorts polo t shirt suit set tee|price$7.25": 1798711831.8248587,
   "item:weidian:7872924559": 1798711831.8248587,
-  "txt:best spread sheet|price12$": 1798711831.8248587
+  "txt:best spread sheet|price12$": 1798711831.8248587,
+  "item:weidian:7290064110": 1798712427.6757815,
+  "txt:lv hat scarf|lvhatscarfcssbuykakobuy5$highversiontopversion": 1798712427.6757815,
+  "txt:chic carhartt bolsa|chiccarharttbolsamonederocarhartt,carharttmonedero,tarjetero": 1798712427.6757815,
+  "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonpantalon": 1798712427.6757815,
+  "txt:chaqueta supreme lana|chaquetasupremelanagorrolana,gorropareja,supremelana,gorroin": 1798712427.6757815
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -43313,7 +43358,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 95,
+ "yupoo_cursor": 186,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -44235,7 +44280,8 @@
     "hacooesp/48201",
     "hacooesp/48202",
     "hacooesp/48203",
-    "hacooesp/48204"
+    "hacooesp/48204",
+    "hacooesp/48205"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/739180",
@@ -44373,7 +44419,14 @@
     "DavidTheTester/2431",
     "DavidTheTester/2432",
     "DavidTheTester/2433",
-    "DavidTheTester/2434"
+    "DavidTheTester/2434",
+    "DavidTheTester/2435",
+    "DavidTheTester/2436",
+    "DavidTheTester/2437",
+    "DavidTheTester/2438",
+    "DavidTheTester/2439",
+    "DavidTheTester/2440",
+    "DavidTheTester/2441"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347621",
@@ -44424,7 +44477,12 @@
     "goodrepsfinds/403743",
     "goodrepsfinds/403747",
     "goodrepsfinds/403751",
-    "goodrepsfinds/403754"
+    "goodrepsfinds/403754",
+    "goodrepsfinds/403755",
+    "goodrepsfinds/403756",
+    "goodrepsfinds/403757",
+    "goodrepsfinds/403758",
+    "goodrepsfinds/403759"
    ],
    "tg:w2cfinds": [
     "w2cFinds/944393",
@@ -44644,7 +44702,11 @@
     "cssbuyfinds/514289",
     "cssbuyfinds/514290",
     "cssbuyfinds/514291",
-    "cssbuyfinds/514292"
+    "cssbuyfinds/514292",
+    "cssbuyfinds/514293",
+    "cssbuyfinds/514296",
+    "cssbuyfinds/514299",
+    "cssbuyfinds/514302"
    ],
    "yupoo:eliterep": [
     "yupoo:eliterep:252067190"
@@ -44660,7 +44722,8 @@
     "enlaces_hacoo/39990",
     "enlaces_hacoo/39999",
     "enlaces_hacoo/40008",
-    "enlaces_hacoo/40016"
+    "enlaces_hacoo/40016",
+    "enlaces_hacoo/40024"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -44829,12 +44892,14 @@
    "tg:daubuyfinds": [
     "daubuyfinds/140346",
     "daubuyfinds/140347",
-    "daubuyfinds/140348"
+    "daubuyfinds/140348",
+    "daubuyfinds/140349"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
     "hipobuyfindsesp/113641",
-    "hipobuyfindsesp/113642"
+    "hipobuyfindsesp/113642",
+    "hipobuyfindsesp/113649"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
@@ -45097,6 +45162,17 @@
     "hacoolinkfinds/2634",
     "hacoolinkfinds/2635",
     "hacoolinkfinds/2636"
+   ],
+   "tg:hacoo_findss": [
+    "hacoo_findss/10777",
+    "hacoo_findss/10778",
+    "hacoo_findss/10779",
+    "hacoo_findss/10780",
+    "hacoo_findss/10781",
+    "hacoo_findss/10782",
+    "hacoo_findss/10783",
+    "hacoo_findss/10784",
+    "hacoo_findss/10785"
    ]
   },
   "sent": [
@@ -45140,7 +45216,8 @@
    "tg:hacoofam",
    "tg:hipobuyfindsesp",
    "tg:costpricebuy",
-   "tg:canfansoopbuy"
+   "tg:canfansoopbuy",
+   "tg:davidthetester"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -45192,7 +45269,8 @@
    "yupoo:funny1",
    "tg:fashionrep",
    "tg:pandabuy_buy_finds_italia",
-   "tg:hoobuy_buy_top_finds"
+   "tg:hoobuy_buy_top_finds",
+   "tg:goodrepsfinds"
   ]
  }
 }
