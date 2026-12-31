@@ -2779,12 +2779,73 @@
    "usd": 5.66,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415266",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.18,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415267",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.3,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415270",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415275",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415278",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "item:weidian:7815840048": 1798755013.083317,
+  "txt:link  link nike nk adidas thigh high socks 1 1 quality price 3 registrate 500 en cupones qc control |price€3": 1798755013.083317,
+  "item:weidian:7812843841": 1798755013.083317,
+  "txt:link  link rayban sunglasses price 5 registrate 500 en cupones |price€5": 1798755013.083317,
+  "item:weidian:7812556786": 1798755013.083317,
+  "txt:link  link gallery dept t shirt price 8 registrate 500 en cupones qc control |price8$": 1798755013.083317,
+  "item:weidian:7948701187": 1798755013.083317,
+  "txt:link  link hermes slides price 8 registrate 500 en cupones qc control |price8$": 1798755013.083317,
+  "item:weidian:7948764683": 1798755013.083317,
+  "txt:link  link marty supreme jacket price 8 registrate 500 en cupones qc control |price8$": 1798755013.083317
+ },
  "last_summary": "2026-12-30",
  "yupoo": {
   "775180006": {
@@ -44499,7 +44560,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 151,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -45711,7 +45772,8 @@
     "DavidTheTester/2445",
     "DavidTheTester/2446",
     "DavidTheTester/2447",
-    "DavidTheTester/2448"
+    "DavidTheTester/2448",
+    "DavidTheTester/2449"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/347621",
@@ -46873,7 +46935,8 @@
    ],
    "tg:allreplica": [
     "allreplica/12544",
-    "allreplica/12545"
+    "allreplica/12545",
+    "allreplica/12546"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/249643",
@@ -46899,7 +46962,8 @@
     "kakobuyfinds/6923",
     "kakobuyfinds/6927",
     "kakobuyfinds/6928",
-    "kakobuyfinds/6932"
+    "kakobuyfinds/6932",
+    "kakobuyfinds/6933"
    ],
    "tg:kakobuyfindd": [
     "kakobuyfindd/299",
