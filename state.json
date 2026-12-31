@@ -2079,6 +2079,16 @@
    "usd": 18.03,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren socks",
+   "link": "https://t.me/Cnfansofficial/202296",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2105,7 +2115,9 @@
   "item:weidian:7923903989": 1798719616.806907,
   "txt:nike ski maskhip hop masknike gloves|price4€": 1798719616.806907,
   "txt:chic bolso miu miu|chicbolsomiumiubolsomiu,miubolso,bolsomate,bandoleramiu14.83": 1798720221.506569,
-  "txt:chic botas ugg tasman|chicbotasuggtasmanuggtasman,botasugg,uggtas,botasinvierno17.": 1798720221.506569
+  "txt:chic botas ugg tasman|chicbotasuggtasmanuggtasman,botasugg,uggtas,botasinvierno17.": 1798720221.506569,
+  "item:weidian:7286969159": 1798720817.6306224,
+  "txt:ralph lauren socks|price$2": 1798720817.6306224
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -13803,6 +13815,11 @@
     "257143824",
     "257147137",
     "257144330",
+    "268938943",
+    "268938837",
+    "268938703",
+    "268938618",
+    "268938491",
     "268938371",
     "268938262",
     "268938117",
@@ -13821,11 +13838,6 @@
     "268936394",
     "268936235",
     "268936115",
-    "268935962",
-    "268927193",
-    "268926954",
-    "268926688",
-    "268926440",
     "262791865",
     "262691815",
     "262299678",
@@ -13868,6 +13880,11 @@
     "166250033",
     "166249897",
     "166249834",
+    "268935962",
+    "268927193",
+    "268926954",
+    "268926688",
+    "268926440",
     "268926209",
     "268926005",
     "268925832",
@@ -13912,12 +13929,7 @@
     "268913405",
     "268912934",
     "268912455",
-    "268912032",
-    "268911681",
-    "268911403",
-    "268911172",
-    "268910893",
-    "268910664"
+    "268912032"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -33982,6 +33994,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268938979",
+    "268938728",
     "268938428",
     "268938167",
     "268937677",
@@ -34003,8 +34017,6 @@
     "268857193",
     "268857104",
     "268856881",
-    "268856553",
-    "268856348",
     "190833797",
     "183049891",
     "183049563",
@@ -34065,6 +34077,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268856553",
+    "268856348",
     "268856209",
     "268855934",
     "268855648",
@@ -34261,9 +34275,7 @@
     "268414640",
     "268414027",
     "268413703",
-    "268413241",
-    "268412730",
-    "268412357"
+    "268413241"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43786,7 +43798,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 222,
+ "yupoo_cursor": 183,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -44791,7 +44803,12 @@
     "haulvault/1486434",
     "haulvault/1486439",
     "haulvault/1486442",
-    "haulvault/1486447"
+    "haulvault/1486447",
+    "haulvault/1486451",
+    "haulvault/1486456",
+    "haulvault/1486461",
+    "haulvault/1486465",
+    "haulvault/1486471"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:268893668",
@@ -45748,7 +45765,14 @@
     "Cnfansofficial/202259",
     "Cnfansofficial/202263",
     "Cnfansofficial/202264",
-    "Cnfansofficial/202268"
+    "Cnfansofficial/202268",
+    "Cnfansofficial/202278",
+    "Cnfansofficial/202282",
+    "Cnfansofficial/202285",
+    "Cnfansofficial/202289",
+    "Cnfansofficial/202292",
+    "Cnfansofficial/202296",
+    "Cnfansofficial/202299"
    ],
    "tg:saramarthacoolinks": [
     "SaramartHacooLinks/14022",
@@ -45816,7 +45840,12 @@
     "yupoo:repsunofficial:268937279",
     "yupoo:repsunofficial:268937677",
     "yupoo:repsunofficial:268938167",
-    "yupoo:repsunofficial:268938428"
+    "yupoo:repsunofficial:268938428",
+    "yupoo:repsunofficial:268938728",
+    "yupoo:repsunofficial:268938979"
+   ],
+   "tg:allreplica": [
+    "allreplica/12544"
    ]
   },
   "sent": [
