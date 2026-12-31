@@ -1379,6 +1379,36 @@
    "usd": 14.11,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172627",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172633",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172636",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1436,7 +1466,13 @@
   "item:weidian:7946432306": 1798705823.6192412,
   "txt:articolo|price$10.00": 1798705823.6192412,
   "item:weidian:7886959135": 1798705823.6192412,
-  "txt:articolo|price$14.11": 1798705823.6192412
+  "txt:articolo|price$14.11": 1798705823.6192412,
+  "item:weidian:7824566853": 1798706420.3920517,
+  "txt:repshub  repshub official store product nike t shirt quick drying pants vest sun protection shirt hoodie suit offer price 8 usfa|repshubofficialstoreproductniketshirtquickdryingpantsvestsun": 1798706420.3920517,
+  "item:weidian:7894489606": 1798706420.3920517,
+  "txt:repshub  repshub official store product ralph lauren sweater offer price 5 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurensweaterofferprice5$usf": 1798706420.3920517,
+  "item:weidian:7824841333": 1798706420.3920517,
+  "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798706420.3920517
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -13116,6 +13152,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "268914594",
+    "268914198",
+    "268913788",
+    "268913405",
     "268912934",
     "268912455",
     "268912032",
@@ -13135,10 +13175,6 @@
     "268817403",
     "268817138",
     "268816850",
-    "268816620",
-    "268816416",
-    "268816187",
-    "268815865",
     "262791865",
     "262691815",
     "262299678",
@@ -13181,6 +13217,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "268816620",
+    "268816416",
+    "268816187",
+    "268815865",
     "268815713",
     "268815482",
     "268815357",
@@ -13226,11 +13266,7 @@
     "268796087",
     "268795598",
     "268795335",
-    "268795033",
-    "268794766",
-    "268794447",
-    "268794152",
-    "268793706"
+    "268795033"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -23880,6 +23916,8 @@
     "268273272",
     "268273156",
     "268010303",
+    "268914749",
+    "268914017",
     "268910880",
     "268910678",
     "268910331",
@@ -23901,8 +23939,6 @@
     "268633233",
     "268631632",
     "268631360",
-    "268631124",
-    "268629776",
     "268350906",
     "268349183",
     "267400564",
@@ -23926,6 +23962,8 @@
     "264444571",
     "264010301",
     "263727659",
+    "268631124",
+    "268629776",
     "268629479",
     "268495068",
     "268271425",
@@ -43043,8 +43081,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 184,
- "tandas": {},
+ "yupoo_cursor": 145,
+ "tandas": {
+  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
+   {
+    "start": 1798706420.3920517,
+    "first": "1977",
+    "lo": 1977,
+    "hi": 1977,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-31",
   "src": {
@@ -44042,14 +44090,24 @@
     "USFANS_OOPBUY_LITBUY/172616",
     "USFANS_OOPBUY_LITBUY/172619",
     "USFANS_OOPBUY_LITBUY/172622",
-    "USFANS_OOPBUY_LITBUY/172623"
+    "USFANS_OOPBUY_LITBUY/172623",
+    "USFANS_OOPBUY_LITBUY/172627",
+    "USFANS_OOPBUY_LITBUY/172630",
+    "USFANS_OOPBUY_LITBUY/172633",
+    "USFANS_OOPBUY_LITBUY/172636",
+    "USFANS_OOPBUY_LITBUY/172640"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157436",
     "CNFans_Official_Channel/157437",
     "CNFans_Official_Channel/157440",
     "CNFans_Official_Channel/157443",
-    "CNFans_Official_Channel/157444"
+    "CNFans_Official_Channel/157444",
+    "CNFans_Official_Channel/157448",
+    "CNFans_Official_Channel/157451",
+    "CNFans_Official_Channel/157454",
+    "CNFans_Official_Channel/157457",
+    "CNFans_Official_Channel/157461"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268896558"
@@ -44190,7 +44248,8 @@
     "yupoo:tianjin-no1:268903955"
    ],
    "tg:pandabuysng": [
-    "pandabuysng/5371"
+    "pandabuysng/5371",
+    "pandabuysng/5377"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:268906127",
@@ -44201,7 +44260,9 @@
     "yupoo:iyuebaby:268910024",
     "yupoo:iyuebaby:268910331",
     "yupoo:iyuebaby:268910678",
-    "yupoo:iyuebaby:268910880"
+    "yupoo:iyuebaby:268910880",
+    "yupoo:iyuebaby:268914017",
+    "yupoo:iyuebaby:268914749"
    ],
    "yupoo:loganhere": [
     "yupoo:loganhere:268907724",
@@ -44250,7 +44311,10 @@
     "yupoo:andyrep:268911681",
     "yupoo:andyrep:268912032",
     "yupoo:andyrep:268912455",
-    "yupoo:andyrep:268912934"
+    "yupoo:andyrep:268912934",
+    "yupoo:andyrep:268913405",
+    "yupoo:andyrep:268913788",
+    "yupoo:andyrep:268914198"
    ],
    "yupoo:as688": [
     "yupoo:as688:179387834",
@@ -44449,7 +44513,12 @@
     "tiagoxfinds/77791",
     "tiagoxfinds/77792",
     "tiagoxfinds/77793",
-    "tiagoxfinds/77794"
+    "tiagoxfinds/77794",
+    "tiagoxfinds/77882",
+    "tiagoxfinds/77886",
+    "tiagoxfinds/77890",
+    "tiagoxfinds/77894",
+    "tiagoxfinds/77898"
    ],
    "yupoo:lindayeezy": [
     "yupoo:lindayeezy:187318509"
@@ -44533,7 +44602,8 @@
    "tg:modernluxury1",
    "yupoo:akdingji",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "yupoo:andyrep"
   ]
  }
 }
