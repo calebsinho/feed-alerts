@@ -809,16 +809,32 @@
    "usd": 13.56,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/45415",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/45416",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7832898536": 1798692621.918268,
-  "txt:dior sunglasses|price$10.82": 1798692621.918268,
-  "item:weidian:7879107820": 1798692621.918268,
-  "txt:moncler sweat shirt hoodie zipper cardigan sweats shirts weat pants puffer down jackets knitted sweaterdown vestcrew neck sweatshirt nfc|articlemonclersweatshirthoodiezippercardigansweatsshirtsweat": 1798692621.918268,
   "item:weidian:7829833039": 1798693226.5019207,
   "txt:yves saint laurent ysl sunglasses|price$9.45": 1798693226.5019207,
   "item:weidian:7534395274": 1798693816.21814,
@@ -830,7 +846,11 @@
   "item:weidian:7712491593": 1798694415.1825445,
   "txt:emporio armani hoodie and joggers set ea7 logo purple 34 styles|price¥79$11.82": 1798694415.1825445,
   "item:weidian:7829870581": 1798694415.1825445,
-  "txt:louis vuitton lv peaked cap hat 26 styles|price$13.56": 1798694415.1825445
+  "txt:louis vuitton lv peaked cap hat 26 styles|price$13.56": 1798694415.1825445,
+  "item:weidian:7712551545": 1798696822.963964,
+  "txt:groupe de discussion|groupedediscussiondenimtearstshirt8.25€lovegobuylinklitbuyli": 1798696822.963964,
+  "item:weidian:7808158186": 1798696822.963964,
+  "txt:groupe de discussion|groupedediscussiondtdenimtearsstoneislandfendidiorlacoste16$": 1798696822.963964
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -1730,7 +1750,9 @@
     "239067494",
     "239551072",
     "70664935",
-    "268892703",
+    "268893968",
+    "268893839",
+    "268893371",
     "268891913",
     "268891621",
     "268891155",
@@ -1798,6 +1820,7 @@
     "268795925",
     "268795383",
     "268794430",
+    "268892703",
     "268791531",
     "268790392",
     "268789973",
@@ -2023,10 +2046,7 @@
     "268478120",
     "261202565",
     "261202429",
-    "261202196",
-    "261202014",
-    "261201875",
-    "261201676"
+    "261202196"
    ],
    "init": true,
    "cats_done": [
@@ -37220,6 +37240,8 @@
    ],
    "cats_at": 1798654233.962684,
    "seen": [
+    "268894174",
+    "268893668",
     "119327",
     "268504897",
     "268504781",
@@ -42324,7 +42346,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 91,
+ "yupoo_cursor": 52,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -42838,7 +42860,8 @@
     "cnbuyfinds/1338042",
     "cnbuyfinds/1338046",
     "cnbuyfinds/1338049",
-    "cnbuyfinds/1338054"
+    "cnbuyfinds/1338054",
+    "cnbuyfinds/1338059"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/447319",
@@ -43234,6 +43257,10 @@
     "haulvault/1486425",
     "haulvault/1486429",
     "haulvault/1486434"
+   ],
+   "yupoo:vipno1": [
+    "yupoo:vipno1:268893668",
+    "yupoo:vipno1:268894174"
    ]
   },
   "sent": [
