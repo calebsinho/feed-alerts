@@ -769,15 +769,52 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chrome Hearts cap",
+   "link": "https://t.me/RepCN/296965",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 8.08,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/45429",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Emporio Armani Hoodie and Joggers Set EA7 Logo Purple [34 styles]",
+   "link": "https://t.me/cnbuyfinds/1338036",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.83,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Louis Vuitton LV Peaked cap hat（26 styles）",
+   "link": "https://t.me/RepCN/296970",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 13.56,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7631300947": 1798690218.9861512,
-  "txt:lv louis vuitton wallet|price5usd": 1798690218.9861512,
-  "txt:440 ms0210 lv skate purple full grain leather low top slip on woman 35 39 man 40 47|440ms0210lvskatepurplefullgrainleatherlowtopsliponwoman3539m": 1798690218.9861512,
   "item:weidian:7829057695": 1798690835.6377726,
   "txt:2xistar portable bluetooth speaker|price$6.97": 1798690835.6377726,
   "item:weidian:7463372555": 1798690835.6377726,
@@ -805,7 +842,15 @@
   "item:weidian:7829833039": 1798693226.5019207,
   "txt:yves saint laurent ysl sunglasses|price$9.45": 1798693226.5019207,
   "item:weidian:7534395274": 1798693816.21814,
-  "txt:the north face hat|price7$": 1798693816.21814
+  "txt:the north face hat|price7$": 1798693816.21814,
+  "item:weidian:7829874593": 1798694415.1825445,
+  "txt:chrome hearts cap|price$8.08": 1798694415.1825445,
+  "item:weidian:7805639461": 1798694415.1825445,
+  "txt:groupe de discussion|groupedediscussionessentialsshortstshirts,suits8.8$lovegobuy": 1798694415.1825445,
+  "item:weidian:7712491593": 1798694415.1825445,
+  "txt:emporio armani hoodie and joggers set ea7 logo purple 34 styles|price¥79$11.82": 1798694415.1825445,
+  "item:weidian:7829870581": 1798694415.1825445,
+  "txt:louis vuitton lv peaked cap hat 26 styles|price$13.56": 1798694415.1825445
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -35637,52 +35682,6 @@
     "198638174",
     "166848328",
     "134623626",
-    "268358131",
-    "268281292",
-    "268281277",
-    "268281270",
-    "268281264",
-    "268281257",
-    "268281242",
-    "268281240",
-    "268281231",
-    "268281217",
-    "268281207",
-    "268281202",
-    "268281189",
-    "268281181",
-    "268281173",
-    "268281166",
-    "268281158",
-    "268281150",
-    "268281129",
-    "268276899",
-    "268276879",
-    "268276871",
-    "268276866",
-    "268457601",
-    "268360140",
-    "268359546",
-    "268358848",
-    "268120130",
-    "268120022",
-    "268118030",
-    "267990409",
-    "267905709",
-    "267595042",
-    "267593281",
-    "267593239",
-    "267142411",
-    "267142370",
-    "267141473",
-    "267141436",
-    "266992722",
-    "266990688",
-    "266988779",
-    "266600229",
-    "266599261",
-    "266597400",
-    "266502619",
     "268800847",
     "268800842",
     "268800834",
@@ -35706,6 +35705,52 @@
     "268521640",
     "268521613",
     "268521588",
+    "268457601",
+    "268360140",
+    "268359546",
+    "268358848",
+    "268120130",
+    "268120022",
+    "268118030",
+    "267990409",
+    "267905709",
+    "267595042",
+    "267593281",
+    "267593239",
+    "267142411",
+    "267142370",
+    "267141473",
+    "267141436",
+    "266992722",
+    "266990688",
+    "266988779",
+    "266600229",
+    "266599261",
+    "266597400",
+    "266502619",
+    "268358131",
+    "268281292",
+    "268281277",
+    "268281270",
+    "268281264",
+    "268281257",
+    "268281242",
+    "268281240",
+    "268281231",
+    "268281217",
+    "268281207",
+    "268281202",
+    "268281189",
+    "268281181",
+    "268281173",
+    "268281166",
+    "268281158",
+    "268281150",
+    "268281129",
+    "268276899",
+    "268276879",
+    "268276871",
+    "268276866",
     "220394929",
     "220290155",
     "219583976",
@@ -42299,7 +42344,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 25,
+ "yupoo_cursor": 225,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -42411,7 +42456,8 @@
     "oopbuysheets/358420",
     "oopbuysheets/358425",
     "oopbuysheets/358430",
-    "oopbuysheets/358440"
+    "oopbuysheets/358440",
+    "oopbuysheets/358450"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/659302",
@@ -42591,7 +42637,9 @@
     "RepCN/296955",
     "RepCN/296957",
     "RepCN/296959",
-    "RepCN/296961"
+    "RepCN/296961",
+    "RepCN/296965",
+    "RepCN/296970"
    ],
    "tg:fashionrepfind": [
     "fashionrepfind/609833",
@@ -42697,7 +42745,9 @@
     "oopbuy/319060",
     "oopbuy/319062",
     "oopbuy/319064",
-    "oopbuy/319066"
+    "oopbuy/319066",
+    "oopbuy/319070",
+    "oopbuy/319075"
    ],
    "tg:joyagoobuy": [
     "joyagoobuy/513446",
@@ -42799,7 +42849,10 @@
     "cnbuyfinds/1338010",
     "cnbuyfinds/1338015",
     "cnbuyfinds/1338020",
-    "cnbuyfinds/1338024"
+    "cnbuyfinds/1338024",
+    "cnbuyfinds/1338027",
+    "cnbuyfinds/1338032",
+    "cnbuyfinds/1338036"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/447319",
@@ -42826,7 +42879,8 @@
     "CNfanskakobuyFind/447400",
     "CNfanskakobuyFind/447406",
     "CNfanskakobuyFind/447410",
-    "CNfanskakobuyFind/447416"
+    "CNfanskakobuyFind/447416",
+    "CNfanskakobuyFind/447420"
    ],
    "tg:hoobuy": [
     "hoobuy/258741",
@@ -42848,7 +42902,8 @@
     "hoobuy/258793",
     "hoobuy/258795",
     "hoobuy/258797",
-    "hoobuy/258799"
+    "hoobuy/258799",
+    "hoobuy/258803"
    ],
    "tg:cnfans_hoobuy_find": [
     "CNfans_Hoobuy_Find/740199",
@@ -42875,7 +42930,8 @@
     "CNfans_Hoobuy_Find/740277",
     "CNfans_Hoobuy_Find/740281",
     "CNfans_Hoobuy_Find/740285",
-    "CNfans_Hoobuy_Find/740292"
+    "CNfans_Hoobuy_Find/740292",
+    "CNfans_Hoobuy_Find/740295"
    ],
    "tg:cnfansbuyvip": [
     "cnfansbuyvip/620660",
@@ -42948,7 +43004,8 @@
     "oopbuy_official/386592",
     "oopbuy_official/386596",
     "oopbuy_official/386599",
-    "oopbuy_official/386603"
+    "oopbuy_official/386603",
+    "oopbuy_official/386607"
    ],
    "tg:cnw2c": [
     "cnw2c/2339916",
@@ -43049,7 +43106,13 @@
     "findslovegobuyy97/45425",
     "findslovegobuyy97/45426",
     "findslovegobuyy97/45427",
-    "findslovegobuyy97/45428"
+    "findslovegobuyy97/45428",
+    "findslovegobuyy97/45429",
+    "findslovegobuyy97/45430",
+    "findslovegobuyy97/45431",
+    "findslovegobuyy97/45432",
+    "findslovegobuyy97/45433",
+    "findslovegobuyy97/45434"
    ],
    "yupoo:zuqiuliu": [
     "yupoo:zuqiuliu:266402954",
@@ -43219,7 +43282,10 @@
    "tg:fashionrepsfind",
    "tg:joyagoobuy",
    "tg:obraz_gentleman",
-   "tg:cnfansbuyvip"
+   "tg:cnfansbuyvip",
+   "tg:cnfanskakobuyfind",
+   "tg:cnfans_hoobuy_find",
+   "tg:oopbuy_official"
   ]
  }
 }
