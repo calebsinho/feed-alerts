@@ -1949,17 +1949,32 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "nike air max 90",
+   "link": "https://t.me/Cnfansofficial/202263",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/HappycnfansABC/1818022",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.98,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:boxers calvin klein|boxerscalvinklein€3.62enlacedirectoregistratedesdeesteenlace": 1798713025.0197845,
-  "txt:billetera maison margiela|billeteramaisonmargiela4€enlacedirectoregistratedesdeesteenl": 1798713025.0197845,
-  "txt:mochila dior|mochiladior13€enlacedirectoregistratedesdeesteenlaceyobten50": 1798713025.0197845,
-  "item:weidian:7509849339": 1798713025.0197845,
-  "txt:article dior hoodie sweatshirt 27 styles|price$20": 1798713025.0197845,
   "item:weidian:7655551401": 1798713618.345822,
   "txt:ysl saint laurent|price9.47$": 1798713618.345822,
   "item:weidian:7782887765": 1798713618.345822,
@@ -2004,7 +2019,11 @@
   "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798716619.162083,
   "txt:calvin klein supreme underwear|price3.03€": 1798716619.162083,
   "item:weidian:7929867546": 1798716619.162083,
-  "txt:on clouds socks|price$5": 1798716619.162083
+  "txt:on clouds socks|price$5": 1798716619.162083,
+  "item:weidian:7539499872": 1798717217.753554,
+  "txt:nike air max 90|price18.75$": 1798717217.753554,
+  "item:weidian:7467900509": 1798717217.753554,
+  "txt:nike  article nike air force 1 dior b25 b22 b30 louis vuitton trainer skate shoes 40 styles price 12 98 usfans link lovegobuy|price12.98$": 1798717217.753554
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -28132,7 +28151,6 @@
     "222950717",
     "222950696",
     "222950658",
-    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -28142,6 +28160,7 @@
     "187319122",
     "187318959",
     "187318650",
+    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -28167,7 +28186,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "187318509"
+    "222950555"
    ],
    "cats_done": [
     "Special Sale"
@@ -43670,8 +43689,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 113,
- "tandas": {},
+ "yupoo_cursor": 74,
+ "tandas": {
+  "nike air max": [
+   {
+    "start": 1798717217.753554,
+    "first": "90",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2026-12-31",
   "src": {
@@ -44582,7 +44611,8 @@
     "hacoouk/221890",
     "hacoouk/221900",
     "hacoouk/221910",
-    "hacoouk/221920"
+    "hacoouk/221920",
+    "hacoouk/221930"
    ],
    "tg:hacooesp": [
     "hacooesp/48195",
@@ -44933,7 +44963,8 @@
     "pandabuysng/5371",
     "pandabuysng/5377",
     "pandabuysng/5381",
-    "pandabuysng/5386"
+    "pandabuysng/5386",
+    "pandabuysng/5390"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:268906127",
@@ -45531,7 +45562,20 @@
     "HappycnfansABC/1817981",
     "HappycnfansABC/1817982",
     "HappycnfansABC/1817983",
-    "HappycnfansABC/1817984"
+    "HappycnfansABC/1817984",
+    "HappycnfansABC/1818021",
+    "HappycnfansABC/1818022",
+    "HappycnfansABC/1818023",
+    "HappycnfansABC/1818024",
+    "HappycnfansABC/1818025",
+    "HappycnfansABC/1818026",
+    "HappycnfansABC/1818027",
+    "HappycnfansABC/1818028",
+    "HappycnfansABC/1818029",
+    "HappycnfansABC/1818030",
+    "HappycnfansABC/1818031",
+    "HappycnfansABC/1818032",
+    "HappycnfansABC/1818033"
    ],
    "yupoo:guangzhouyunying": [
     "yupoo:guangzhouyunying:268921006",
@@ -45587,7 +45631,11 @@
    ],
    "tg:cnfansofficial": [
     "Cnfansofficial/202251",
-    "Cnfansofficial/202255"
+    "Cnfansofficial/202255",
+    "Cnfansofficial/202259",
+    "Cnfansofficial/202263",
+    "Cnfansofficial/202264",
+    "Cnfansofficial/202268"
    ]
   },
   "sent": [
@@ -45695,7 +45743,8 @@
    "tg:pandabuyfind",
    "tg:usfans",
    "tg:universalfind",
-   "tg:hoobuy_find"
+   "tg:hoobuy_find",
+   "tg:happycnfansabc"
   ]
  }
 }
