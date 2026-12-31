@@ -2289,17 +2289,22 @@
    "usd": 8.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "gucci wallet",
+   "link": "https://t.me/Cnfansofficial/202344",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7290064110": 1798723822.5546207,
-  "txt:lv hat scarf|lvhatscarfcssbuykakobuy5$highversiontopversion": 1798723822.5546207,
-  "txt:chic carhartt bolsa|chiccarharttbolsamonederocarhartt,carharttmonedero,tarjetero": 1798723822.5546207,
-  "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonpantalon": 1798723822.5546207,
-  "txt:chaqueta supreme lana|chaquetasupremelanagorrolana,gorropareja,supremelana,gorroin": 1798723822.5546207,
   "txt:boxers calvin klein|boxerscalvinklein€3.62enlacedirectoregistratedesdeesteenlace": 1798724432.285395,
   "txt:billetera maison margiela|billeteramaisonmargiela4€enlacedirectoregistratedesdeesteenl": 1798724432.285395,
   "txt:mochila dior|mochiladior13€enlacedirectoregistratedesdeesteenlaceyobten50": 1798724432.285395,
@@ -2312,7 +2317,9 @@
   "txt:hermes louis vuitton gucci amiri diesel|price$9": 1798726219.9769857,
   "txt:dhgate january promo 2027|dhgatejanuarypromo2027newyear,newfindssaveupto$45fromjan131.": 1798726219.9769857,
   "item:weidian:7927083917": 1798727422.1646075,
-  "txt:moncler beanie 39 styles|price$8.63": 1798727422.1646075
+  "txt:moncler beanie 39 styles|price$8.63": 1798727422.1646075,
+  "item:weidian:7237266789": 1798728017.561147,
+  "txt:gucci wallet|price$7": 1798728017.561147
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -14017,6 +14024,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "268946183",
+    "268946019",
+    "268945861",
+    "268945683",
     "268945526",
     "268945376",
     "268945168",
@@ -14036,10 +14047,6 @@
     "268942175",
     "268941947",
     "268941806",
-    "268941632",
-    "268941373",
-    "268941127",
-    "268940953",
     "262791865",
     "262691815",
     "262299678",
@@ -14081,6 +14088,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "268941632",
+    "268941373",
+    "268941127",
+    "268940953",
     "268940430",
     "268940200",
     "268939991",
@@ -14126,11 +14137,7 @@
     "268925676",
     "268925492",
     "268925333",
-    "268925121",
-    "268924852",
-    "268924515",
-    "268924098",
-    "268923849"
+    "268925121"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -22859,7 +22866,6 @@
     "268921006",
     "207908702",
     "207908174",
-    "234006993",
     "233338183",
     "248949819",
     "232999315",
@@ -22937,6 +22943,7 @@
     "260295672",
     "258819256",
     "258818703",
+    "234006993",
     "268302809",
     "268302807",
     "268302808",
@@ -44005,7 +44012,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 101,
+ "yupoo_cursor": 62,
  "tandas": {
   "dhgate january promo": [
    {
@@ -44983,7 +44990,8 @@
     "hacoouk/221944",
     "hacoouk/221954",
     "hacoouk/221964",
-    "hacoouk/221974"
+    "hacoouk/221974",
+    "hacoouk/221984"
    ],
    "tg:hacooesp": [
     "hacooesp/48195",
@@ -46119,7 +46127,14 @@
     "Cnfansofficial/202315",
     "Cnfansofficial/202319",
     "Cnfansofficial/202323",
-    "Cnfansofficial/202327"
+    "Cnfansofficial/202327",
+    "Cnfansofficial/202335",
+    "Cnfansofficial/202339",
+    "Cnfansofficial/202340",
+    "Cnfansofficial/202344",
+    "Cnfansofficial/202347",
+    "Cnfansofficial/202350",
+    "Cnfansofficial/202354"
    ],
    "tg:saramarthacoolinks": [
     "SaramartHacooLinks/14022",
@@ -46237,7 +46252,8 @@
    ],
    "tg:hypeallie": [
     "hypeallie/782024",
-    "hypeallie/782026"
+    "hypeallie/782026",
+    "hypeallie/782027"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6923",
@@ -46425,7 +46441,8 @@
    "tg:globalfind",
    "tg:hoobuyfindsw",
    "tg:cnfansssfinds",
-   "tg:enlaces_hacoo"
+   "tg:enlaces_hacoo",
+   "tg:cnfansofficial"
   ]
  }
 }
