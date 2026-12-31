@@ -2155,11 +2155,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:calvin  articulo calvin klein tee precio 9 42 usfans link resuelve tus dudas consigue tu cupon del 40 |precio9.42€": 1798719616.806907,
-  "item:weidian:7930839051": 1798719616.806907,
-  "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz|price9$": 1798719616.806907,
-  "item:weidian:7923903989": 1798719616.806907,
-  "txt:nike ski maskhip hop masknike gloves|price4€": 1798719616.806907,
   "txt:chic bolso miu miu|chicbolsomiumiubolsomiu,miubolso,bolsomate,bandoleramiu14.83": 1798720221.506569,
   "txt:chic botas ugg tasman|chicbotasuggtasmanuggtasman,botasugg,uggtas,botasinvierno17.": 1798720221.506569,
   "item:weidian:7286969159": 1798720817.6306224,
@@ -34052,6 +34047,10 @@
     "166143191",
     "166142727",
     "166237495",
+    "268940778",
+    "268940455",
+    "268940208",
+    "268939870",
     "268939667",
     "268939384",
     "268939153",
@@ -34071,10 +34070,6 @@
     "268857923",
     "268857849",
     "268857807",
-    "268857735",
-    "268857626",
-    "268857521",
-    "268857317",
     "190833797",
     "183049891",
     "183049563",
@@ -34135,6 +34130,10 @@
     "267484918",
     "267484904",
     "267484902",
+    "268857735",
+    "268857626",
+    "268857521",
+    "268857317",
     "268857193",
     "268857104",
     "268856881",
@@ -34329,11 +34328,7 @@
     "268417748",
     "268417298",
     "268416874",
-    "268416515",
-    "268416025",
-    "268415304",
-    "268414896",
-    "268414640"
+    "268416515"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -43856,7 +43851,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 63,
+ "yupoo_cursor": 24,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -44805,7 +44800,14 @@
     "hacooesp/48204",
     "hacooesp/48205",
     "hacooesp/48209",
-    "hacooesp/48214"
+    "hacooesp/48214",
+    "hacooesp/48215",
+    "hacooesp/48216",
+    "hacooesp/48217",
+    "hacooesp/48218",
+    "hacooesp/48219",
+    "hacooesp/48220",
+    "hacooesp/48221"
    ],
    "tg:cnfansfranca": [
     "cnfansfranca/739180",
@@ -44957,7 +44959,9 @@
     "CNFans_Official_Channel/157474",
     "CNFans_Official_Channel/157475",
     "CNFans_Official_Channel/157480",
-    "CNFans_Official_Channel/157484"
+    "CNFans_Official_Channel/157484",
+    "CNFans_Official_Channel/157488",
+    "CNFans_Official_Channel/157489"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:268896558",
@@ -45311,7 +45315,8 @@
     "enlaces_hacoo/40079",
     "enlaces_hacoo/40088",
     "enlaces_hacoo/40097",
-    "enlaces_hacoo/40106"
+    "enlaces_hacoo/40106",
+    "enlaces_hacoo/40115"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45929,7 +45934,8 @@
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/180243",
     "Designer_Outlet_UK_Stock/180244",
-    "Designer_Outlet_UK_Stock/180245"
+    "Designer_Outlet_UK_Stock/180245",
+    "Designer_Outlet_UK_Stock/180246"
    ],
    "tg:hipobuyfindsrep": [
     "hipobuyfindsrep/63076",
@@ -45945,7 +45951,11 @@
     "yupoo:repsunofficial:268938979",
     "yupoo:repsunofficial:268939153",
     "yupoo:repsunofficial:268939384",
-    "yupoo:repsunofficial:268939667"
+    "yupoo:repsunofficial:268939667",
+    "yupoo:repsunofficial:268939870",
+    "yupoo:repsunofficial:268940208",
+    "yupoo:repsunofficial:268940455",
+    "yupoo:repsunofficial:268940778"
    ],
    "tg:allreplica": [
     "allreplica/12544"
@@ -45984,6 +45994,12 @@
     "kakobuysfindss/297",
     "kakobuysfindss/298",
     "kakobuysfindss/299"
+   ],
+   "tg:lienrojii": [
+    "lienrojii/12977",
+    "lienrojii/12983",
+    "lienrojii/12989",
+    "lienrojii/12995"
    ]
   },
   "sent": [
