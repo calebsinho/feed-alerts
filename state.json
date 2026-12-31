@@ -2279,6 +2279,16 @@
    "usd": 3.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Moncler Beanie ( 39 + styles)",
+   "link": "https://t.me/BestUSFansFIND/14776",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2300,7 +2310,9 @@
   "txt:lv chrome hearts cartier ai glasses ray ban sunglasses|price8.99€": 1798725620.6045046,
   "item:weidian:7870115256": 1798726219.9769857,
   "txt:hermes louis vuitton gucci amiri diesel|price$9": 1798726219.9769857,
-  "txt:dhgate january promo 2027|dhgatejanuarypromo2027newyear,newfindssaveupto$45fromjan131.": 1798726219.9769857
+  "txt:dhgate january promo 2027|dhgatejanuarypromo2027newyear,newfindssaveupto$45fromjan131.": 1798726219.9769857,
+  "item:weidian:7927083917": 1798727422.1646075,
+  "txt:moncler beanie 39 styles|price$8.63": 1798727422.1646075
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -14005,6 +14017,10 @@
     "257143824",
     "257147137",
     "257144330",
+    "268945526",
+    "268945376",
+    "268945168",
+    "268944994",
     "268944786",
     "268944561",
     "268944322",
@@ -14024,10 +14040,6 @@
     "268941373",
     "268941127",
     "268940953",
-    "268940430",
-    "268940200",
-    "268939991",
-    "268939813",
     "262791865",
     "262691815",
     "262299678",
@@ -14069,6 +14081,10 @@
     "166250033",
     "166249897",
     "166249834",
+    "268940430",
+    "268940200",
+    "268939991",
+    "268939813",
     "268939622",
     "268939440",
     "268939336",
@@ -14114,11 +14130,7 @@
     "268924852",
     "268924515",
     "268924098",
-    "268923849",
-    "268923655",
-    "268923427",
-    "268923162",
-    "268922869"
+    "268923849"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -27807,6 +27819,10 @@
     "263098741",
     "266753314",
     "224812012",
+    "268944503",
+    "268944500",
+    "268944497",
+    "268944495",
     "268819779",
     "268819778",
     "268819772",
@@ -27826,10 +27842,6 @@
     "267679280",
     "267679273",
     "267679266",
-    "267543366",
-    "267543360",
-    "267543356",
-    "267401456",
     "250165591",
     "250165563",
     "250165533",
@@ -27853,6 +27865,10 @@
     "226477721",
     "226478161",
     "235049404",
+    "267543366",
+    "267543360",
+    "267543356",
+    "267401456",
     "250870467",
     "267401450",
     "267401440",
@@ -43989,7 +44005,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 140,
+ "yupoo_cursor": 101,
  "tandas": {
   "dhgate january promo": [
    {
@@ -45521,7 +45537,8 @@
     "enlaces_hacoo/40123",
     "enlaces_hacoo/40131",
     "enlaces_hacoo/40135",
-    "enlaces_hacoo/40139"
+    "enlaces_hacoo/40139",
+    "enlaces_hacoo/40146"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45737,7 +45754,8 @@
     "daubuyfinds/140371",
     "daubuyfinds/140377",
     "daubuyfinds/140383",
-    "daubuyfinds/140384"
+    "daubuyfinds/140384",
+    "daubuyfinds/140392"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
@@ -45752,7 +45770,8 @@
     "hipobuyfindsesp/113675",
     "hipobuyfindsesp/113681",
     "hipobuyfindsesp/113682",
-    "hipobuyfindsesp/113685"
+    "hipobuyfindsesp/113685",
+    "hipobuyfindsesp/113689"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
@@ -46254,6 +46273,37 @@
    "yupoo:steven-1989": [
     "yupoo:steven-1989:268657908",
     "yupoo:steven-1989:268657936"
+   ],
+   "tg:bestusfansfind": [
+    "BestUSFansFIND/14771",
+    "BestUSFansFIND/14772",
+    "BestUSFansFIND/14773",
+    "BestUSFansFIND/14774",
+    "BestUSFansFIND/14775",
+    "BestUSFansFIND/14776",
+    "BestUSFansFIND/14777",
+    "BestUSFansFIND/14778",
+    "BestUSFansFIND/14779",
+    "BestUSFansFIND/14780",
+    "BestUSFansFIND/14781",
+    "BestUSFansFIND/14782",
+    "BestUSFansFIND/14783",
+    "BestUSFansFIND/14784",
+    "BestUSFansFIND/14785",
+    "BestUSFansFIND/14786",
+    "BestUSFansFIND/14787",
+    "BestUSFansFIND/14788",
+    "BestUSFansFIND/14789",
+    "BestUSFansFIND/14790"
+   ],
+   "tg:hacooeu": [
+    "hacooeu/29106"
+   ],
+   "yupoo:lady-mia": [
+    "yupoo:lady-mia:268944495",
+    "yupoo:lady-mia:268944497",
+    "yupoo:lady-mia:268944500",
+    "yupoo:lady-mia:268944503"
    ]
   },
   "sent": [
@@ -46306,7 +46356,8 @@
    "tg:usfansfindofficial",
    "tg:hipobuyfindsrep",
    "tg:usfansitems",
-   "tg:hypeallie"
+   "tg:hypeallie",
+   "tg:bestusfansfind"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -46373,7 +46424,8 @@
    "yupoo:repsunofficial",
    "tg:globalfind",
    "tg:hoobuyfindsw",
-   "tg:cnfansssfinds"
+   "tg:cnfansssfinds",
+   "tg:enlaces_hacoo"
   ]
  }
 }
