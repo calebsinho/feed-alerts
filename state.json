@@ -2059,19 +2059,32 @@
    "usd": 4.24,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Chic Bolso Miu Miu",
+   "link": "https://t.me/hacoofam/3919",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.72,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chic Botas UGG Tasman",
+   "link": "https://t.me/canfansoopbuy/7579",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.03,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7894489606": 1798716619.162083,
-  "txt:repshub  repshub official store product ralph lauren sweater offer price 5 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurensweaterofferprice5$usf": 1798716619.162083,
-  "item:weidian:7824841333": 1798716619.162083,
-  "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798716619.162083,
-  "txt:calvin klein supreme underwear|price3.03€": 1798716619.162083,
-  "item:weidian:7929867546": 1798716619.162083,
-  "txt:on clouds socks|price$5": 1798716619.162083,
   "item:weidian:7539499872": 1798717217.753554,
   "txt:nike air max 90|price18.75$": 1798717217.753554,
   "item:weidian:7467900509": 1798717217.753554,
@@ -2090,7 +2103,9 @@
   "item:weidian:7930839051": 1798719616.806907,
   "txt:nike nocta syna world x nike polo ralph lauren essentials 1977 angel palm celine philip plein hoodie denim tears hellstar tracksuits corteiz|price9$": 1798719616.806907,
   "item:weidian:7923903989": 1798719616.806907,
-  "txt:nike ski maskhip hop masknike gloves|price4€": 1798719616.806907
+  "txt:nike ski maskhip hop masknike gloves|price4€": 1798719616.806907,
+  "txt:chic bolso miu miu|chicbolsomiumiubolsomiu,miubolso,bolsomate,bandoleramiu14.83": 1798720221.506569,
+  "txt:chic botas ugg tasman|chicbotasuggtasmanuggtasman,botasugg,uggtas,botasinvierno17.": 1798720221.506569
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -12724,11 +12739,16 @@
     "265179096",
     "268753973",
     "268740923",
+    "268740912",
+    "268740903",
     "268740895",
+    "268740889",
+    "268740884",
     "268740858",
     "268740833",
     "268740826",
     "268740819",
+    "268740843",
     "241598844",
     "261370128",
     "265202802",
@@ -13783,6 +13803,16 @@
     "257143824",
     "257147137",
     "257144330",
+    "268938371",
+    "268938262",
+    "268938117",
+    "268938008",
+    "268937916",
+    "268937834",
+    "268937791",
+    "268937604",
+    "268937438",
+    "268937281",
     "268937110",
     "268936959",
     "268936843",
@@ -13796,16 +13826,6 @@
     "268926954",
     "268926688",
     "268926440",
-    "268926209",
-    "268926005",
-    "268925832",
-    "268925676",
-    "268925492",
-    "268925333",
-    "268925121",
-    "268924852",
-    "268924515",
-    "268924098",
     "262791865",
     "262691815",
     "262299678",
@@ -13848,6 +13868,16 @@
     "166250033",
     "166249897",
     "166249834",
+    "268926209",
+    "268926005",
+    "268925832",
+    "268925676",
+    "268925492",
+    "268925333",
+    "268925121",
+    "268924852",
+    "268924515",
+    "268924098",
     "268923849",
     "268923655",
     "268923427",
@@ -13887,17 +13917,7 @@
     "268911403",
     "268911172",
     "268910893",
-    "268910664",
-    "268910378",
-    "268910138",
-    "268909898",
-    "268909602",
-    "268909102",
-    "268817839",
-    "268817695",
-    "268817567",
-    "268817403",
-    "268817138"
+    "268910664"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -33962,6 +33982,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268938428",
+    "268938167",
     "268937677",
     "268937279",
     "268858549",
@@ -33983,8 +34005,6 @@
     "268856881",
     "268856553",
     "268856348",
-    "268856209",
-    "268855934",
     "190833797",
     "183049891",
     "183049563",
@@ -34045,6 +34065,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268856209",
+    "268855934",
     "268855648",
     "268855502",
     "268855366",
@@ -34241,9 +34263,7 @@
     "268413703",
     "268413241",
     "268412730",
-    "268412357",
-    "268411871",
-    "268411400"
+    "268412357"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -38441,6 +38461,7 @@
     "205523826",
     "211499801",
     "214072735",
+    "268938383",
     "268895406",
     "268895402",
     "268895395",
@@ -38619,8 +38640,7 @@
     "268605549",
     "268605567",
     "268603015",
-    "268602990",
-    "268602965"
+    "268602990"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -43766,17 +43786,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 22,
+ "yupoo_cursor": 222,
  "tandas": {
-  "travis scott x air jordan": [
-   {
-    "start": 1798717821.2588718,
-    "first": "1",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
     "start": 1798719616.806907,
@@ -44699,7 +44710,8 @@
     "hacoouk/221910",
     "hacoouk/221920",
     "hacoouk/221930",
-    "hacoouk/221940"
+    "hacoouk/221940",
+    "hacoouk/221944"
    ],
    "tg:hacooesp": [
     "hacooesp/48195",
@@ -45192,7 +45204,8 @@
     "enlaces_hacoo/40056",
     "enlaces_hacoo/40061",
     "enlaces_hacoo/40070",
-    "enlaces_hacoo/40079"
+    "enlaces_hacoo/40079",
+    "enlaces_hacoo/40088"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45783,7 +45796,12 @@
     "yupoo:alaskareps:268740833",
     "yupoo:alaskareps:268740858",
     "yupoo:alaskareps:268740895",
-    "yupoo:alaskareps:268740923"
+    "yupoo:alaskareps:268740923",
+    "yupoo:alaskareps:268740843",
+    "yupoo:alaskareps:268740884",
+    "yupoo:alaskareps:268740889",
+    "yupoo:alaskareps:268740903",
+    "yupoo:alaskareps:268740912"
    ],
    "tg:designer_outlet_uk_stock": [
     "Designer_Outlet_UK_Stock/180243",
@@ -45796,7 +45814,9 @@
    ],
    "yupoo:repsunofficial": [
     "yupoo:repsunofficial:268937279",
-    "yupoo:repsunofficial:268937677"
+    "yupoo:repsunofficial:268937677",
+    "yupoo:repsunofficial:268938167",
+    "yupoo:repsunofficial:268938428"
    ]
   },
   "sent": [
