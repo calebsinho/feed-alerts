@@ -1699,22 +1699,72 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "YSL Saint Laurent",
+   "link": "https://t.me/pandabuyfind/1316590",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.47,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV Louis Vuitton Burberry Lacoste Prada  Gucci Dior messenger bag waist bag shoulder bag Crossbody bag",
+   "link": "https://t.me/pandabuyfind/1316591",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Hermes Louis Vuitton Gucci AMIRI Diesel",
+   "link": "https://t.me/pandabuyfind/1316597",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "SYL Saint Laurent DIOR GUCCI LV Louis Vuitton CB Burberry Balenciaga Off-White Moncler Prada Ralph Lauren Stone Island corteiz Hoodie Knitted crew nec",
+   "link": "https://t.me/cssbuyfinds/514286",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.94,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "supreme belt",
+   "link": "https://t.me/COSTPRICEBUY/171962",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.12,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci/LV/Dior/Hermes/Wallets & Belts",
+   "link": "https://t.me/daubuyfinds/140350",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.76,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chic bolso miu miu|chicbolsomiumiubolsomiu,miubolso,bolsomate,bandoleramiu14.83": 1798709425.1562996,
-  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|price8.25€": 1798709425.1562996,
-  "txt:chanel the north face canada goose louis vuitton moncler lacoste chrome hearts burberry arc teryx fendi ralph lauren beanie knit hat woolen hat skullc|price6.07€": 1798709425.1562996,
-  "item:weidian:7526952123": 1798709425.1562996,
-  "txt:c p company hat|price$9.32": 1798709425.1562996,
-  "txt:chic botas ugg tasman|chicbotasuggtasmanuggtasman,botasugg,uggtas,botasinvierno17.": 1798709425.1562996,
-  "item:weidian:7862527750": 1798710014.6512077,
-  "txt:moncler lv louis vuitton st stone island rl ralph lauren burberry gucci ysl saint laurent cb cole buxton dior corteiz balenciaga acne studios mm maiso|price14.15$": 1798710014.6512077,
-  "item:weidian:7467900509": 1798710014.6512077,
-  "txt:burberry ralph lauren stone island syna world hellstar tracksuits syna world x nike nike essentials dior ami corteiz sp5de555 c|price14.05$": 1798710014.6512077,
   "item:weidian:7643716045": 1798711225.6467702,
   "txt:rolex submariner 40|price$13": 1798711225.6467702,
   "item:weidian:7863024515": 1798711831.8248587,
@@ -1736,7 +1786,18 @@
   "txt:billetera maison margiela|billeteramaisonmargiela4€enlacedirectoregistratedesdeesteenl": 1798713025.0197845,
   "txt:mochila dior|mochiladior13€enlacedirectoregistratedesdeesteenlaceyobten50": 1798713025.0197845,
   "item:weidian:7509849339": 1798713025.0197845,
-  "txt:article dior hoodie sweatshirt 27 styles|price$20": 1798713025.0197845
+  "txt:article dior hoodie sweatshirt 27 styles|price$20": 1798713025.0197845,
+  "item:weidian:7655551401": 1798713618.345822,
+  "txt:ysl saint laurent|price9.47$": 1798713618.345822,
+  "item:weidian:7782887765": 1798713618.345822,
+  "txt:lv louis vuitton burberry lacoste prada gucci dior messenger bag waist bag shoulder bag crossbody bag|price$20": 1798713618.345822,
+  "item:weidian:7867361741": 1798713618.345822,
+  "txt:hermes louis vuitton gucci amiri diesel|price$9": 1798713618.345822,
+  "item:weidian:7867041769": 1798713618.345822,
+  "txt:syl saint laurent dior gucci lv louis vuitton cb burberry balenciaga off white moncler prada ralph lauren stone island corteiz hoodie knitted crew nec|sylsaintlaurentdiorguccilvlouisvuittoncbburberrybalenciagaof": 1798713618.345822,
+  "item:weidian:7284735980": 1798713618.345822,
+  "txt:supreme belt|price7.12$": 1798713618.345822,
+  "txt:gucci lv dior hermes wallets belts|price15.81€": 1798713618.345822
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -5870,7 +5931,7 @@
      "特价"
     ]
    ],
-   "cats_at": 1798626647.0778618,
+   "cats_at": 1798713634.604021,
    "seen": [
     "268730908",
     "268730885",
@@ -6315,7 +6376,7 @@
      "🔥🔥 ON SALES"
     ]
    ],
-   "cats_at": 1798626647.0778618,
+   "cats_at": 1798713634.604021,
    "seen": [
     "264288792",
     "248193189",
@@ -7289,11 +7350,6 @@
     "249059484",
     "81533869",
     "86381703",
-    "268920825",
-    "268920818",
-    "268920809",
-    "268920802",
-    "268920778",
     "268920774",
     "268920769",
     "268920766",
@@ -7312,6 +7368,11 @@
     "268920620",
     "268920619",
     "268920614",
+    "268920607",
+    "268920603",
+    "268920587",
+    "268920579",
+    "268920576",
     "268791387",
     "268791382",
     "268791376",
@@ -7358,6 +7419,11 @@
     "258707640",
     "258708052",
     "258708040",
+    "268920825",
+    "268920818",
+    "268920809",
+    "268920802",
+    "268920778",
     "268791150",
     "268670277",
     "268670267",
@@ -7557,12 +7623,7 @@
     "249718877",
     "267670492",
     "267670484",
-    "267670478",
-    "267670472",
-    "267670469",
-    "267670466",
-    "267670446",
-    "267670429"
+    "267670478"
    ],
    "init": true,
    "cats_done": [
@@ -43401,7 +43462,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 147,
+ "yupoo_cursor": 108,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -44311,7 +44372,8 @@
     "hacoouk/221871",
     "hacoouk/221881",
     "hacoouk/221890",
-    "hacoouk/221900"
+    "hacoouk/221900",
+    "hacoouk/221910"
    ],
    "tg:hacooesp": [
     "hacooesp/48195",
@@ -44640,7 +44702,8 @@
    "tg:pandabuysng": [
     "pandabuysng/5371",
     "pandabuysng/5377",
-    "pandabuysng/5381"
+    "pandabuysng/5381",
+    "pandabuysng/5386"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:268906127",
@@ -44832,7 +44895,13 @@
     "COSTPRICEBUY/171934",
     "COSTPRICEBUY/171938",
     "COSTPRICEBUY/171942",
-    "COSTPRICEBUY/171943"
+    "COSTPRICEBUY/171943",
+    "COSTPRICEBUY/171954",
+    "COSTPRICEBUY/171958",
+    "COSTPRICEBUY/171962",
+    "COSTPRICEBUY/171966",
+    "COSTPRICEBUY/171970",
+    "COSTPRICEBUY/171974"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/261366",
@@ -44940,13 +45009,15 @@
     "daubuyfinds/140346",
     "daubuyfinds/140347",
     "daubuyfinds/140348",
-    "daubuyfinds/140349"
+    "daubuyfinds/140349",
+    "daubuyfinds/140350"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
     "hipobuyfindsesp/113641",
     "hipobuyfindsesp/113642",
-    "hipobuyfindsesp/113649"
+    "hipobuyfindsesp/113649",
+    "hipobuyfindsesp/113659"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
