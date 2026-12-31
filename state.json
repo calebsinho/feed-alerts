@@ -2479,6 +2479,16 @@
    "usd": 14.61,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle：Goyard wallet / Goyard Travel Bag/Backpack Cap Vert Handbags Card Bag Wallets crossbody bag camera bag Bags Collection",
+   "link": "https://t.me/daubarfinds/195921",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.12,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2508,7 +2518,9 @@
   "txt:gymshark onyx 5 0 breathable quick drying vest t shirt long sleeve training uniform fitness sportswear|price$8.80": 1798731019.7233725,
   "txt:dior short sleeve suits|price15€": 1798731620.778591,
   "item:weidian:7892597434": 1798731620.778591,
-  "txt:darticle|price€13.78": 1798731620.778591
+  "txt:darticle|price€13.78": 1798731620.778591,
+  "item:weidian:7900934372": 1798732213.967373,
+  "txt:darticle goyard wallet goyard travel bag backpack cap vert handbags card bag wallets crossbody bag camera bag bags collection|price4.83€": 1798732213.967373
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -34396,6 +34408,8 @@
     "166143191",
     "166142727",
     "166237495",
+    "268950050",
+    "268949732",
     "268949351",
     "268949013",
     "268948148",
@@ -34417,8 +34431,6 @@
     "268939667",
     "268939384",
     "268939153",
-    "268938979",
-    "268938728",
     "190833797",
     "183049891",
     "183049563",
@@ -34479,6 +34491,8 @@
     "267484918",
     "267484904",
     "267484902",
+    "268938979",
+    "268938728",
     "268938428",
     "268938167",
     "268937677",
@@ -34675,9 +34689,7 @@
     "268540071",
     "268538949",
     "268538754",
-    "268538535",
-    "268538407",
-    "268538330"
+    "268538535"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -44202,7 +44214,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
+ "yupoo_cursor": 7,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -45275,7 +45287,12 @@
     "haulvault/1486519",
     "haulvault/1486524",
     "haulvault/1486530",
-    "haulvault/1486533"
+    "haulvault/1486533",
+    "haulvault/1486552",
+    "haulvault/1486557",
+    "haulvault/1486562",
+    "haulvault/1486568",
+    "haulvault/1486573"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:268893668",
@@ -46140,7 +46157,8 @@
     "daubarfinds/195898",
     "daubarfinds/195901",
     "daubarfinds/195902",
-    "daubarfinds/195912"
+    "daubarfinds/195912",
+    "daubarfinds/195921"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/175261",
@@ -46775,7 +46793,8 @@
    "tg:enlaces_hacoo",
    "tg:cnfansofficial",
    "tg:cssbuyfinds",
-   "tg:smilingggg_face"
+   "tg:smilingggg_face",
+   "tg:haulvault"
   ]
  }
 }
