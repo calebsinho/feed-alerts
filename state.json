@@ -2089,23 +2089,42 @@
    "usd": 2.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Ski Mask\\Hip Hop Mask\\Motorcycle Mask\\Nike knitted hat\\beanie",
+   "link": "https://t.me/ItaliaUniversal/534916",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Cartier Sunglasses",
+   "link": "https://t.me/ItaliaUniversal/534918",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Ralph Lauren Sweater",
+   "link": "https://t.me/ItaliaUniversal/534920",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7539499872": 1798717217.753554,
-  "txt:nike air max 90|price18.75$": 1798717217.753554,
-  "item:weidian:7467900509": 1798717217.753554,
-  "txt:nike  article nike air force 1 dior b25 b22 b30 louis vuitton trainer skate shoes 40 styles price 12 98 usfans link lovegobuy|price12.98$": 1798717217.753554,
-  "txt:travis scott x air jordan 1|price11.46€": 1798717821.2588718,
-  "item:weidian:7321233993": 1798717821.2588718,
-  "txt:dior hoodie 15 off|price17.35$": 1798717821.2588718,
-  "item:weidian:7275471569": 1798717821.2588718,
-  "txt:chrome hearts jeans|price15.38$": 1798717821.2588718,
-  "item:weidian:7257916072": 1798717821.2588718,
-  "txt:van cleef arpels bracelet|price$7": 1798717821.2588718,
   "txt:dior chanel versace perfume|price17.4€": 1798718435.5045385,
   "item:weidian:7486095031": 1798719013.920692,
   "txt:calvin klein underwear|price$4.35": 1798719013.920692,
@@ -2117,7 +2136,13 @@
   "txt:chic bolso miu miu|chicbolsomiumiubolsomiu,miubolso,bolsomate,bandoleramiu14.83": 1798720221.506569,
   "txt:chic botas ugg tasman|chicbotasuggtasmanuggtasman,botasugg,uggtas,botasinvierno17.": 1798720221.506569,
   "item:weidian:7286969159": 1798720817.6306224,
-  "txt:ralph lauren socks|price$2": 1798720817.6306224
+  "txt:ralph lauren socks|price$2": 1798720817.6306224,
+  "item:weidian:7713784730": 1798721427.9497705,
+  "txt:nike ski mask hip hop mask motorcycle mask nike knitted hat beanie|price5$": 1798721427.9497705,
+  "item:weidian:7771852478": 1798721427.9497705,
+  "txt:cartier sunglasses|price9$": 1798721427.9497705,
+  "item:weidian:7855555709": 1798721427.9497705,
+  "txt:ralph lauren sweater|price15$": 1798721427.9497705
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -38473,7 +38498,6 @@
     "205523826",
     "211499801",
     "214072735",
-    "268938383",
     "268895406",
     "268895402",
     "268895395",
@@ -38565,6 +38589,7 @@
     "239134926",
     "239135313",
     "239135487",
+    "268938383",
     "248885238",
     "241712223",
     "241712237",
@@ -43798,18 +43823,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 183,
- "tandas": {
-  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
-   {
-    "start": 1798719616.806907,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 45,
+ "tandas": {},
  "flood": {
   "day": "2026-12-31",
   "src": {
@@ -44667,7 +44682,25 @@
     "ItaliaUniversal/534899",
     "ItaliaUniversal/534900",
     "ItaliaUniversal/534901",
-    "ItaliaUniversal/534902"
+    "ItaliaUniversal/534902",
+    "ItaliaUniversal/534907",
+    "ItaliaUniversal/534908",
+    "ItaliaUniversal/534909",
+    "ItaliaUniversal/534910",
+    "ItaliaUniversal/534911",
+    "ItaliaUniversal/534912",
+    "ItaliaUniversal/534913",
+    "ItaliaUniversal/534914",
+    "ItaliaUniversal/534915",
+    "ItaliaUniversal/534916",
+    "ItaliaUniversal/534917",
+    "ItaliaUniversal/534918",
+    "ItaliaUniversal/534919",
+    "ItaliaUniversal/534920",
+    "ItaliaUniversal/534921",
+    "ItaliaUniversal/534922",
+    "ItaliaUniversal/534923",
+    "ItaliaUniversal/534924"
    ],
    "tg:kakobuy": [
     "kakobuy/123472",
@@ -45222,7 +45255,8 @@
     "enlaces_hacoo/40061",
     "enlaces_hacoo/40070",
     "enlaces_hacoo/40079",
-    "enlaces_hacoo/40088"
+    "enlaces_hacoo/40088",
+    "enlaces_hacoo/40097"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45422,7 +45456,8 @@
     "daubuyfinds/140351",
     "daubuyfinds/140360",
     "daubuyfinds/140366",
-    "daubuyfinds/140370"
+    "daubuyfinds/140370",
+    "daubuyfinds/140371"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
@@ -45433,7 +45468,8 @@
     "hipobuyfindsesp/113660",
     "hipobuyfindsesp/113661",
     "hipobuyfindsesp/113665",
-    "hipobuyfindsesp/113669"
+    "hipobuyfindsesp/113669",
+    "hipobuyfindsesp/113675"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
@@ -45846,6 +45882,13 @@
    ],
    "tg:allreplica": [
     "allreplica/12544"
+   ],
+   "tg:hoobuyofficial": [
+    "hoobuyofficial/249643",
+    "hoobuyofficial/249647",
+    "hoobuyofficial/249651",
+    "hoobuyofficial/249655",
+    "hoobuyofficial/249660"
    ]
   },
   "sent": [
@@ -45956,7 +45999,8 @@
    "tg:usfans",
    "tg:universalfind",
    "tg:hoobuy_find",
-   "tg:happycnfansabc"
+   "tg:happycnfansabc",
+   "tg:italiauniversal"
   ]
  }
 }
