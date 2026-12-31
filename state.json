@@ -1909,17 +1909,52 @@
    "usd": 10.6,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172633",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172636",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Calvin Klein Supreme Underwear",
+   "link": "https://t.me/hipobuyfindsesp/113661",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.21,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "on clouds socks",
+   "link": "https://t.me/Cnfansofficial/202255",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7290064110": 1798712427.6757815,
-  "txt:lv hat scarf|lvhatscarfcssbuykakobuy5$highversiontopversion": 1798712427.6757815,
-  "txt:chic carhartt bolsa|chiccarharttbolsamonederocarhartt,carharttmonedero,tarjetero": 1798712427.6757815,
-  "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonpantalon": 1798712427.6757815,
-  "txt:chaqueta supreme lana|chaquetasupremelanagorrolana,gorropareja,supremelana,gorroin": 1798712427.6757815,
   "txt:boxers calvin klein|boxerscalvinklein€3.62enlacedirectoregistratedesdeesteenlace": 1798713025.0197845,
   "txt:billetera maison margiela|billeteramaisonmargiela4€enlacedirectoregistratedesdeesteenl": 1798713025.0197845,
   "txt:mochila dior|mochiladior13€enlacedirectoregistratedesdeesteenlaceyobten50": 1798713025.0197845,
@@ -1962,7 +1997,14 @@
   "item:weidian:7855721180": 1798716014.126562,
   "txt:nike air force 1 louis vuitton dior b30 b25 b22 b9s asics gel kayano 14 prada america s cup shoes sneakers|price12$": 1798716014.126562,
   "item:weidian:7852678601": 1798716014.126562,
-  "txt:mlb rl ralph lauren stone island fendi gucci dior prada loro piana hat cap|price10€": 1798716014.126562
+  "txt:mlb rl ralph lauren stone island fendi gucci dior prada loro piana hat cap|price10€": 1798716014.126562,
+  "item:weidian:7894489606": 1798716619.162083,
+  "txt:repshub  repshub official store product ralph lauren sweater offer price 5 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurensweaterofferprice5$usf": 1798716619.162083,
+  "item:weidian:7824841333": 1798716619.162083,
+  "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798716619.162083,
+  "txt:calvin klein supreme underwear|price3.03€": 1798716619.162083,
+  "item:weidian:7929867546": 1798716619.162083,
+  "txt:on clouds socks|price$5": 1798716619.162083
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -43628,7 +43670,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 152,
+ "yupoo_cursor": 113,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -45027,7 +45069,8 @@
     "enlaces_hacoo/40031",
     "enlaces_hacoo/40037",
     "enlaces_hacoo/40045",
-    "enlaces_hacoo/40051"
+    "enlaces_hacoo/40051",
+    "enlaces_hacoo/40056"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -45081,7 +45124,15 @@
     "hoobuy_find/385660",
     "hoobuy_find/385661",
     "hoobuy_find/385662",
-    "hoobuy_find/385663"
+    "hoobuy_find/385663",
+    "hoobuy_find/385717",
+    "hoobuy_find/385718",
+    "hoobuy_find/385719",
+    "hoobuy_find/385720",
+    "hoobuy_find/385721",
+    "hoobuy_find/385722",
+    "hoobuy_find/385723",
+    "hoobuy_find/385724"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/171900",
@@ -45211,7 +45262,8 @@
     "daubuyfinds/140348",
     "daubuyfinds/140349",
     "daubuyfinds/140350",
-    "daubuyfinds/140351"
+    "daubuyfinds/140351",
+    "daubuyfinds/140360"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113632",
@@ -45219,7 +45271,8 @@
     "hipobuyfindsesp/113642",
     "hipobuyfindsesp/113649",
     "hipobuyfindsesp/113659",
-    "hipobuyfindsesp/113660"
+    "hipobuyfindsesp/113660",
+    "hipobuyfindsesp/113661"
    ],
    "yupoo:jessieyeezy": [
     "yupoo:jessieyeezy:268916799"
@@ -45531,6 +45584,10 @@
    ],
    "tg:hacoolinkssesp": [
     "hacoolinkssesp/8204"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/202251",
+    "Cnfansofficial/202255"
    ]
   },
   "sent": [
@@ -45578,7 +45635,8 @@
    "tg:davidthetester",
    "tg:hacoo_findss",
    "tg:haulvault",
-   "tg:globalfind"
+   "tg:globalfind",
+   "tg:cnfansofficial"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -45636,7 +45694,8 @@
    "tg:pandaxhoobuy",
    "tg:pandabuyfind",
    "tg:usfans",
-   "tg:universalfind"
+   "tg:universalfind",
+   "tg:hoobuy_find"
   ]
  }
 }
