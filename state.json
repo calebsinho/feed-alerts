@@ -959,6 +959,26 @@
    "usd": 8.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Casablanca Set",
+   "link": "https://t.me/ModernLuxury1/347621",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.58,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike Pro Dri-FIT training wear T-shirt vest  shorts tracksuit track pants athletic leggings Tight top quick-drying（30 style+）",
+   "link": "https://t.me/ModernLuxury1/347625",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.58,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -994,7 +1014,9 @@
   "item:weidian:7910521416": 1798698019.251986,
   "txt:repshub  repshub official store product moncler maya down jacket nfc offer price 16 usfans link kakobuy link oopbuy link any tro|repshubofficialstoreproductmonclermayadownjacket,nfcofferpri": 1798698019.251986,
   "item:weidian:7622268747": 1798698019.251986,
-  "txt:dior oblique print crossbody bag with chain strap|price8$": 1798698019.251986
+  "txt:dior oblique print crossbody bag with chain strap|price8$": 1798698019.251986,
+  "txt:casablanca set|pricecny¥8412$": 1798699819.6581938,
+  "txt:nike pro dri fit training wear t shirt vest shorts tracksuit track pants athletic leggings tight top quick drying 30 style|pricecny¥8412$": 1798699819.6581938
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -1894,6 +1916,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "268899883",
+    "268899651",
     "268898690",
     "268898584",
     "268898124",
@@ -2188,9 +2212,7 @@
     "261209443",
     "261209234",
     "261208246",
-    "268479649",
-    "261207994",
-    "261206792"
+    "268479649"
    ],
    "init": true,
    "cats_done": [
@@ -37190,6 +37212,14 @@
     "205523826",
     "211499801",
     "214072735",
+    "268893512",
+    "268893518",
+    "268893491",
+    "268893488",
+    "268893484",
+    "268893478",
+    "268893520",
+    "268893503",
     "268874859",
     "268874381",
     "268874362",
@@ -37361,15 +37391,7 @@
     "252811437",
     "252811430",
     "242825055",
-    "252811336",
-    "244100958",
-    "268619928",
-    "244240064",
-    "243441428",
-    "244101000",
-    "243639601",
-    "244240100",
-    "243441400"
+    "252811336"
    ],
    "cats_done": [
     "🔥🔥🔥SALE"
@@ -42510,7 +42532,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 135,
+ "yupoo_cursor": 96,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -42621,7 +42643,8 @@
     "oopbuysheets/358473",
     "oopbuysheets/358479",
     "oopbuysheets/358484",
-    "oopbuysheets/358489"
+    "oopbuysheets/358489",
+    "oopbuysheets/358494"
    ],
    "tg:dr_stone_480pp1": [
     "Dr_Stone_480pp1/659302",
@@ -43501,6 +43524,13 @@
     "DavidTheTester/2430",
     "DavidTheTester/2431",
     "DavidTheTester/2432"
+   ],
+   "tg:modernluxury1": [
+    "ModernLuxury1/347621",
+    "ModernLuxury1/347625",
+    "ModernLuxury1/347630",
+    "ModernLuxury1/347634",
+    "ModernLuxury1/347638"
    ]
   },
   "sent": [
@@ -43526,7 +43556,8 @@
    "tg:repcn",
    "tg:cnfansfranca",
    "tg:happycnfansabc",
-   "tg:usfans_oopbuy_litbuy"
+   "tg:usfans_oopbuy_litbuy",
+   "tg:modernluxury1"
   ],
   "blocked": [
    "tg:lovegobuyf",
