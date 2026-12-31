@@ -2769,14 +2769,24 @@
    "usd": 9.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gorra Camuflaje Stussy",
+   "link": "https://t.me/hacoolinkfinds/2637",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.66,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:universal top find|price11.28$": 1798746615.9040556,
-  "txt:chic camiseta stone island|chiccamisetastoneislandcamisetapar,stoneislandtee,camisetaco": 1798748415.4424136
+  "txt:chic camiseta stone island|chiccamisetastoneislandcamisetapar,stoneislandtee,camisetaco": 1798748415.4424136,
+  "txt:gorra camuflaje stussy|gorracamuflajestussygorracamuflaje,gorrabeisbol,sombrerosols": 1798750228.5452332
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -8175,6 +8185,7 @@
     "262845336",
     "262845077",
     "261959349",
+    "268969724",
     "253661805",
     "265727820",
     "253346474",
@@ -44491,7 +44502,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 24,
+ "yupoo_cursor": 224,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -46664,7 +46675,14 @@
     "hacoolinkfinds/2633",
     "hacoolinkfinds/2634",
     "hacoolinkfinds/2635",
-    "hacoolinkfinds/2636"
+    "hacoolinkfinds/2636",
+    "hacoolinkfinds/2637",
+    "hacoolinkfinds/2638",
+    "hacoolinkfinds/2639",
+    "hacoolinkfinds/2640",
+    "hacoolinkfinds/2641",
+    "hacoolinkfinds/2642",
+    "hacoolinkfinds/2643"
    ],
    "tg:hacoo_findss": [
     "hacoo_findss/10777",
@@ -47126,6 +47144,9 @@
     "cnfansuniversal/752724",
     "cnfansuniversal/752725",
     "cnfansuniversal/752727"
+   ],
+   "yupoo:hotdog-official": [
+    "yupoo:hotdog-official:268969724"
    ]
   },
   "sent": [
@@ -47185,7 +47206,8 @@
    "tg:cnfanssfind",
    "yupoo:tmf001",
    "tg:goatfindss",
-   "tg:cnfansuniversal"
+   "tg:cnfansuniversal",
+   "tg:hacoolinkfinds"
   ],
   "blocked": [
    "tg:lovegobuyf",
