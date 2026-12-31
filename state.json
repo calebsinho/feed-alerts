@@ -1409,6 +1409,16 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Travis Scott x Air Jordan 1",
+   "link": "https://t.me/daubuyfinds/140346",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.15,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1472,7 +1482,8 @@
   "item:weidian:7894489606": 1798706420.3920517,
   "txt:repshub  repshub official store product ralph lauren sweater offer price 5 usfans link kakobuy link oopbuy link any trouble foll|repshubofficialstoreproductralphlaurensweaterofferprice5$usf": 1798706420.3920517,
   "item:weidian:7824841333": 1798706420.3920517,
-  "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798706420.3920517
+  "txt:repshub  repshub official store product gallery dept flare jeans purple amiri chrome hearts jeans offer price 10 usfans link kak|repshubofficialstoreproductgallerydeptflarejeanspurpleamiric": 1798706420.3920517,
+  "txt:travis scott x air jordan 1|price11.46€": 1798707623.1623363
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -2060,6 +2071,7 @@
     "268910631",
     "268910624",
     "268910614",
+    "268918059",
     "268910427",
     "268910252",
     "268910113",
@@ -2353,8 +2365,7 @@
     "266875653",
     "266875771",
     "266875474",
-    "266874911",
-    "266875261"
+    "266874911"
    ],
    "init": true,
    "cats_done": [],
@@ -13152,6 +13163,11 @@
     "257143824",
     "257147137",
     "257144330",
+    "268918508",
+    "268918221",
+    "268917947",
+    "268917536",
+    "268917182",
     "268916781",
     "268916471",
     "268915980",
@@ -13170,11 +13186,6 @@
     "268910893",
     "268910664",
     "268910378",
-    "268910138",
-    "268909898",
-    "268909602",
-    "268909102",
-    "268817839",
     "262791865",
     "262691815",
     "262299678",
@@ -13217,6 +13228,11 @@
     "166250033",
     "166249897",
     "166249834",
+    "268910138",
+    "268909898",
+    "268909602",
+    "268909102",
+    "268817839",
     "268817695",
     "268817567",
     "268817403",
@@ -13261,12 +13277,7 @@
     "268798930",
     "268798468",
     "268798076",
-    "268797659",
-    "268797461",
-    "268797235",
-    "268797038",
-    "268796845",
-    "268796632"
+    "268797659"
    ],
    "cats_done": [
     "🔥Hot Sale",
@@ -24523,6 +24534,7 @@
     "261766490",
     "261450067",
     "261437756",
+    "268916799",
     "268496882",
     "268496705",
     "268496422",
@@ -24734,8 +24746,7 @@
     "267828487",
     "267828456",
     "267828183",
-    "267828174",
-    "267828162"
+    "267828174"
    ],
    "cats_done": [
     "Special Sale!!!"
@@ -32920,6 +32931,30 @@
     "215664459",
     "215665772",
     "215666301",
+    "268917288",
+    "268917277",
+    "268917243",
+    "268917230",
+    "268917208",
+    "268917201",
+    "268917170",
+    "268917128",
+    "268917120",
+    "268917097",
+    "268917092",
+    "268917084",
+    "268917076",
+    "268917061",
+    "268917042",
+    "268917034",
+    "268917018",
+    "268916978",
+    "268916968",
+    "268916939",
+    "268916934",
+    "268916911",
+    "268916904",
+    "252914125",
     "268916819",
     "268916810",
     "268916798",
@@ -32943,7 +32978,6 @@
     "268916430",
     "268916404",
     "268916391",
-    "252914125",
     "268913359",
     "268913343",
     "268913331",
@@ -43104,7 +43138,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 106,
+ "yupoo_cursor": 67,
  "tandas": {
   "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
    {
@@ -43112,6 +43146,15 @@
     "first": "1977",
     "lo": 1977,
     "hi": 1977,
+    "src": null
+   }
+  ],
+  "travis scott x air jordan": [
+   {
+    "start": 1798707623.1623363,
+    "first": "1",
+    "lo": null,
+    "hi": null,
     "src": null
    }
   ]
@@ -44206,7 +44249,12 @@
     "w2cFinds/944450",
     "w2cFinds/944453",
     "w2cFinds/944456",
-    "w2cFinds/944460"
+    "w2cFinds/944460",
+    "w2cFinds/944461",
+    "w2cFinds/944462",
+    "w2cFinds/944466",
+    "w2cFinds/944470",
+    "w2cFinds/944474"
    ],
    "tg:agtfind": [
     "agtfind/1008167",
@@ -44301,7 +44349,8 @@
     "yupoo:loganhere:268910624",
     "yupoo:loganhere:268910631",
     "yupoo:loganhere:268910751",
-    "yupoo:loganhere:268910776"
+    "yupoo:loganhere:268910776",
+    "yupoo:loganhere:268918059"
    ],
    "yupoo:replicasjersey": [
     "yupoo:replicasjersey:268908624",
@@ -44390,7 +44439,8 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/39954",
     "enlaces_hacoo/39963",
-    "enlaces_hacoo/39972"
+    "enlaces_hacoo/39972",
+    "enlaces_hacoo/39981"
    ],
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34661",
@@ -44549,6 +44599,15 @@
    ],
    "yupoo:repsmaster": [
     "yupoo:repsmaster:265562595"
+   ],
+   "tg:daubuyfinds": [
+    "daubuyfinds/140346"
+   ],
+   "tg:hipobuyfindsesp": [
+    "hipobuyfindsesp/113632"
+   ],
+   "yupoo:jessieyeezy": [
+    "yupoo:jessieyeezy:268916799"
    ]
   },
   "sent": [
