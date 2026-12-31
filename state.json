@@ -2629,6 +2629,16 @@
    "usd": 8.63,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "【160Y】【AY】DUNK SALE",
+   "link": "https://tmf001.x.yupoo.com/albums/268954929?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2643,7 +2653,9 @@
   "item:weidian:7936244191": 1798737639.1051605,
   "txt:darticle polo ralph lauren rl nike fog essentials ess denim tears corteiz crtz under armour ua moncler hoodie set hooded tracksuit casual sweatpants s|price10.11€": 1798737639.1051605,
   "item:weidian:7927083917": 1798738830.7023761,
-  "txt:moncler beanie 39 styles|price$8.63": 1798738830.7023761
+  "txt:moncler beanie 39 styles|price$8.63": 1798738830.7023761,
+  "item:weidian:7948821213": 1798739415.9129283,
+  "txt:160y ay dunk sale|160yaydunksaletmfsale": 1798739415.9129283
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -34531,6 +34543,10 @@
     "166143191",
     "166142727",
     "166237495",
+    "268955705",
+    "268955432",
+    "268955170",
+    "268954885",
     "268954750",
     "268954576",
     "268954253",
@@ -34550,10 +34566,6 @@
     "268952479",
     "268952376",
     "268952075",
-    "268950735",
-    "268950280",
-    "268950050",
-    "268949732",
     "190833797",
     "183049891",
     "183049563",
@@ -34614,6 +34626,10 @@
     "267484918",
     "267484904",
     "267484902",
+    "268950735",
+    "268950280",
+    "268950050",
+    "268949732",
     "268949351",
     "268949013",
     "268948148",
@@ -34808,11 +34824,7 @@
     "268561032",
     "268560753",
     "268560207",
-    "268559830",
-    "268559439",
-    "268558942",
-    "268558375",
-    "268557554"
+    "268559830"
    ],
    "cats_done": [
     "🔥Special offer🔥"
@@ -37844,6 +37856,7 @@
    ],
    "cats_at": 1798656642.4620943,
    "seen": [
+    "268954929",
     "268850422",
     "268849802",
     "268849160",
@@ -37963,7 +37976,6 @@
     "216924680",
     "215471519",
     "214869041",
-    "199586494",
     "233857141",
     "267608067",
     "267605367",
@@ -37992,6 +38004,7 @@
     "222145703",
     "265635573",
     "232217485",
+    "199586494",
     "199584715",
     "199583459",
     "267566370",
@@ -44337,7 +44350,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 86,
+ "yupoo_cursor": 47,
  "tandas": {
   "dhgate january promo": [
    {
@@ -46313,7 +46326,8 @@
     "daubarfinds/195940",
     "daubarfinds/195941",
     "daubarfinds/195942",
-    "daubarfinds/195943"
+    "daubarfinds/195943",
+    "daubarfinds/195949"
    ],
    "tg:hoobuy_links": [
     "hoobuy_links/175261",
@@ -46624,7 +46638,11 @@
     "Designer_Outlet_UK_Stock/180266",
     "Designer_Outlet_UK_Stock/180267",
     "Designer_Outlet_UK_Stock/180270",
-    "Designer_Outlet_UK_Stock/180271"
+    "Designer_Outlet_UK_Stock/180271",
+    "Designer_Outlet_UK_Stock/180352",
+    "Designer_Outlet_UK_Stock/180353",
+    "Designer_Outlet_UK_Stock/180354",
+    "Designer_Outlet_UK_Stock/180355"
    ],
    "tg:hipobuyfindsrep": [
     "hipobuyfindsrep/63076",
@@ -46851,7 +46869,8 @@
     "cnfanssfind/402473",
     "cnfanssfind/402474",
     "cnfanssfind/402475",
-    "cnfanssfind/402476"
+    "cnfanssfind/402476",
+    "cnfanssfind/402477"
    ],
    "tg:hoobuyfinds5": [
     "hoobuyfinds5/54926",
@@ -46859,6 +46878,9 @@
     "hoobuyfinds5/54932",
     "hoobuyfinds5/54935",
     "hoobuyfinds5/54939"
+   ],
+   "yupoo:tmf001": [
+    "yupoo:tmf001:268954929"
    ]
   },
   "sent": [
@@ -46915,7 +46937,8 @@
    "tg:bestusfansfind",
    "tg:hoobuy_links",
    "tg:smilingggg_face",
-   "tg:cnfanssfind"
+   "tg:cnfanssfind",
+   "yupoo:tmf001"
   ],
   "blocked": [
    "tg:lovegobuyf",
@@ -46992,7 +47015,8 @@
    "tg:usfans_oopbuy_litbuy",
    "tg:cnfans_official_channel",
    "tg:hacoouk",
-   "tg:hipobuyfindsesp"
+   "tg:hipobuyfindsesp",
+   "tg:designer_outlet_uk_stock"
   ]
  }
 }
