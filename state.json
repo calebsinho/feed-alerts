@@ -865,8 +865,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7282194305": 1798789213.3645217,
-  "txt:link  link goyard bag price 9 registrate 500 en cupones qc control |price$9": 1798789213.3645217,
   "item:weidian:7765039449": 1798791013.7227035,
   "txt:ralph lauren t shirts moncler|price12$": 1798791013.7227035,
   "item:weidian:7907743631": 1798791013.7227035,
@@ -34581,6 +34579,7 @@
     "102701663",
     "268657936",
     "268657908",
+    "268636238",
     "268636220",
     "268636193",
     "268636174",
@@ -42738,7 +42737,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 107,
+ "yupoo_cursor": 68,
  "tandas": {
   "apple airpods": [
    {
@@ -43639,7 +43638,8 @@
     "yupoo:steven-1989:268636011",
     "yupoo:steven-1989:268636052",
     "yupoo:steven-1989:268636153",
-    "yupoo:steven-1989:268636174"
+    "yupoo:steven-1989:268636174",
+    "yupoo:steven-1989:268636238"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269007263",
@@ -43732,7 +43732,8 @@
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/40174",
-    "enlaces_hacoo/40183"
+    "enlaces_hacoo/40183",
+    "enlaces_hacoo/40193"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -43826,6 +43827,9 @@
     "allchinabuyfinds/261787",
     "allchinabuyfinds/261788",
     "allchinabuyfinds/261789"
+   ],
+   "tg:davidthetester": [
+    "DavidTheTester/2453"
    ]
   },
   "sent": [
