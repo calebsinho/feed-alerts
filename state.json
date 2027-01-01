@@ -1509,6 +1509,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Hellstar Hoodie",
+   "link": "https://t.me/usfansfindofficial/351916",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.53,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1549,7 +1559,9 @@
   "txt:repshub  repshub official store product numeris chanel alo dior b25 hermes shoes offer price 18 usfans link kakobuy link oopbuy |repshubofficialstoreproductnumerischanelalodiorb25hermesshoe": 1798804842.7555506,
   "item:weidian:7783214217": 1798804842.7555506,
   "txt:repshub  repshub official store product dior sauvage elixir 100ml for men maison francis kurkdjian baccarat rouge 540 extrait de|repshubofficialstoreproductdiorsauvageelixir100mlformenmaiso": 1798804842.7555506,
-  "txt:resumen de que podeis encontrar aqui|resumendequepodeisencontraraquienlacesdeplataformascomo...lo": 1798804842.7555506
+  "txt:resumen de que podeis encontrar aqui|resumendequepodeisencontraraquienlacesdeplataformascomo...lo": 1798804842.7555506,
+  "item:weidian:7489290287": 1798805413.3200376,
+  "txt:hellstar hoodie|price$11.53": 1798805413.3200376
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -19067,9 +19079,6 @@
     "232718625",
     "232718618",
     "233285512",
-    "232783860",
-    "232783826",
-    "232783761",
     "232782038",
     "232781857",
     "232781927",
@@ -19149,7 +19158,10 @@
     "232774005",
     "232774172",
     "232774142",
-    "232773927"
+    "232773927",
+    "232783860",
+    "232783826",
+    "232783761"
    ],
    "cats_done": [
     "😘Sale of discontinued sizes😘"
@@ -43417,7 +43429,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 166,
+ "yupoo_cursor": 127,
  "tandas": {
   "apple airpods": [
    {
@@ -44461,7 +44473,8 @@
     "CNFans_Official_Channel/157568",
     "CNFans_Official_Channel/157573",
     "CNFans_Official_Channel/157576",
-    "CNFans_Official_Channel/157580"
+    "CNFans_Official_Channel/157580",
+    "CNFans_Official_Channel/157581"
    ],
    "tg:hypeallie": [
     "hypeallie/782033",
@@ -45061,7 +45074,9 @@
    ],
    "tg:ganguillas": [
     "ganguillas/8700",
-    "ganguillas/8701"
+    "ganguillas/8701",
+    "ganguillas/8702",
+    "ganguillas/8703"
    ],
    "tg:usfansfindofficial": [
     "usfansfindofficial/351675",
@@ -45071,7 +45086,18 @@
     "usfansfindofficial/351683",
     "usfansfindofficial/351686",
     "usfansfindofficial/351689",
-    "usfansfindofficial/351692"
+    "usfansfindofficial/351692",
+    "usfansfindofficial/351910",
+    "usfansfindofficial/351913",
+    "usfansfindofficial/351916",
+    "usfansfindofficial/351919",
+    "usfansfindofficial/351922",
+    "usfansfindofficial/351925",
+    "usfansfindofficial/351926",
+    "usfansfindofficial/351929"
+   ],
+   "tg:premium_replica": [
+    "premium_replica/27680"
    ]
   },
   "sent": [
@@ -45115,7 +45141,8 @@
    "tg:w2cfinds",
    "tg:tiagoxfinds",
    "tg:hacooesp",
-   "tg:ganguillas"
+   "tg:ganguillas",
+   "tg:usfansfindofficial"
   ],
   "blocked": [
    "tg:dress_and_more",
