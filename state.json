@@ -1399,6 +1399,36 @@
    "usd": 15.0,
    "wish": true,
    "real": true
+  },
+  {
+   "title": "cartier sunglasses",
+   "link": "https://t.me/COSTPRICEBUY/172123",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.85,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "trapstar suit",
+   "link": "https://t.me/COSTPRICEBUY/172134",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.63,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Swarovski necklace",
+   "link": "https://t.me/COSTPRICEBUY/172137",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.31,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1436,7 +1466,13 @@
   "item:weidian:7283068530": 1798803033.1496058,
   "txt:articolo|price$9.70": 1798803033.1496058,
   "item:weidian:7870531727": 1798803033.1496058,
-  "txt:dior  article dior b22 b25 b30 shoes lv skate sneakers shoes nike x nocta hot step 2 mc queen shoes off white shoes adidas sa|price15$": 1798803033.1496058
+  "txt:dior  article dior b22 b25 b30 shoes lv skate sneakers shoes nike x nocta hot step 2 mc queen shoes off white shoes adidas sa|price15$": 1798803033.1496058,
+  "item:weidian:7521438043": 1798803614.4460025,
+  "txt:cartier sunglasses|price7.85$": 1798803614.4460025,
+  "item:weidian:7248036498": 1798803614.4460025,
+  "txt:trapstar suit|price8.63$": 1798803614.4460025,
+  "item:weidian:7519838675": 1798803614.4460025,
+  "txt:swarovski necklace|price4.31$": 1798803614.4460025
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -27596,7 +27632,6 @@
     "222950717",
     "222950696",
     "222950658",
-    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -27606,6 +27641,7 @@
     "187319122",
     "187318959",
     "187318650",
+    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -27631,7 +27667,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "187318509"
+    "222950555"
    ],
    "cats_done": [
     "Special Sale"
@@ -43304,7 +43340,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 219,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44024,7 +44060,8 @@
     "hacoouk/222069",
     "hacoouk/222079",
     "hacoouk/222089",
-    "hacoouk/222099"
+    "hacoouk/222099",
+    "hacoouk/222109"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/45780",
@@ -44336,7 +44373,8 @@
     "hypeallie/782042",
     "hypeallie/782044",
     "hypeallie/782047",
-    "hypeallie/782048"
+    "hypeallie/782048",
+    "hypeallie/782050"
    ],
    "yupoo:xiaozichen": [
     "yupoo:xiaozichen:269008472",
@@ -44422,7 +44460,14 @@
     "COSTPRICEBUY/172099",
     "COSTPRICEBUY/172103",
     "COSTPRICEBUY/172106",
-    "COSTPRICEBUY/172111"
+    "COSTPRICEBUY/172111",
+    "COSTPRICEBUY/172119",
+    "COSTPRICEBUY/172122",
+    "COSTPRICEBUY/172123",
+    "COSTPRICEBUY/172126",
+    "COSTPRICEBUY/172130",
+    "COSTPRICEBUY/172134",
+    "COSTPRICEBUY/172137"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/40174",
@@ -44825,7 +44870,12 @@
     "compartiendolinkshacoo/34689",
     "compartiendolinkshacoo/34690",
     "compartiendolinkshacoo/34691",
-    "compartiendolinkshacoo/34692"
+    "compartiendolinkshacoo/34692",
+    "compartiendolinkshacoo/34693",
+    "compartiendolinkshacoo/34694",
+    "compartiendolinkshacoo/34695",
+    "compartiendolinkshacoo/34696",
+    "compartiendolinkshacoo/34697"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:269018922",
@@ -44891,6 +44941,12 @@
    ],
    "tg:hacooesp": [
     "hacooesp/48236"
+   ],
+   "tg:brand_copies_replicas_repliki": [
+    "brand_copies_replicas_repliki/8361",
+    "brand_copies_replicas_repliki/8365",
+    "brand_copies_replicas_repliki/8366",
+    "brand_copies_replicas_repliki/8367"
    ]
   },
   "sent": [
