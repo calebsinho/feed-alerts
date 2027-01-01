@@ -859,6 +859,56 @@
    "usd": 5.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "air Jordan 5",
+   "link": "https://t.me/ItaliaUniversal/535059",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/ItaliaUniversal/535060",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/ItaliaUniversal/535069",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Rimowa Phone Case\\Goyard\\Coach\\Stone Island Phone Case",
+   "link": "https://t.me/ItaliaUniversal/535071",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/ItaliaUniversal/535076",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -916,7 +966,17 @@
   "item:weidian:7759318308": 1798792812.7153447,
   "txt:groupe de discussion|groupedediscussionnikemind001002balenciagaburberryyeezyslipp": 1798792812.7153447,
   "item:weidian:7290064110": 1798792812.7153447,
-  "txt:calvin klein briefs|calvinkleinbriefscssbuykakobuy5$highversiontopversion": 1798792812.7153447
+  "txt:calvin klein briefs|calvinkleinbriefscssbuykakobuy5$highversiontopversion": 1798792812.7153447,
+  "item:weidian:7813975310": 1798794019.7113283,
+  "txt:air jordan 5|price23$": 1798794019.7113283,
+  "item:weidian:7822313827": 1798794019.7113283,
+  "txt:balenciaga track retro led shoes balenciaga speed|price29$": 1798794019.7113283,
+  "item:weidian:7806748373": 1798794019.7113283,
+  "txt:goyard shoulder bag|price9$": 1798794019.7113283,
+  "item:weidian:7879120094": 1798794019.7113283,
+  "txt:rimowa phone case goyard coach stone island phone case|price2$": 1798794019.7113283,
+  "item:weidian:7831705232": 1798794019.7113283,
+  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798794019.7113283
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -27075,6 +27135,7 @@
     "222950717",
     "222950696",
     "222950658",
+    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -27084,7 +27145,6 @@
     "187319122",
     "187318959",
     "187318650",
-    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -27110,7 +27170,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "222950555"
+    "187318509"
    ],
    "cats_done": [
     "Special Sale"
@@ -42737,12 +42797,21 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 68,
+ "yupoo_cursor": 209,
  "tandas": {
   "apple airpods": [
    {
     "start": 1798792812.7153447,
     "first": "3",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ],
+  "air jordan": [
+   {
+    "start": 1798794019.7113283,
+    "first": "5",
     "lo": null,
     "hi": null,
     "src": null
@@ -43573,7 +43642,11 @@
     "agtfind/1009063",
     "agtfind/1009064",
     "agtfind/1009065",
-    "agtfind/1009066"
+    "agtfind/1009066",
+    "agtfind/1009067",
+    "agtfind/1009068",
+    "agtfind/1009069",
+    "agtfind/1009070"
    ],
    "tg:globalfind": [
     "globalfind/620941",
@@ -43733,7 +43806,8 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/40174",
     "enlaces_hacoo/40183",
-    "enlaces_hacoo/40193"
+    "enlaces_hacoo/40193",
+    "enlaces_hacoo/40203"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -43830,6 +43904,31 @@
    ],
    "tg:davidthetester": [
     "DavidTheTester/2453"
+   ],
+   "tg:italiauniversal": [
+    "ItaliaUniversal/535059",
+    "ItaliaUniversal/535060",
+    "ItaliaUniversal/535064",
+    "ItaliaUniversal/535065",
+    "ItaliaUniversal/535066",
+    "ItaliaUniversal/535067",
+    "ItaliaUniversal/535068",
+    "ItaliaUniversal/535069",
+    "ItaliaUniversal/535070",
+    "ItaliaUniversal/535071",
+    "ItaliaUniversal/535072",
+    "ItaliaUniversal/535073",
+    "ItaliaUniversal/535074",
+    "ItaliaUniversal/535075",
+    "ItaliaUniversal/535076",
+    "ItaliaUniversal/535077",
+    "ItaliaUniversal/535078"
+   ],
+   "tg:hipobuyfindsesp": [
+    "hipobuyfindsesp/113806"
+   ],
+   "tg:daubuyfinds": [
+    "daubuyfinds/140514"
    ]
   },
   "sent": [
