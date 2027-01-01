@@ -2869,6 +2869,16 @@
    "usd": 17.9,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Gorra Camuflaje Stussy",
+   "link": "https://t.me/hacoolinkfinds/2637",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.65,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2879,7 +2889,8 @@
   "item:weidian:7870505545": 1798762829.865868,
   "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798762829.865868,
   "item:weidian:7889054053": 1798763417.224763,
-  "txt:universal top find|price17.9$": 1798763417.224763
+  "txt:universal top find|price17.9$": 1798763417.224763,
+  "txt:gorra camuflaje stussy|gorracamuflajestussygorracamuflaje,gorrabeisbol,sombrerosols": 1798764615.8096266
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -29038,6 +29049,7 @@
     "222950717",
     "222950696",
     "222950658",
+    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -29047,7 +29059,6 @@
     "187319122",
     "187318959",
     "187318650",
-    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -29073,7 +29084,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "222950555"
+    "187318509"
    ],
    "cats_done": [
     "Special Sale"
@@ -44628,7 +44639,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 34,
+ "yupoo_cursor": 234,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
