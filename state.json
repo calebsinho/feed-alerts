@@ -959,52 +959,42 @@
    "usd": 8.6,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Ralph Lauren t-shirt polo shirt hoodie hoodies Hat sweatshirt sweathers pants shorts series",
+   "link": "https://t.me/ModernLuxury1/348006",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Slides/Louis Vuitton Birkenstock Slides",
+   "link": "https://t.me/ModernLuxury1/348009",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.75,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "GOYARD Travel Bag/LV wallet/Prada crossbody card holder",
+   "link": "https://t.me/ModernLuxury1/348010",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 13.18,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7765039449": 1798791013.7227035,
-  "txt:ralph lauren t shirts moncler|price12$": 1798791013.7227035,
-  "item:weidian:7907743631": 1798791013.7227035,
-  "txt:lv louis vuitton chanel gucci goyard prada carhartt chrome hearts ch dior miu miu wallet card pack wallet passport holder zipper coin purse key pouch|price$3": 1798791013.7227035,
-  "item:weidian:7819889645": 1798791013.7227035,
-  "txt:lv louis vuitton stone island burberry gucci saint laurent cb cole buxton dior balenciaga prada acne studios maison margiela corteiz ami stussy ralph|price$18": 1798791013.7227035,
-  "item:weidian:7672267418": 1798791013.7227035,
-  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price12$": 1798791013.7227035,
-  "item:weidian:7714089495": 1798791013.7227035,
-  "txt:essentials hellstar cb cole buxton burberry corteiz ralph lauren palm angels gallery dept denim tears lacoste stone island ua un|price10$": 1798791013.7227035,
-  "item:weidian:7830752650": 1798791013.7227035,
-  "txt:moncler hoodies crew neck sweatshirts pants puffer jackets down vests windbreakers jackets|monclerhoodiescrewnecksweatshirtspantspufferjacketsdownvests": 1798791013.7227035,
-  "item:weidian:7760368107": 1798791013.7227035,
-  "txt:new era 59 fifty baseball cap peaked flat brimmed hat|newera59fiftybaseballcappeakedflatbrimmedhatcssbuykakobuy6.1": 1798791013.7227035,
-  "item:weidian:7850996378": 1798791013.7227035,
-  "txt:rimowa phonecase|rimowaphonecasecssbuykakobuy2.31€highversiontopversion": 1798791013.7227035,
-  "item:weidian:7836398275": 1798791611.8881173,
-  "txt:fragrance series|price6$": 1798791611.8881173,
-  "item:weidian:7835225118": 1798791611.8881173,
-  "txt:calvin klein underwear|price7$": 1798791611.8881173,
-  "item:weidian:7533048342": 1798791611.8881173,
-  "txt:article  article ralph lauren hoodie pants price 9 89 weidian link usfans link uidbuy link oopbuy link usfans 40 off uidbuy 40 o|price$9.89": 1798791611.8881173,
-  "item:weidian:7860819525": 1798791611.8881173,
-  "txt:article  article nike p6000nike x nocta hot step 2shox tlshox ride 2air max plusair max 95air max 90 shoes price 18 weidian link|price18$": 1798791611.8881173,
-  "item:weidian:7843987131": 1798791611.8881173,
-  "txt:article  article mcqueen off white alexander sports shoes sneakers 40 style price 20 weidian link usfans link usfans 40 off |price20$": 1798791611.8881173,
-  "item:weidian:7839279226": 1798791611.8881173,
-  "txt:air pods and airpods max and apple watch|price10$": 1798791611.8881173,
-  "item:weidian:7895803216": 1798791611.8881173,
-  "txt:chrome hearts moncler nike dior stone island hellstar kenzo sweatshirt long sleeved shirt|price$10.45": 1798791611.8881173,
-  "item:weidian:7912933962": 1798791611.8881173,
-  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios ch chr|price$11.57": 1798791611.8881173,
-  "item:weidian:7869527487": 1798791611.8881173,
-  "txt:ralph lauren sweater hoodie 40 style|price15.68$": 1798791611.8881173,
-  "item:weidian:7873526234": 1798791611.8881173,
-  "txt:balenciaga speed 2 0 sock sneaker knit high top lace up slip on shoes trainers boots chaussures scarpe zapatillas schuhe|price21.86$": 1798791611.8881173,
-  "item:weidian:7872929095": 1798791611.8881173,
-  "txt:gucci lv dior hermes wallets belts 40 styles|price4.69$": 1798791611.8881173,
-  "item:weidian:7919613061": 1798791611.8881173,
-  "txt:chrome hearts supreme acne studios amiri maison margiela hellstar t shirt tee short sleeved summer specials hoodies|price9.11$": 1798791611.8881173,
   "item:weidian:7865902052": 1798792216.7647529,
   "txt:ck calvin klein burberry briefs underwear three pack|price8.15$": 1798792216.7647529,
   "item:weidian:7834349847": 1798792216.7647529,
@@ -1032,7 +1022,10 @@
   "item:weidian:7872924559": 1798794613.1918728,
   "txt:best spread sheet|price12$": 1798794613.1918728,
   "txt:lv louis vuitton goyard burberry lacoste prada diese dior gucci shoulder backpack crossbody messenger waist voyage toiletry envelope 3 piece set bags|price$10.28": 1798794613.1918728,
-  "txt:nike running quick dry t shirt and shorts|price8.6$": 1798794613.1918728
+  "txt:nike running quick dry t shirt and shorts|price8.6$": 1798794613.1918728,
+  "txt:ralph lauren t shirt polo shirt hoodie hoodies hat sweatshirt sweathers pants shorts series|pricecny¥11814.75$": 1798795212.6391356,
+  "txt:balenciaga slides louis vuitton birkenstock slides|pricecny¥15819.75$": 1798795212.6391356,
+  "txt:goyard travel bag lv wallet prada crossbody card holder|pricecny¥8811$": 1798795212.6391356
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -26545,6 +26538,7 @@
     "263098741",
     "266753314",
     "224812012",
+    "269013211",
     "268944503",
     "268944500",
     "268944497",
@@ -26567,7 +26561,6 @@
     "267797729",
     "267679280",
     "267679273",
-    "267679266",
     "250165591",
     "250165563",
     "250165533",
@@ -26591,6 +26584,7 @@
     "226477721",
     "226478161",
     "235049404",
+    "267679266",
     "267543366",
     "267543360",
     "267543356",
@@ -27191,7 +27185,6 @@
     "222950717",
     "222950696",
     "222950658",
-    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -27201,6 +27194,7 @@
     "187319122",
     "187318959",
     "187318650",
+    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -27226,7 +27220,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "187318509"
+    "222950555"
    ],
    "cats_done": [
     "Special Sale"
@@ -34695,6 +34689,9 @@
     "102701663",
     "268657936",
     "268657908",
+    "268636427",
+    "268636406",
+    "268636364",
     "268636238",
     "268636220",
     "268636193",
@@ -38574,6 +38571,7 @@
     "263770270",
     "263770250",
     "260102503",
+    "269014673",
     "267760150",
     "267760065",
     "267759604",
@@ -38596,12 +38594,10 @@
     "265868344",
     "265868281",
     "265868254",
-    "265868203",
     "263949885",
     "263949853",
     "263949671",
     "263715667",
-    "263717826",
     "263726588",
     "263726371",
     "263726320",
@@ -38620,6 +38616,7 @@
     "258072263",
     "258069787",
     "256001377",
+    "256001316",
     "259031956",
     "258899588",
     "249381591",
@@ -38643,6 +38640,8 @@
     "260480961",
     "260481030",
     "180992203",
+    "265868203",
+    "263717826",
     "253367370",
     "252884905",
     "244544757",
@@ -42853,7 +42852,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 119,
+ "yupoo_cursor": 62,
  "tandas": {
   "air jordan": [
    {
@@ -43774,7 +43773,10 @@
     "yupoo:steven-1989:268636052",
     "yupoo:steven-1989:268636153",
     "yupoo:steven-1989:268636174",
-    "yupoo:steven-1989:268636238"
+    "yupoo:steven-1989:268636238",
+    "yupoo:steven-1989:268636364",
+    "yupoo:steven-1989:268636406",
+    "yupoo:steven-1989:268636427"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269007263",
@@ -43863,13 +43865,20 @@
     "COSTPRICEBUY/172042",
     "COSTPRICEBUY/172046",
     "COSTPRICEBUY/172050",
-    "COSTPRICEBUY/172054"
+    "COSTPRICEBUY/172054",
+    "COSTPRICEBUY/172063",
+    "COSTPRICEBUY/172067",
+    "COSTPRICEBUY/172070",
+    "COSTPRICEBUY/172074",
+    "COSTPRICEBUY/172078",
+    "COSTPRICEBUY/172082"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/40174",
     "enlaces_hacoo/40183",
     "enlaces_hacoo/40193",
-    "enlaces_hacoo/40203"
+    "enlaces_hacoo/40203",
+    "enlaces_hacoo/40213"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -44026,6 +44035,37 @@
     "usfans/135286",
     "usfans/135287",
     "usfans/135288"
+   ],
+   "tg:modernluxury1": [
+    "ModernLuxury1/348002",
+    "ModernLuxury1/348003",
+    "ModernLuxury1/348004",
+    "ModernLuxury1/348005",
+    "ModernLuxury1/348006",
+    "ModernLuxury1/348009",
+    "ModernLuxury1/348010",
+    "ModernLuxury1/348011",
+    "ModernLuxury1/348012",
+    "ModernLuxury1/348013",
+    "ModernLuxury1/348014",
+    "ModernLuxury1/348015",
+    "ModernLuxury1/348016",
+    "ModernLuxury1/348020",
+    "ModernLuxury1/348021"
+   ],
+   "tg:pelefinds": [
+    "pelefinds/5126",
+    "pelefinds/5130",
+    "pelefinds/5134",
+    "pelefinds/5138",
+    "pelefinds/5142"
+   ],
+   "yupoo:lady-mia": [
+    "yupoo:lady-mia:269013211"
+   ],
+   "yupoo:vx798134596": [
+    "yupoo:vx798134596:256001316",
+    "yupoo:vx798134596:269014673"
    ]
   },
   "sent": [
@@ -44057,7 +44097,8 @@
    "tg:allchinabuyfinds",
    "tg:cnfansfindsforyouu",
    "tg:pandaxhoobuy",
-   "tg:usfans"
+   "tg:usfans",
+   "tg:modernluxury1"
   ],
   "blocked": [
    "tg:dress_and_more",
