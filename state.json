@@ -1379,19 +1379,32 @@
    "usd": 3.5,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/78017",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.7,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior",
+   "link": "https://t.me/generalfind/235777",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": true,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7920993049": 1798798816.060707,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798798816.060707,
-  "txt:anillo dior chic|anillodiorchicanillodior,dioranillo,joyeriadior,dior0.89€dio": 1798799416.4038422,
-  "item:weidian:7536858435": 1798799416.4038422,
-  "txt:dior sweatshirt 15 off|price18.97$": 1798799416.4038422,
-  "item:weidian:7287936424": 1798799416.4038422,
-  "txt:adidas socks|price6$": 1798799416.4038422,
   "txt:chic pulsera van cleef arpels|chicpulseravancleefarpelspulseravca,vcapulsera,vancleefpulse": 1798800037.5178657,
   "txt:asics nike aj1 aj4 lv louis vuitton dior b22 b30 mc queen shoes 40 styles|price13.15€": 1798800037.5178657,
   "txt:nike t shirt teequick drying pantsvestsun protection shirthoodiesuit|price7.23€": 1798800037.5178657,
@@ -1419,7 +1432,11 @@
   "txt:burberry chrome hearts cartier ray ban lv louis vuitton prada dior lacoste chanel miu miu glasses sunglasses|price7$": 1798801814.87,
   "txt:apple airpods 2 3 4 pro max anc noise cancellation pop up pairing window jbl pulse charge 6 boombox 4 razer beats studio buds ray ban meta glasses ga|price9.03$": 1798802414.6286838,
   "txt:bape ape head burberry check t shirt tee short sleeves pullover|price9.9$": 1798802414.6286838,
-  "txt:chanel beanie louis vuitton lv neo petit damier heritage nike adidas snug beanie burberry thomas burberry monogram beanie lacoste rib knit beani|price$3.50": 1798802414.6286838
+  "txt:chanel beanie louis vuitton lv neo petit damier heritage nike adidas snug beanie burberry thomas burberry monogram beanie lacoste rib knit beani|price$3.50": 1798802414.6286838,
+  "item:weidian:7283068530": 1798803033.1496058,
+  "txt:articolo|price$9.70": 1798803033.1496058,
+  "item:weidian:7870531727": 1798803033.1496058,
+  "txt:dior  article dior b22 b25 b30 shoes lv skate sneakers shoes nike x nocta hot step 2 mc queen shoes off white shoes adidas sa|price15$": 1798803033.1496058
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -27579,6 +27596,7 @@
     "222950717",
     "222950696",
     "222950658",
+    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -27588,7 +27606,6 @@
     "187319122",
     "187318959",
     "187318650",
-    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -27614,7 +27631,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "222950555"
+    "187318509"
    ],
    "cats_done": [
     "Special Sale"
@@ -36460,6 +36477,53 @@
     "198638174",
     "166848328",
     "134623626",
+    "267201239",
+    "268358131",
+    "268281292",
+    "268281277",
+    "268281270",
+    "268281264",
+    "268281257",
+    "268281242",
+    "268281240",
+    "268281231",
+    "268281217",
+    "268281207",
+    "268281202",
+    "268281189",
+    "268281181",
+    "268281173",
+    "268281166",
+    "268281158",
+    "268281150",
+    "268281129",
+    "268276899",
+    "268276879",
+    "268276871",
+    "268276866",
+    "268457601",
+    "268360140",
+    "268359546",
+    "268358848",
+    "268120130",
+    "268120022",
+    "268118030",
+    "267990409",
+    "267905709",
+    "267595042",
+    "267593281",
+    "267593239",
+    "267142411",
+    "267142370",
+    "267141473",
+    "267141436",
+    "266992722",
+    "266990688",
+    "266988779",
+    "266600229",
+    "266599261",
+    "266597400",
+    "266502619",
     "268904284",
     "268904233",
     "268904148",
@@ -36485,53 +36549,6 @@
     "268903709",
     "269010469",
     "269009097",
-    "268457601",
-    "268360140",
-    "268359546",
-    "268358848",
-    "268120130",
-    "268120022",
-    "268118030",
-    "267990409",
-    "267905709",
-    "267595042",
-    "267593281",
-    "267593239",
-    "267142411",
-    "267142370",
-    "267141473",
-    "267141436",
-    "266992722",
-    "266990688",
-    "266988779",
-    "266600229",
-    "266599261",
-    "267201239",
-    "268358131",
-    "268281292",
-    "268281277",
-    "268281270",
-    "268281264",
-    "268281257",
-    "268281242",
-    "268281240",
-    "268281231",
-    "268281217",
-    "268281207",
-    "268281202",
-    "268281189",
-    "268281181",
-    "268281173",
-    "268281166",
-    "268281158",
-    "268281150",
-    "268281129",
-    "268276899",
-    "268276879",
-    "268276871",
-    "268276866",
-    "266597400",
-    "266502619",
     "245016625",
     "220394929",
     "268903987",
@@ -43287,7 +43304,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 129,
+ "yupoo_cursor": 219,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44466,7 +44483,13 @@
     "hoobuy_find/386125",
     "hoobuy_find/386126",
     "hoobuy_find/386127",
-    "hoobuy_find/386128"
+    "hoobuy_find/386128",
+    "hoobuy_find/386213",
+    "hoobuy_find/386214",
+    "hoobuy_find/386215",
+    "hoobuy_find/386216",
+    "hoobuy_find/386217",
+    "hoobuy_find/386218"
    ],
    "tg:generalfind": [
     "generalfind/235659",
@@ -44488,7 +44511,13 @@
     "generalfind/235675",
     "generalfind/235676",
     "generalfind/235677",
-    "generalfind/235678"
+    "generalfind/235678",
+    "generalfind/235769",
+    "generalfind/235772",
+    "generalfind/235776",
+    "generalfind/235777",
+    "generalfind/235778",
+    "generalfind/235779"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/261765",
@@ -44515,7 +44544,8 @@
     "allchinabuyfinds/261786",
     "allchinabuyfinds/261787",
     "allchinabuyfinds/261788",
-    "allchinabuyfinds/261789"
+    "allchinabuyfinds/261789",
+    "allchinabuyfinds/261814"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2453",
@@ -44560,7 +44590,8 @@
     "hipobuyfindsesp/113814",
     "hipobuyfindsesp/113817",
     "hipobuyfindsesp/113823",
-    "hipobuyfindsesp/113824"
+    "hipobuyfindsesp/113824",
+    "hipobuyfindsesp/113830"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/140514",
@@ -44568,7 +44599,8 @@
     "daubuyfinds/140527",
     "daubuyfinds/140533",
     "daubuyfinds/140539",
-    "daubuyfinds/140545"
+    "daubuyfinds/140545",
+    "daubuyfinds/140552"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/87044",
@@ -44786,7 +44818,14 @@
    "tg:compartiendolinkshacoo": [
     "compartiendolinkshacoo/34683",
     "compartiendolinkshacoo/34684",
-    "compartiendolinkshacoo/34685"
+    "compartiendolinkshacoo/34685",
+    "compartiendolinkshacoo/34686",
+    "compartiendolinkshacoo/34687",
+    "compartiendolinkshacoo/34688",
+    "compartiendolinkshacoo/34689",
+    "compartiendolinkshacoo/34690",
+    "compartiendolinkshacoo/34691",
+    "compartiendolinkshacoo/34692"
    ],
    "yupoo:liulang666": [
     "yupoo:liulang666:269018922",
@@ -44841,6 +44880,17 @@
     "hacooi/5744",
     "hacooi/5745",
     "hacooi/5746"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/78001",
+    "tiagoxfinds/78005",
+    "tiagoxfinds/78009",
+    "tiagoxfinds/78013",
+    "tiagoxfinds/78017",
+    "tiagoxfinds/78020"
+   ],
+   "tg:hacooesp": [
+    "hacooesp/48236"
    ]
   },
   "sent": [
@@ -44881,7 +44931,8 @@
    "tg:costpricebuy",
    "tg:hacoolinkfinds",
    "tg:daubuyfinds",
-   "tg:w2cfinds"
+   "tg:w2cfinds",
+   "tg:tiagoxfinds"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -44921,7 +44972,10 @@
    "tg:w2cfinds",
    "tg:pandabuyfind",
    "tg:usfans",
-   "tg:universalfind"
+   "tg:universalfind",
+   "tg:hoobuy_find",
+   "tg:generalfind",
+   "tg:allchinabuyfinds"
   ]
  }
 }
