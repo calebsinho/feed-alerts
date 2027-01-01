@@ -2609,12 +2609,133 @@
    "usd": 10.35,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175388",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.31,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175389",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.37,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175390",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175391",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 6.96,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175392",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.97,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175393",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.1,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175394",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 5.85,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175395",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.41,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "ZALERXFINDS",
+   "link": "https://t.me/hoobuy_links/175396",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.57,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DArticle：LV/Goyard Wallets/Travel Bags/Crossbody/Card Holders/Pouches/Hand bags",
+   "link": "https://t.me/daubarfinds/196180",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.2,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "item:weidian:7926264424": 1798831818.1507962,
+  "txt:zalerxfinds|price7.86€": 1798831818.1507962,
+  "item:weidian:7926204522": 1798831818.1507962,
+  "txt:zalerxfinds|price6.97€": 1798831818.1507962,
+  "item:weidian:7923206437": 1798831818.1507962,
+  "txt:zalerxfinds|price8.47€": 1798831818.1507962,
+  "item:weidian:7926192666": 1798831818.1507962,
+  "txt:zalerxfinds|price6.58€": 1798831818.1507962,
+  "item:weidian:7923116637": 1798831818.1507962,
+  "txt:zalerxfinds|price4.70€": 1798831818.1507962,
+  "item:weidian:7926210546": 1798831818.1507962,
+  "txt:zalerxfinds|price6.72€": 1798831818.1507962,
+  "item:weidian:7923094703": 1798831818.1507962,
+  "txt:zalerxfinds|price5.53€": 1798831818.1507962,
+  "item:weidian:7926272754": 1798831818.1507962,
+  "txt:zalerxfinds|price9.85€": 1798831818.1507962,
+  "item:weidian:7923172797": 1798831818.1507962,
+  "txt:zalerxfinds|price8.11€": 1798831818.1507962,
+  "item:weidian:7941017078": 1798831818.1507962,
+  "txt:darticle lv goyard wallets travel bags crossbody card holders pouches hand bags|price3.03€": 1798831818.1507962
+ },
  "last_summary": "2026-12-31",
  "yupoo": {
   "775180006": {
@@ -20557,7 +20678,7 @@
      "D/ 特价"
     ]
    ],
-   "cats_at": 1798744835.8594213,
+   "cats_at": 1798831840.6679568,
    "seen": [
     "268643643",
     "268643405",
@@ -40574,7 +40695,7 @@
      "Special Discount"
     ]
    ],
-   "cats_at": 1798744835.8594213,
+   "cats_at": 1798831840.6679568,
    "seen": [
     "245820299",
     "245706646",
@@ -44552,7 +44673,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 59,
+ "yupoo_cursor": 20,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46585,7 +46706,8 @@
     "daubarfinds/196162",
     "daubarfinds/196172",
     "daubarfinds/196173",
-    "daubarfinds/196179"
+    "daubarfinds/196179",
+    "daubarfinds/196180"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46634,7 +46756,8 @@
     "cnfanssfind/402593",
     "cnfanssfind/402594",
     "cnfanssfind/402595",
-    "cnfanssfind/402596"
+    "cnfanssfind/402596",
+    "cnfanssfind/402597"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57658",
@@ -46938,7 +47061,8 @@
    "tg:usfans_oopbuy_litbuy",
    "yupoo:paypalshop",
    "tg:cnfans_official_channel",
-   "tg:compartiendolinkshacoo"
+   "tg:compartiendolinkshacoo",
+   "tg:cnfanssfind"
   ]
  }
 }
