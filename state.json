@@ -3211,6 +3211,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "269029031",
     "269028826",
     "269017587",
     "269012487",
@@ -3506,8 +3507,7 @@
     "263651916",
     "263651785",
     "263651667",
-    "263651355",
-    "263651269"
+    "263651355"
    ],
    "init": true,
    "cats_done": [
@@ -19754,6 +19754,7 @@
     "239084525",
     "263383494",
     "239084524",
+    "269029110",
     "268851355",
     "268847209",
     "268295036",
@@ -43315,6 +43316,8 @@
     "68279577",
     "68279621",
     "68279634",
+    "269028756",
+    "268815350",
     "268908314",
     "268903001",
     "268902588",
@@ -43329,7 +43332,6 @@
     "268897603",
     "268897085",
     "268895486",
-    "268815350",
     "268785206",
     "268624932",
     "268624717",
@@ -43337,7 +43339,6 @@
     "268637842",
     "268625502",
     "268625199",
-    "268497879",
     "264860139",
     "264848950",
     "264692738",
@@ -43393,6 +43394,7 @@
     "228877691",
     "228877265",
     "228876809",
+    "268497879",
     "268496053",
     "268504190",
     "268544308",
@@ -44196,18 +44198,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 72,
- "tandas": {
-  "airpods pro": [
-   {
-    "start": 1798817161.1006596,
-    "first": "2",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 33,
+ "tandas": {},
  "flood": {
   "day": "2027-01-01",
   "src": {
@@ -45230,7 +45222,8 @@
     "yupoo:summer-original:269011838",
     "yupoo:summer-original:269012487",
     "yupoo:summer-original:269017587",
-    "yupoo:summer-original:269028826"
+    "yupoo:summer-original:269028826",
+    "yupoo:summer-original:269029031"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172723",
@@ -46112,7 +46105,9 @@
     "zhenskiy_vybor_stil/333033",
     "zhenskiy_vybor_stil/333037",
     "zhenskiy_vybor_stil/333041",
-    "zhenskiy_vybor_stil/333045"
+    "zhenskiy_vybor_stil/333045",
+    "zhenskiy_vybor_stil/333049",
+    "zhenskiy_vybor_stil/333053"
    ],
    "tg:repreviews0": [
     "repreviews0/108954",
@@ -46249,6 +46244,15 @@
     "yupoo:amiparis:212378627",
     "yupoo:amiparis:214922101",
     "yupoo:amiparis:218160338"
+   ],
+   "tg:hipobuyfindsrep": [
+    "hipobuyfindsrep/63079"
+   ],
+   "yupoo:dragonrep333": [
+    "yupoo:dragonrep333:269029110"
+   ],
+   "yupoo:zoestreet": [
+    "yupoo:zoestreet:269028756"
    ]
   },
   "sent": [
@@ -46356,7 +46360,8 @@
    "tg:smilingggg_face",
    "tg:onlyreeps",
    "tg:daubuyfinds",
-   "tg:hipobuyfindsesp"
+   "tg:hipobuyfindsesp",
+   "tg:zhenskiy_vybor_stil"
   ]
  }
 }
