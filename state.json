@@ -1909,13 +1909,22 @@
    "usd": 4.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Kenzo\\Dior\\Supreme\\versace\\Calvin Klein\\ARMANI underwear",
+   "link": "https://t.me/hipobuyfindsesp/113853",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.04,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:play hoodie|pricecny¥96.9813.47$": 1798810218.9504204,
   "txt:anillo dior chic|anillodiorchicanillodior,dioranillo,joyeriadior,dior0.89€dio": 1798811416.6501834,
   "txt:chic pulsera van cleef arpels|chicpulseravancleefarpelspulseravca,vcapulsera,vancleefpulse": 1798812022.867968,
   "item:weidian:7771511375": 1798812022.867968,
@@ -1929,7 +1938,8 @@
   "item:weidian:7845250839": 1798813215.817816,
   "txt:repshub  repshub official store product new era 59 fifty baseball cap peaked flat brimmed hat offer price 6 usfans link kakobuy |repshubofficialstoreproductnewera59fiftybaseballcappeakedfla": 1798813215.817816,
   "item:weidian:7848377014": 1798813215.817816,
-  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798813215.817816
+  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798813215.817816,
+  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1798813821.7995386
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -28091,6 +28101,7 @@
     "222950717",
     "222950696",
     "222950658",
+    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -28100,7 +28111,6 @@
     "187319122",
     "187318959",
     "187318650",
-    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -28126,7 +28136,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "222950555"
+    "187318509"
    ],
    "cats_done": [
     "Special Sale"
@@ -43799,7 +43809,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 52,
+ "yupoo_cursor": 197,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44956,7 +44966,9 @@
     "cssbuyfinds/514395",
     "cssbuyfinds/514396",
     "cssbuyfinds/514397",
-    "cssbuyfinds/514398"
+    "cssbuyfinds/514398",
+    "cssbuyfinds/514407",
+    "cssbuyfinds/514413"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/172035",
@@ -45000,7 +45012,8 @@
     "enlaces_hacoo/40261",
     "enlaces_hacoo/40262",
     "enlaces_hacoo/40265",
-    "enlaces_hacoo/40275"
+    "enlaces_hacoo/40275",
+    "enlaces_hacoo/40276"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -45164,7 +45177,8 @@
     "hipobuyfindsesp/113838",
     "hipobuyfindsesp/113839",
     "hipobuyfindsesp/113840",
-    "hipobuyfindsesp/113846"
+    "hipobuyfindsesp/113846",
+    "hipobuyfindsesp/113853"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/140514",
@@ -45179,7 +45193,8 @@
     "daubuyfinds/140563",
     "daubuyfinds/140568",
     "daubuyfinds/140574",
-    "daubuyfinds/140575"
+    "daubuyfinds/140575",
+    "daubuyfinds/140579"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/87044",
@@ -45648,7 +45663,9 @@
     "zhenskiy_vybor_stil/332969",
     "zhenskiy_vybor_stil/332973",
     "zhenskiy_vybor_stil/332976",
-    "zhenskiy_vybor_stil/332979"
+    "zhenskiy_vybor_stil/332979",
+    "zhenskiy_vybor_stil/332982",
+    "zhenskiy_vybor_stil/332986"
    ],
    "tg:repreviews0": [
     "repreviews0/108954",
@@ -45770,7 +45787,8 @@
    "tg:fashionrep",
    "tg:modernluxury1",
    "yupoo:tianjin-no1",
-   "tg:cnfansfranca"
+   "tg:cnfansfranca",
+   "tg:cssbuyfinds"
   ]
  }
 }
