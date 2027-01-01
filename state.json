@@ -839,18 +839,32 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Groupe de Discussion",
+   "link": "https://t.me/findslovegobuyy97/45823",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.48,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Calvin Klein Briefs",
+   "link": "https://t.me/cssbuyfinds/514377",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7689015983": 1798788638.9469266,
-  "txt:jordan shorts|price$11.85": 1798788638.9469266,
-  "item:weidian:7891405035": 1798788638.9469266,
-  "txt:repshub  repshub official store product pokmon pokemon trading card booster box offer price 5 usfans link kakobuy link oopbuy li|repshubofficialstoreproductpokmonpokemontradingcardboosterbo": 1798788638.9469266,
-  "item:weidian:7845335253": 1798788638.9469266,
-  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1798788638.9469266,
   "item:weidian:7282194305": 1798789213.3645217,
   "txt:link  link goyard bag price 9 registrate 500 en cupones qc control |price$9": 1798789213.3645217,
   "item:weidian:7765039449": 1798791013.7227035,
@@ -900,7 +914,11 @@
   "item:weidian:7840618991": 1798792216.7647529,
   "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798792216.7647529,
   "item:weidian:7848841309": 1798792216.7647529,
-  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798792216.7647529
+  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798792216.7647529,
+  "item:weidian:7759318308": 1798792812.7153447,
+  "txt:groupe de discussion|groupedediscussionnikemind001002balenciagaburberryyeezyslipp": 1798792812.7153447,
+  "item:weidian:7290064110": 1798792812.7153447,
+  "txt:calvin klein briefs|calvinkleinbriefscssbuykakobuy5$highversiontopversion": 1798792812.7153447
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -1800,6 +1818,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "269012487",
+    "269011838",
     "269010913",
     "269010433",
     "269010277",
@@ -2094,9 +2114,7 @@
     "263651355",
     "263651269",
     "263651154",
-    "263651016",
-    "263650847",
-    "263650116"
+    "263651016"
    ],
    "init": true,
    "cats_done": [
@@ -10521,7 +10539,7 @@
   },
   "abcmart": {
    "cats": [],
-   "cats_at": 1798705847.188308,
+   "cats_at": 1798792829.239518,
    "seen": [
     "221081337",
     "179974113",
@@ -34565,6 +34583,7 @@
     "268657908",
     "268636220",
     "268636193",
+    "268636174",
     "268636153",
     "268636117",
     "268636095",
@@ -42719,8 +42738,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 146,
- "tandas": {},
+ "yupoo_cursor": 107,
+ "tandas": {
+  "apple airpods": [
+   {
+    "start": 1798792812.7153447,
+    "first": "3",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2027-01-01",
   "src": {
@@ -43443,7 +43472,13 @@
     "findslovegobuyy97/45800",
     "findslovegobuyy97/45804",
     "findslovegobuyy97/45805",
-    "findslovegobuyy97/45813"
+    "findslovegobuyy97/45813",
+    "findslovegobuyy97/45814",
+    "findslovegobuyy97/45820",
+    "findslovegobuyy97/45823",
+    "findslovegobuyy97/45824",
+    "findslovegobuyy97/45825",
+    "findslovegobuyy97/45826"
    ],
    "tg:haulvault": [
     "haulvault/1486709",
@@ -43603,7 +43638,8 @@
     "yupoo:steven-1989:268636220",
     "yupoo:steven-1989:268636011",
     "yupoo:steven-1989:268636052",
-    "yupoo:steven-1989:268636153"
+    "yupoo:steven-1989:268636153",
+    "yupoo:steven-1989:268636174"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269007263",
@@ -43614,7 +43650,9 @@
     "yupoo:summer-original:269010125",
     "yupoo:summer-original:269010277",
     "yupoo:summer-original:269010433",
-    "yupoo:summer-original:269010913"
+    "yupoo:summer-original:269010913",
+    "yupoo:summer-original:269011838",
+    "yupoo:summer-original:269012487"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172723",
@@ -43631,7 +43669,8 @@
     "CNFans_Official_Channel/157551"
    ],
    "tg:hypeallie": [
-    "hypeallie/782033"
+    "hypeallie/782033",
+    "hypeallie/782038"
    ],
    "yupoo:xiaozichen": [
     "yupoo:xiaozichen:269008472",
@@ -43677,7 +43716,11 @@
     "cssbuyfinds/514373",
     "cssbuyfinds/514374",
     "cssbuyfinds/514375",
-    "cssbuyfinds/514376"
+    "cssbuyfinds/514376",
+    "cssbuyfinds/514377",
+    "cssbuyfinds/514380",
+    "cssbuyfinds/514383",
+    "cssbuyfinds/514386"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/172035",
