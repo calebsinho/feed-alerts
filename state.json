@@ -1349,6 +1349,36 @@
    "usd": 7.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Apple AirPods 2 3 4 pro Max ANC Noise Cancellation Pop-up Pairing Window JBL Pulse Charge 6 Boombox 4 Razer Beats Studio Buds Ray‑Ban Meta  glasses Ga",
+   "link": "https://t.me/usfans/135353",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.03,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "BAPE Ape Head Burberry Check T-shirt tee short sleeves pullover",
+   "link": "https://t.me/usfans/135354",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.9,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chanel Beanie / Louis Vuitton LV Néo Petit Damier Heritage/Nike/Adidas/Snug Beanie / Burberry Thomas Burberry Monogram Beanie / Lacoste Rib Knit Beani",
+   "link": "https://t.me/usfans/135362",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 3.5,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1386,7 +1416,10 @@
   "txt:community hauls|communityhaulshauls1supremehoodiesuitset€40.602amihoodie€31.": 1798801814.87,
   "txt:polo ralph lauren hooded round neck v neck zip up ysl saint laurent ami paris lv louis vuitton stone island moncler stussy x nike crtz c|price8.90€": 1798801814.87,
   "item:weidian:7923632462": 1798801814.87,
-  "txt:burberry chrome hearts cartier ray ban lv louis vuitton prada dior lacoste chanel miu miu glasses sunglasses|price7$": 1798801814.87
+  "txt:burberry chrome hearts cartier ray ban lv louis vuitton prada dior lacoste chanel miu miu glasses sunglasses|price7$": 1798801814.87,
+  "txt:apple airpods 2 3 4 pro max anc noise cancellation pop up pairing window jbl pulse charge 6 boombox 4 razer beats studio buds ray ban meta glasses ga|price9.03$": 1798802414.6286838,
+  "txt:bape ape head burberry check t shirt tee short sleeves pullover|price9.9$": 1798802414.6286838,
+  "txt:chanel beanie louis vuitton lv neo petit damier heritage nike adidas snug beanie burberry thomas burberry monogram beanie lacoste rib knit beani|price$3.50": 1798802414.6286838
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -3243,21 +3276,19 @@
     "222157668",
     "209488492",
     "267603180",
+    "175879054",
+    "149496432",
     "149497181",
     "149497561",
-    "149496432",
-    "132331314",
     "149497184",
     "149497177",
-    "135254889",
-    "145591041",
+    "132325583",
+    "132628806",
     "132325561",
+    "132331314",
     "154352152",
     "141020472",
     "184379592",
-    "155818344",
-    "155818339",
-    "155819167",
     "155818352",
     "155725530",
     "155819176",
@@ -3265,6 +3296,8 @@
     "155723661",
     "155818326",
     "155723646",
+    "155725539",
+    "138849921",
     "186648315",
     "186941745",
     "186950495",
@@ -3300,11 +3333,11 @@
     "192495113",
     "169098550",
     "178859293",
-    "175879054",
-    "132325583",
-    "132628806",
-    "155725539",
-    "138849921",
+    "135254889",
+    "145591041",
+    "155818344",
+    "155818339",
+    "155819167",
     "132545215",
     "165952479",
     "153150310",
@@ -43254,7 +43287,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 168,
+ "yupoo_cursor": 129,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44405,7 +44438,13 @@
     "Universalfind/833430",
     "Universalfind/833431",
     "Universalfind/833432",
-    "Universalfind/833433"
+    "Universalfind/833433",
+    "Universalfind/833489",
+    "Universalfind/833490",
+    "Universalfind/833491",
+    "Universalfind/833492",
+    "Universalfind/833493",
+    "Universalfind/833494"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/386109",
@@ -44582,7 +44621,22 @@
     "usfans/135285",
     "usfans/135286",
     "usfans/135287",
-    "usfans/135288"
+    "usfans/135288",
+    "usfans/135350",
+    "usfans/135351",
+    "usfans/135352",
+    "usfans/135353",
+    "usfans/135354",
+    "usfans/135355",
+    "usfans/135356",
+    "usfans/135357",
+    "usfans/135358",
+    "usfans/135359",
+    "usfans/135360",
+    "usfans/135361",
+    "usfans/135362",
+    "usfans/135363",
+    "usfans/135364"
    ],
    "tg:modernluxury1": [
     "ModernLuxury1/348002",
@@ -44865,7 +44919,9 @@
    "tg:findslovegobuyy97",
    "tg:pandaxhoobuy",
    "tg:w2cfinds",
-   "tg:pandabuyfind"
+   "tg:pandabuyfind",
+   "tg:usfans",
+   "tg:universalfind"
   ]
  }
 }
