@@ -2409,6 +2409,36 @@
    "usd": 1.4,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172778",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172786",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172791",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2449,7 +2479,13 @@
   "item:weidian:7926264762": 1798821031.6230261,
   "txt:zalerxfinds|price14.95€": 1798821031.6230261,
   "item:weidian:7926238618": 1798821031.6230261,
-  "txt:zalerxfinds|price1.32€": 1798821031.6230261
+  "txt:zalerxfinds|price1.32€": 1798821031.6230261,
+  "item:weidian:7851849711": 1798821612.9852486,
+  "txt:repshub  repshub official store product af1 nike air force 1 shoes offer price 8 usfans link kakobuy link oopbuy link any troubl|repshubofficialstoreproductaf1nikeairforce1shoesofferprice8$": 1798821612.9852486,
+  "item:weidian:7894303530": 1798821612.9852486,
+  "txt:repshub  repshub official store product burberry down jacket offer price 20 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductburberrydownjacketofferprice20$us": 1798821612.9852486,
+  "item:weidian:7891439617": 1798821612.9852486,
+  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1798821612.9852486
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44337,7 +44373,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 0,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -45384,7 +45420,11 @@
     "USFANS_OOPBUY_LITBUY/172762",
     "USFANS_OOPBUY_LITBUY/172763",
     "USFANS_OOPBUY_LITBUY/172764",
-    "USFANS_OOPBUY_LITBUY/172770"
+    "USFANS_OOPBUY_LITBUY/172770",
+    "USFANS_OOPBUY_LITBUY/172778",
+    "USFANS_OOPBUY_LITBUY/172781",
+    "USFANS_OOPBUY_LITBUY/172786",
+    "USFANS_OOPBUY_LITBUY/172791"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157544",
@@ -45405,7 +45445,11 @@
     "CNFans_Official_Channel/157582",
     "CNFans_Official_Channel/157583",
     "CNFans_Official_Channel/157584",
-    "CNFans_Official_Channel/157590"
+    "CNFans_Official_Channel/157590",
+    "CNFans_Official_Channel/157598",
+    "CNFans_Official_Channel/157601",
+    "CNFans_Official_Channel/157606",
+    "CNFans_Official_Channel/157611"
    ],
    "tg:hypeallie": [
     "hypeallie/782033",
@@ -45553,7 +45597,8 @@
     "enlaces_hacoo/40280",
     "enlaces_hacoo/40281",
     "enlaces_hacoo/40282",
-    "enlaces_hacoo/40283"
+    "enlaces_hacoo/40283",
+    "enlaces_hacoo/40284"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -46313,7 +46358,8 @@
     "daubarfinds/196106",
     "daubarfinds/196115",
     "daubarfinds/196122",
-    "daubarfinds/196123"
+    "daubarfinds/196123",
+    "daubarfinds/196124"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46346,7 +46392,8 @@
     "cnfanssfind/402576",
     "cnfanssfind/402578",
     "cnfanssfind/402579",
-    "cnfanssfind/402580"
+    "cnfanssfind/402580",
+    "cnfanssfind/402581"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57658",
