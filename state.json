@@ -389,24 +389,92 @@
    "usd": 13.18,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike Ski MaskHip Hop MaskNike gloves",
+   "link": "https://t.me/ItaliaUniversal/535012",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/ItaliaUniversal/535017",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike",
+   "link": "https://t.me/ItaliaUniversal/535020",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/ItaliaUniversal/535026",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "air Jordan 5",
+   "link": "https://t.me/ItaliaUniversal/535027",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 23.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/ItaliaUniversal/535031",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Gucci T-shirt",
+   "link": "https://t.me/RepCN/297623",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 13.42,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/haulvault/1486709",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7892649504": 1798777819.3386295,
-  "txt:darticle|price€6.32": 1798777819.3386295,
-  "item:weidian:7459336191": 1798777819.3386295,
-  "txt:gallery dept jeans pants|price¥88$12.22": 1798777819.3386295,
-  "item:weidian:7835812896": 1798777819.3386295,
-  "txt:polo ralph lauren knit beanie hats|price$7.42": 1798777819.3386295,
-  "item:weidian:7377873335": 1798777819.3386295,
-  "txt:lv wallet 39 styles|price$8.59": 1798777819.3386295,
-  "item:weidian:7629905697": 1798777819.3386295,
-  "txt:cartier juste un clou rimless wood and gold tone 3 styles|price¥59$8.84": 1798777819.3386295,
-  "item:weidian:7709285377": 1798777819.3386295,
-  "txt:best spreadshee|price$8.77": 1798777819.3386295,
   "item:weidian:7811601132": 1798778414.2020047,
   "txt:groupe de discussion|groupedediscussionnikemind001002hokaoneoraprimoslipperslipon": 1798778414.2020047,
   "item:weidian:7461251598": 1798778414.2020047,
@@ -422,7 +490,23 @@
   "item:weidian:7889054053": 1798780214.5376513,
   "txt:universal top find|price17.9$": 1798780214.5376513,
   "item:weidian:7721455992": 1798780214.5376513,
-  "txt:calvin klein underwear|pricecny¥88.00$13.06price12.63": 1798780214.5376513
+  "txt:calvin klein underwear|pricecny¥88.00$13.06price12.63": 1798780214.5376513,
+  "item:weidian:7812778440": 1798782012.8540366,
+  "txt:nike ski maskhip hop masknike gloves|price2$": 1798782012.8540366,
+  "item:weidian:7831705232": 1798782012.8540366,
+  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798782012.8540366,
+  "item:weidian:7812500985": 1798782012.8540366,
+  "txt:nike  article nike air max 90 sneakers price 19 weidian link usfans link litbuy link kakobuy link hipobuy link cssbuy link |price19$": 1798782012.8540366,
+  "item:weidian:7833488866": 1798782012.8540366,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1798782012.8540366,
+  "item:weidian:7813975310": 1798782012.8540366,
+  "txt:air jordan 5|price23$": 1798782012.8540366,
+  "item:weidian:7806748373": 1798782012.8540366,
+  "txt:goyard shoulder bag|price9$": 1798782012.8540366,
+  "item:weidian:7834161928": 1798782012.8540366,
+  "txt:gucci t shirt|price$13.42": 1798782012.8540366,
+  "item:weidian:7515294179": 1798782012.8540366,
+  "txt:ralph lauren sweatshirt|price$15": 1798782012.8540366
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -22265,29 +22349,29 @@
     "18542591",
     "18545605",
     "214796521",
-    "268782820",
-    "268782656",
-    "268782303",
-    "268782112",
-    "268781943",
-    "268781756",
-    "268781341",
-    "268781164",
-    "268780965",
-    "268780775",
-    "268780595",
-    "268780394",
-    "268780229",
-    "268780034",
-    "268779834",
-    "268779686",
-    "268779217",
-    "268779060",
-    "268778872",
-    "268778691",
-    "268778507",
-    "268778355",
-    "268777957",
+    "268272719",
+    "268272577",
+    "268272460",
+    "268272353",
+    "268272218",
+    "268272098",
+    "268271940",
+    "268271796",
+    "268271675",
+    "268270638",
+    "268270473",
+    "268270292",
+    "268269785",
+    "268269633",
+    "268269489",
+    "268269300",
+    "268269130",
+    "268268983",
+    "268268840",
+    "268268668",
+    "268268517",
+    "268268339",
+    "268268164",
     "246923047",
     "246922866",
     "230330636",
@@ -22311,11 +22395,6 @@
     "212545153",
     "218000333",
     "210166581",
-    "268774451",
-    "268774282",
-    "268270638",
-    "268270473",
-    "268270292",
     "268267725",
     "268267075",
     "268266951",
@@ -22328,26 +22407,6 @@
     "267892239",
     "267671069",
     "267670720",
-    "268272719",
-    "268272577",
-    "268272460",
-    "268272353",
-    "268272218",
-    "268272098",
-    "268271940",
-    "268271796",
-    "268271675",
-    "268269785",
-    "268269633",
-    "268269489",
-    "268269300",
-    "268269130",
-    "268268983",
-    "268268840",
-    "268268668",
-    "268268517",
-    "268268339",
-    "268268164",
     "267670243",
     "267668624",
     "267668498",
@@ -22356,6 +22415,31 @@
     "267221241",
     "266848675",
     "266848061",
+    "268782820",
+    "268782656",
+    "268782303",
+    "268782112",
+    "268781943",
+    "268781756",
+    "268781341",
+    "268781164",
+    "268780965",
+    "268780775",
+    "268780595",
+    "268780394",
+    "268780229",
+    "268780034",
+    "268779834",
+    "268779686",
+    "268779217",
+    "268779060",
+    "268778872",
+    "268778691",
+    "268778507",
+    "268778355",
+    "268777957",
+    "268774451",
+    "268774282",
     "268777717",
     "268777517",
     "268777263",
@@ -26581,7 +26665,6 @@
     "222950717",
     "222950696",
     "222950658",
-    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -26591,6 +26674,7 @@
     "187319122",
     "187318959",
     "187318650",
+    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -26616,7 +26700,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "187318509"
+    "222950555"
    ],
    "cats_done": [
     "Special Sale"
@@ -37045,7 +37129,18 @@
    ],
    "cats_at": 1798741229.2817585,
    "seen": [
+    "269002595",
+    "269002579",
     "119327",
+    "269002519",
+    "269002266",
+    "269002241",
+    "269002225",
+    "269002206",
+    "269002185",
+    "269002154",
+    "269002134",
+    "269002122",
     "268908421",
     "268908255",
     "268908217",
@@ -42190,8 +42285,18 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 15,
- "tandas": {},
+ "yupoo_cursor": 215,
+ "tandas": {
+  "air jordan": [
+   {
+    "start": 1798782012.8540366,
+    "first": "5",
+    "lo": null,
+    "hi": null,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2027-01-01",
   "src": {
@@ -42406,7 +42511,8 @@
     "oopbuysheets/359225",
     "oopbuysheets/359235",
     "oopbuysheets/359240",
-    "oopbuysheets/359247"
+    "oopbuysheets/359247",
+    "oopbuysheets/359257"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/898476",
@@ -42711,7 +42817,9 @@
     "RepCN/297605",
     "RepCN/297611",
     "RepCN/297616",
-    "RepCN/297618"
+    "RepCN/297618",
+    "RepCN/297623",
+    "RepCN/297628"
    ],
    "tg:cnfans_hoobuy_find": [
     "CNfans_Hoobuy_Find/740990",
@@ -42820,7 +42928,9 @@
     "oopbuy/319710",
     "oopbuy/319716",
     "oopbuy/319721",
-    "oopbuy/319723"
+    "oopbuy/319723",
+    "oopbuy/319728",
+    "oopbuy/319733"
    ],
    "tg:hoobuy": [
     "hoobuy/259376",
@@ -42845,7 +42955,9 @@
     "hoobuy/259443",
     "hoobuy/259449",
     "hoobuy/259454",
-    "hoobuy/259456"
+    "hoobuy/259456",
+    "hoobuy/259461",
+    "hoobuy/259466"
    ],
    "tg:goatfindss": [
     "goatfindss/415319",
@@ -42874,7 +42986,8 @@
    ],
    "tg:hacoouk": [
     "hacoouk/222019",
-    "hacoouk/222029"
+    "hacoouk/222029",
+    "hacoouk/222039"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/45780",
@@ -42882,6 +42995,25 @@
     "findslovegobuyy97/45784",
     "findslovegobuyy97/45790",
     "findslovegobuyy97/45794"
+   ],
+   "tg:haulvault": [
+    "haulvault/1486709",
+    "haulvault/1486714",
+    "haulvault/1486717",
+    "haulvault/1486720"
+   ],
+   "yupoo:vipno1": [
+    "yupoo:vipno1:269002122",
+    "yupoo:vipno1:269002134",
+    "yupoo:vipno1:269002154",
+    "yupoo:vipno1:269002185",
+    "yupoo:vipno1:269002206",
+    "yupoo:vipno1:269002225",
+    "yupoo:vipno1:269002241",
+    "yupoo:vipno1:269002266",
+    "yupoo:vipno1:269002519",
+    "yupoo:vipno1:269002579",
+    "yupoo:vipno1:269002595"
    ]
   },
   "sent": [
@@ -42898,7 +43030,9 @@
    "tg:findslovegobuyy97",
    "tg:dr_stone_480pp1",
    "tg:cnfansuniversal",
-   "tg:cnfansbuyvip"
+   "tg:cnfansbuyvip",
+   "tg:italiauniversal",
+   "tg:haulvault"
   ],
   "blocked": [
    "tg:dress_and_more",
