@@ -2919,6 +2919,56 @@
    "usd": 10.98,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "BULLFINDS",
+   "link": "https://t.me/bullfinds/478540",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.23,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/251179",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.27,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/251180",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/251187",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.2,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DEEPFINDS",
+   "link": "https://t.me/cnfansfinds9/251191",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.68,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2931,7 +2981,12 @@
   "txt:universal top find|price20.87$": 1798844430.356898,
   "txt:universal top find|price14.56$": 1798844430.356898,
   "txt:universal top find|price8.82$": 1798844430.356898,
-  "txt:bullfinds|price10.39€": 1798846814.1324432
+  "txt:bullfinds|price10.39€": 1798846814.1324432,
+  "txt:bullfinds|price4€": 1798847413.6114602,
+  "txt:deepfinds|price5.93€": 1798847413.6114602,
+  "txt:deepfinds|price5.56€": 1798847413.6114602,
+  "txt:deepfinds|price8.70€": 1798847413.6114602,
+  "txt:deepfinds|price3.48€": 1798847413.6114602
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44956,7 +45011,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 44,
+ "yupoo_cursor": 5,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -47330,7 +47385,39 @@
     "bullfinds/478451",
     "bullfinds/478452",
     "bullfinds/478456",
-    "bullfinds/478460"
+    "bullfinds/478460",
+    "bullfinds/478524",
+    "bullfinds/478530",
+    "bullfinds/478531",
+    "bullfinds/478532",
+    "bullfinds/478536",
+    "bullfinds/478537",
+    "bullfinds/478538",
+    "bullfinds/478539",
+    "bullfinds/478540",
+    "bullfinds/478541"
+   ],
+   "tg:cnfansfinds9": [
+    "cnfansfinds9/251174",
+    "cnfansfinds9/251175",
+    "cnfansfinds9/251176",
+    "cnfansfinds9/251177",
+    "cnfansfinds9/251178",
+    "cnfansfinds9/251179",
+    "cnfansfinds9/251180",
+    "cnfansfinds9/251181",
+    "cnfansfinds9/251182",
+    "cnfansfinds9/251183",
+    "cnfansfinds9/251184",
+    "cnfansfinds9/251185",
+    "cnfansfinds9/251186",
+    "cnfansfinds9/251187",
+    "cnfansfinds9/251188",
+    "cnfansfinds9/251189",
+    "cnfansfinds9/251190",
+    "cnfansfinds9/251191",
+    "cnfansfinds9/251192",
+    "cnfansfinds9/251193"
    ]
   },
   "sent": [
@@ -47383,7 +47470,8 @@
    "tg:bestusfansfind",
    "tg:cnfanssfind",
    "tg:hoobuy_links",
-   "tg:bullfinds"
+   "tg:bullfinds",
+   "tg:cnfansfinds9"
   ],
   "blocked": [
    "tg:dress_and_more",
