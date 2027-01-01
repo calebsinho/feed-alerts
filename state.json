@@ -2439,6 +2439,26 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle：Stone Island / RL / Dior / Corteiz / Moncler / Maison Margiela / LV / Sweaters / Knitwear/Burberry",
+   "link": "https://t.me/daubarfinds/196125",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.29,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/402582",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.94,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2481,7 +2501,10 @@
   "item:weidian:7894303530": 1798821612.9852486,
   "txt:repshub  repshub official store product burberry down jacket offer price 20 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductburberrydownjacketofferprice20$us": 1798821612.9852486,
   "item:weidian:7891439617": 1798821612.9852486,
-  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1798821612.9852486
+  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1798821612.9852486,
+  "item:weidian:7952181650": 1798822821.8222618,
+  "txt:darticle stone island rl dior corteiz moncler maison margiela lv sweaters knitwear burberry|price14.46€": 1798822821.8222618,
+  "txt:universal top find|price16.94$": 1798822821.8222618
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44369,7 +44392,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 154,
+ "yupoo_cursor": 115,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -45139,7 +45162,14 @@
     "haulvault/1486804",
     "haulvault/1486805",
     "haulvault/1486810",
-    "haulvault/1486815"
+    "haulvault/1486815",
+    "haulvault/1486835",
+    "haulvault/1486838",
+    "haulvault/1486843",
+    "haulvault/1486846",
+    "haulvault/1486849",
+    "haulvault/1486852",
+    "haulvault/1486856"
    ],
    "yupoo:vipno1": [
     "yupoo:vipno1:269002122",
@@ -45594,7 +45624,8 @@
     "enlaces_hacoo/40281",
     "enlaces_hacoo/40282",
     "enlaces_hacoo/40283",
-    "enlaces_hacoo/40284"
+    "enlaces_hacoo/40284",
+    "enlaces_hacoo/40285"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -46355,7 +46386,8 @@
     "daubarfinds/196115",
     "daubarfinds/196122",
     "daubarfinds/196123",
-    "daubarfinds/196124"
+    "daubarfinds/196124",
+    "daubarfinds/196125"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46389,7 +46421,9 @@
     "cnfanssfind/402578",
     "cnfanssfind/402579",
     "cnfanssfind/402580",
-    "cnfanssfind/402581"
+    "cnfanssfind/402581",
+    "cnfanssfind/402582",
+    "cnfanssfind/402583"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57658",
@@ -46601,7 +46635,8 @@
    "tg:onlyreeps",
    "tg:daubuyfinds",
    "tg:hipobuyfindsesp",
-   "tg:zhenskiy_vybor_stil"
+   "tg:zhenskiy_vybor_stil",
+   "tg:haulvault"
   ]
  }
 }
