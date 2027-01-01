@@ -1739,13 +1739,22 @@
    "usd": 18.15,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172741",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:carhartt 9|carhartt9€": 1798804232.3728013,
   "item:weidian:7290064110": 1798804842.7555506,
   "txt:calvin klein briefs|calvinkleinbriefscssbuykakobuy5$highversiontopversion": 1798804842.7555506,
   "txt:burberry lv cartier miumiu prada supreme sunglasses|price7.66€": 1798804842.7555506,
@@ -1789,7 +1798,9 @@
   "txt:a collection of high quality apparel from brands such as arc teryx nike under armour and stone island featuring top selling autumn items like techn|acollectionofhighqualityapparelfrombrandssuchasarcteryx,nike": 1798807216.5823143,
   "txt:ralph lauren hoodie zip hoodie pants sweater v neck sweater zip sweater full zip sweater set|ralphlaurenhoodieziphoodiepantssweatervnecksweaterzipsweater": 1798807216.5823143,
   "txt:chica y chico bordado brasil|chicaychicobordadobrasilcamisetapar,bordadobrasil,cortaalgod": 1798807812.8041482,
-  "txt:gucci dior lv prada coach lacoste bag|price17.17€": 1798807812.8041482
+  "txt:gucci dior lv prada coach lacoste bag|price17.17€": 1798807812.8041482,
+  "item:weidian:7827927872": 1798808420.4356265,
+  "txt:repshub  repshub official store product rimowa apple iphone case offer price 3 usfans link kakobuy link oopbuy link any trouble |repshubofficialstoreproductrimowaappleiphonecaseofferprice3$": 1798808420.4356265
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -43657,27 +43668,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 22,
- "tandas": {
-  "airpods pro": [
-   {
-    "start": 1798806013.2093353,
-    "first": "2",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
-  "syna world x nike & nike nocta& polo ralph lauren& syna world& essentials set& angel palm &celine &philip plein hoodie &denim tears &hellstar tra": [
-   {
-    "start": 1798806013.2093353,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 164,
+ "tandas": {},
  "flood": {
   "day": "2027-01-01",
   "src": {
@@ -45276,7 +45268,16 @@
     "HappycnfansABC/1818507",
     "HappycnfansABC/1818508",
     "HappycnfansABC/1818509",
-    "HappycnfansABC/1818511"
+    "HappycnfansABC/1818511",
+    "HappycnfansABC/1818522",
+    "HappycnfansABC/1818523",
+    "HappycnfansABC/1818524",
+    "HappycnfansABC/1818529",
+    "HappycnfansABC/1818534",
+    "HappycnfansABC/1818535",
+    "HappycnfansABC/1818536",
+    "HappycnfansABC/1818537",
+    "HappycnfansABC/1818538"
    ],
    "tg:hacooi": [
     "hacooi/5727",
@@ -45373,7 +45374,10 @@
     "usfansfindofficial/351926",
     "usfansfindofficial/351929",
     "usfansfindofficial/351932",
-    "usfansfindofficial/351935"
+    "usfansfindofficial/351935",
+    "usfansfindofficial/351938",
+    "usfansfindofficial/351941",
+    "usfansfindofficial/351944"
    ],
    "tg:premium_replica": [
     "premium_replica/27680"
@@ -45517,7 +45521,8 @@
    "tg:alphafinds",
    "tg:globalfind",
    "tg:hacooi",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "tg:happycnfansabc"
   ]
  }
 }
