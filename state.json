@@ -509,6 +509,56 @@
    "usd": 21.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/hoobuyfindsw/820810",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Rimowa Phone Case\\Goyard\\Coach\\Stone Island Phone Case",
+   "link": "https://t.me/hoobuyfindsw/820812",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike AF1 Air Force 1 Shoes Sneakers",
+   "link": "https://t.me/hoobuyfindsw/820817",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/hoobuyfindsw/820818",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 29.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Lacoste",
+   "link": "https://t.me/FashionRep/685908",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -522,7 +572,17 @@
   "item:weidian:7811673812": 1798785613.548839,
   "txt:groupe de discussion|groupedediscussionnikemind001002diorbalenciagaburberryfearof": 1798785613.548839,
   "item:weidian:7620465937": 1798786816.9350994,
-  "txt:dior men s t shirts classic stylish designs for summer|price21$": 1798786816.9350994
+  "txt:dior men s t shirts classic stylish designs for summer|price21$": 1798786816.9350994,
+  "item:weidian:7806398035": 1798788012.6576536,
+  "txt:goyard shoulder bag|price$9": 1798788012.6576536,
+  "item:weidian:7879082400": 1798788012.6576536,
+  "txt:rimowa phone case goyard coach stone island phone case|price$2": 1798788012.6576536,
+  "item:weidian:7831663508": 1798788012.6576536,
+  "txt:nike af1 air force 1 shoes sneakers|price$7": 1798788012.6576536,
+  "item:weidian:7822175575": 1798788012.6576536,
+  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798788012.6576536,
+  "item:weidian:7689101141": 1798788012.6576536,
+  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798788012.6576536
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -1422,6 +1482,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "269007263",
     "268910166",
     "268910062",
     "268909541",
@@ -1717,8 +1778,7 @@
     "263648373",
     "263648133",
     "268490125",
-    "263642181",
-    "263530651"
+    "263642181"
    ],
    "init": true,
    "cats_done": [
@@ -34208,6 +34268,7 @@
     "267101317",
     "267101297",
     "267101273",
+    "267101253",
     "267101227",
     "267101204",
     "267101189",
@@ -42330,7 +42391,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 25,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -43163,6 +43224,44 @@
     "globalfind/620961",
     "globalfind/620962",
     "globalfind/620963"
+   ],
+   "tg:hoobuyfindsw": [
+    "hoobuyfindsw/820810",
+    "hoobuyfindsw/820811",
+    "hoobuyfindsw/820812",
+    "hoobuyfindsw/820813",
+    "hoobuyfindsw/820814",
+    "hoobuyfindsw/820815",
+    "hoobuyfindsw/820816",
+    "hoobuyfindsw/820817",
+    "hoobuyfindsw/820818",
+    "hoobuyfindsw/820819"
+   ],
+   "tg:cnfansssfinds": [
+    "cnfansssfinds/105516",
+    "cnfansssfinds/105517",
+    "cnfansssfinds/105518",
+    "cnfansssfinds/105519",
+    "cnfansssfinds/105520",
+    "cnfansssfinds/105521",
+    "cnfansssfinds/105522",
+    "cnfansssfinds/105523",
+    "cnfansssfinds/105524",
+    "cnfansssfinds/105525"
+   ],
+   "tg:fashionrep": [
+    "FashionRep/685900",
+    "FashionRep/685904",
+    "FashionRep/685908",
+    "FashionRep/685912",
+    "FashionRep/685916",
+    "FashionRep/685920"
+   ],
+   "yupoo:steven-1989": [
+    "yupoo:steven-1989:267101253"
+   ],
+   "yupoo:summer-original": [
+    "yupoo:summer-original:269007263"
    ]
   },
   "sent": [
@@ -43183,7 +43282,9 @@
    "tg:italiauniversal",
    "tg:haulvault",
    "tg:oopbuysheets",
-   "tg:lovegobuyf"
+   "tg:lovegobuyf",
+   "tg:hoobuyfindsw",
+   "tg:fashionrep"
   ],
   "blocked": [
    "tg:dress_and_more",
