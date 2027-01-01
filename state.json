@@ -2759,6 +2759,26 @@
    "usd": 1.91,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Gorro Caliente Carhartt",
+   "link": "https://t.me/DavidTheTester/2460",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.67,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Chaqueta de Peluche Gucci",
+   "link": "https://t.me/DavidTheTester/2463",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.69,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2793,7 +2813,9 @@
   "txt:zalerxfinds|price14.95€": 1798832413.756802,
   "item:weidian:7926238618": 1798832413.756802,
   "txt:zalerxfinds|price1.32€": 1798832413.756802,
-  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,titanioacero,corteizpu": 1798832413.756802
+  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,titanioacero,corteizpu": 1798832413.756802,
+  "txt:gorro caliente carhartt|gorrocalientecarharttgorrocarhartt,gorrojacquard,carharttwor": 1798833620.2250948,
+  "txt:chaqueta de peluche gucci|chaquetadepelucheguccigorradepeluche,gorradeinvierno,gorraor": 1798833620.2250948
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44732,7 +44754,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 181,
+ "yupoo_cursor": 142,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46106,7 +46128,14 @@
     "DavidTheTester/2456",
     "DavidTheTester/2457",
     "DavidTheTester/2458",
-    "DavidTheTester/2459"
+    "DavidTheTester/2459",
+    "DavidTheTester/2460",
+    "DavidTheTester/2461",
+    "DavidTheTester/2462",
+    "DavidTheTester/2463",
+    "DavidTheTester/2464",
+    "DavidTheTester/2465",
+    "DavidTheTester/2466"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/535059",
@@ -46775,7 +46804,8 @@
     "daubarfinds/196173",
     "daubarfinds/196179",
     "daubarfinds/196180",
-    "daubarfinds/196181"
+    "daubarfinds/196181",
+    "daubarfinds/196187"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -47015,7 +47045,10 @@
    ],
    "tg:mensinspo": [
     "mensinspo/10199",
-    "mensinspo/10200"
+    "mensinspo/10200",
+    "mensinspo/10201",
+    "mensinspo/10202",
+    "mensinspo/10204"
    ]
   },
   "sent": [
@@ -47134,7 +47167,8 @@
    "yupoo:paypalshop",
    "tg:cnfans_official_channel",
    "tg:compartiendolinkshacoo",
-   "tg:cnfanssfind"
+   "tg:cnfanssfind",
+   "tg:daubarfinds"
   ]
  }
 }
