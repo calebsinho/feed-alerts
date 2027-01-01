@@ -1859,6 +1859,26 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Produit：Tommy Shorts",
+   "link": "https://t.me/zhenskiy_vybor_stil/332969",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Burberry Moncler Prada Dior Jacket coat",
+   "link": "https://t.me/cnfansfranca/739519",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.71,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1881,7 +1901,11 @@
   "txt:anillo dior chic|anillodiorchicanillodior,dioranillo,joyeriadior,dior0.89€dio": 1798811416.6501834,
   "txt:chic pulsera van cleef arpels|chicpulseravancleefarpelspulseravca,vcapulsera,vancleefpulse": 1798812022.867968,
   "item:weidian:7771511375": 1798812022.867968,
-  "txt:produit lacoste shorts|price7usd": 1798812022.867968
+  "txt:produit lacoste shorts|price7usd": 1798812022.867968,
+  "item:weidian:7774585856": 1798812612.8521032,
+  "txt:produit tommy shorts|price7usd": 1798812612.8521032,
+  "item:weidian:7863026891": 1798812612.8521032,
+  "txt:burberry moncler prada dior jacket coat|burberrymonclerpradadiorjacketcoat$16.71lienlovegobuycreerun": 1798812612.8521032
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -36944,9 +36968,9 @@
     "269024846",
     "269024844",
     "269024843",
-    "269024841",
     "269024840",
     "269024834",
+    "269024831",
     "269010469",
     "269009097",
     "268457601",
@@ -36970,6 +36994,7 @@
     "266988779",
     "266600229",
     "266599261",
+    "269024841",
     "268904284",
     "268904233",
     "268904148",
@@ -37084,8 +37109,7 @@
     "268169501",
     "268169492",
     "268169488",
-    "268169240",
-    "268169186"
+    "268169240"
    ],
    "cats_done": [
     "SALE",
@@ -43751,7 +43775,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 163,
+ "yupoo_cursor": 124,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44942,7 +44966,8 @@
     "enlaces_hacoo/40256",
     "enlaces_hacoo/40261",
     "enlaces_hacoo/40262",
-    "enlaces_hacoo/40265"
+    "enlaces_hacoo/40265",
+    "enlaces_hacoo/40275"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -45561,7 +45586,16 @@
     "cnfansfranca/739503",
     "cnfansfranca/739504",
     "cnfansfranca/739505",
-    "cnfansfranca/739506"
+    "cnfansfranca/739506",
+    "cnfansfranca/739519",
+    "cnfansfranca/739520",
+    "cnfansfranca/739521",
+    "cnfansfranca/739522",
+    "cnfansfranca/739523",
+    "cnfansfranca/739524",
+    "cnfansfranca/739525",
+    "cnfansfranca/739526",
+    "cnfansfranca/739527"
    ],
    "tg:kakobuyfinds": [
     "kakobuyfinds/6935"
@@ -45577,7 +45611,9 @@
    ],
    "tg:zhenskiy_vybor_stil": [
     "zhenskiy_vybor_stil/332961",
-    "zhenskiy_vybor_stil/332965"
+    "zhenskiy_vybor_stil/332965",
+    "zhenskiy_vybor_stil/332969",
+    "zhenskiy_vybor_stil/332973"
    ],
    "tg:repreviews0": [
     "repreviews0/108954",
@@ -45594,7 +45630,12 @@
     "repreviews0/108965",
     "repreviews0/108966",
     "repreviews0/108967",
-    "repreviews0/108968"
+    "repreviews0/108968",
+    "repreviews0/108969",
+    "repreviews0/108970",
+    "repreviews0/108971",
+    "repreviews0/108972",
+    "repreviews0/108973"
    ]
   },
   "sent": [
@@ -45693,7 +45734,8 @@
    "tg:happycnfansabc",
    "tg:fashionrep",
    "tg:modernluxury1",
-   "yupoo:tianjin-no1"
+   "yupoo:tianjin-no1",
+   "tg:cnfansfranca"
   ]
  }
 }
