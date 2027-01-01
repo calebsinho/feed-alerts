@@ -989,6 +989,26 @@
    "usd": 13.18,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/haulvault/1486709",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Chica y Chico Bordado Brasil",
+   "link": "https://t.me/canfansoopbuy/7593",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.01,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1017,7 +1037,10 @@
   "txt:nike running quick dry t shirt and shorts|price8.6$": 1798794613.1918728,
   "txt:ralph lauren t shirt polo shirt hoodie hoodies hat sweatshirt sweathers pants shorts series|pricecny¥11814.75$": 1798795212.6391356,
   "txt:balenciaga slides louis vuitton birkenstock slides|pricecny¥15819.75$": 1798795212.6391356,
-  "txt:goyard travel bag lv wallet prada crossbody card holder|pricecny¥8811$": 1798795212.6391356
+  "txt:goyard travel bag lv wallet prada crossbody card holder|pricecny¥8811$": 1798795212.6391356,
+  "item:weidian:7515294179": 1798796412.2186346,
+  "txt:ralph lauren sweatshirt|price$15": 1798796412.2186346,
+  "txt:chica y chico bordado brasil|chicaychicobordadobrasilcamisetapar,bordadobrasil,cortaalgod": 1798796412.2186346
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -7430,7 +7453,7 @@
      "🔥🔥🔥HOT SALES PRODUCTS"
     ]
    ],
-   "cats_at": 1798708857.8887103,
+   "cats_at": 1798796430.241827,
    "seen": [
     "268730680",
     "268588418",
@@ -7844,7 +7867,7 @@
      "Discount(Won't Restock if sold out)"
     ]
    ],
-   "cats_at": 1798708857.8887103,
+   "cats_at": 1798796430.241827,
    "seen": [
     "250813194",
     "198289561",
@@ -10139,7 +10162,6 @@
     "261444131",
     "261304920",
     "261284047",
-    "260316935",
     "259732397",
     "259723735",
     "259712951",
@@ -10241,6 +10263,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "260316935",
     "267766283",
     "265091075",
     "267746881",
@@ -33917,7 +33940,7 @@
      "Promotion"
     ]
    ],
-   "cats_at": 1798709448.2074435,
+   "cats_at": 1798796430.241827,
    "seen": [
     "263036030",
     "9924396",
@@ -36376,6 +36399,21 @@
     "267566506",
     "267566507",
     "267566505",
+    "269015902",
+    "269015896",
+    "269015895",
+    "269015887",
+    "269015880",
+    "269015875",
+    "269015759",
+    "269015751",
+    "269015750",
+    "269015744",
+    "269015743",
+    "269015735",
+    "269015724",
+    "269015715",
+    "269015707",
     "268990944",
     "268990934",
     "268990927",
@@ -36384,6 +36422,9 @@
     "268990801",
     "268990519",
     "268990515",
+    "222145703",
+    "265635573",
+    "232217485",
     "268990510",
     "268990505",
     "268990500",
@@ -36399,9 +36440,6 @@
     "268979512",
     "268974187",
     "268974182",
-    "222145703",
-    "265635573",
-    "232217485",
     "268974181",
     "268974177",
     "268974172",
@@ -42844,7 +42882,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 23,
+ "yupoo_cursor": 223,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -43976,7 +44014,13 @@
     "ItaliaUniversal/535075",
     "ItaliaUniversal/535076",
     "ItaliaUniversal/535077",
-    "ItaliaUniversal/535078"
+    "ItaliaUniversal/535078",
+    "ItaliaUniversal/535079",
+    "ItaliaUniversal/535080",
+    "ItaliaUniversal/535081",
+    "ItaliaUniversal/535082",
+    "ItaliaUniversal/535083",
+    "ItaliaUniversal/535084"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113806",
@@ -44051,6 +44095,32 @@
    "yupoo:vx798134596": [
     "yupoo:vx798134596:256001316",
     "yupoo:vx798134596:269014673"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7590",
+    "canfansoopbuy/7591",
+    "canfansoopbuy/7592",
+    "canfansoopbuy/7593",
+    "canfansoopbuy/7594",
+    "canfansoopbuy/7595",
+    "canfansoopbuy/7596"
+   ],
+   "yupoo:tmf001": [
+    "yupoo:tmf001:269015707",
+    "yupoo:tmf001:269015715",
+    "yupoo:tmf001:269015724",
+    "yupoo:tmf001:269015735",
+    "yupoo:tmf001:269015743",
+    "yupoo:tmf001:269015744",
+    "yupoo:tmf001:269015750",
+    "yupoo:tmf001:269015751",
+    "yupoo:tmf001:269015759",
+    "yupoo:tmf001:269015875",
+    "yupoo:tmf001:269015880",
+    "yupoo:tmf001:269015887",
+    "yupoo:tmf001:269015895",
+    "yupoo:tmf001:269015896",
+    "yupoo:tmf001:269015902"
    ]
   },
   "sent": [
@@ -44083,7 +44153,8 @@
    "tg:cnfansfindsforyouu",
    "tg:pandaxhoobuy",
    "tg:usfans",
-   "tg:modernluxury1"
+   "tg:modernluxury1",
+   "tg:canfansoopbuy"
   ],
   "blocked": [
    "tg:dress_and_more",
