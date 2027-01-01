@@ -589,6 +589,16 @@
    "usd": 2.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415343",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -614,7 +624,9 @@
   "item:weidian:7891405035": 1798788638.9469266,
   "txt:repshub  repshub official store product pokmon pokemon trading card booster box offer price 5 usfans link kakobuy link oopbuy li|repshubofficialstoreproductpokmonpokemontradingcardboosterbo": 1798788638.9469266,
   "item:weidian:7845335253": 1798788638.9469266,
-  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1798788638.9469266
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1798788638.9469266,
+  "item:weidian:7282194305": 1798789213.3645217,
+  "txt:link  link goyard bag price 9 registrate 500 en cupones qc control |price$9": 1798789213.3645217
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -1514,6 +1526,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "269007571",
     "269007263",
     "268910166",
     "268910062",
@@ -1809,8 +1822,7 @@
     "263648910",
     "263648373",
     "263648133",
-    "268490125",
-    "263642181"
+    "268490125"
    ],
    "init": true,
    "cats_done": [
@@ -42424,7 +42436,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 225,
+ "yupoo_cursor": 173,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -43132,7 +43144,8 @@
     "hacoouk/222039",
     "hacoouk/222049",
     "hacoouk/222059",
-    "hacoouk/222069"
+    "hacoouk/222069",
+    "hacoouk/222079"
    ],
    "tg:findslovegobuyy97": [
     "findslovegobuyy97/45780",
@@ -43302,7 +43315,8 @@
     "yupoo:steven-1989:268636095"
    ],
    "yupoo:summer-original": [
-    "yupoo:summer-original:269007263"
+    "yupoo:summer-original:269007263",
+    "yupoo:summer-original:269007571"
    ],
    "tg:usfans_oopbuy_litbuy": [
     "USFANS_OOPBUY_LITBUY/172723",
