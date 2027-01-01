@@ -1149,6 +1149,36 @@
    "usd": 14.27,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Anillo Dior Chic",
+   "link": "https://t.me/DavidTheTester/2456",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 0.94,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Dior sweatshirt  (15%off)",
+   "link": "https://t.me/COSTPRICEBUY/172099",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.97,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Socks",
+   "link": "https://t.me/COSTPRICEBUY/172111",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1183,7 +1213,12 @@
   "item:weidian:7870318740": 1798798213.3879485,
   "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1798798213.3879485,
   "item:weidian:7920993049": 1798798816.060707,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798798816.060707
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798798816.060707,
+  "txt:anillo dior chic|anillodiorchicanillodior,dioranillo,joyeriadior,dior0.89€dio": 1798799416.4038422,
+  "item:weidian:7536858435": 1798799416.4038422,
+  "txt:dior sweatshirt 15 off|price18.97$": 1798799416.4038422,
+  "item:weidian:7287936424": 1798799416.4038422,
+  "txt:adidas socks|price6$": 1798799416.4038422
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -6280,7 +6315,7 @@
      "🔥Hot Sale"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "264958539",
     "204487963",
@@ -6426,7 +6461,7 @@
      "🎁Special Discount🎁（Limited stock）"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "254487266",
     "210301576",
@@ -6688,7 +6723,7 @@
      "🔥SALE🔥"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "222378681",
     "222378734",
@@ -6709,7 +6744,7 @@
      "Special factory discount."
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "267972322",
     "267972319",
@@ -7038,7 +7073,7 @@
      "【特价服饰专区】"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "261311259",
     "261310648",
@@ -7220,7 +7255,7 @@
      "👟 Versace Sneakers Versace Shoes Sale Yupoo No1 Hi"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "211869054",
     "211869027",
@@ -8052,7 +8087,7 @@
      "Clearance Sale"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "233566421",
     "190026339",
@@ -8163,7 +8198,7 @@
      "Discounted products no refund / no exchange"
     ]
    ],
-   "cats_at": 1798711846.2283118,
+   "cats_at": 1798799432.6000657,
    "seen": [
     "200120158",
     "200637986",
@@ -27774,6 +27809,8 @@
     "258384792",
     "258235937",
     "258235841",
+    "269019019",
+    "269018922",
     "268865657",
     "268734548",
     "268734517",
@@ -43045,7 +43082,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 24,
+ "yupoo_cursor": 188,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44120,7 +44157,13 @@
     "COSTPRICEBUY/172070",
     "COSTPRICEBUY/172074",
     "COSTPRICEBUY/172078",
-    "COSTPRICEBUY/172082"
+    "COSTPRICEBUY/172082",
+    "COSTPRICEBUY/172093",
+    "COSTPRICEBUY/172096",
+    "COSTPRICEBUY/172099",
+    "COSTPRICEBUY/172103",
+    "COSTPRICEBUY/172106",
+    "COSTPRICEBUY/172111"
    ],
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/40174",
@@ -44229,7 +44272,11 @@
    "tg:davidthetester": [
     "DavidTheTester/2453",
     "DavidTheTester/2454",
-    "DavidTheTester/2455"
+    "DavidTheTester/2455",
+    "DavidTheTester/2456",
+    "DavidTheTester/2457",
+    "DavidTheTester/2458",
+    "DavidTheTester/2459"
    ],
    "tg:italiauniversal": [
     "ItaliaUniversal/535059",
@@ -44409,7 +44456,10 @@
     "PandaBuy_buy_finds_italia/1316942",
     "PandaBuy_buy_finds_italia/1316943",
     "PandaBuy_buy_finds_italia/1316944",
-    "PandaBuy_buy_finds_italia/1316945"
+    "PandaBuy_buy_finds_italia/1316945",
+    "PandaBuy_buy_finds_italia/1316956",
+    "PandaBuy_buy_finds_italia/1316964",
+    "PandaBuy_buy_finds_italia/1316965"
    ],
    "tg:hoobuy_buy_top_finds": [
     "HOOBUY_BUY_TOP_FINDS/1303915",
@@ -44430,7 +44480,13 @@
     "HOOBUY_BUY_TOP_FINDS/1303980",
     "HOOBUY_BUY_TOP_FINDS/1303983",
     "HOOBUY_BUY_TOP_FINDS/1303989",
-    "HOOBUY_BUY_TOP_FINDS/1303994"
+    "HOOBUY_BUY_TOP_FINDS/1303994",
+    "HOOBUY_BUY_TOP_FINDS/1304003",
+    "HOOBUY_BUY_TOP_FINDS/1304012",
+    "HOOBUY_BUY_TOP_FINDS/1304016",
+    "HOOBUY_BUY_TOP_FINDS/1304017",
+    "HOOBUY_BUY_TOP_FINDS/1304025",
+    "HOOBUY_BUY_TOP_FINDS/1304029"
    ],
    "tg:hacoofam": [
     "hacoofam/3932",
@@ -44450,6 +44506,15 @@
     "yupoo:repbox:269017945",
     "yupoo:repbox:269017947",
     "yupoo:repbox:269017951"
+   ],
+   "tg:compartiendolinkshacoo": [
+    "compartiendolinkshacoo/34683",
+    "compartiendolinkshacoo/34684",
+    "compartiendolinkshacoo/34685"
+   ],
+   "yupoo:liulang666": [
+    "yupoo:liulang666:269018922",
+    "yupoo:liulang666:269019019"
    ]
   },
   "sent": [
@@ -44485,7 +44550,9 @@
    "tg:modernluxury1",
    "tg:canfansoopbuy",
    "tg:hipobuyfindsesp",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "tg:davidthetester",
+   "tg:costpricebuy"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -44515,7 +44582,8 @@
    "tg:oopbuysheets",
    "tg:agtfind",
    "tg:italiauniversal",
-   "yupoo:tmf001"
+   "yupoo:tmf001",
+   "tg:pandabuy_buy_finds_italia"
   ]
  }
 }
