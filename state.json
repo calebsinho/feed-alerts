@@ -2229,15 +2229,32 @@
    "usd": 12.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LV knitted hat",
+   "link": "https://t.me/zhenskiy_vybor_stil/333033",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "DArticle：LV Louis Vuitton Dior Burberry Celine Hoodies sweater",
+   "link": "https://t.me/daubarfinds/196105",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.44,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1798813821.7995386,
-  "item:weidian:7283068530": 1798814413.234488,
-  "txt:articolo|price$9.70": 1798814413.234488,
   "item:weidian:7926535570": 1798815639.4078276,
   "txt:prada casual crew neck sweatshirt|price$15": 1798815639.4078276,
   "item:weidian:7807181496": 1798816214.1981242,
@@ -2290,7 +2307,11 @@
   "item:weidian:7922503630": 1798817161.1006596,
   "txt:louis vuitton lv stussy amiri chrome hearts off white x ac milan bape x neighborhood varsity jacket letterman baseball jacket wool body genuine leathe|price$16.65": 1798817161.1006596,
   "item:weidian:7771511451": 1798817417.6165452,
-  "txt:airpods with apple logo|price12usd": 1798817417.6165452
+  "txt:airpods with apple logo|price12usd": 1798817417.6165452,
+  "item:weidian:7771519309": 1798818014.91444,
+  "txt:lv knitted hat|price9usd": 1798818014.91444,
+  "item:weidian:7897797453": 1798818014.91444,
+  "txt:darticle lv louis vuitton dior burberry celine hoodies sweater|price8.93€": 1798818014.91444
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44175,7 +44196,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 150,
+ "yupoo_cursor": 111,
  "tandas": {
   "acne studios cardigan hoodie sweatshirt long sleeves t-shirt scarf (40 style )": [
    {
@@ -45581,7 +45602,8 @@
     "hipobuyfindsesp/113872",
     "hipobuyfindsesp/113876",
     "hipobuyfindsesp/113880",
-    "hipobuyfindsesp/113881"
+    "hipobuyfindsesp/113881",
+    "hipobuyfindsesp/113882"
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/140514",
@@ -45608,7 +45630,8 @@
     "daubuyfinds/140607",
     "daubuyfinds/140611",
     "daubuyfinds/140615",
-    "daubuyfinds/140616"
+    "daubuyfinds/140616",
+    "daubuyfinds/140617"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/87044",
@@ -46092,7 +46115,9 @@
     "zhenskiy_vybor_stil/333020",
     "zhenskiy_vybor_stil/333023",
     "zhenskiy_vybor_stil/333027",
-    "zhenskiy_vybor_stil/333030"
+    "zhenskiy_vybor_stil/333030",
+    "zhenskiy_vybor_stil/333033",
+    "zhenskiy_vybor_stil/333037"
    ],
    "tg:repreviews0": [
     "repreviews0/108954",
@@ -46152,7 +46177,8 @@
     "daubarfinds/196085",
     "daubarfinds/196088",
     "daubarfinds/196091",
-    "daubarfinds/196095"
+    "daubarfinds/196095",
+    "daubarfinds/196105"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46332,7 +46358,9 @@
    "tg:cnfansfranca",
    "tg:cssbuyfinds",
    "tg:smilingggg_face",
-   "tg:onlyreeps"
+   "tg:onlyreeps",
+   "tg:daubuyfinds",
+   "tg:hipobuyfindsesp"
   ]
  }
 }
