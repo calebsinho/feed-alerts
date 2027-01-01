@@ -995,14 +995,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7865902052": 1798792216.7647529,
-  "txt:ck calvin klein burberry briefs underwear three pack|price8.15$": 1798792216.7647529,
-  "item:weidian:7834349847": 1798792216.7647529,
-  "txt:lv gucci burberry loewe amiri moncler gd gallery dept acne studios margiela cp sup supreme prada balenciaga celine tee tshirt|price8.2$": 1798792216.7647529,
-  "item:weidian:7840618991": 1798792216.7647529,
-  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798792216.7647529,
-  "item:weidian:7848841309": 1798792216.7647529,
-  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798792216.7647529,
   "item:weidian:7759318308": 1798792812.7153447,
   "txt:groupe de discussion|groupedediscussionnikemind001002balenciagaburberryyeezyslipp": 1798792812.7153447,
   "item:weidian:7290064110": 1798792812.7153447,
@@ -42852,18 +42844,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 62,
- "tandas": {
-  "air jordan": [
-   {
-    "start": 1798794019.7113283,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 23,
+ "tandas": {},
  "flood": {
   "day": "2027-01-01",
   "src": {
@@ -43878,7 +43860,8 @@
     "enlaces_hacoo/40183",
     "enlaces_hacoo/40193",
     "enlaces_hacoo/40203",
-    "enlaces_hacoo/40213"
+    "enlaces_hacoo/40213",
+    "enlaces_hacoo/40222"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -43996,10 +43979,12 @@
     "ItaliaUniversal/535078"
    ],
    "tg:hipobuyfindsesp": [
-    "hipobuyfindsesp/113806"
+    "hipobuyfindsesp/113806",
+    "hipobuyfindsesp/113807"
    ],
    "tg:daubuyfinds": [
-    "daubuyfinds/140514"
+    "daubuyfinds/140514",
+    "daubuyfinds/140520"
    ],
    "tg:cnfansfindsforyouu": [
     "CnFansFindsForYouu/87044",
