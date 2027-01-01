@@ -2849,6 +2849,16 @@
    "usd": 8.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chic Pulsera Titanio Acero",
+   "link": "https://t.me/canfansoopbuy/7601",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.91,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2862,7 +2872,8 @@
   "item:weidian:7948701187": 1798840057.2153854,
   "txt:link  link hermes slides price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854,
   "item:weidian:7948764683": 1798840057.2153854,
-  "txt:link  link marty supreme jacket price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854
+  "txt:link  link marty supreme jacket price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854,
+  "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,titanioacero,corteizpu": 1798843212.6209586
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44864,7 +44875,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 190,
+ "yupoo_cursor": 151,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
