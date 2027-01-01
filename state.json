@@ -2849,6 +2849,16 @@
    "usd": 8.98,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "HAT",
+   "link": "https://t.me/hoobuyofficial/249769",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2856,7 +2866,9 @@
  "paused": false,
  "recent": {
   "txt:universal top find|price11.28$": 1798759828.8739758,
-  "txt:chic camiseta stone island|chiccamisetastoneislandcamisetapar,stoneislandtee,camisetaco": 1798762213.6131508
+  "txt:chic camiseta stone island|chiccamisetastoneislandcamisetapar,stoneislandtee,camisetaco": 1798762213.6131508,
+  "item:weidian:7870505545": 1798762829.865868,
+  "txt:hat  article hat price 8 litbuy link kakobuy link hipobuy link lovegobuy link usfans link oopbuy link acbuy link fishgoo lin|price8$": 1798762829.865868
  },
  "last_summary": "2026-12-30",
  "yupoo": {
@@ -44605,7 +44617,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 11,
+ "yupoo_cursor": 112,
  "tandas": {},
  "flood": {
   "day": "2026-12-31",
@@ -47005,7 +47017,12 @@
     "hoobuyofficial/249695",
     "hoobuyofficial/249703",
     "hoobuyofficial/249708",
-    "hoobuyofficial/249709"
+    "hoobuyofficial/249709",
+    "hoobuyofficial/249769",
+    "hoobuyofficial/249773",
+    "hoobuyofficial/249776",
+    "hoobuyofficial/249779",
+    "hoobuyofficial/249783"
    ],
    "tg:hypeallie": [
     "hypeallie/782024",
@@ -47343,7 +47360,8 @@
    "yupoo:tmf001",
    "tg:goatfindss",
    "tg:cnfansuniversal",
-   "tg:hacoolinkfinds"
+   "tg:hacoolinkfinds",
+   "tg:hoobuyofficial"
   ],
   "blocked": [
    "tg:lovegobuyf",
