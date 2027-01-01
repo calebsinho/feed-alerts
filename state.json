@@ -1819,6 +1819,16 @@
    "usd": 6.11,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Play Hoodie",
+   "link": "https://t.me/ModernLuxury1/348048",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 14.53,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -1851,7 +1861,8 @@
   "txt:amiri amiri gucci hermes lv louis vuitton arcteryx levi s lacoste arman sup supreme belt cssbuy kakobuy 8 high version top ver|amiriguccihermeslvlouisvuittonarcteryxlevislacostearmansupsu": 1798809615.5202484,
   "txt:apple airpods pro2 15|appleairpodspro215€articulomuyrecomendadofotosrealizadasporm": 1798809615.5202484,
   "item:weidian:7854029100": 1798809615.5202484,
-  "txt:rayban x meta glasses rayban sunglasses smart multifunctional glasses|price$6.11": 1798809615.5202484
+  "txt:rayban x meta glasses rayban sunglasses smart multifunctional glasses|price$6.11": 1798809615.5202484,
+  "txt:play hoodie|pricecny¥96.9813.47$": 1798810218.9504204
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -19368,6 +19379,7 @@
     "232718501",
     "232718625",
     "232718618",
+    "269024469",
     "233285512",
     "269023574",
     "232782038",
@@ -19438,7 +19450,6 @@
     "232776302",
     "232776320",
     "232776149",
-    "232776115",
     "232774196",
     "232773937",
     "232773965",
@@ -19450,6 +19461,7 @@
     "232774172",
     "232774142",
     "232773927",
+    "232776115",
     "232783860",
     "232783826",
     "232783761"
@@ -43720,7 +43732,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 80,
+ "yupoo_cursor": 41,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44885,7 +44897,8 @@
     "enlaces_hacoo/40240",
     "enlaces_hacoo/40246",
     "enlaces_hacoo/40256",
-    "enlaces_hacoo/40261"
+    "enlaces_hacoo/40261",
+    "enlaces_hacoo/40262"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -45145,7 +45158,18 @@
     "ModernLuxury1/348015",
     "ModernLuxury1/348016",
     "ModernLuxury1/348020",
-    "ModernLuxury1/348021"
+    "ModernLuxury1/348021",
+    "ModernLuxury1/348048",
+    "ModernLuxury1/348049",
+    "ModernLuxury1/348050",
+    "ModernLuxury1/348051",
+    "ModernLuxury1/348052",
+    "ModernLuxury1/348053",
+    "ModernLuxury1/348054",
+    "ModernLuxury1/348055",
+    "ModernLuxury1/348056",
+    "ModernLuxury1/348057",
+    "ModernLuxury1/348058"
    ],
    "tg:pelefinds": [
     "pelefinds/5126",
@@ -45494,7 +45518,8 @@
     "kakobuyfinds/6935"
    ],
    "yupoo:dragonreps": [
-    "yupoo:dragonreps:269023574"
+    "yupoo:dragonreps:269023574",
+    "yupoo:dragonreps:269024469"
    ]
   },
   "sent": [
@@ -45590,7 +45615,8 @@
    "tg:hacooi",
    "tg:costpricebuy",
    "tg:happycnfansabc",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:modernluxury1"
   ]
  }
 }
