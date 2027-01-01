@@ -909,6 +909,56 @@
    "usd": 7.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "IPhone Phonecase",
+   "link": "https://t.me/CnFansFindsForYouu/87046",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.23,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Syna World Tracksuit",
+   "link": "https://t.me/CnFansFindsForYouu/87048",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 11.67,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/265512",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LV Louis Vuitton Goyard Burberry Lacoste Prada Diese Dior Gucci Shoulder Backpack Crossbody messenger waist Voyage Toiletry Envelope 3-Piece Set bags",
+   "link": "https://t.me/usfans/135271",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.28,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Running Quick-Dry T-Shirt and Shorts",
+   "link": "https://t.me/usfans/135284",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.6,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -976,7 +1026,13 @@
   "item:weidian:7879120094": 1798794019.7113283,
   "txt:rimowa phone case goyard coach stone island phone case|price2$": 1798794019.7113283,
   "item:weidian:7831705232": 1798794019.7113283,
-  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798794019.7113283
+  "txt:nike af1 air force 1 shoes sneakers|price7$": 1798794019.7113283,
+  "txt:iphone phonecase|precio4€": 1798794613.1918728,
+  "txt:syna world tracksuit|precio11.04€": 1798794613.1918728,
+  "item:weidian:7872924559": 1798794613.1918728,
+  "txt:best spread sheet|price12$": 1798794613.1918728,
+  "txt:lv louis vuitton goyard burberry lacoste prada diese dior gucci shoulder backpack crossbody messenger waist voyage toiletry envelope 3 piece set bags|price$10.28": 1798794613.1918728,
+  "txt:nike running quick dry t shirt and shorts|price8.6$": 1798794613.1918728
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -42797,17 +42853,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 209,
+ "yupoo_cursor": 119,
  "tandas": {
-  "apple airpods": [
-   {
-    "start": 1798792812.7153447,
-    "first": "3",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ],
   "air jordan": [
    {
     "start": 1798794019.7113283,
@@ -43620,7 +43667,12 @@
     "w2cFinds/945598",
     "w2cFinds/945602",
     "w2cFinds/945606",
-    "w2cFinds/945610"
+    "w2cFinds/945610",
+    "w2cFinds/945711",
+    "w2cFinds/945715",
+    "w2cFinds/945719",
+    "w2cFinds/945723",
+    "w2cFinds/945727"
    ],
    "tg:agtfind": [
     "agtfind/1009047",
@@ -43646,7 +43698,9 @@
     "agtfind/1009067",
     "agtfind/1009068",
     "agtfind/1009069",
-    "agtfind/1009070"
+    "agtfind/1009070",
+    "agtfind/1009127",
+    "agtfind/1009128"
    ],
    "tg:globalfind": [
     "globalfind/620941",
@@ -43661,7 +43715,15 @@
     "globalfind/620960",
     "globalfind/620961",
     "globalfind/620962",
-    "globalfind/620963"
+    "globalfind/620963",
+    "globalfind/621024",
+    "globalfind/621027",
+    "globalfind/621029",
+    "globalfind/621034",
+    "globalfind/621038",
+    "globalfind/621039",
+    "globalfind/621043",
+    "globalfind/621044"
    ],
    "tg:hoobuyfindsw": [
     "hoobuyfindsw/820810",
@@ -43929,6 +43991,41 @@
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/140514"
+   ],
+   "tg:cnfansfindsforyouu": [
+    "CnFansFindsForYouu/87044",
+    "CnFansFindsForYouu/87045",
+    "CnFansFindsForYouu/87046",
+    "CnFansFindsForYouu/87047",
+    "CnFansFindsForYouu/87048",
+    "CnFansFindsForYouu/87049",
+    "CnFansFindsForYouu/87050",
+    "CnFansFindsForYouu/87051",
+    "CnFansFindsForYouu/87052",
+    "CnFansFindsForYouu/87053"
+   ],
+   "tg:pandaxhoobuy": [
+    "pandaxhoobuy/265507",
+    "pandaxhoobuy/265512",
+    "pandaxhoobuy/265513",
+    "pandaxhoobuy/265518",
+    "pandaxhoobuy/265522",
+    "pandaxhoobuy/265525",
+    "pandaxhoobuy/265526",
+    "pandaxhoobuy/265527"
+   ],
+   "tg:usfans": [
+    "usfans/135268",
+    "usfans/135271",
+    "usfans/135272",
+    "usfans/135275",
+    "usfans/135278",
+    "usfans/135281",
+    "usfans/135284",
+    "usfans/135285",
+    "usfans/135286",
+    "usfans/135287",
+    "usfans/135288"
    ]
   },
   "sent": [
@@ -43957,7 +44054,10 @@
    "tg:cssbuyfinds",
    "tg:universalfind",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:cnfansfindsforyouu",
+   "tg:pandaxhoobuy",
+   "tg:usfans"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -43984,7 +44084,8 @@
    "tg:oopbuy",
    "tg:hoobuy",
    "yupoo:vipno1",
-   "tg:oopbuysheets"
+   "tg:oopbuysheets",
+   "tg:agtfind"
   ]
  }
 }
