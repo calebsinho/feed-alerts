@@ -2469,53 +2469,28 @@
    "usd": 8.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "UNIVERSAL TOP FIND",
+   "link": "https://t.me/cnfanssfind/402586",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.75,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7926208620": 1798821031.6230261,
-  "txt:zalerxfinds|price8.36€": 1798821031.6230261,
-  "item:weidian:7926162706": 1798821031.6230261,
-  "txt:zalerxfinds|price6.34€": 1798821031.6230261,
-  "item:weidian:7926264424": 1798821031.6230261,
-  "txt:zalerxfinds|price7.86€": 1798821031.6230261,
-  "item:weidian:7926204522": 1798821031.6230261,
-  "txt:zalerxfinds|price6.97€": 1798821031.6230261,
-  "item:weidian:7923206437": 1798821031.6230261,
-  "txt:zalerxfinds|price8.47€": 1798821031.6230261,
-  "item:weidian:7926192666": 1798821031.6230261,
-  "txt:zalerxfinds|price6.58€": 1798821031.6230261,
-  "item:weidian:7923116637": 1798821031.6230261,
-  "txt:zalerxfinds|price4.70€": 1798821031.6230261,
-  "item:weidian:7926210546": 1798821031.6230261,
-  "txt:zalerxfinds|price6.72€": 1798821031.6230261,
-  "item:weidian:7923094703": 1798821031.6230261,
-  "txt:zalerxfinds|price5.53€": 1798821031.6230261,
-  "item:weidian:7926272754": 1798821031.6230261,
-  "txt:zalerxfinds|price9.85€": 1798821031.6230261,
-  "item:weidian:7923172797": 1798821031.6230261,
-  "txt:zalerxfinds|price8.11€": 1798821031.6230261,
-  "item:weidian:7926187006": 1798821031.6230261,
-  "txt:zalerxfinds|price14.73€": 1798821031.6230261,
-  "item:weidian:7923063581": 1798821031.6230261,
-  "txt:zalerxfinds|price15.94€": 1798821031.6230261,
-  "item:weidian:7926264762": 1798821031.6230261,
-  "txt:zalerxfinds|price14.95€": 1798821031.6230261,
-  "item:weidian:7926238618": 1798821031.6230261,
-  "txt:zalerxfinds|price1.32€": 1798821031.6230261,
-  "item:weidian:7851849711": 1798821612.9852486,
-  "txt:repshub  repshub official store product af1 nike air force 1 shoes offer price 8 usfans link kakobuy link oopbuy link any troubl|repshubofficialstoreproductaf1nikeairforce1shoesofferprice8$": 1798821612.9852486,
-  "item:weidian:7894303530": 1798821612.9852486,
-  "txt:repshub  repshub official store product burberry down jacket offer price 20 usfans link kakobuy link oopbuy link any trouble fol|repshubofficialstoreproductburberrydownjacketofferprice20$us": 1798821612.9852486,
-  "item:weidian:7891439617": 1798821612.9852486,
-  "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1798821612.9852486,
   "item:weidian:7952181650": 1798822821.8222618,
   "txt:darticle stone island rl dior corteiz moncler maison margiela lv sweaters knitwear burberry|price14.46€": 1798822821.8222618,
   "txt:universal top find|price16.94$": 1798822821.8222618,
   "item:weidian:7549208611": 1798824013.2584827,
-  "txt:tnf beanie|price8$": 1798824013.2584827
+  "txt:tnf beanie|price8$": 1798824013.2584827,
+  "txt:universal top find|price15.75$": 1798825215.3039248
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44404,7 +44379,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 211,
+ "yupoo_cursor": 172,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46415,7 +46390,8 @@
     "daubarfinds/196124",
     "daubarfinds/196125",
     "daubarfinds/196126",
-    "daubarfinds/196135"
+    "daubarfinds/196135",
+    "daubarfinds/196141"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46453,7 +46429,8 @@
     "cnfanssfind/402582",
     "cnfanssfind/402583",
     "cnfanssfind/402584",
-    "cnfanssfind/402585"
+    "cnfanssfind/402585",
+    "cnfanssfind/402586"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57658",
@@ -46584,6 +46561,13 @@
     "hacoo_findss/10831",
     "hacoo_findss/10832",
     "hacoo_findss/10833"
+   ],
+   "tg:cnfansuniversal": [
+    "cnfansuniversal/752929",
+    "cnfansuniversal/752933",
+    "cnfansuniversal/752937",
+    "cnfansuniversal/752941",
+    "cnfansuniversal/752945"
    ]
   },
   "sent": [
