@@ -2809,14 +2809,61 @@
    "usd": 9.46,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415393",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415398",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415403",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415406",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:chaqueta de lana carhartt|chaquetadelanacarharttcarharttgorro,gorroinvierno,miyukideli": 1798836015.5607553,
-  "txt:chico camiseta cp company|chicocamisetacpcompanycamisetanino,cpcompany,camisetacp,cpni": 1798836616.174068
+  "txt:chico camiseta cp company|chicocamisetacpcompanycamisetanino,cpcompany,camisetacp,cpni": 1798836616.174068,
+  "item:weidian:7946855905": 1798840057.2153854,
+  "txt:link  link nike x stussy adidas jersey maillots de football t shirt price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854,
+  "item:weidian:7812556786": 1798840057.2153854,
+  "txt:link  link gallery dept t shirt price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854,
+  "item:weidian:7948701187": 1798840057.2153854,
+  "txt:link  link hermes slides price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854,
+  "item:weidian:7948764683": 1798840057.2153854,
+  "txt:link  link marty supreme jacket price 8 registrate 500 en cupones qc control |price8$": 1798840057.2153854
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -14770,6 +14817,29 @@
     "211687135",
     "211687382",
     "221713459",
+    "269041293",
+    "269041291",
+    "269041288",
+    "269041286",
+    "269041283",
+    "269041282",
+    "269041281",
+    "269041278",
+    "269041276",
+    "269041273",
+    "269041271",
+    "269041266",
+    "269041262",
+    "269041259",
+    "269041255",
+    "269041253",
+    "269041252",
+    "269041249",
+    "269041248",
+    "269041246",
+    "269041243",
+    "269041240",
+    "269041237",
     "267295949",
     "267295912",
     "267295898",
@@ -44755,7 +44825,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 25,
+ "yupoo_cursor": 123,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -45442,7 +45512,13 @@
     "goatfindss/415337",
     "goatfindss/415339",
     "goatfindss/415340",
-    "goatfindss/415343"
+    "goatfindss/415343",
+    "goatfindss/415389",
+    "goatfindss/415393",
+    "goatfindss/415398",
+    "goatfindss/415403",
+    "goatfindss/415406",
+    "goatfindss/415410"
    ],
    "tg:hoobuyofficial": [
     "hoobuyofficial/249801",
@@ -47072,6 +47148,24 @@
     "mensinspo/10204",
     "mensinspo/10205",
     "mensinspo/10206"
+   ],
+   "yupoo:artisanfootball": [
+    "yupoo:artisanfootball:269041237",
+    "yupoo:artisanfootball:269041240",
+    "yupoo:artisanfootball:269041243",
+    "yupoo:artisanfootball:269041246",
+    "yupoo:artisanfootball:269041248",
+    "yupoo:artisanfootball:269041249",
+    "yupoo:artisanfootball:269041252",
+    "yupoo:artisanfootball:269041253",
+    "yupoo:artisanfootball:269041255",
+    "yupoo:artisanfootball:269041259",
+    "yupoo:artisanfootball:269041262",
+    "yupoo:artisanfootball:269041266",
+    "yupoo:artisanfootball:269041271",
+    "yupoo:artisanfootball:269041273",
+    "yupoo:artisanfootball:269041276",
+    "yupoo:artisanfootball:269041278"
    ]
   },
   "sent": [
@@ -47191,7 +47285,8 @@
    "tg:cnfans_official_channel",
    "tg:compartiendolinkshacoo",
    "tg:cnfanssfind",
-   "tg:daubarfinds"
+   "tg:daubarfinds",
+   "yupoo:artisanfootball"
   ]
  }
 }
