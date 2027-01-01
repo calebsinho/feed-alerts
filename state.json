@@ -2459,13 +2459,22 @@
    "usd": 16.94,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "TNF Beanie",
+   "link": "https://t.me/hoobuyfindsw/820830",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:apple airpods pro2 15|appleairpodspro215€articulomuyrecomendadofotosrealizadasporm": 1798820412.1999862,
   "item:weidian:7926208620": 1798821031.6230261,
   "txt:zalerxfinds|price8.36€": 1798821031.6230261,
   "item:weidian:7926162706": 1798821031.6230261,
@@ -2504,7 +2513,9 @@
   "txt:repshub  repshub official store product ralph lauren stone island corteiz ami stussy louis vuitton burberry dior cb sweater offe|repshubofficialstoreproductralphlaurenstoneislandcorteizamis": 1798821612.9852486,
   "item:weidian:7952181650": 1798822821.8222618,
   "txt:darticle stone island rl dior corteiz moncler maison margiela lv sweaters knitwear burberry|price14.46€": 1798822821.8222618,
-  "txt:universal top find|price16.94$": 1798822821.8222618
+  "txt:universal top find|price16.94$": 1798822821.8222618,
+  "item:weidian:7549208611": 1798824013.2584827,
+  "txt:tnf beanie|price8$": 1798824013.2584827
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44393,7 +44404,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 76,
+ "yupoo_cursor": 37,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -45341,7 +45352,12 @@
     "hoobuyfindsw/820826",
     "hoobuyfindsw/820827",
     "hoobuyfindsw/820828",
-    "hoobuyfindsw/820829"
+    "hoobuyfindsw/820829",
+    "hoobuyfindsw/820830",
+    "hoobuyfindsw/820833",
+    "hoobuyfindsw/820836",
+    "hoobuyfindsw/820839",
+    "hoobuyfindsw/820843"
    ],
    "tg:cnfansssfinds": [
     "cnfansssfinds/105516",
@@ -45490,7 +45506,8 @@
     "hypeallie/782068",
     "hypeallie/782074",
     "hypeallie/782076",
-    "hypeallie/782085"
+    "hypeallie/782085",
+    "hypeallie/782095"
    ],
    "yupoo:xiaozichen": [
     "yupoo:xiaozichen:269008472",
@@ -46391,7 +46408,8 @@
     "daubarfinds/196123",
     "daubarfinds/196124",
     "daubarfinds/196125",
-    "daubarfinds/196126"
+    "daubarfinds/196126",
+    "daubarfinds/196135"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46535,7 +46553,27 @@
    "tg:hacoo_findss": [
     "hacoo_findss/10808",
     "hacoo_findss/10809",
-    "hacoo_findss/10810"
+    "hacoo_findss/10810",
+    "hacoo_findss/10811",
+    "hacoo_findss/10812",
+    "hacoo_findss/10813",
+    "hacoo_findss/10814",
+    "hacoo_findss/10815",
+    "hacoo_findss/10816",
+    "hacoo_findss/10817",
+    "hacoo_findss/10818",
+    "hacoo_findss/10819",
+    "hacoo_findss/10820",
+    "hacoo_findss/10821",
+    "hacoo_findss/10822",
+    "hacoo_findss/10823",
+    "hacoo_findss/10824",
+    "hacoo_findss/10825",
+    "hacoo_findss/10826",
+    "hacoo_findss/10827",
+    "hacoo_findss/10828",
+    "hacoo_findss/10829",
+    "hacoo_findss/10830"
    ]
   },
   "sent": [
