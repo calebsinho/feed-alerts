@@ -469,6 +469,26 @@
    "usd": 15.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Dior Sauvage Eau de Parfum for Men - Intense Fragrance",
+   "link": "https://t.me/oopbuysheets/359279",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 22.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Stone Island Prada Moncler Acne Corteiz Forget Raven C.P. Company Nike Hellstar Dior Chrome Hearts BAPE Burberry Ralph Lauren Hoodie",
+   "link": "https://t.me/lovegobuyf/560251",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 14.27,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -490,7 +510,11 @@
   "item:weidian:7834161928": 1798782012.8540366,
   "txt:gucci t shirt|price$13.42": 1798782012.8540366,
   "item:weidian:7515294179": 1798782012.8540366,
-  "txt:ralph lauren sweatshirt|price$15": 1798782012.8540366
+  "txt:ralph lauren sweatshirt|price$15": 1798782012.8540366,
+  "item:weidian:7625156504": 1798785037.01698,
+  "txt:dior sauvage eau de parfum for men intense fragrance|price22$": 1798785037.01698,
+  "item:weidian:7920993049": 1798785037.01698,
+  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798785037.01698
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -3709,7 +3733,7 @@
      "DISCOUNT ITEM"
     ]
    ],
-   "cats_at": 1798698041.0617087,
+   "cats_at": 1798785050.9568093,
    "seen": [
     "106664454",
     "219911357",
@@ -42298,7 +42322,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 59,
+ "yupoo_cursor": 20,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -42519,7 +42543,8 @@
     "oopbuysheets/359262",
     "oopbuysheets/359264",
     "oopbuysheets/359269",
-    "oopbuysheets/359274"
+    "oopbuysheets/359274",
+    "oopbuysheets/359279"
    ],
    "tg:yupoochinabuy": [
     "yupoochinabuy/898476",
@@ -43030,6 +43055,28 @@
     "yupoo:vipno1:269002707",
     "yupoo:vipno1:269002729",
     "yupoo:vipno1:269002880"
+   ],
+   "tg:lovegobuyf": [
+    "lovegobuyf/560247",
+    "lovegobuyf/560248",
+    "lovegobuyf/560249",
+    "lovegobuyf/560250",
+    "lovegobuyf/560251",
+    "lovegobuyf/560252",
+    "lovegobuyf/560253",
+    "lovegobuyf/560254",
+    "lovegobuyf/560255",
+    "lovegobuyf/560256",
+    "lovegobuyf/560257",
+    "lovegobuyf/560258",
+    "lovegobuyf/560259",
+    "lovegobuyf/560260",
+    "lovegobuyf/560261",
+    "lovegobuyf/560262",
+    "lovegobuyf/560263",
+    "lovegobuyf/560264",
+    "lovegobuyf/560265",
+    "lovegobuyf/560266"
    ]
   },
   "sent": [
@@ -43048,7 +43095,9 @@
    "tg:cnfansuniversal",
    "tg:cnfansbuyvip",
    "tg:italiauniversal",
-   "tg:haulvault"
+   "tg:haulvault",
+   "tg:oopbuysheets",
+   "tg:lovegobuyf"
   ],
   "blocked": [
    "tg:dress_and_more",
