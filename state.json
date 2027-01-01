@@ -2799,6 +2799,16 @@
    "usd": 4.78,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chico Camiseta CP Company",
+   "link": "https://t.me/hacoofam/3943",
+   "trust": 40,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.46,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2809,7 +2819,8 @@
   "txt:chaqueta de peluche gucci|chaquetadepelucheguccigorradepeluche,gorradeinvierno,gorraor": 1798833620.2250948,
   "item:weidian:7549208611": 1798835417.7524137,
   "txt:tnf beanie|price8$": 1798835417.7524137,
-  "txt:chaqueta de lana carhartt|chaquetadelanacarharttcarharttgorro,gorroinvierno,miyukideli": 1798836015.5607553
+  "txt:chaqueta de lana carhartt|chaquetadelanacarharttcarharttgorro,gorroinvierno,miyukideli": 1798836015.5607553,
+  "txt:chico camiseta cp company|chicocamisetacpcompanycamisetanino,cpcompany,camisetacp,cpni": 1798836616.174068
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44748,7 +44759,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 225,
+ "yupoo_cursor": 186,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46436,7 +46447,13 @@
     "hacoofam/3935",
     "hacoofam/3936",
     "hacoofam/3937",
-    "hacoofam/3938"
+    "hacoofam/3938",
+    "hacoofam/3939",
+    "hacoofam/3940",
+    "hacoofam/3941",
+    "hacoofam/3942",
+    "hacoofam/3943",
+    "hacoofam/3944"
    ],
    "yupoo:repbox": [
     "yupoo:repbox:269017915",
