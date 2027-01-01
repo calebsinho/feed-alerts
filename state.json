@@ -2815,8 +2815,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7549208611": 1798835417.7524137,
-  "txt:tnf beanie|price8$": 1798835417.7524137,
   "txt:chaqueta de lana carhartt|chaquetadelanacarharttcarharttgorro,gorroinvierno,miyukideli": 1798836015.5607553,
   "txt:chico camiseta cp company|chicocamisetacpcompanycamisetanino,cpcompany,camisetacp,cpni": 1798836616.174068
  },
@@ -4675,19 +4673,21 @@
     "222157668",
     "209488492",
     "267603180",
-    "175879054",
-    "149496432",
     "149497181",
     "149497561",
+    "149496432",
+    "132331314",
     "149497184",
     "149497177",
-    "132325583",
-    "132628806",
+    "135254889",
+    "145591041",
     "132325561",
-    "132331314",
     "154352152",
     "141020472",
     "184379592",
+    "155818344",
+    "155818339",
+    "155819167",
     "155818352",
     "155725530",
     "155819176",
@@ -4695,8 +4695,6 @@
     "155723661",
     "155818326",
     "155723646",
-    "155725539",
-    "138849921",
     "186648315",
     "186941745",
     "186950495",
@@ -4732,11 +4730,11 @@
     "192495113",
     "169098550",
     "178859293",
-    "135254889",
-    "145591041",
-    "155818344",
-    "155818339",
-    "155819167",
+    "175879054",
+    "132325583",
+    "132628806",
+    "155725539",
+    "138849921",
     "132545215",
     "165952479",
     "153150310",
@@ -44757,7 +44755,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 207,
+ "yupoo_cursor": 64,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46599,7 +46597,9 @@
     "hacooesp/48280",
     "hacooesp/48281",
     "hacooesp/48284",
-    "hacooesp/48287"
+    "hacooesp/48287",
+    "hacooesp/48290",
+    "hacooesp/48291"
    ],
    "tg:brand_copies_replicas_repliki": [
     "brand_copies_replicas_repliki/8361",
@@ -46613,7 +46613,8 @@
     "brand_copies_replicas_repliki/8384",
     "brand_copies_replicas_repliki/8385",
     "brand_copies_replicas_repliki/8386",
-    "brand_copies_replicas_repliki/8389"
+    "brand_copies_replicas_repliki/8389",
+    "brand_copies_replicas_repliki/8390"
    ],
    "tg:ganguillas": [
     "ganguillas/8700",
