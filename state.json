@@ -1919,6 +1919,16 @@
    "usd": 7.04,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Articolo:",
+   "link": "https://t.me/tiagoxfinds/78017",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.7,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1939,7 +1949,9 @@
   "txt:repshub  repshub official store product new era 59 fifty baseball cap peaked flat brimmed hat offer price 6 usfans link kakobuy |repshubofficialstoreproductnewera59fiftybaseballcappeakedfla": 1798813215.817816,
   "item:weidian:7848377014": 1798813215.817816,
   "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798813215.817816,
-  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1798813821.7995386
+  "txt:kenzo dior supreme versace calvin klein armani underwear|price6.66€": 1798813821.7995386,
+  "item:weidian:7283068530": 1798814413.234488,
+  "txt:articolo|price$9.70": 1798814413.234488
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -28101,7 +28113,6 @@
     "222950717",
     "222950696",
     "222950658",
-    "222950555",
     "222380946",
     "195259817",
     "192571836",
@@ -28111,6 +28122,7 @@
     "187319122",
     "187318959",
     "187318650",
+    "187318509",
     "266454074",
     "228858998",
     "105398025",
@@ -28136,7 +28148,7 @@
     "181385735",
     "181385725",
     "181385720",
-    "187318509"
+    "222950555"
    ],
    "cats_done": [
     "Special Sale"
@@ -36982,6 +36994,7 @@
     "198638174",
     "166848328",
     "134623626",
+    "269025277",
     "269024880",
     "269024878",
     "269024877",
@@ -37004,7 +37017,6 @@
     "269024843",
     "269024840",
     "269024834",
-    "269024831",
     "269010469",
     "269009097",
     "268457601",
@@ -37028,6 +37040,7 @@
     "266988779",
     "266600229",
     "266599261",
+    "269024831",
     "269024841",
     "268904284",
     "268904233",
@@ -37142,8 +37155,7 @@
     "268169530",
     "268169501",
     "268169492",
-    "268169488",
-    "268169240"
+    "268169488"
    ],
    "cats_done": [
     "SALE",
@@ -43809,7 +43821,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 197,
+ "yupoo_cursor": 158,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -44886,7 +44898,8 @@
     "hypeallie/782048",
     "hypeallie/782050",
     "hypeallie/782058",
-    "hypeallie/782068"
+    "hypeallie/782068",
+    "hypeallie/782074"
    ],
    "yupoo:xiaozichen": [
     "yupoo:xiaozichen:269008472",
@@ -45013,7 +45026,8 @@
     "enlaces_hacoo/40262",
     "enlaces_hacoo/40265",
     "enlaces_hacoo/40275",
-    "enlaces_hacoo/40276"
+    "enlaces_hacoo/40276",
+    "enlaces_hacoo/40277"
    ],
    "tg:universalfind": [
     "Universalfind/833414",
@@ -45665,7 +45679,9 @@
     "zhenskiy_vybor_stil/332976",
     "zhenskiy_vybor_stil/332979",
     "zhenskiy_vybor_stil/332982",
-    "zhenskiy_vybor_stil/332986"
+    "zhenskiy_vybor_stil/332986",
+    "zhenskiy_vybor_stil/332990",
+    "zhenskiy_vybor_stil/332994"
    ],
    "tg:repreviews0": [
     "repreviews0/108954",
