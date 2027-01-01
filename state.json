@@ -2779,6 +2779,16 @@
    "usd": 2.69,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "TNF Beanie",
+   "link": "https://t.me/hoobuyfindsw/820830",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -2815,7 +2825,9 @@
   "txt:zalerxfinds|price1.32€": 1798832413.756802,
   "txt:chic pulsera titanio acero|chicpulseratitanioaceropulseratitanio,titanioacero,corteizpu": 1798832413.756802,
   "txt:gorro caliente carhartt|gorrocalientecarharttgorrocarhartt,gorrojacquard,carharttwor": 1798833620.2250948,
-  "txt:chaqueta de peluche gucci|chaquetadepelucheguccigorradepeluche,gorradeinvierno,gorraor": 1798833620.2250948
+  "txt:chaqueta de peluche gucci|chaquetadepelucheguccigorradepeluche,gorradeinvierno,gorraor": 1798833620.2250948,
+  "item:weidian:7549208611": 1798835417.7524137,
+  "txt:tnf beanie|price8$": 1798835417.7524137
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44754,7 +44766,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 64,
+ "yupoo_cursor": 25,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46580,7 +46592,8 @@
     "hacooesp/48277",
     "hacooesp/48280",
     "hacooesp/48281",
-    "hacooesp/48284"
+    "hacooesp/48284",
+    "hacooesp/48287"
    ],
    "tg:brand_copies_replicas_repliki": [
     "brand_copies_replicas_repliki/8361",
