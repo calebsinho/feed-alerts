@@ -559,16 +559,42 @@
    "usd": 14.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Jordan shorts",
+   "link": "https://t.me/FashionRep/686014",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 11.85,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172728",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172729",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7625156504": 1798785037.01698,
-  "txt:dior sauvage eau de parfum for men intense fragrance|price22$": 1798785037.01698,
-  "item:weidian:7920993049": 1798785037.01698,
-  "txt:stone island prada moncler acne corteiz forget raven c p company nike hellstar dior chrome hearts bape burberry ralph lauren hoodie|stoneislandpradamoncleracnecorteizforgetravenc.p.companynike": 1798785037.01698,
   "item:weidian:7811673812": 1798785613.548839,
   "txt:groupe de discussion|groupedediscussionnikemind001002diorbalenciagaburberryfearof": 1798785613.548839,
   "item:weidian:7620465937": 1798786816.9350994,
@@ -582,7 +608,13 @@
   "item:weidian:7822175575": 1798788012.6576536,
   "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798788012.6576536,
   "item:weidian:7689101141": 1798788012.6576536,
-  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798788012.6576536
+  "txt:lacoste  article lacoste ralph lauren hoodie pants price 14 3 weidian link agentmall link hipobuy link kakobuy link click to reg|price$14": 1798788012.6576536,
+  "item:weidian:7689015983": 1798788638.9469266,
+  "txt:jordan shorts|price$11.85": 1798788638.9469266,
+  "item:weidian:7891405035": 1798788638.9469266,
+  "txt:repshub  repshub official store product pokmon pokemon trading card booster box offer price 5 usfans link kakobuy link oopbuy li|repshubofficialstoreproductpokmonpokemontradingcardboosterbo": 1798788638.9469266,
+  "item:weidian:7845335253": 1798788638.9469266,
+  "txt:repshub  repshub official store product apple goyard stone island rimowa phone case airpods 40 styles high quality offer price 2|repshubofficialstoreproductapplegoyardstoneislandrimowaphone": 1798788638.9469266
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -20715,7 +20747,7 @@
      "特价区"
     ]
    ],
-   "cats_at": 1798702233.4704454,
+   "cats_at": 1798788652.6322656,
    "seen": [
     "169619502"
    ],
@@ -34245,6 +34277,7 @@
     "102701663",
     "268657936",
     "268657908",
+    "268636095",
     "267661487",
     "267661476",
     "267661455",
@@ -42391,7 +42424,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 25,
+ "yupoo_cursor": 225,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -43255,13 +43288,35 @@
     "FashionRep/685908",
     "FashionRep/685912",
     "FashionRep/685916",
-    "FashionRep/685920"
+    "FashionRep/685920",
+    "FashionRep/686011",
+    "FashionRep/686014",
+    "FashionRep/686017",
+    "FashionRep/686020",
+    "FashionRep/686023",
+    "FashionRep/686026",
+    "FashionRep/686029"
    ],
    "yupoo:steven-1989": [
-    "yupoo:steven-1989:267101253"
+    "yupoo:steven-1989:267101253",
+    "yupoo:steven-1989:268636095"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269007263"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/172723",
+    "USFANS_OOPBUY_LITBUY/172727",
+    "USFANS_OOPBUY_LITBUY/172728",
+    "USFANS_OOPBUY_LITBUY/172729",
+    "USFANS_OOPBUY_LITBUY/172730"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/157544",
+    "CNFans_Official_Channel/157548",
+    "CNFans_Official_Channel/157549",
+    "CNFans_Official_Channel/157550",
+    "CNFans_Official_Channel/157551"
    ]
   },
   "sent": [
@@ -43284,7 +43339,8 @@
    "tg:oopbuysheets",
    "tg:lovegobuyf",
    "tg:hoobuyfindsw",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:usfans_oopbuy_litbuy"
   ],
   "blocked": [
    "tg:dress_and_more",
