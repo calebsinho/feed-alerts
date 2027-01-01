@@ -2479,6 +2479,16 @@
    "usd": 15.75,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "DArticle :",
+   "link": "https://t.me/daubarfinds/196142",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.9,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2490,7 +2500,9 @@
   "txt:universal top find|price16.94$": 1798822821.8222618,
   "item:weidian:7549208611": 1798824013.2584827,
   "txt:tnf beanie|price8$": 1798824013.2584827,
-  "txt:universal top find|price15.75$": 1798825215.3039248
+  "txt:universal top find|price15.75$": 1798825215.3039248,
+  "item:weidian:7948934911": 1798825838.3519435,
+  "txt:darticle|price€15.04": 1798825838.3519435
  },
  "last_summary": "2026-12-31",
  "yupoo": {
@@ -44379,7 +44391,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 172,
+ "yupoo_cursor": 28,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
@@ -46391,7 +46403,8 @@
     "daubarfinds/196125",
     "daubarfinds/196126",
     "daubarfinds/196135",
-    "daubarfinds/196141"
+    "daubarfinds/196141",
+    "daubarfinds/196142"
    ],
    "tg:bestusfansfind": [
     "BestUSFansFIND/14791",
@@ -46430,7 +46443,8 @@
     "cnfanssfind/402583",
     "cnfanssfind/402584",
     "cnfanssfind/402585",
-    "cnfanssfind/402586"
+    "cnfanssfind/402586",
+    "cnfanssfind/402587"
    ],
    "tg:onlyreeps": [
     "onlyreeps/57658",
@@ -46568,6 +46582,26 @@
     "cnfansuniversal/752937",
     "cnfansuniversal/752941",
     "cnfansuniversal/752945"
+   ],
+   "tg:designer_outlet_uk_stock": [
+    "Designer_Outlet_UK_Stock/180793",
+    "Designer_Outlet_UK_Stock/180794",
+    "Designer_Outlet_UK_Stock/180795",
+    "Designer_Outlet_UK_Stock/180797",
+    "Designer_Outlet_UK_Stock/180798",
+    "Designer_Outlet_UK_Stock/180800",
+    "Designer_Outlet_UK_Stock/180801",
+    "Designer_Outlet_UK_Stock/180802",
+    "Designer_Outlet_UK_Stock/180803",
+    "Designer_Outlet_UK_Stock/180804",
+    "Designer_Outlet_UK_Stock/180805",
+    "Designer_Outlet_UK_Stock/180806",
+    "Designer_Outlet_UK_Stock/180807",
+    "Designer_Outlet_UK_Stock/180808",
+    "Designer_Outlet_UK_Stock/180809",
+    "Designer_Outlet_UK_Stock/180810",
+    "Designer_Outlet_UK_Stock/180811",
+    "Designer_Outlet_UK_Stock/180812"
    ]
   },
   "sent": [
