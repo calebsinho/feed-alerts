@@ -609,6 +609,36 @@
    "usd": 6.02,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172816",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172825",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172829",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -620,7 +650,13 @@
   "item:weidian:7836623322": 1798868416.5387497,
   "txt:dior fendi burberry gucci lv louis vuitton chanel swimwear bikini swimming suit 40 styles|price$13.56": 1798868416.5387497,
   "item:weidian:7697263485": 1798869012.8048944,
-  "txt:stussy wallet|price6.02$": 1798869012.8048944
+  "txt:stussy wallet|price6.02$": 1798869012.8048944,
+  "item:weidian:7894467684": 1798870812.5243447,
+  "txt:repshub  repshub official store product moncler celine ami short sleeve tops hoodies sweatpants jackets windbreakers down jacket|repshubofficialstoreproductmonclercelineamishortsleevetopsho": 1798870812.5243447,
+  "item:weidian:7804317963": 1798870812.5243447,
+  "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798870812.5243447,
+  "item:weidian:7891439623": 1798870812.5243447,
+  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798870812.5243447
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -6488,6 +6524,8 @@
     "261303321",
     "261302948",
     "261302619",
+    "269062143",
+    "269062083",
     "268924279",
     "268923444",
     "268896558",
@@ -6509,8 +6547,6 @@
     "267883478",
     "267631032",
     "267629068",
-    "267627636",
-    "267485725",
     "225751209",
     "250885710",
     "220548263",
@@ -6570,6 +6606,8 @@
     "261048167",
     "261047869",
     "261047540",
+    "267627636",
+    "267485725",
     "267485455",
     "267485180",
     "267483978",
@@ -23303,6 +23341,8 @@
     "268350098",
     "268349708",
     "268347370",
+    "269062165",
+    "269061961",
     "269059532",
     "269059384",
     "269059237",
@@ -23324,8 +23364,6 @@
     "268638187",
     "268635683",
     "268635467",
-    "268635317",
-    "268635126",
     "268350906",
     "268349183",
     "267400564",
@@ -23349,6 +23387,8 @@
     "264444571",
     "264010301",
     "263727659",
+    "268635317",
+    "268635126",
     "268634804",
     "268633233",
     "268631632",
@@ -42710,7 +42750,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 87,
+ "yupoo_cursor": 48,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -43483,7 +43523,9 @@
     "yupoo:iyuebaby:269059134",
     "yupoo:iyuebaby:269059237",
     "yupoo:iyuebaby:269059384",
-    "yupoo:iyuebaby:269059532"
+    "yupoo:iyuebaby:269059532",
+    "yupoo:iyuebaby:269061961",
+    "yupoo:iyuebaby:269062165"
    ],
    "tg:hacoouk": [
     "hacoouk/222116",
@@ -43549,6 +43591,24 @@
    "yupoo:tophotfashion": [
     "yupoo:tophotfashion:269061201",
     "yupoo:tophotfashion:269061429"
+   ],
+   "tg:usfans_oopbuy_litbuy": [
+    "USFANS_OOPBUY_LITBUY/172816",
+    "USFANS_OOPBUY_LITBUY/172817",
+    "USFANS_OOPBUY_LITBUY/172821",
+    "USFANS_OOPBUY_LITBUY/172825",
+    "USFANS_OOPBUY_LITBUY/172829"
+   ],
+   "tg:cnfans_official_channel": [
+    "CNFans_Official_Channel/157636",
+    "CNFans_Official_Channel/157637",
+    "CNFans_Official_Channel/157641",
+    "CNFans_Official_Channel/157645",
+    "CNFans_Official_Channel/157649"
+   ],
+   "yupoo:lol2021": [
+    "yupoo:lol2021:269062083",
+    "yupoo:lol2021:269062143"
    ]
   },
   "sent": [
@@ -43574,7 +43634,8 @@
    "tg:cnfansbuyvip",
    "tg:ganguillas",
    "tg:findslovegobuyy97",
-   "tg:usfanseu"
+   "tg:usfanseu",
+   "tg:usfans_oopbuy_litbuy"
   ],
   "blocked": [
    "tg:dress_and_more",
