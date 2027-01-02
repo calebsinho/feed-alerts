@@ -1419,6 +1419,16 @@
    "usd": 7.23,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172825",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 20.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1467,7 +1477,9 @@
   "txt:airpods max earphone apple pencil jbl series apple watch|price$6": 1798881013.1833713,
   "txt:bolsa lienzo carhartt|bolsalienzocarharttcarharttcartera,bolsalienzo,carteradoble,": 1798881013.1833713,
   "txt:collar chic acero titanio|collarchicacerotitaniocollarjoyeria,acerotitanio,collaroro,j": 1798881013.1833713,
-  "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonletras,c": 1798881013.1833713
+  "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonletras,c": 1798881013.1833713,
+  "item:weidian:7804317963": 1798881614.3145607,
+  "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798881614.3145607
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -25170,6 +25182,21 @@
     "96587676",
     "96587568",
     "96587557",
+    "269074508",
+    "269074476",
+    "269074435",
+    "269074397",
+    "269074365",
+    "269074333",
+    "269074264",
+    "269074235",
+    "269074213",
+    "269074188",
+    "269074149",
+    "269074115",
+    "269074094",
+    "269074027",
+    "269073970",
     "269070802",
     "269070760",
     "269070739",
@@ -41975,6 +42002,7 @@
     "99136353",
     "152083510",
     "152083505",
+    "269074022",
     "268802981",
     "268541363",
     "268364900",
@@ -41997,7 +42025,6 @@
     "265378986",
     "265242363",
     "265130410",
-    "264991867",
     "101441230",
     "97914589",
     "97914474",
@@ -42044,6 +42071,7 @@
     "98138623",
     "98138568",
     "98138506",
+    "264991867",
     "264989483",
     "264980662",
     "264701956",
@@ -43682,7 +43710,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 77,
+ "yupoo_cursor": 38,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -45000,7 +45028,8 @@
     "enlaces_hacoo/40350",
     "enlaces_hacoo/40356",
     "enlaces_hacoo/40365",
-    "enlaces_hacoo/40374"
+    "enlaces_hacoo/40374",
+    "enlaces_hacoo/40377"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352"
@@ -45084,6 +45113,9 @@
     "pelefinds/5176",
     "pelefinds/5180",
     "pelefinds/5184"
+   ],
+   "yupoo:yupoolyp": [
+    "yupoo:yupoolyp:269074022"
    ]
   },
   "sent": [
