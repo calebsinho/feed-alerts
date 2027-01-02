@@ -809,6 +809,46 @@
    "usd": 6.8,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "supreme belt",
+   "link": "https://t.me/Cnfansofficial/202406",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.12,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Adidas Socks",
+   "link": "https://t.me/Cnfansofficial/202425",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "RALPH LAUREN  T shir/POLO shirt",
+   "link": "https://t.me/haulvault/1487021",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BAPE",
+   "link": "https://t.me/haulvault/1487026",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
@@ -844,7 +884,15 @@
   "item:weidian:7816860782": 1798875017.7970674,
   "txt:chanel beanie lv knitted hat ouis vuitton scarf set cap rl ralph lauren scarf nike gloves|price$5.73": 1798875017.7970674,
   "item:weidian:7690461117": 1798875017.7970674,
-  "txt:nike t shirt vest nike suit pants short set|price$6.8": 1798875017.7970674
+  "txt:nike t shirt vest nike suit pants short set|price$6.8": 1798875017.7970674,
+  "item:weidian:7284735980": 1798875612.7571163,
+  "txt:supreme belt|price7.12$": 1798875612.7571163,
+  "item:weidian:7287936424": 1798875612.7571163,
+  "txt:adidas socks|price6$": 1798875612.7571163,
+  "item:weidian:7715783630": 1798875612.7571163,
+  "txt:ralph lauren t shir polo shirt|price$7": 1798875612.7571163,
+  "item:weidian:7715732318": 1798875612.7571163,
+  "txt:bape  article bape t shirt short sleeve bape x miami jersey t shirt price 9 5 usfans link vigorbuy link lovegobuy link kakobu|price$9.5": 1798875612.7571163
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -21139,7 +21187,7 @@
      "特价区"
     ]
    ],
-   "cats_at": 1798788652.6322656,
+   "cats_at": 1798875629.9453723,
    "seen": [
     "169619502"
    ],
@@ -23532,6 +23580,7 @@
     "268350098",
     "268349708",
     "268347370",
+    "269065571",
     "269065047",
     "269064939",
     "269064854",
@@ -23542,12 +23591,6 @@
     "269063945",
     "269063680",
     "269062984",
-    "269062165",
-    "269061961",
-    "269059532",
-    "269059384",
-    "269059237",
-    "269059134",
     "268914749",
     "268914017",
     "268910880",
@@ -23555,6 +23598,11 @@
     "268910331",
     "268910024",
     "268909854",
+    "268909674",
+    "268772424",
+    "268770951",
+    "268769431",
+    "268764269",
     "268350906",
     "268349183",
     "267400564",
@@ -23578,11 +23626,12 @@
     "264444571",
     "264010301",
     "263727659",
-    "268909674",
-    "268772424",
-    "268770951",
-    "268769431",
-    "268764269",
+    "269062165",
+    "269061961",
+    "269059532",
+    "269059384",
+    "269059237",
+    "269059134",
     "268761904",
     "268761723",
     "268638187",
@@ -43041,7 +43090,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 80,
+ "yupoo_cursor": 41,
  "tandas": {
   "【340y】【ljr】【 cz -100 】aj1 low help gray white! item number": [
    {
@@ -43976,7 +44025,8 @@
     "hacoouk/222136",
     "hacoouk/222146",
     "hacoouk/222156",
-    "hacoouk/222166"
+    "hacoouk/222166",
+    "hacoouk/222176"
    ],
    "yupoo:hebyshop": [
     "yupoo:hebyshop:269056456",
@@ -44253,6 +44303,23 @@
     "yupoo:7eeshop:268265553",
     "yupoo:7eeshop:268265576",
     "yupoo:7eeshop:268265602"
+   ],
+   "tg:cnfansofficial": [
+    "Cnfansofficial/202406",
+    "Cnfansofficial/202410",
+    "Cnfansofficial/202414",
+    "Cnfansofficial/202417",
+    "Cnfansofficial/202421",
+    "Cnfansofficial/202425"
+   ],
+   "tg:haulvault": [
+    "haulvault/1487005",
+    "haulvault/1487008",
+    "haulvault/1487010",
+    "haulvault/1487013",
+    "haulvault/1487017",
+    "haulvault/1487021",
+    "haulvault/1487026"
    ]
   },
   "sent": [
@@ -44283,7 +44350,9 @@
    "tg:cssbuyfinds",
    "tg:goatfindss",
    "yupoo:7eeshop",
-   "tg:fashionrep"
+   "tg:fashionrep",
+   "tg:cnfansofficial",
+   "tg:haulvault"
   ],
   "blocked": [
    "tg:dress_and_more",
