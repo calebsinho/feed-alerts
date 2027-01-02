@@ -1259,33 +1259,62 @@
    "usd": 7.0,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Canada Goose Hoodie Pants Set Beanie Sweatpants",
+   "link": "https://t.me/ModernLuxury1/348217",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.88,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【130Y】【GAT AJ4 SALE】",
+   "link": "https://tianjin-no1.x.yupoo.com/albums/269071530?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "【105Y】【TOP SAMBA SALE】",
+   "link": "https://tianjin-no1.x.yupoo.com/albums/269072721?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "48Y 盲盒 Blind Box sweater 毛衣",
+   "link": "https://yolo66.x.yupoo.com/albums/269071630?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "39Y 盲盒 Blind long-sleeve 长袖",
+   "link": "https://yolo66.x.yupoo.com/albums/269071822?uid=1",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": null,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7392860452": 1798876215.4702106,
-  "txt:dior hoodie sweatshirt 27 styles|price20€": 1798876215.4702106,
-  "item:weidian:7390141495": 1798876215.4702106,
-  "txt:nike bag|price8.5€": 1798876215.4702106,
-  "item:weidian:7806398035": 1798876215.4702106,
-  "txt:goyard shoulder bag|price$9": 1798876215.4702106,
-  "item:weidian:7809558483": 1798876215.4702106,
-  "txt:nike  article nike ski maskhip hop masknike gloves price 2 kakobuy link hipobuy link cssbuy link litbuy link oopbuy link usfa|price$2": 1798876215.4702106,
-  "item:weidian:7833197486": 1798876215.4702106,
-  "txt:adidas originals handball spezial moral training shoes|price$15": 1798876215.4702106,
-  "item:weidian:7822175575": 1798876215.4702106,
-  "txt:balenciaga track retro led shoes balenciaga speed|price$29": 1798876215.4702106,
-  "item:weidian:7815612154": 1798876215.4702106,
-  "txt:nike x nocta tech fleece hoodie suits set|price$9": 1798876215.4702106,
-  "item:weidian:7929329835": 1798876215.4702106,
-  "txt:article  article lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box |price3.9$": 1798876215.4702106,
-  "item:weidian:7929273227": 1798876215.4702106,
-  "txt:article  article canada goose hoodie pants set beanie sweatpants price 9 88 litbuy link acbuy link kakoduy link usfans link hipo|price9.88$": 1798876215.4702106,
-  "txt:lv polo ralph lauren rl nike a bathing ape bape socks athletic socks knee high socks ankle socks sock gift box socks|pricecny353.9$": 1798876819.2300298,
-  "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798876819.2300298,
-  "txt:moncler  article moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole |pricecny13415.34$": 1798876819.2300298,
   "item:weidian:7831037405": 1798877413.1045704,
   "txt:article  article moncler sweat shirt hoodie zipper cardigan sweats shirts weat pants puffer down jackets knitted sweaterdown ves|price13$": 1798877413.1045704,
   "item:weidian:7488588417": 1798877413.1045704,
@@ -1343,7 +1372,14 @@
   "item:weidian:7534386859": 1798879213.824848,
   "txt:corteiz cap|price6.25$": 1798879213.824848,
   "item:weidian:7257916072": 1798879213.824848,
-  "txt:van cleef arpels bracelet|price$7": 1798879213.824848
+  "txt:van cleef arpels bracelet|price$7": 1798879213.824848,
+  "txt:canada goose hoodie pants set beanie sweatpants|pricecny899.88$": 1798880420.8976402,
+  "item:weidian:7949657951": 1798880420.8976402,
+  "txt:130y gat aj4 sale|130ygataj4salesale": 1798880420.8976402,
+  "item:weidian:7952749628": 1798880420.8976402,
+  "txt:105y top samba sale|105ytopsambasalesale": 1798880420.8976402,
+  "txt:48y 盲盒 blind box sweater 毛衣|48yblindboxsweaterfactoryspecialofferpromotion": 1798880420.8976402,
+  "txt:39y 盲盒 blind long sleeve 长袖|39yblindlongsleevefactoryspecialofferpromotion": 1798880420.8976402
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -3200,21 +3236,19 @@
     "222157668",
     "209488492",
     "267603180",
+    "175879054",
+    "149496432",
     "149497181",
     "149497561",
-    "149496432",
-    "132331314",
     "149497184",
     "149497177",
-    "135254889",
-    "145591041",
+    "132325583",
+    "132628806",
     "132325561",
+    "132331314",
     "154352152",
     "141020472",
     "184379592",
-    "155818344",
-    "155818339",
-    "155819167",
     "155818352",
     "155725530",
     "155819176",
@@ -3222,6 +3256,8 @@
     "155723661",
     "155818326",
     "155723646",
+    "155725539",
+    "138849921",
     "186648315",
     "186941745",
     "186950495",
@@ -3257,11 +3293,11 @@
     "192495113",
     "169098550",
     "178859293",
-    "175879054",
-    "132325583",
-    "132628806",
-    "155725539",
-    "138849921",
+    "135254889",
+    "145591041",
+    "155818344",
+    "155818339",
+    "155819167",
     "132545215",
     "165952479",
     "153150310",
@@ -36545,6 +36581,8 @@
    ],
    "cats_at": 1798827632.7146573,
    "seen": [
+    "269072721",
+    "269071530",
     "268939129",
     "268821697",
     "268820483",
@@ -36663,8 +36701,6 @@
     "220893266",
     "220893328",
     "220635198",
-    "220434950",
-    "220394929",
     "247152266",
     "216211527",
     "211278005",
@@ -36683,17 +36719,6 @@
     "198638174",
     "166848328",
     "134623626",
-    "269061657",
-    "269061649",
-    "269061647",
-    "269061640",
-    "269061637",
-    "269061630",
-    "269061626",
-    "269061623",
-    "269061615",
-    "269061612",
-    "269061603",
     "269025277",
     "269024880",
     "269024878",
@@ -36706,6 +36731,17 @@
     "269024863",
     "269024861",
     "269024860",
+    "269024858",
+    "269024855",
+    "269024854",
+    "269024851",
+    "269024849",
+    "269024848",
+    "269024846",
+    "269024844",
+    "269024843",
+    "269024840",
+    "269024834",
     "269010469",
     "269009097",
     "268457601",
@@ -36729,18 +36765,20 @@
     "266988779",
     "266600229",
     "266599261",
+    "220434950",
+    "220394929",
+    "269061657",
+    "269061649",
+    "269061647",
+    "269061640",
+    "269061637",
+    "269061630",
+    "269061626",
+    "269061623",
+    "269061615",
+    "269061612",
+    "269061603",
     "247757987",
-    "269024858",
-    "269024855",
-    "269024854",
-    "269024851",
-    "269024849",
-    "269024848",
-    "269024846",
-    "269024844",
-    "269024843",
-    "269024840",
-    "269024834",
     "267201239",
     "268358131",
     "268281292",
@@ -36842,9 +36880,7 @@
     "268276810",
     "268276804",
     "268276795",
-    "268276791",
-    "268276783",
-    "268276768"
+    "268276791"
    ],
    "cats_done": [
     "SALE",
@@ -40987,6 +41023,8 @@
    ],
    "cats_at": 1798848657.804942,
    "seen": [
+    "269071822",
+    "269071630",
     "266972260",
     "266972164",
     "266971995",
@@ -43556,7 +43594,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 193,
+ "yupoo_cursor": 116,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -44380,7 +44418,8 @@
     "hacoouk/222166",
     "hacoouk/222176",
     "hacoouk/222186",
-    "hacoouk/222196"
+    "hacoouk/222196",
+    "hacoouk/222206"
    ],
    "yupoo:hebyshop": [
     "yupoo:hebyshop:269056456",
@@ -44434,7 +44473,13 @@
     "findslovegobuyy97/46097",
     "findslovegobuyy97/46098",
     "findslovegobuyy97/46099",
-    "findslovegobuyy97/46100"
+    "findslovegobuyy97/46100",
+    "findslovegobuyy97/46104",
+    "findslovegobuyy97/46107",
+    "findslovegobuyy97/46109",
+    "findslovegobuyy97/46113",
+    "findslovegobuyy97/46117",
+    "findslovegobuyy97/46110"
    ],
    "tg:usfanseu": [
     "usfanseu/204288",
@@ -44506,7 +44551,9 @@
     "yupoo:tianjin-no1:269061640",
     "yupoo:tianjin-no1:269061647",
     "yupoo:tianjin-no1:269061649",
-    "yupoo:tianjin-no1:269061657"
+    "yupoo:tianjin-no1:269061657",
+    "yupoo:tianjin-no1:269071530",
+    "yupoo:tianjin-no1:269072721"
    ],
    "tg:cssbuyfinds": [
     "cssbuyfinds/514438",
@@ -44571,7 +44618,11 @@
     "w2cFinds/946636",
     "w2cFinds/946637",
     "w2cFinds/946638",
-    "w2cFinds/946639"
+    "w2cFinds/946639",
+    "w2cFinds/946640",
+    "w2cFinds/946644",
+    "w2cFinds/946648",
+    "w2cFinds/946652"
    ],
    "yupoo:zuqiuliu": [
     "yupoo:zuqiuliu:182385250",
@@ -44724,7 +44775,22 @@
     "ModernLuxury1/348144",
     "ModernLuxury1/348145",
     "ModernLuxury1/348146",
-    "ModernLuxury1/348147"
+    "ModernLuxury1/348147",
+    "ModernLuxury1/348208",
+    "ModernLuxury1/348209",
+    "ModernLuxury1/348210",
+    "ModernLuxury1/348211",
+    "ModernLuxury1/348212",
+    "ModernLuxury1/348213",
+    "ModernLuxury1/348214",
+    "ModernLuxury1/348215",
+    "ModernLuxury1/348216",
+    "ModernLuxury1/348217",
+    "ModernLuxury1/348218",
+    "ModernLuxury1/348219",
+    "ModernLuxury1/348220",
+    "ModernLuxury1/348221",
+    "ModernLuxury1/348222"
    ],
    "tg:pandabuyfind": [
     "pandabuyfind/1317683",
@@ -44839,7 +44905,8 @@
    "tg:enlaces_hacoo": [
     "enlaces_hacoo/40350",
     "enlaces_hacoo/40356",
-    "enlaces_hacoo/40365"
+    "enlaces_hacoo/40365",
+    "enlaces_hacoo/40374"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352"
@@ -44855,6 +44922,16 @@
    "yupoo:eaglerep": [
     "yupoo:eaglerep:269070742",
     "yupoo:eaglerep:269070970"
+   ],
+   "tg:daubuyfinds": [
+    "daubuyfinds/140691"
+   ],
+   "tg:hipobuyfindsesp": [
+    "hipobuyfindsesp/113976"
+   ],
+   "yupoo:yolo66": [
+    "yupoo:yolo66:269071630",
+    "yupoo:yolo66:269071822"
    ]
   },
   "sent": [
@@ -44895,7 +44972,9 @@
    "tg:hoobuy_find",
    "tg:generalfind",
    "tg:allchinabuyfinds",
-   "tg:costpricebuy"
+   "tg:costpricebuy",
+   "yupoo:tianjin-no1",
+   "yupoo:yolo66"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -44928,7 +45007,10 @@
    "tg:oopbuysheets",
    "tg:repplug1",
    "yupoo:7eeshop",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:modernluxury1",
+   "tg:findslovegobuyy97",
+   "tg:w2cfinds"
   ]
  }
 }
