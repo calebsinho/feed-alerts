@@ -1439,6 +1439,126 @@
    "usd": 4.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Nike Hoodies",
+   "link": "https://t.me/ItaliaUniversal/535202",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "NB9060 New Balance 9060 shoes sneakers ( 25 + styles)",
+   "link": "https://t.me/ItaliaUniversal/535205",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 21.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Balenciaga Track Retro led shoes & Balenciaga speed",
+   "link": "https://t.me/ItaliaUniversal/535206",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 25.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry LV Gucci Dior scarf",
+   "link": "https://t.me/ItaliaUniversal/535208",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Goyard Shoulder Bag",
+   "link": "https://t.me/ItaliaUniversal/535211",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike Ski MaskHip Hop MaskNike gloves",
+   "link": "https://t.me/ItaliaUniversal/535212",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Adidas Originals HANDBALL SPEZIAL Moral Training Shoes",
+   "link": "https://t.me/ItaliaUniversal/535214",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Zapatos Alexander McQueen (30+)",
+   "link": "https://t.me/AlphaFinds/448378",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Zapatos deportivos New Balance NB9060 NB 9060",
+   "link": "https://t.me/AlphaFinds/448381",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 16.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Synaworld Sudaderas con capucha/Pantalones/Conjunto/Camisetas",
+   "link": "https://t.me/AlphaFinds/448383",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Pokémon",
+   "link": "https://t.me/AlphaFinds/448384",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Nike x Syna World Suit Tech Fleece Sets Pantalones con capucha 1:1 de calidad superior (40+ estilos)",
+   "link": "https://t.me/AlphaFinds/448388",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 19.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1475,7 +1595,31 @@
   "item:weidian:7804317963": 1798881614.3145607,
   "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798881614.3145607,
   "item:weidian:7891439623": 1798881746.3855119,
-  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798881746.3855119
+  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798881746.3855119,
+  "item:weidian:7829568949": 1798882234.4576645,
+  "txt:nike hoodies|price9$": 1798882234.4576645,
+  "item:weidian:7807623718": 1798882234.4576645,
+  "txt:nb9060 new balance 9060 shoes sneakers 25 styles|price21$": 1798882234.4576645,
+  "item:weidian:7802951185": 1798882234.4576645,
+  "txt:balenciaga track retro led shoes balenciaga speed|price25$": 1798882234.4576645,
+  "item:weidian:7888820777": 1798882234.4576645,
+  "txt:burberry lv gucci dior scarf|price8$": 1798882234.4576645,
+  "item:weidian:7806748373": 1798882234.4576645,
+  "txt:goyard shoulder bag|price9$": 1798882234.4576645,
+  "item:weidian:7812778440": 1798882234.4576645,
+  "txt:nike ski maskhip hop masknike gloves|price2$": 1798882234.4576645,
+  "item:weidian:7833488866": 1798882234.4576645,
+  "txt:adidas originals handball spezial moral training shoes|price15$": 1798882234.4576645,
+  "item:weidian:7894328199": 1798882234.4576645,
+  "txt:zapatos alexander mcqueen 30|price$19": 1798882234.4576645,
+  "item:weidian:7897307444": 1798882234.4576645,
+  "txt:zapatos deportivos new balance nb9060 nb 9060|price$16": 1798882234.4576645,
+  "item:weidian:7897439760": 1798882234.4576645,
+  "txt:synaworld sudaderas con capucha pantalones conjunto camisetas|price$9": 1798882234.4576645,
+  "item:weidian:7897444032": 1798882234.4576645,
+  "txt:pokemon  product pokemon pokemon tarjeta de comercio booster box price 5 kakobuy link lovegobuy link |price$5": 1798882234.4576645,
+  "item:weidian:7894356279": 1798882234.4576645,
+  "txt:nike x syna world suit tech fleece sets pantalones con capucha 1 1 de calidad superior 40 estilos|price$19": 1798882234.4576645
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -43706,8 +43850,27 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 209,
- "tandas": {},
+ "yupoo_cursor": 170,
+ "tandas": {
+  "nb9060 new balance shoes sneakers ( 25 + styles)": [
+   {
+    "start": 1798882234.4576645,
+    "first": "9060",
+    "lo": 9060,
+    "hi": 9060,
+    "src": null
+   }
+  ],
+  "zapatos deportivos new balance nb9060 nb": [
+   {
+    "start": 1798882234.4576645,
+    "first": "9060",
+    "lo": 9060,
+    "hi": 9060,
+    "src": null
+   }
+  ]
+ },
  "flood": {
   "day": "2027-01-02",
   "src": {
@@ -44490,7 +44653,23 @@
     "ItaliaUniversal/535197",
     "ItaliaUniversal/535198",
     "ItaliaUniversal/535199",
-    "ItaliaUniversal/535200"
+    "ItaliaUniversal/535200",
+    "ItaliaUniversal/535202",
+    "ItaliaUniversal/535203",
+    "ItaliaUniversal/535204",
+    "ItaliaUniversal/535205",
+    "ItaliaUniversal/535206",
+    "ItaliaUniversal/535207",
+    "ItaliaUniversal/535208",
+    "ItaliaUniversal/535209",
+    "ItaliaUniversal/535210",
+    "ItaliaUniversal/535211",
+    "ItaliaUniversal/535212",
+    "ItaliaUniversal/535213",
+    "ItaliaUniversal/535214",
+    "ItaliaUniversal/535215",
+    "ItaliaUniversal/535216",
+    "ItaliaUniversal/535217"
    ],
    "tg:happycnfansabc": [
     "HappycnfansABC/1818893",
@@ -45025,7 +45204,8 @@
     "enlaces_hacoo/40356",
     "enlaces_hacoo/40365",
     "enlaces_hacoo/40374",
-    "enlaces_hacoo/40377"
+    "enlaces_hacoo/40377",
+    "enlaces_hacoo/40386"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352"
@@ -45043,10 +45223,12 @@
     "yupoo:eaglerep:269070970"
    ],
    "tg:daubuyfinds": [
-    "daubuyfinds/140691"
+    "daubuyfinds/140691",
+    "daubuyfinds/140692"
    ],
    "tg:hipobuyfindsesp": [
-    "hipobuyfindsesp/113976"
+    "hipobuyfindsesp/113976",
+    "hipobuyfindsesp/113981"
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:269071630",
@@ -45112,6 +45294,37 @@
    ],
    "yupoo:yupoolyp": [
     "yupoo:yupoolyp:269074022"
+   ],
+   "tg:canfansoopbuy": [
+    "canfansoopbuy/7604",
+    "canfansoopbuy/7605",
+    "canfansoopbuy/7606",
+    "canfansoopbuy/7607",
+    "canfansoopbuy/7608",
+    "canfansoopbuy/7609",
+    "canfansoopbuy/7610"
+   ],
+   "tg:alphafinds": [
+    "AlphaFinds/448372",
+    "AlphaFinds/448373",
+    "AlphaFinds/448374",
+    "AlphaFinds/448375",
+    "AlphaFinds/448376",
+    "AlphaFinds/448377",
+    "AlphaFinds/448378",
+    "AlphaFinds/448379",
+    "AlphaFinds/448380",
+    "AlphaFinds/448381",
+    "AlphaFinds/448382",
+    "AlphaFinds/448383",
+    "AlphaFinds/448384",
+    "AlphaFinds/448385",
+    "AlphaFinds/448386",
+    "AlphaFinds/448387",
+    "AlphaFinds/448388",
+    "AlphaFinds/448389",
+    "AlphaFinds/448390",
+    "AlphaFinds/448391"
    ]
   },
   "sent": [
@@ -45159,7 +45372,8 @@
    "tg:pandaxhoobuy",
    "tg:usfans",
    "tg:davidthetester",
-   "tg:hacoofam"
+   "tg:hacoofam",
+   "tg:alphafinds"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -45196,7 +45410,8 @@
    "tg:modernluxury1",
    "tg:findslovegobuyy97",
    "tg:w2cfinds",
-   "tg:agtfind"
+   "tg:agtfind",
+   "tg:italiauniversal"
   ]
  }
 }
