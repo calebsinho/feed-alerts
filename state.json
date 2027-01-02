@@ -1749,19 +1749,42 @@
    "usd": 10.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RALPH LAUREN  T shir/POLO shirt",
+   "link": "https://t.me/haulvault/1487021",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "BAPE",
+   "link": "https://t.me/haulvault/1487026",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.5,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "supreme bag",
+   "link": "https://t.me/COSTPRICEBUY/172253",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.5,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7289144297": 1798883424.4288063,
-  "txt:link  link nike socks price 2 registrate 500 en cupones qc controlz |price$2": 1798883424.4288063,
-  "item:weidian:7285210947": 1798883424.4288063,
-  "txt:link  link ralph lauren sweater price 15 registrate 500 en cupones qc controlz |price$15": 1798883424.4288063,
-  "item:weidian:7540376947": 1798883424.4288063,
-  "txt:patagonia bag|price6.00$": 1798883424.4288063,
-  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price12.13€": 1798883424.4288063,
   "item:weidian:7872924559": 1798884634.0829058,
   "txt:best spread sheet|price$6": 1798884634.0829058,
   "item:weidian:7480564181": 1798884634.0829058,
@@ -1782,7 +1805,13 @@
   "item:weidian:7891436931": 1798887015.1701524,
   "txt:repshub  repshub official store product cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie burberry pra|repshubofficialstoreproductcpcompanycorteizmonclerstoneislan": 1798887015.1701524,
   "item:weidian:7854593580": 1798887015.1701524,
-  "txt:repshub  repshub official store product ralph laurennike stone island company lacoste burberry under armour celine hoodie offer |repshubofficialstoreproductralphlaurennikestoneislandcompany": 1798887015.1701524
+  "txt:repshub  repshub official store product ralph laurennike stone island company lacoste burberry under armour celine hoodie offer |repshubofficialstoreproductralphlaurennikestoneislandcompany": 1798887015.1701524,
+  "item:weidian:7715783630": 1798887622.6641603,
+  "txt:ralph lauren t shir polo shirt|price$7": 1798887622.6641603,
+  "item:weidian:7715732318": 1798887622.6641603,
+  "txt:bape  article bape t shirt short sleeve bape x miami jersey t shirt price 9 5 usfans link vigorbuy link lovegobuy link kakobu|price$9.5": 1798887622.6641603,
+  "item:weidian:7534386883": 1798887622.6641603,
+  "txt:supreme bag|price7.50$": 1798887622.6641603
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -44016,7 +44045,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 88,
+ "yupoo_cursor": 1,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -44962,7 +44991,8 @@
     "USFANS_OOPBUY_LITBUY/172847",
     "USFANS_OOPBUY_LITBUY/172848",
     "USFANS_OOPBUY_LITBUY/172852",
-    "USFANS_OOPBUY_LITBUY/172853"
+    "USFANS_OOPBUY_LITBUY/172853",
+    "USFANS_OOPBUY_LITBUY/172857"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157636",
@@ -44978,7 +45008,8 @@
     "CNFans_Official_Channel/157667",
     "CNFans_Official_Channel/157668",
     "CNFans_Official_Channel/157672",
-    "CNFans_Official_Channel/157673"
+    "CNFans_Official_Channel/157673",
+    "CNFans_Official_Channel/157677"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:269062083",
@@ -45419,7 +45450,8 @@
     "enlaces_hacoo/40400",
     "enlaces_hacoo/40409",
     "enlaces_hacoo/40418",
-    "enlaces_hacoo/40427"
+    "enlaces_hacoo/40427",
+    "enlaces_hacoo/40436"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352",
@@ -45448,7 +45480,11 @@
     "COSTPRICEBUY/172228",
     "COSTPRICEBUY/172231",
     "COSTPRICEBUY/172235",
-    "COSTPRICEBUY/172240"
+    "COSTPRICEBUY/172240",
+    "COSTPRICEBUY/172244",
+    "COSTPRICEBUY/172245",
+    "COSTPRICEBUY/172249",
+    "COSTPRICEBUY/172253"
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:269070742",
