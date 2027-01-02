@@ -1219,34 +1219,52 @@
    "usd": 18.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172833",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172837",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "corteiz cap",
+   "link": "https://t.me/COSTPRICEBUY/172184",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.25,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "Van Cleef & Arpels Bracelet",
+   "link": "https://t.me/Cnfansofficial/202443",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 7.0,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7659546794": 1798875017.7970674,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price$19": 1798875017.7970674,
-  "item:weidian:7870115256": 1798875017.7970674,
-  "txt:hermes louis vuitton gucci amiri diesel|price$8": 1798875017.7970674,
-  "item:weidian:7758173644": 1798875017.7970674,
-  "txt:ysl saint laurent cb cole buxton dior ami studios sweater hoodie|price19$": 1798875017.7970674,
-  "item:weidian:7870504832": 1798875017.7970674,
-  "txt:hermes louis vuitton gucci amiri diesel|price8$": 1798875017.7970674,
-  "item:weidian:7499636816": 1798875017.7970674,
-  "txt:link  link gallery dept sweater price 11 registrate 500 en cupones qc controlz |price$11": 1798875017.7970674,
-  "item:weidian:7816860782": 1798875017.7970674,
-  "txt:chanel beanie lv knitted hat ouis vuitton scarf set cap rl ralph lauren scarf nike gloves|price$5.73": 1798875017.7970674,
-  "item:weidian:7690461117": 1798875017.7970674,
-  "txt:nike t shirt vest nike suit pants short set|price$6.8": 1798875017.7970674,
-  "item:weidian:7284735980": 1798875612.7571163,
-  "txt:supreme belt|price7.12$": 1798875612.7571163,
-  "item:weidian:7287936424": 1798875612.7571163,
-  "txt:adidas socks|price6$": 1798875612.7571163,
-  "item:weidian:7715783630": 1798875612.7571163,
-  "txt:ralph lauren t shir polo shirt|price$7": 1798875612.7571163,
-  "item:weidian:7715732318": 1798875612.7571163,
-  "txt:bape  article bape t shirt short sleeve bape x miami jersey t shirt price 9 5 usfans link vigorbuy link lovegobuy link kakobu|price$9.5": 1798875612.7571163,
   "item:weidian:7392860452": 1798876215.4702106,
   "txt:dior hoodie sweatshirt 27 styles|price20€": 1798876215.4702106,
   "item:weidian:7390141495": 1798876215.4702106,
@@ -1317,7 +1335,15 @@
   "item:weidian:7839250022": 1798878017.284735,
   "txt:adidas samba shoes 33 style og|price14$": 1798878017.284735,
   "item:weidian:7877852676": 1798878017.284735,
-  "txt:cp c p company canada goose moncler cardigan parajumpers maya puffer down jackets 40 styles|price18$": 1798878017.284735
+  "txt:cp c p company canada goose moncler cardigan parajumpers maya puffer down jackets 40 styles|price18$": 1798878017.284735,
+  "item:weidian:7894409864": 1798879213.824848,
+  "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo yoga pants trousers sweatpants jo|repshubofficialstoreproductrlralphlaurennikemoncleressessent": 1798879213.824848,
+  "item:weidian:7910525288": 1798879213.824848,
+  "txt:repshub  repshub official store product travis scott x air jordan 1 shoes offer price 15 usfans link kakobuy link oopbuy link an|repshubofficialstoreproducttravisscottxairjordan1shoesofferp": 1798879213.824848,
+  "item:weidian:7534386859": 1798879213.824848,
+  "txt:corteiz cap|price6.25$": 1798879213.824848,
+  "item:weidian:7257916072": 1798879213.824848,
+  "txt:van cleef arpels bracelet|price$7": 1798879213.824848
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -11000,7 +11026,7 @@
   },
   "abcmart": {
    "cats": [],
-   "cats_at": 1798792829.239518,
+   "cats_at": 1798879230.6428692,
    "seen": [
     "221081337",
     "179974113",
@@ -25017,6 +25043,9 @@
     "96587676",
     "96587568",
     "96587557",
+    "269070802",
+    "269070760",
+    "269070739",
     "269070719",
     "269070696",
     "269070663",
@@ -43524,18 +43553,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 46,
- "tandas": {
-  "nike nocta& syna world x nike& polo ralph lauren& essentials & angel palm& celine philip plein hoodie& denim tears& hellstar tracksuits& corteiz": [
-   {
-    "start": 1798877413.1045704,
-    "first": "1977",
-    "lo": 1977,
-    "hi": 1977,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 7,
+ "tandas": {},
  "flood": {
   "day": "2027-01-02",
   "src": {
@@ -44445,14 +44464,24 @@
     "USFANS_OOPBUY_LITBUY/172817",
     "USFANS_OOPBUY_LITBUY/172821",
     "USFANS_OOPBUY_LITBUY/172825",
-    "USFANS_OOPBUY_LITBUY/172829"
+    "USFANS_OOPBUY_LITBUY/172829",
+    "USFANS_OOPBUY_LITBUY/172833",
+    "USFANS_OOPBUY_LITBUY/172834",
+    "USFANS_OOPBUY_LITBUY/172837",
+    "USFANS_OOPBUY_LITBUY/172838",
+    "USFANS_OOPBUY_LITBUY/172842"
    ],
    "tg:cnfans_official_channel": [
     "CNFans_Official_Channel/157636",
     "CNFans_Official_Channel/157637",
     "CNFans_Official_Channel/157641",
     "CNFans_Official_Channel/157645",
-    "CNFans_Official_Channel/157649"
+    "CNFans_Official_Channel/157649",
+    "CNFans_Official_Channel/157653",
+    "CNFans_Official_Channel/157654",
+    "CNFans_Official_Channel/157657",
+    "CNFans_Official_Channel/157658",
+    "CNFans_Official_Channel/157662"
    ],
    "yupoo:lol2021": [
     "yupoo:lol2021:269062083",
@@ -44651,7 +44680,12 @@
     "Cnfansofficial/202414",
     "Cnfansofficial/202417",
     "Cnfansofficial/202421",
-    "Cnfansofficial/202425"
+    "Cnfansofficial/202425",
+    "Cnfansofficial/202443",
+    "Cnfansofficial/202447",
+    "Cnfansofficial/202451",
+    "Cnfansofficial/202455",
+    "Cnfansofficial/202459"
    ],
    "tg:haulvault": [
     "haulvault/1487005",
@@ -44805,6 +44839,14 @@
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352"
+   ],
+   "tg:costpricebuy": [
+    "COSTPRICEBUY/172180",
+    "COSTPRICEBUY/172184",
+    "COSTPRICEBUY/172187",
+    "COSTPRICEBUY/172188",
+    "COSTPRICEBUY/172192",
+    "COSTPRICEBUY/172195"
    ]
   },
   "sent": [
@@ -44844,7 +44886,8 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:allchinabuyfinds"
+   "tg:allchinabuyfinds",
+   "tg:costpricebuy"
   ],
   "blocked": [
    "tg:dress_and_more",
