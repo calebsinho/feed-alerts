@@ -1639,24 +1639,62 @@
    "usd": 12.81,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Best spread sheet",
+   "link": "https://t.me/pandaxhoobuy/266043",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ferragamo Belt",
+   "link": "https://t.me/FashionRep/687175",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 5.95,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren sweatshirt",
+   "link": "https://t.me/FashionRep/687178",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.06,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Nike socks",
+   "link": "https://t.me/FashionRep/687181",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 1.05,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "AirPods",
+   "link": "https://t.me/FashionRep/687185",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.9,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:dior hoodie longsleeve|precio15.84€": 1798881013.1833713,
-  "txt:hellstar hoodie|precio11.04€": 1798881013.1833713,
-  "txt:louis vuitton wallet|precio6.08€": 1798881013.1833713,
-  "txt:gallery dept tee|precio9.6€": 1798881013.1833713,
-  "txt:denim tears set|precio5.6€": 1798881013.1833713,
-  "item:weidian:7872924559": 1798881013.1833713,
-  "txt:best spread sheet|price14$": 1798881013.1833713,
-  "txt:dior b22 shoes 40 styles 11|price$20": 1798881013.1833713,
-  "txt:airpods max earphone apple pencil jbl series apple watch|price$6": 1798881013.1833713,
-  "txt:bolsa lienzo carhartt|bolsalienzocarharttcarharttcartera,bolsalienzo,carteradoble,": 1798881013.1833713,
-  "txt:collar chic acero titanio|collarchicacerotitaniocollarjoyeria,acerotitanio,collaroro,j": 1798881013.1833713,
-  "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonletras,c": 1798881013.1833713,
   "item:weidian:7804317963": 1798881614.3145607,
   "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798881614.3145607,
   "item:weidian:7891439623": 1798881746.3855119,
@@ -1698,7 +1736,17 @@
   "txt:link  link ralph lauren sweater price 15 registrate 500 en cupones qc controlz |price$15": 1798883424.4288063,
   "item:weidian:7540376947": 1798883424.4288063,
   "txt:patagonia bag|price6.00$": 1798883424.4288063,
-  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price12.13€": 1798883424.4288063
+  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price12.13€": 1798883424.4288063,
+  "item:weidian:7872924559": 1798884634.0829058,
+  "txt:best spread sheet|price$6": 1798884634.0829058,
+  "item:weidian:7480564181": 1798884634.0829058,
+  "txt:ferragamo belt|price$5.95": 1798884634.0829058,
+  "item:weidian:7529397327": 1798884634.0829058,
+  "txt:ralph lauren sweatshirt|price$12.06": 1798884634.0829058,
+  "item:weidian:7480524771": 1798884634.0829058,
+  "txt:nike socks|price$1.05": 1798884634.0829058,
+  "item:weidian:7482094106": 1798884634.0829058,
+  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798884634.0829058
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -43930,36 +43978,8 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 187,
- "tandas": {
-  "nb9060 new balance shoes sneakers ( 25 + styles)": [
-   {
-    "start": 1798882234.4576645,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ],
-  "zapatos deportivos new balance nb9060 nb": [
-   {
-    "start": 1798882234.4576645,
-    "first": "9060",
-    "lo": 9060,
-    "hi": 9060,
-    "src": null
-   }
-  ],
-  "apple airpods": [
-   {
-    "start": 1798882815.9646518,
-    "first": "5",
-    "lo": null,
-    "hi": null,
-    "src": null
-   }
-  ]
- },
+ "yupoo_cursor": 44,
+ "tandas": {},
  "flood": {
   "day": "2027-01-02",
   "src": {
@@ -44800,7 +44820,8 @@
     "hacoouk/222186",
     "hacoouk/222196",
     "hacoouk/222206",
-    "hacoouk/222216"
+    "hacoouk/222216",
+    "hacoouk/222226"
    ],
    "yupoo:hebyshop": [
     "yupoo:hebyshop:269056456",
@@ -45111,7 +45132,13 @@
     "FashionRep/686937",
     "FashionRep/686941",
     "FashionRep/686945",
-    "FashionRep/686949"
+    "FashionRep/686949",
+    "FashionRep/687168",
+    "FashionRep/687171",
+    "FashionRep/687175",
+    "FashionRep/687178",
+    "FashionRep/687181",
+    "FashionRep/687185"
    ],
    "yupoo:7eeshop": [
     "yupoo:7eeshop:268265282",
@@ -45391,7 +45418,17 @@
     "pandaxhoobuy/266031",
     "pandaxhoobuy/266032",
     "pandaxhoobuy/266037",
-    "pandaxhoobuy/266038"
+    "pandaxhoobuy/266038",
+    "pandaxhoobuy/266043",
+    "pandaxhoobuy/266044",
+    "pandaxhoobuy/266045",
+    "pandaxhoobuy/266046",
+    "pandaxhoobuy/266047",
+    "pandaxhoobuy/266048",
+    "pandaxhoobuy/266049",
+    "pandaxhoobuy/266050",
+    "pandaxhoobuy/266051",
+    "pandaxhoobuy/266052"
    ],
    "tg:davidthetester": [
     "DavidTheTester/2467",
@@ -45527,6 +45564,17 @@
     "yupoo:jinlaifu888:269077126",
     "yupoo:jinlaifu888:269077128",
     "yupoo:jinlaifu888:269077130"
+   ],
+   "tg:hypeallie": [
+    "hypeallie/782116"
+   ],
+   "tg:hacooesp": [
+    "hacooesp/48294",
+    "hacooesp/48295",
+    "hacooesp/48296",
+    "hacooesp/48297",
+    "hacooesp/48298",
+    "hacooesp/48301"
    ]
   },
   "sent": [
