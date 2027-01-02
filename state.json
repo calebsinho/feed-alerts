@@ -3005,11 +3005,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:bullfinds|price4€": 1798847413.6114602,
-  "txt:deepfinds|price5.93€": 1798847413.6114602,
-  "txt:deepfinds|price5.56€": 1798847413.6114602,
-  "txt:deepfinds|price8.70€": 1798847413.6114602,
-  "txt:deepfinds|price3.48€": 1798847413.6114602,
   "txt:chaqueta de lana carhartt|chaquetadelanacarharttcarharttgorro,gorroinvierno,miyukideli": 1798848025.5134642,
   "txt:chico camiseta cp company|chicocamisetacpcompanycamisetanino,cpcompany,camisetacp,cpni": 1798848634.3951876,
   "txt:es mi preferido y siempre os lo digo|esmipreferidoysiempreoslodigoenvarioscoloresdesde4,95€": 1798848634.3951876
@@ -12235,7 +12230,6 @@
     "256079584",
     "255928581",
     "255921519",
-    "255899376",
     "255894215",
     "255834127",
     "255810198",
@@ -12285,6 +12279,7 @@
     "241201147",
     "241211775",
     "253104856",
+    "255899376",
     "260316935",
     "267766283",
     "265091075",
@@ -45037,7 +45032,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 92,
+ "yupoo_cursor": 53,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
