@@ -1689,6 +1689,16 @@
    "usd": 2.9,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Nike Mind 001&002 Louis Vuitton LV Balenciaga Dior Burberry Gucci slippers beach sandals casual shoes sneakers",
+   "link": "https://t.me/hipobuyfindsesp/113988",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 18.96,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1746,7 +1756,8 @@
   "item:weidian:7480524771": 1798884634.0829058,
   "txt:nike socks|price$1.05": 1798884634.0829058,
   "item:weidian:7482094106": 1798884634.0829058,
-  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798884634.0829058
+  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798884634.0829058,
+  "txt:nike mind 001 002 louis vuitton lv balenciaga dior burberry gucci slippers beach sandals casual shoes sneakers|price17.95€": 1798885211.9736712
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -2646,6 +2657,8 @@
     "239067494",
     "239551072",
     "70664935",
+    "269079177",
+    "269077736",
     "269070352",
     "269029031",
     "269028826",
@@ -2940,9 +2953,7 @@
     "265889227",
     "263652138",
     "263652046",
-    "263651916",
-    "263651785",
-    "263651667"
+    "263651916"
    ],
    "init": true,
    "cats_done": [
@@ -13125,7 +13136,7 @@
     "236252199",
     "218888808",
     "268852436",
-    "216409272",
+    "240501152",
     "260974071",
     "226500122",
     "228776403",
@@ -13139,7 +13150,6 @@
     "249505835",
     "188558608",
     "244115947",
-    "240501152",
     "240419619",
     "264960945",
     "240041820",
@@ -13177,6 +13187,7 @@
     "254252486",
     "254232054",
     "254247526",
+    "216409272",
     "250866741",
     "260975257",
     "245147366",
@@ -43978,7 +43989,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 44,
+ "yupoo_cursor": 5,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -45348,10 +45359,13 @@
     "enlaces_hacoo/40377",
     "enlaces_hacoo/40386",
     "enlaces_hacoo/40393",
-    "enlaces_hacoo/40400"
+    "enlaces_hacoo/40400",
+    "enlaces_hacoo/40409"
    ],
    "yupoo:summer-original": [
-    "yupoo:summer-original:269070352"
+    "yupoo:summer-original:269070352",
+    "yupoo:summer-original:269077736",
+    "yupoo:summer-original:269079177"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/172180",
@@ -45376,12 +45390,14 @@
    "tg:daubuyfinds": [
     "daubuyfinds/140691",
     "daubuyfinds/140692",
-    "daubuyfinds/140693"
+    "daubuyfinds/140693",
+    "daubuyfinds/140699"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113976",
     "hipobuyfindsesp/113981",
-    "hipobuyfindsesp/113982"
+    "hipobuyfindsesp/113982",
+    "hipobuyfindsesp/113988"
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:269071630",
@@ -45574,7 +45590,32 @@
     "hacooesp/48296",
     "hacooesp/48297",
     "hacooesp/48298",
-    "hacooesp/48301"
+    "hacooesp/48301",
+    "hacooesp/48302",
+    "hacooesp/48303",
+    "hacooesp/48304"
+   ],
+   "tg:pandabuy_buy_finds_italia": [
+    "PandaBuy_buy_finds_italia/1317703",
+    "PandaBuy_buy_finds_italia/1317704",
+    "PandaBuy_buy_finds_italia/1317712",
+    "PandaBuy_buy_finds_italia/1317713",
+    "PandaBuy_buy_finds_italia/1317714"
+   ],
+   "tg:hoobuy_buy_top_finds": [
+    "HOOBUY_BUY_TOP_FINDS/1304738",
+    "HOOBUY_BUY_TOP_FINDS/1304739",
+    "HOOBUY_BUY_TOP_FINDS/1304743",
+    "HOOBUY_BUY_TOP_FINDS/1304744",
+    "HOOBUY_BUY_TOP_FINDS/1304750"
+   ],
+   "tg:tiagoxfinds": [
+    "tiagoxfinds/78105",
+    "tiagoxfinds/78109",
+    "tiagoxfinds/78112",
+    "tiagoxfinds/78116",
+    "tiagoxfinds/78120",
+    "tiagoxfinds/78124"
    ]
   },
   "sent": [
@@ -45624,7 +45665,8 @@
    "tg:davidthetester",
    "tg:hacoofam",
    "tg:alphafinds",
-   "tg:hacoolinkfinds"
+   "tg:hacoolinkfinds",
+   "tg:hipobuyfindsesp"
   ],
   "blocked": [
    "tg:dress_and_more",
