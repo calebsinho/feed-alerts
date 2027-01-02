@@ -49,13 +49,25 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LACOSTE T-shirt",
+   "link": "https://t.me/RepCN/298286",
+   "trust": 70,
+   "trust_emoji": "😁",
+   "discount": 0,
+   "usd": 9.32,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "txt:supreme socks|supremesockshotsales": 1798858820.4057262
+  "txt:supreme socks|supremesockshotsales": 1798858820.4057262,
+  "item:weidian:7836694198": 1798859416.6330223,
+  "txt:lacoste t shirt|price$9.32": 1798859416.6330223
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -42087,22 +42099,31 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 122,
+ "yupoo_cursor": 83,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
   "src": {
    "tg:cnbuysheets": [
-    "cnbuysheets/845942"
+    "cnbuysheets/845942",
+    "cnbuysheets/845946",
+    "cnbuysheets/845949"
    ],
    "tg:cnw2c": [
-    "cnw2c/2356377"
+    "cnw2c/2356377",
+    "cnw2c/2356413",
+    "cnw2c/2356422",
+    "cnw2c/2356431"
    ],
    "tg:cnfansvi": [
-    "cnfansvi/468606"
+    "cnfansvi/468606",
+    "cnfansvi/468608",
+    "cnfansvi/468611"
    ],
    "tg:dr_stone_480pp1": [
-    "Dr_Stone_480pp1/660880"
+    "Dr_Stone_480pp1/660880",
+    "Dr_Stone_480pp1/660883",
+    "Dr_Stone_480pp1/660887"
    ],
    "tg:oopbuysheets": [
     "oopbuysheets/359917"
@@ -42117,10 +42138,92 @@
    ],
    "yupoo:crestbuy": [
     "yupoo:crestbuy:172060473"
+   ],
+   "tg:oopbuy_official": [
+    "oopbuy_official/388632",
+    "oopbuy_official/388635"
+   ],
+   "tg:dress_and_more": [
+    "dress_and_more/496939",
+    "dress_and_more/496944",
+    "dress_and_more/496948",
+    "dress_and_more/496952"
+   ],
+   "tg:sgtopluxury": [
+    "SGtopluxury/842028",
+    "SGtopluxury/842032"
+   ],
+   "tg:obraz_gentleman": [
+    "obraz_gentleman/728563",
+    "obraz_gentleman/728567"
+   ],
+   "tg:fashionrepfind": [
+    "fashionrepfind/611887",
+    "fashionrepfind/611891"
+   ],
+   "tg:cnfansbuyfinds": [
+    "cnfansbuyfinds/485311",
+    "cnfansbuyfinds/485315"
+   ],
+   "tg:cnbuyvip": [
+    "cnbuyvip/722874",
+    "cnbuyvip/722878",
+    "cnbuyvip/722882"
+   ],
+   "tg:cncnfansnet": [
+    "Cncnfansnet/427342",
+    "Cncnfansnet/427348"
+   ],
+   "tg:yupoochinabuy": [
+    "yupoochinabuy/899867",
+    "yupoochinabuy/899871",
+    "yupoochinabuy/899875"
+   ],
+   "tg:joyagoobuy": [
+    "joyagoobuy/515867",
+    "joyagoobuy/515871"
+   ],
+   "tg:zhenskiy_vybor_stil": [
+    "zhenskiy_vybor_stil/333568",
+    "zhenskiy_vybor_stil/333573"
+   ],
+   "tg:cnfansbuyvip": [
+    "cnfansbuyvip/622720",
+    "cnfansbuyvip/622723"
+   ],
+   "tg:fashionrepsfind": [
+    "Fashionrepsfind/647820",
+    "Fashionrepsfind/647824"
+   ],
+   "tg:repcn": [
+    "RepCN/298286",
+    "RepCN/298290"
+   ],
+   "tg:cnfanskakobuyfind": [
+    "CNfanskakobuyFind/448886",
+    "CNfanskakobuyFind/448887"
+   ],
+   "tg:cnfans_hoobuy_find": [
+    "CNfans_Hoobuy_Find/741775",
+    "CNfans_Hoobuy_Find/741779"
+   ],
+   "tg:oopbuy": [
+    "oopbuy/320403"
+   ],
+   "tg:hoobuy": [
+    "hoobuy/260124"
+   ],
+   "tg:cnbuyfinds": [
+    "cnbuyfinds/1340645",
+    "cnbuyfinds/1340651"
+   ],
+   "tg:repplug1": [
+    "repplug1/895576"
    ]
   },
   "sent": [
-   "yupoo:crestbuy"
+   "yupoo:crestbuy",
+   "tg:repcn"
   ]
  }
 }
