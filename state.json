@@ -1429,28 +1429,22 @@
    "usd": 20.0,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "RepsHub",
+   "link": "https://t.me/USFANS_OOPBUY_LITBUY/172829",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 4.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7800707701": 1798878017.284735,
-  "txt:groupe de discussion|groupedediscussionburberryslippers$7.22lovegobuylinklitbuyli": 1798878017.284735,
-  "item:weidian:7754881235": 1798878017.284735,
-  "txt:groupe de discussion|groupedediscussionburberryslippersadidasyeezynikemind001lvlo": 1798878017.284735,
-  "item:weidian:7757714976": 1798878017.284735,
-  "txt:groupe de discussion|groupedediscussionburberryshortdiorlvlouisvuittonbalenciagaf": 1798878017.284735,
-  "item:weidian:7757726864": 1798878017.284735,
-  "txt:groupe de discussion|groupedediscussionlvlouisvuittonrlralphlaurenburberrydiorfen": 1798878017.284735,
-  "item:weidian:7754763285": 1798878017.284735,
-  "txt:groupe de discussion|groupedediscussionunderarmouruanikedrifitrunningseriesquickd": 1798878017.284735,
-  "item:weidian:7758555626": 1798878017.284735,
-  "txt:groupe de discussion|groupedediscussionpoloralphlaurenlacostenikeessentialspurple": 1798878017.284735,
-  "item:weidian:7839250022": 1798878017.284735,
-  "txt:adidas samba shoes 33 style og|price14$": 1798878017.284735,
-  "item:weidian:7877852676": 1798878017.284735,
-  "txt:cp c p company canada goose moncler cardigan parajumpers maya puffer down jackets 40 styles|price18$": 1798878017.284735,
   "item:weidian:7894409864": 1798879213.824848,
   "txt:repshub  repshub official store product rl ralph lauren nike moncler ess essential lacoste alo yoga pants trousers sweatpants jo|repshubofficialstoreproductrlralphlaurennikemoncleressessent": 1798879213.824848,
   "item:weidian:7910525288": 1798879213.824848,
@@ -1479,7 +1473,9 @@
   "txt:collar chic acero titanio|collarchicacerotitaniocollarjoyeria,acerotitanio,collaroro,j": 1798881013.1833713,
   "txt:chic cinturon mujer|chiccinturonmujercinturonmoda,cinturonmujer,cinturonletras,c": 1798881013.1833713,
   "item:weidian:7804317963": 1798881614.3145607,
-  "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798881614.3145607
+  "txt:repshub  repshub official store product jordan 3 25 colors shoes offer price 20 usfans link kakobuy link oopbuy link any trouble|repshubofficialstoreproductjordan325colorsshoesofferprice20$": 1798881614.3145607,
+  "item:weidian:7891439623": 1798881746.3855119,
+  "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798881746.3855119
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -43710,7 +43706,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 38,
+ "yupoo_cursor": 209,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
