@@ -1999,6 +1999,36 @@
    "usd": 4.5,
    "wish": false,
    "real": false
+  },
+  {
+   "title": "Calvin Klein Supreme Underwear",
+   "link": "https://t.me/hipobuyfindsesp/113991",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 3.2,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68493",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌‌",
+   "link": "https://t.me/repfound/68495",
+   "trust": 20,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.8,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2052,7 +2082,12 @@
   "item:weidian:7840618991": 1798888816.8868172,
   "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798888816.8868172,
   "item:weidian:7755222186": 1798888816.8868172,
-  "txt:ralph lauren corteiz prada gucci cap hat|price4.5$": 1798888816.8868172
+  "txt:ralph lauren corteiz prada gucci cap hat|price4.5$": 1798888816.8868172,
+  "txt:calvin klein supreme underwear|price3.03€": 1798889418.5019593,
+  "item:weidian:7938105097": 1798889418.5019593,
+  "txt:  item chanellv louis vuittonburberryralph laurenchrome heartsarc teryxmoncler knit hatwarm hatwinter hats price 8 8 weid|price8.8$": 1798889418.5019593,
+  "item:weidian:7937138665": 1798889418.5019593,
+  "txt:  item arc teryx corteiz ralph lauren canada goose moncler lv supreme knit cap beanie price 8 8 weidian link usfans link |price8.8$": 1798889418.5019593
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -44286,7 +44321,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 101,
+ "yupoo_cursor": 53,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -45097,7 +45132,15 @@
     "HappycnfansABC/1818898",
     "HappycnfansABC/1818901",
     "HappycnfansABC/1818905",
-    "HappycnfansABC/1818909"
+    "HappycnfansABC/1818909",
+    "HappycnfansABC/1818921",
+    "HappycnfansABC/1818927",
+    "HappycnfansABC/1818931",
+    "HappycnfansABC/1818933",
+    "HappycnfansABC/1818938",
+    "HappycnfansABC/1818939",
+    "HappycnfansABC/1818940",
+    "HappycnfansABC/1818941"
    ],
    "yupoo:iyuebaby": [
     "yupoo:iyuebaby:269054873",
@@ -45724,7 +45767,8 @@
     "enlaces_hacoo/40418",
     "enlaces_hacoo/40427",
     "enlaces_hacoo/40436",
-    "enlaces_hacoo/40445"
+    "enlaces_hacoo/40445",
+    "enlaces_hacoo/40454"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352",
@@ -45775,7 +45819,8 @@
     "daubuyfinds/140693",
     "daubuyfinds/140699",
     "daubuyfinds/140700",
-    "daubuyfinds/140710"
+    "daubuyfinds/140710",
+    "daubuyfinds/140711"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113976",
@@ -45783,7 +45828,8 @@
     "hipobuyfindsesp/113982",
     "hipobuyfindsesp/113988",
     "hipobuyfindsesp/113989",
-    "hipobuyfindsesp/113990"
+    "hipobuyfindsesp/113990",
+    "hipobuyfindsesp/113991"
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:269071630",
@@ -45994,7 +46040,8 @@
    ],
    "tg:hypeallie": [
     "hypeallie/782116",
-    "hypeallie/782126"
+    "hypeallie/782126",
+    "hypeallie/782136"
    ],
    "tg:hacooesp": [
     "hacooesp/48294",
@@ -46085,6 +46132,18 @@
     "yupoo:andyrep:269080960",
     "yupoo:andyrep:269080962",
     "yupoo:andyrep:269080965"
+   ],
+   "tg:repfound": [
+    "repfound/68478",
+    "repfound/68479",
+    "repfound/68488",
+    "repfound/68489",
+    "repfound/68490",
+    "repfound/68491",
+    "repfound/68492",
+    "repfound/68493",
+    "repfound/68494",
+    "repfound/68495"
    ]
   },
   "sent": [
@@ -46136,7 +46195,8 @@
    "tg:alphafinds",
    "tg:hacoolinkfinds",
    "tg:hipobuyfindsesp",
-   "yupoo:andyrep"
+   "yupoo:andyrep",
+   "tg:repfound"
   ],
   "blocked": [
    "tg:dress_and_more",
