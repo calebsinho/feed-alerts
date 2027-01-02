@@ -1,9 +1,59 @@
 {
- "today": [],
+ "today": [
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415393",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415398",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415403",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "LINK:",
+   "link": "https://t.me/goatfindss/415406",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 8.0,
+   "wish": false,
+   "real": true
+  }
+ ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
- "recent": {},
+ "recent": {
+  "item:weidian:7946855905": 1798853417.1772928,
+  "txt:link  link nike x stussy adidas jersey maillots de football t shirt price 8 registrate 500 en cupones qc control |price8$": 1798853417.1772928,
+  "item:weidian:7812556786": 1798853417.1772928,
+  "txt:link  link gallery dept t shirt price 8 registrate 500 en cupones qc control |price8$": 1798853417.1772928,
+  "item:weidian:7948701187": 1798853417.1772928,
+  "txt:link  link hermes slides price 8 registrate 500 en cupones qc control |price8$": 1798853417.1772928,
+  "item:weidian:7948764683": 1798853417.1772928,
+  "txt:link  link marty supreme jacket price 8 registrate 500 en cupones qc control |price8$": 1798853417.1772928
+ },
  "last_summary": "2027-01-01",
  "yupoo": {
   "775180006": {
@@ -42027,7 +42077,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 175,
+ "yupoo_cursor": 136,
  "tandas": {},
  "flood": {
   "day": "2027-01-01",
