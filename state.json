@@ -2069,6 +2069,16 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Chanel CC runner shoes Hermes Bouncing GUCCI sneakers Rick Owens shoes 40 Styles shoes",
+   "link": "https://t.me/daubuyfinds/140720",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 9.38,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -2124,7 +2134,8 @@
   "txt:fendi belt 15 off|price9.13$": 1798890016.720289,
   "txt:v v hot sale |vhotsale": 1798890016.720289,
   "item:weidian:7952647124": 1798890016.720289,
-  "txt:150y ay dunk sale|150yaydunksalesale": 1798890016.720289
+  "txt:150y ay dunk sale|150yaydunksalesale": 1798890016.720289,
+  "txt:chanel cc runner shoes hermes bouncing gucci sneakers rick owens shoes 40 styles shoes|price8.88€": 1798891220.8927252
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -44372,7 +44383,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 213,
+ "yupoo_cursor": 174,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -45387,7 +45398,12 @@
     "cssbuyfinds/514448",
     "cssbuyfinds/514451",
     "cssbuyfinds/514454",
-    "cssbuyfinds/514457"
+    "cssbuyfinds/514457",
+    "cssbuyfinds/514460",
+    "cssbuyfinds/514461",
+    "cssbuyfinds/514462",
+    "cssbuyfinds/514463",
+    "cssbuyfinds/514464"
    ],
    "tg:globalfind": [
     "globalfind/621453",
@@ -45605,7 +45621,8 @@
     "Cnfansofficial/202499",
     "Cnfansofficial/202503",
     "Cnfansofficial/202507",
-    "Cnfansofficial/202511"
+    "Cnfansofficial/202511",
+    "Cnfansofficial/202530"
    ],
    "tg:haulvault": [
     "haulvault/1487005",
@@ -45828,7 +45845,8 @@
     "enlaces_hacoo/40436",
     "enlaces_hacoo/40445",
     "enlaces_hacoo/40454",
-    "enlaces_hacoo/40463"
+    "enlaces_hacoo/40463",
+    "enlaces_hacoo/40464"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352",
@@ -45867,7 +45885,11 @@
     "COSTPRICEBUY/172244",
     "COSTPRICEBUY/172245",
     "COSTPRICEBUY/172249",
-    "COSTPRICEBUY/172253"
+    "COSTPRICEBUY/172253",
+    "COSTPRICEBUY/172257",
+    "COSTPRICEBUY/172261",
+    "COSTPRICEBUY/172264",
+    "COSTPRICEBUY/172269"
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:269070742",
@@ -45880,7 +45902,8 @@
     "daubuyfinds/140699",
     "daubuyfinds/140700",
     "daubuyfinds/140710",
-    "daubuyfinds/140711"
+    "daubuyfinds/140711",
+    "daubuyfinds/140720"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113976",
@@ -45889,7 +45912,8 @@
     "hipobuyfindsesp/113988",
     "hipobuyfindsesp/113989",
     "hipobuyfindsesp/113990",
-    "hipobuyfindsesp/113991"
+    "hipobuyfindsesp/113991",
+    "hipobuyfindsesp/113995"
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:269071630",
@@ -46227,6 +46251,15 @@
     "yupoo:vipno1:269082385",
     "yupoo:vipno1:269082403",
     "yupoo:vipno1:269082419"
+   ],
+   "tg:usfansfindofficial": [
+    "usfansfindofficial/351947",
+    "usfansfindofficial/351950",
+    "usfansfindofficial/351953",
+    "usfansfindofficial/351956",
+    "usfansfindofficial/351959",
+    "usfansfindofficial/351962",
+    "usfansfindofficial/351963"
    ]
   },
   "sent": [
@@ -46328,7 +46361,9 @@
    "tg:universalfind",
    "tg:hoobuy_find",
    "tg:generalfind",
-   "tg:alphafinds"
+   "tg:alphafinds",
+   "tg:cnfansofficial",
+   "tg:costpricebuy"
   ]
  }
 }
