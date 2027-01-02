@@ -649,16 +649,32 @@
    "usd": 4.67,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415485",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415488",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7836623322": 1798868416.5387497,
-  "txt:dior fendi burberry gucci lv louis vuitton chanel swimwear bikini swimming suit 40 styles|price$13.56": 1798868416.5387497,
-  "item:weidian:7697263485": 1798869012.8048944,
-  "txt:stussy wallet|price6.02$": 1798869012.8048944,
   "item:weidian:7894467684": 1798870812.5243447,
   "txt:repshub  repshub official store product moncler celine ami short sleeve tops hoodies sweatpants jackets windbreakers down jacket|repshubofficialstoreproductmonclercelineamishortsleevetopsho": 1798870812.5243447,
   "item:weidian:7804317963": 1798870812.5243447,
@@ -666,7 +682,11 @@
   "item:weidian:7891439623": 1798870812.5243447,
   "txt:repshub  repshub official store product goyard backpack travel bag card holder shoulder bag wallet cosmetic bag with gift box of|repshubofficialstoreproductgoyardbackpacktravelbagcardholder": 1798870812.5243447,
   "item:weidian:7724277566": 1798872013.4181068,
-  "txt:nike ski mask hip hop mask motorcycle mask corteiz mask nike gloves adidas ski mask gloves set|nikeskimaskhiphopmaskmotorcyclemaskcorteizmasknikeglovesadid": 1798872013.4181068
+  "txt:nike ski mask hip hop mask motorcycle mask corteiz mask nike gloves adidas ski mask gloves set|nikeskimaskhiphopmaskmotorcyclemaskcorteizmasknikeglovesadid": 1798872013.4181068,
+  "item:weidian:7289144297": 1798872614.510997,
+  "txt:link  link nike socks price 2 registrate 500 en cupones qc controlz |price$2": 1798872614.510997,
+  "item:weidian:7285210947": 1798872614.510997,
+  "txt:link  link ralph lauren sweater price 15 registrate 500 en cupones qc controlz |price$15": 1798872614.510997
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -6557,6 +6577,8 @@
     "267883478",
     "267631032",
     "267629068",
+    "267627636",
+    "267485725",
     "225751209",
     "250885710",
     "220548263",
@@ -6616,8 +6638,6 @@
     "261048167",
     "261047869",
     "261047540",
-    "267627636",
-    "267485725",
     "267485455",
     "267485180",
     "267483978",
@@ -14612,7 +14632,7 @@
      "JK冲锋衣特价版"
     ]
    ],
-   "cats_at": 1798785781.0795605,
+   "cats_at": 1798872633.7447681,
    "seen": [
     "252138654",
     "209153480",
@@ -23351,6 +23371,8 @@
     "268350098",
     "268349708",
     "268347370",
+    "269063945",
+    "269063680",
     "269062984",
     "269062165",
     "269061961",
@@ -23372,8 +23394,6 @@
     "268764269",
     "268761904",
     "268761723",
-    "268638187",
-    "268635683",
     "268350906",
     "268349183",
     "267400564",
@@ -23397,6 +23417,8 @@
     "264444571",
     "264010301",
     "263727659",
+    "268638187",
+    "268635683",
     "268635467",
     "268635317",
     "268635126",
@@ -42766,7 +42788,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 209,
+ "yupoo_cursor": 152,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -43474,7 +43496,8 @@
     "repplug1/895700",
     "repplug1/895706",
     "repplug1/895712",
-    "repplug1/895721"
+    "repplug1/895721",
+    "repplug1/895730"
    ],
    "tg:kakobuy": [
     "kakobuy/123682",
@@ -43547,7 +43570,9 @@
     "yupoo:iyuebaby:269059532",
     "yupoo:iyuebaby:269061961",
     "yupoo:iyuebaby:269062165",
-    "yupoo:iyuebaby:269062984"
+    "yupoo:iyuebaby:269062984",
+    "yupoo:iyuebaby:269063680",
+    "yupoo:iyuebaby:269063945"
    ],
    "tg:hacoouk": [
     "hacoouk/222116",
@@ -43669,6 +43694,16 @@
     "globalfind/621465",
     "globalfind/621469",
     "globalfind/621473"
+   ],
+   "tg:goatfindss": [
+    "goatfindss/415469",
+    "goatfindss/415472",
+    "goatfindss/415474",
+    "goatfindss/415475",
+    "goatfindss/415479",
+    "goatfindss/415482",
+    "goatfindss/415485",
+    "goatfindss/415488"
    ]
   },
   "sent": [
@@ -43696,7 +43731,8 @@
    "tg:findslovegobuyy97",
    "tg:usfanseu",
    "tg:usfans_oopbuy_litbuy",
-   "tg:cssbuyfinds"
+   "tg:cssbuyfinds",
+   "tg:goatfindss"
   ],
   "blocked": [
    "tg:dress_and_more",
