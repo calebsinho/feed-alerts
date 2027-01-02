@@ -1599,6 +1599,46 @@
    "usd": 24.71,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415485",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 2.0,
+   "wish": false,
+   "real": false
+  },
+  {
+   "title": "LINK",
+   "link": "https://t.me/goatfindss/415488",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 15.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "patagonia bag",
+   "link": "https://t.me/COSTPRICEBUY/172221",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Burberry / C.P. Company CP / Ralph Lauren / Stone Island / Syna World / Hellstar / Syna World x Nike / Nike Nocta / NIKE / ESSENTIALS / Dior / AMI / C",
+   "link": "https://t.me/daubuyfinds/140693",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 12.81,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -1658,7 +1698,14 @@
   "item:weidian:7290064110": 1798882815.9646518,
   "txt:apple airpods 5|appleairpods5cssbuykakobuy9$highversiontopversion": 1798882815.9646518,
   "item:weidian:7534526401": 1798882815.9646518,
-  "txt:balenciaga shoes 15 off|price24.71$": 1798882815.9646518
+  "txt:balenciaga shoes 15 off|price24.71$": 1798882815.9646518,
+  "item:weidian:7289144297": 1798883424.4288063,
+  "txt:link  link nike socks price 2 registrate 500 en cupones qc controlz |price$2": 1798883424.4288063,
+  "item:weidian:7285210947": 1798883424.4288063,
+  "txt:link  link ralph lauren sweater price 15 registrate 500 en cupones qc controlz |price$15": 1798883424.4288063,
+  "item:weidian:7540376947": 1798883424.4288063,
+  "txt:patagonia bag|price6.00$": 1798883424.4288063,
+  "txt:burberry c p company cp ralph lauren stone island syna world hellstar syna world x nike nike nocta nike essentials dior ami c|price12.13€": 1798883424.4288063
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -43889,7 +43936,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 131,
+ "yupoo_cursor": 226,
  "tandas": {
   "nb9060 new balance shoes sneakers ( 25 + styles)": [
    {
@@ -45266,7 +45313,8 @@
     "enlaces_hacoo/40365",
     "enlaces_hacoo/40374",
     "enlaces_hacoo/40377",
-    "enlaces_hacoo/40386"
+    "enlaces_hacoo/40386",
+    "enlaces_hacoo/40393"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352"
@@ -45281,7 +45329,11 @@
     "COSTPRICEBUY/172200",
     "COSTPRICEBUY/172201",
     "COSTPRICEBUY/172205",
-    "COSTPRICEBUY/172209"
+    "COSTPRICEBUY/172209",
+    "COSTPRICEBUY/172213",
+    "COSTPRICEBUY/172217",
+    "COSTPRICEBUY/172221",
+    "COSTPRICEBUY/172225"
    ],
    "yupoo:eaglerep": [
     "yupoo:eaglerep:269070742",
@@ -45289,11 +45341,13 @@
    ],
    "tg:daubuyfinds": [
     "daubuyfinds/140691",
-    "daubuyfinds/140692"
+    "daubuyfinds/140692",
+    "daubuyfinds/140693"
    ],
    "tg:hipobuyfindsesp": [
     "hipobuyfindsesp/113976",
-    "hipobuyfindsesp/113981"
+    "hipobuyfindsesp/113981",
+    "hipobuyfindsesp/113982"
    ],
    "yupoo:yolo66": [
     "yupoo:yolo66:269071630",
@@ -45421,7 +45475,17 @@
     "hacooi/5969",
     "hacooi/5970",
     "hacooi/5971",
-    "hacooi/5972"
+    "hacooi/5972",
+    "hacooi/5973",
+    "hacooi/5974",
+    "hacooi/5975",
+    "hacooi/5976",
+    "hacooi/5977",
+    "hacooi/5978",
+    "hacooi/5979",
+    "hacooi/5980",
+    "hacooi/5981",
+    "hacooi/5982"
    ],
    "yupoo:funny1": [
     "yupoo:funny1:269075795",
@@ -45523,7 +45587,8 @@
    "tg:findslovegobuyy97",
    "tg:w2cfinds",
    "tg:agtfind",
-   "tg:italiauniversal"
+   "tg:italiauniversal",
+   "tg:hacooi"
   ]
  }
 }
