@@ -599,6 +599,16 @@
    "usd": 13.56,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Stussy Wallet",
+   "link": "https://t.me/usfanseu/204303",
+   "trust": 50,
+   "trust_emoji": "🙂",
+   "discount": 0,
+   "usd": 6.02,
+   "wish": false,
+   "real": true
   }
  ],
  "cmds_version": 11,
@@ -622,7 +632,9 @@
   "item:weidian:7626314270": 1798867817.5149982,
   "txt:amiri leather belt with logo buckle for men|price9$": 1798867817.5149982,
   "item:weidian:7836623322": 1798868416.5387497,
-  "txt:dior fendi burberry gucci lv louis vuitton chanel swimwear bikini swimming suit 40 styles|price$13.56": 1798868416.5387497
+  "txt:dior fendi burberry gucci lv louis vuitton chanel swimwear bikini swimming suit 40 styles|price$13.56": 1798868416.5387497,
+  "item:weidian:7697263485": 1798869012.8048944,
+  "txt:stussy wallet|price6.02$": 1798869012.8048944
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -42710,7 +42722,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 204,
+ "yupoo_cursor": 165,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -42844,7 +42856,8 @@
     "oopbuysheets/359976",
     "oopbuysheets/359981",
     "oopbuysheets/359985",
-    "oopbuysheets/359989"
+    "oopbuysheets/359989",
+    "oopbuysheets/359994"
    ],
    "yupoo:onfind": [
     "yupoo:onfind:269049358",
@@ -43245,7 +43258,9 @@
     "RepCN/298349",
     "RepCN/298351",
     "RepCN/298353",
-    "RepCN/298355"
+    "RepCN/298355",
+    "RepCN/298359",
+    "RepCN/298364"
    ],
    "tg:cnfanskakobuyfind": [
     "CNfanskakobuyFind/448886",
@@ -43327,7 +43342,9 @@
     "oopbuy/320466",
     "oopbuy/320468",
     "oopbuy/320470",
-    "oopbuy/320472"
+    "oopbuy/320472",
+    "oopbuy/320476",
+    "oopbuy/320481"
    ],
    "tg:hoobuy": [
     "hoobuy/260124",
@@ -43353,7 +43370,8 @@
     "hoobuy/260187",
     "hoobuy/260189",
     "hoobuy/260191",
-    "hoobuy/260193"
+    "hoobuy/260193",
+    "hoobuy/260197"
    ],
    "tg:cnbuyfinds": [
     "cnbuyfinds/1340645",
@@ -43516,6 +43534,13 @@
     "findslovegobuyy97/46088",
     "findslovegobuyy97/46089",
     "findslovegobuyy97/46090"
+   ],
+   "tg:usfanseu": [
+    "usfanseu/204288",
+    "usfanseu/204292",
+    "usfanseu/204295",
+    "usfanseu/204299",
+    "usfanseu/204303"
    ]
   },
   "sent": [
@@ -43540,7 +43565,8 @@
    "tg:happycnfansabc",
    "tg:cnfansbuyvip",
    "tg:ganguillas",
-   "tg:findslovegobuyy97"
+   "tg:findslovegobuyy97",
+   "tg:usfanseu"
   ],
   "blocked": [
    "tg:dress_and_more",
@@ -43563,7 +43589,9 @@
    "tg:fashionrepsfind",
    "tg:zhenskiy_vybor_stil",
    "tg:cnfanskakobuyfind",
-   "tg:cnfans_hoobuy_find"
+   "tg:cnfans_hoobuy_find",
+   "tg:repcn",
+   "tg:oopbuy"
   ]
  }
 }
