@@ -2075,16 +2075,6 @@
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7499636816": 1798887015.1701524,
-  "txt:link  link gallery dept sweater price 11 registrate 500 en cupones qc controlz |price$11": 1798887015.1701524,
-  "item:weidian:7932430164": 1798887015.1701524,
-  "txt:article  article ralph lauren sweater 33 styles price 13 litbuy link acbuy link kakoduy link usfans link hipobuy link lovegobuy |price13$": 1798887015.1701524,
-  "item:weidian:7929388169": 1798887015.1701524,
-  "txt:article  article rimowa suitcase bag watch box phone case price 6 9 litbuy link acbuy link kakoduy link usfans link hipobuy link|price6.9$": 1798887015.1701524,
-  "item:weidian:7891436931": 1798887015.1701524,
-  "txt:repshub  repshub official store product cp company corteiz moncler stone island sweatshirt zip up sweatshirt hoodie burberry pra|repshubofficialstoreproductcpcompanycorteizmonclerstoneislan": 1798887015.1701524,
-  "item:weidian:7854593580": 1798887015.1701524,
-  "txt:repshub  repshub official store product ralph laurennike stone island company lacoste burberry under armour celine hoodie offer |repshubofficialstoreproductralphlaurennikestoneislandcompany": 1798887015.1701524,
   "item:weidian:7715783630": 1798887622.6641603,
   "txt:ralph lauren t shir polo shirt|price$7": 1798887622.6641603,
   "item:weidian:7715732318": 1798887622.6641603,
@@ -37353,7 +37343,6 @@
    ],
    "cats_at": 1798827632.7146573,
    "seen": [
-    "269082348",
     "269072721",
     "269071530",
     "268939129",
@@ -37473,6 +37462,7 @@
     "221606709",
     "220893266",
     "220893328",
+    "220635198",
     "247152266",
     "216211527",
     "211278005",
@@ -37491,6 +37481,7 @@
     "198638174",
     "166848328",
     "134623626",
+    "269082348",
     "269061657",
     "269061649",
     "269061647",
@@ -37537,7 +37528,6 @@
     "266988779",
     "266600229",
     "266599261",
-    "220635198",
     "269024858",
     "269024855",
     "269024854",
@@ -39136,6 +39126,12 @@
    ],
    "cats_at": 1798827632.7146573,
    "seen": [
+    "119327",
+    "269082419",
+    "269082403",
+    "269082385",
+    "269082355",
+    "269082337",
     "269082312",
     "269082292",
     "269082274",
@@ -39145,7 +39141,6 @@
     "269082166",
     "269082153",
     "269082131",
-    "119327",
     "269003655",
     "269003635",
     "269003620",
@@ -44377,7 +44372,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 13,
+ "yupoo_cursor": 213,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -45832,7 +45827,8 @@
     "enlaces_hacoo/40427",
     "enlaces_hacoo/40436",
     "enlaces_hacoo/40445",
-    "enlaces_hacoo/40454"
+    "enlaces_hacoo/40454",
+    "enlaces_hacoo/40463"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352",
@@ -46025,7 +46021,13 @@
     "AlphaFinds/448388",
     "AlphaFinds/448389",
     "AlphaFinds/448390",
-    "AlphaFinds/448391"
+    "AlphaFinds/448391",
+    "AlphaFinds/448427",
+    "AlphaFinds/448428",
+    "AlphaFinds/448429",
+    "AlphaFinds/448430",
+    "AlphaFinds/448431",
+    "AlphaFinds/448432"
    ],
    "tg:hacoolinkfinds": [
     "hacoolinkfinds/2658",
@@ -46219,7 +46221,12 @@
     "yupoo:vipno1:269082251",
     "yupoo:vipno1:269082274",
     "yupoo:vipno1:269082292",
-    "yupoo:vipno1:269082312"
+    "yupoo:vipno1:269082312",
+    "yupoo:vipno1:269082337",
+    "yupoo:vipno1:269082355",
+    "yupoo:vipno1:269082385",
+    "yupoo:vipno1:269082403",
+    "yupoo:vipno1:269082419"
    ]
   },
   "sent": [
@@ -46320,7 +46327,8 @@
    "tg:usfans",
    "tg:universalfind",
    "tg:hoobuy_find",
-   "tg:generalfind"
+   "tg:generalfind",
+   "tg:alphafinds"
   ]
  }
 }
