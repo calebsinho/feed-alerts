@@ -1969,23 +1969,42 @@
    "usd": null,
    "wish": false,
    "real": true
+  },
+  {
+   "title": "Stone Island SI Ralph Lauren Polo Hoodie Half Zip Sweatshirt",
+   "link": "https://t.me/generalfind/236134",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 12.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Moncler& LV Louis Vuitton& Stone Island& RL Ralph Lauren& Saint Alexander& Burberry& Gucci& YSL Saint Laurent& CB Cole Buxton& Dior AMI Studios sweate",
+   "link": "https://t.me/generalfind/236138",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 10.0,
+   "wish": false,
+   "real": true
+  },
+  {
+   "title": "Ralph Lauren  Corteiz Prada Gucci  cap hat",
+   "link": "https://t.me/generalfind/236139",
+   "trust": 60,
+   "trust_emoji": "😀",
+   "discount": 0,
+   "usd": 4.5,
+   "wish": false,
+   "real": false
   }
  ],
  "cmds_version": 11,
  "tg_offset": 830893011,
  "paused": false,
  "recent": {
-  "item:weidian:7872924559": 1798884634.0829058,
-  "txt:best spread sheet|price$6": 1798884634.0829058,
-  "item:weidian:7480564181": 1798884634.0829058,
-  "txt:ferragamo belt|price$5.95": 1798884634.0829058,
-  "item:weidian:7529397327": 1798884634.0829058,
-  "txt:ralph lauren sweatshirt|price$12.06": 1798884634.0829058,
-  "item:weidian:7480524771": 1798884634.0829058,
-  "txt:nike socks|price$1.05": 1798884634.0829058,
-  "item:weidian:7482094106": 1798884634.0829058,
-  "txt:airpods  article airpods price 2 90 weidian link agentmall link hipobuy link kakobuy link click to register with agentmall get u|price$2.90": 1798884634.0829058,
-  "txt:nike mind 001 002 louis vuitton lv balenciaga dior burberry gucci slippers beach sandals casual shoes sneakers|price17.95€": 1798885211.9736712,
   "item:weidian:7499636816": 1798887015.1701524,
   "txt:link  link gallery dept sweater price 11 registrate 500 en cupones qc controlz |price$11": 1798887015.1701524,
   "item:weidian:7932430164": 1798887015.1701524,
@@ -2027,7 +2046,13 @@
   "txt:d d hot sale |dhotsale": 1798888213.5679286,
   "txt:f f hot sale |fhotsale": 1798888213.5679286,
   "txt:g g hot sale |ghotsale": 1798888213.5679286,
-  "txt:h h hot sale |hhotsale": 1798888213.5679286
+  "txt:h h hot sale |hhotsale": 1798888213.5679286,
+  "item:weidian:7848841309": 1798888816.8868172,
+  "txt:stone island si ralph lauren polo hoodie half zip sweatshirt|articlestoneislandsiralphlaurenpolohoodiehalfzipsweatshirtpr": 1798888816.8868172,
+  "item:weidian:7840618991": 1798888816.8868172,
+  "txt:moncler lv louis vuitton stone island rl ralph lauren saint alexander burberry gucci ysl saint laurent cb cole buxton dior ami studios sweate|price10$": 1798888816.8868172,
+  "item:weidian:7755222186": 1798888816.8868172,
+  "txt:ralph lauren corteiz prada gucci cap hat|price4.5$": 1798888816.8868172
  },
  "last_summary": "2027-01-01",
  "yupoo": {
@@ -2927,6 +2952,7 @@
     "239067494",
     "239551072",
     "70664935",
+    "269081099",
     "269080961",
     "269080812",
     "269080605",
@@ -3222,8 +3248,7 @@
     "265892267",
     "265891952",
     "268502011",
-    "265891807",
-    "265891599"
+    "265891807"
    ],
    "init": true,
    "cats_done": [
@@ -44261,7 +44286,7 @@
  "wish_added": [
   "canada goose , jordan 5 , jordan 4"
  ],
- "yupoo_cursor": 193,
+ "yupoo_cursor": 101,
  "tandas": {},
  "flood": {
   "day": "2027-01-02",
@@ -45594,7 +45619,13 @@
     "Universalfind/833969",
     "Universalfind/833970",
     "Universalfind/833971",
-    "Universalfind/833972"
+    "Universalfind/833972",
+    "Universalfind/834016",
+    "Universalfind/834017",
+    "Universalfind/834018",
+    "Universalfind/834019",
+    "Universalfind/834020",
+    "Universalfind/834021"
    ],
    "tg:hoobuy_find": [
     "hoobuy_find/386639",
@@ -45613,7 +45644,16 @@
     "hoobuy_find/386652",
     "hoobuy_find/386656",
     "hoobuy_find/386657",
-    "hoobuy_find/386658"
+    "hoobuy_find/386658",
+    "hoobuy_find/386704",
+    "hoobuy_find/386705",
+    "hoobuy_find/386706",
+    "hoobuy_find/386707",
+    "hoobuy_find/386708",
+    "hoobuy_find/386709",
+    "hoobuy_find/386710",
+    "hoobuy_find/386711",
+    "hoobuy_find/386712"
    ],
    "tg:generalfind": [
     "generalfind/236106",
@@ -45632,7 +45672,16 @@
     "generalfind/236123",
     "generalfind/236124",
     "generalfind/236125",
-    "generalfind/236126"
+    "generalfind/236126",
+    "generalfind/236132",
+    "generalfind/236133",
+    "generalfind/236134",
+    "generalfind/236135",
+    "generalfind/236136",
+    "generalfind/236137",
+    "generalfind/236138",
+    "generalfind/236139",
+    "generalfind/236140"
    ],
    "tg:allchinabuyfinds": [
     "allchinabuyfinds/262168",
@@ -45674,7 +45723,8 @@
     "enlaces_hacoo/40409",
     "enlaces_hacoo/40418",
     "enlaces_hacoo/40427",
-    "enlaces_hacoo/40436"
+    "enlaces_hacoo/40436",
+    "enlaces_hacoo/40445"
    ],
    "yupoo:summer-original": [
     "yupoo:summer-original:269070352",
@@ -45688,7 +45738,8 @@
     "yupoo:summer-original:269080509",
     "yupoo:summer-original:269080605",
     "yupoo:summer-original:269080812",
-    "yupoo:summer-original:269080961"
+    "yupoo:summer-original:269080961",
+    "yupoo:summer-original:269081099"
    ],
    "tg:costpricebuy": [
     "COSTPRICEBUY/172180",
@@ -45771,7 +45822,12 @@
     "usfans/135946",
     "usfans/135947",
     "usfans/135948",
-    "usfans/135949"
+    "usfans/135949",
+    "usfans/135996",
+    "usfans/135997",
+    "usfans/135998",
+    "usfans/135999",
+    "usfans/136000"
    ],
    "tg:pandaxhoobuy": [
     "pandaxhoobuy/266022",
@@ -45937,7 +45993,8 @@
     "yupoo:jinlaifu888:269077130"
    ],
    "tg:hypeallie": [
-    "hypeallie/782116"
+    "hypeallie/782116",
+    "hypeallie/782126"
    ],
    "tg:hacooesp": [
     "hacooesp/48294",
@@ -46123,7 +46180,11 @@
    "tg:pandabuy_buy_finds_italia",
    "tg:hoobuy_buy_top_finds",
    "tg:pandaxhoobuy",
-   "tg:pandabuyfind"
+   "tg:pandabuyfind",
+   "tg:usfans",
+   "tg:universalfind",
+   "tg:hoobuy_find",
+   "tg:generalfind"
   ]
  }
 }
